@@ -1,0 +1,24 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Generated DuckDB files
+data/*.duckdb
+data/*.duckdb.wal
+
+# Temporary test files
+data/test_tmp/
+
+# Runtime logs and generated summaries
+data/logs/*
+
+# Preserve selected PQ-01 verification evidence
+!data/logs/row_count_summary.csv
+!data/logs/pq01_verification.json

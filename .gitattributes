@@ -1,0 +1,9 @@
+# Preserve original source-file line endings
+03_Data/csv/*.csv -text
+03_Data/*.xlsx binary
+
+# Standardize project source-code line endings
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.ini text eol=lf
