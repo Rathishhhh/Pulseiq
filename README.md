@@ -22,6 +22,10 @@ The pipeline loads the official project datasets, validates contracted fields, s
 
 The implementation supports the subsequent warehouse, data-quality, metric, and dashboard development tasks.
 
+**PQ-02 - Star-Schema Warehouse**
+
+The warehouse build uses PQ-01 output to create 11 dimensions and 12 facts in DuckDB's `dw` schema, with four identity/reporting projection views. Supplied employee-history keys are preserved. All eligible rows reconcile, task assignee identity is separated from historical-attribution uncertainty, and payroll reporting separates recorded, employee-attributed and unattributed amounts. The clarified PQ-02 warehouse acceptance checks pass; explained source abnormalities remain visible for later investigation and are not presented as resolved business facts.
+
 ---
 
 ## Technology Stack
@@ -62,6 +66,7 @@ Data Analyst/
 |
 |-- docs/
 |   |-- data_contract_notes.md
+|   |-- pq02_star_schema.md
 |
 |-- src/
 |   |-- __init__.py
@@ -70,6 +75,9 @@ Data Analyst/
 |   |-- etl.py
 |   |-- validation.py
 |   |-- verify.py
+|   |-- warehouse_schema.py
+|   |-- warehouse.py
+|   |-- verify_warehouse.py
 |
 |-- tests/
 |   |-- Automated test files
@@ -513,13 +521,15 @@ The test suite covers:
 
 | Test metric | Result |
 |---|---|
-| Automated tests | 126 |
-| Passed | 126 |
+| PQ-01 regression tests | 126 |
+| PQ-02 warehouse tests | 43 |
+| Automated tests | 169 |
+| Passed | 169 |
 | Failed | 0 |
 | Repeatability | Passed |
 | Row-count reconciliation | Passed |
 
-The complete suite passed on 20 October 2026, including positive and negative anomaly-validation tests and persisted quarantine checks.
+The complete suite passed twice on 20 October 2026: 169 passed, zero failed, skipped, errors, or warnings in each run. This includes all 126 existing PQ-01 tests and 43 warehouse tests.
 
 ---
 
@@ -639,7 +649,7 @@ Additional data-quality checks, warehouse relationships, and governed metrics ar
 | Row-count reconciliation | Passed |
 | Single-command execution | Completed |
 | Repeatability | Passed |
-| Automated testing | 126 tests passed |
+| Automated testing | All 126 PQ-01 regression tests passed within the 169-test suite |
 | Three-table contract documentation | Completed |
 | Execution logs | Generated |
 | Anomaly reference validation | Passed against verified supplied attendance/payroll facts |
@@ -659,13 +669,134 @@ The pipeline can support continued development with these assumptions and scope 
 
 ---
 
+## PQ-02 - Star-Schema Warehouse
+
+### Architecture and Build Command
+
+PQ-02 adds an isolated `dw` schema to `data/pulseiq.duckdb`. It reads the existing PQ-01 `raw`, `clean`, `quarantine`, and audit tables. It does not reload production PQ-01 data, change its quarantine decisions, or overwrite its evidence.
+
+Build the warehouse from PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.warehouse
+```
+
+The build requires a successful, reconciled PQ-01 snapshot. Contracted feeds use accepted `clean` identities, with extra source fields recovered from raw by a checked one-to-one identity join. Previously uncontracted feeds use successfully ingested rows, excluding any PQ-01 quarantine records. These inputs remain ingestion-only rather than contract-validated.
+
+Every table has a physical primary key. Foreign-key references and join cardinalities are checked in SQL during the build. Foreign keys are logical build checks rather than physical DuckDB constraints, so all 23 tables can be atomically replaced together. Only the warehouse builder should write these tables. Rebuild PQ-02 after refreshing PQ-01.
+
+Duplicates, fan-out joins, unsafe attribution, invalid types, inconsistent source snapshots, or row-count discrepancies fail the build and roll back all warehouse changes. Historical warehouse audit runs are appended separately in `audit.warehouse_runs`.
+
+The default build retains independently explained reference gaps that can be represented safely and reports `BUILT_WITH_SOURCE_ISSUES`. PQ-02 acceptance checks require reconciliation, explained orphans, safe attribution and joins; disclosed source abnormalities do not alone make these checks fail. `completion_criteria_met` reports those warehouse criteria separately from source business quality. Any unexplained or unsafe relationship/date diagnostic blocks the transaction and preserves the previous warehouse. To block publication even for explained source reference or history issues:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.warehouse --strict
+```
+
+Strict mode returns a failure and retains the prior warehouse. Both modes preserve original source records and keys; neither manufactures dimension members or silently drops facts.
+
+### Dimensions and Employee History
+
+| Dimension | Rows | Primary key |
+|---|---:|---|
+| dim_account | 47 | account_code |
+| dim_client | 28 | client_id |
+| dim_date | 2,647 | date_key |
+| dim_department | 11 | department_id |
+| dim_employee | 1,606 | employee_key |
+| dim_leave_type | 6 | leave_type_code |
+| dim_location | 9 | work_location |
+| dim_role | 58 | role_id |
+| dim_sprint | 38 | sprint_id |
+| dim_team | 16 | team_id |
+| dim_vendor | 30 | vendor_id |
+
+`dim_employee` retains all 1,606 supplied SCD Type 2 versions for 745 people, including inclusive `valid_from` and `valid_to` dates. Existing employee keys are reused rather than regenerated or collapsed to current records. Payroll, attendance, leave, and accepted risk rows retain their supplied version keys. Anomalies inherit their employee key through the verified attendance/payroll record reference.
+
+The official task join map uses `team_id`, `sprint_id`, and `assignee_employee_id`; creation date is not an assignment-effective date. The warehouse verifies task assignee identity through `dw.employee_identity`, a distinct projection of the 745 real supplied employee identities with no historical department attributes. All 28,848 eligible tasks retain their original identities and source values. No assignment-effective date or employee version is supplied, so every task has `employee_key=NULL` and `_wh_history_attribution_status=UNRESOLVED_ASSIGNMENT_DATE`. `_wh_assignee_identity_status=VERIFIED` is independent of this historical uncertainty. No creation/start/due/completion date or current employee version is substituted. Direct joins to the nonunique SCD `employee_id` are not supported.
+
+Actual payroll history for EMP-0194 retains key 100651 / department D03 in January 2026 and key 100652 / department D02 in March 2026. Automated tests also demonstrate a synthetic June Sales / July Support transfer using unchanged surrogate keys in an isolated test database.
+
+### Fact Reconciliation
+
+| Fact | Source rows | PQ-01 eligible rows | Warehouse rows | Difference |
+|---|---:|---:|---:|---:|
+| fact_anomaly | 405 | 405 | 405 | 0 |
+| fact_attendance_monthly | 7,343 | 7,343 | 7,343 | 0 |
+| fact_attrition_risk | 430 | 0 | 0 | 0 |
+| fact_expense | 501 | 501 | 501 | 0 |
+| fact_forecast | 72 | 72 | 72 | 0 |
+| fact_headcount_monthly | 891 | 891 | 891 | 0 |
+| fact_invoice | 743 | 743 | 743 | 0 |
+| fact_invoice_payment | 709 | 709 | 709 | 0 |
+| fact_leave | 3,441 | 3,441 | 3,441 | 0 |
+| fact_ledger | 6,784 | 6,784 | 6,784 | 0 |
+| fact_payroll | 7,344 | 7,344 | 7,344 | 0 |
+| fact_task | 28,868 | 28,848 | 28,848 | 0 |
+
+The accepted risk table is intentionally empty. None of the 430 rejected risk rows or 20 rejected tasks are reintroduced. Source identifiers define the primary keys, with `(date_key, department_id)` defining the headcount grain. Differently identified source records are retained even when their business attributes resemble another record; broader business-quality checks remain outside PQ-02.
+
+### Relationships and Remaining Source Issues
+
+The implemented grains and key definitions are in `src/warehouse_schema.py`. The [Mermaid ER diagram](docs/pq02_star_schema.md) shows all 23 tables and the implemented relationships.
+
+Checks cover employee, department, role, location, calendar, leave type, account, client, vendor, team, and sprint references. Payment client/account keys come from the unique referenced invoice. Account hierarchy lookups normalize integral `.0` representations in a separate lookup column while retaining the original `parent_code`.
+
+Forecast department `ALL` is an approved aggregate scope, not a dummy dimension. Blank ledger cost centres are optional. These cases are counted separately from prohibited nulls and orphans.
+
+| Unresolved relationship | Expected reference | Rows | Origin and reporting impact |
+|---|---|---:|---|
+| fact_payroll.employee_key | dim_employee.employee_key | 2 | Genuine source missing references: PI-X0003 / EMP-9001 and PI-X0004 / EMP-9002 use key -1; neither employee identity nor key exists. Payroll totals retain the rows, but employee/history joins cannot attribute them. |
+
+The two genuine payroll reference gaps have individual evidence, origin, expected reference, reason and reporting treatment. Exact searches across all 29 permitted source exports find EMP-9001 and EMP-9002 only in their payroll rows. The official task assignee identity check has zero orphans across all 28,848 accepted tasks. The 313 creation-before-hire comparisons are informational; they do not make tasks invalid or orphaned. The former creation-date attribution rule is removed, including its unsupported assignments on the other 28,535 tasks. Historical department attribution remains explicitly unknown for all tasks until assignment-effective evidence is supplied.
+
+Payroll reporting has three explicit treatments:
+
+| Reporting view | Rows | Use |
+|---|---:|---|
+| `dw.payroll_all_recorded` | 7,344 | All original payroll records and amounts, including unresolved references. Source department labels are not proof of employee attribution. |
+| `dw.payroll_employee_attributed` | 7,342 | Verified employee-version references and matching identities, departments and roles. Use `_wh_attributed_employee_id` and `_wh_attributed_department_id` for attributed totals. |
+| `dw.payroll_unattributed` | 2 | EMP-9001/EMP-9002 requiring investigation. Original values remain; all `_wh_attributed_*` fields are NULL. |
+
+The two subsets form an exact, disjoint partition of all recorded payroll. Gross pay, deductions, net pay and employer cost reconcile exactly across the split. Verified employee references do not certify employment at month end: the 82 existing termination-month payroll warnings remain visible. These are targeted PQ-02 reporting treatments, not the PQ-04 metric layer.
+
+The 36 forecast calendar gaps were legitimate January-March 2027 month ends beyond the source calendar. The warehouse now appends 90 contiguous dates through 2027-03-31, using the documented calendar and Indian fiscal-year rules. All 2,557 original calendar rows remain unchanged; the warehouse has 2,647 dates and all 72 forecasts join the calendar. `_wh_date_origin` and `_wh_date_derivation` identify source versus derived dates. Future company holidays are unknown: `is_holiday` is NULL for all 90 derived dates, weekday `is_working_day` is NULL for 64 dates, and weekend working-day flags are N. Reconciliation explicitly counts derived rows separately from PQ-01 eligible rows.
+
+The independent investigation compares the official README join map, dictionary date-role descriptions, and all workbook/CSV values in `dim_employee`, `dim_date`, `fact_payroll`, `fact_forecast`, `fact_task`, and `fact_leave`. Its results must match the exact reported unresolved record identities and leave-date conflict roles. Original source calendar gaps remain recorded separately from warehouse orphans. Every original field of every retained source row is compared with its warehouse value. Zero unexplained orphans and zero unsafe diagnostics are required for publication. Explained gaps remain unresolved; missing matches are not removed by inner joins.
+
+Every warehouse fact exposes `_wh_reference_status` and `_wh_reference_issues`. Status is `RESOLVED`, `UNRESOLVED_EXPLAINED`, or `RESOLVED_WITH_SOURCE_WARNING`; the JSON payload records the affected keys, source evidence, origin, impact, and handling. Reporting must retain or explicitly disclose unresolved/warning groups instead of silently dropping them in dimension joins.
+
+Additional history diagnostics retain one overlapping interval pair for EMP-0001, 82 payroll and 81 attendance records whose month end follows a termination earlier in the same month, and four attendance records beyond their employee's termination month. Supplied keys and history are preserved. These diagnostics do not implement the PQ-03 quality-check catalog or alter source facts.
+
+Twelve date-role checks also identify two source leave records, `LR-000025` and `LR-002286`, whose date fields are reversed relative to their supplied start/end date keys. The official join map and dictionary confirm the implementation uses the correct start/end roles and YYYYMMDD encoding. They do not establish precedence between contradictory source dates and keys. Encoding the reversed date fields into new keys would still leave start after end, so no derived replacement keys are asserted as authoritative. Workbook and CSV contain the same contradiction. These are four date-role conflicts affecting two rows, not extra missing-reference orphans. The official key-based calendar links, both original date fields, and both original keys remain intact with explicit row warnings; date-field and dimension-key reporting must expose the conflict. No dates or keys are repaired by inference.
+
+PQ-02 acceptance distinguishes a working warehouse from clean source business data. It requires dimensional structure, preserved history, relationship checks, exact reconciliation, explained orphans and an accurate ER diagram. The implemented checks reject unsafe attribution and retain explained source exceptions. Missing payroll employees, contradictory leave dates, supplied history warnings and unknown task assignment dates remain disclosed source facts or attribution uncertainty. They are not hidden warehouse implementation defects. PQ-03 owns the 14 formal quality checks and planted-data investigation; no validation vault or answer key is accessed. Future holiday-based analysis also remains limited by the missing company schedule.
+
+### Verification and Evidence
+
+Run independent warehouse verification:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.verify_warehouse
+.\.venv\Scripts\python.exe -m pytest -q
+git diff --check
+```
+
+Warehouse verification builds twice, compares deterministic fingerprints across all 23 tables and four views, checks reconciliation, reporting partitions and join cardinality, confirms PQ-01 current tables and existing evidence are unchanged, verifies official source-file fingerprints, checks the ER diagram, and executes PQ-01 in a disposable database. It reports warehouse acceptance separately from source business quality.
+
+Evidence is written only under `data/logs/pq02/`: timestamped `build_*.json` reports, `verification.json`, `orphan_check_summary.csv`, `reconciliation_summary.csv`, `payroll_attribution_summary.csv`, and `task_attribution_summary.csv`. Each build report records grains, primary keys, validation scope, counts, relationship checks, every orphan and its explanation, date-role conflicts, employee-history uncertainty/warnings, reporting partitions, acceptance checks and fingerprints. Verification includes the independent workbook/CSV investigation. Existing PQ-01 evidence is preserved.
+
+Verification on 20 October 2026 passed the clarified PQ-02 warehouse acceptance checks and matched both builds across all 23 tables and four views: 4,496 physical dimension rows (including 90 explicitly derived calendar dates) and 57,081 fact rows, with zero reconciliation differences, unsafe dimension attribution, or fan-out joins across 45 relationship checks. All eligible source identities matched, and 297 original columns across the 23 tables had zero changed source rows. Timestamp preservation comparisons explicitly use UTC, consistent with PQ-01, including on hosts whose local timezone differs. Official source files, all 62 PQ-01 current tables, and existing PQ-01 evidence remained unchanged. A separate temporary PQ-01 execution reproduced 62,770 input, 62,320 accepted, and 450 quarantined rows.
+
+The independent workbook/CSV investigation reproduced both remaining payroll orphans exactly and recorded the 36 original forecast calendar gaps separately as resolved warehouse relationships. The 313 task creation-date comparisons are informational rather than invalid records or orphans. Publication recorded zero unexplained orphans and zero unsafe diagnostics. All 57,081 eligible fact rows remain: 56,910 have resolved required references, two have explained unresolved references, and 169 have explicit source warnings, including the two leave-date conflicts. All 28,848 task rows separately expose unresolved assignment-effective history; resolved identity does not imply a known historical department. Payroll partitions reconcile 7,344 recorded rows into 7,342 employee-attributed and two unattributed rows, with exact equality of the reported monetary totals.
+
+Both complete pytest runs passed all 169 tests (126 PQ-01 and 43 PQ-02): 232.13 seconds and 231.87 seconds, with no failures, skips, errors, or warnings. The tests cover preserved employee history, safe task identity joins without inferred assignment dates, creation-before-hire treatment, missing-assignee rejection, payroll employee/department exclusion and exact financial partitioning, unsafe-view rollback, keys, types, source warnings, independent investigation, incorrect date-key rejection, forecast calendar extension, ISO weeks, leap years, fiscal boundaries, unknown holiday flags, empty tables, source preservation under a non-UTC session timezone, deterministic rebuilds, and transactional rollback. Machine-readable results are in `data/logs/pq02/pytest_run_1.xml` and `pytest_run_2.xml`.
+
+---
+
 ## Upcoming Development
 
 The next tasks in the revised PulseIQ Analytics project are:
-
-**PQ-02 - Star-Schema Warehouse**
-
-Build the dimensional warehouse, implement the required keys, handle employee history, and verify fact-to-dimension relationships.
 
 **PQ-03 - Data Quality Gatekeeper**
 
