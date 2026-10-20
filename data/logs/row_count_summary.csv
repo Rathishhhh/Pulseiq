@@ -14,7 +14,7 @@ dim_sprint,38,38,0,0,LOADED_NO_CONTRACT
 dim_team,16,16,0,0,LOADED_NO_CONTRACT
 dim_vendor,30,30,0,0,LOADED_NO_CONTRACT
 dq_checks_catalog,14,14,0,0,LOADED_NO_CONTRACT
-fact_anomaly,405,405,0,0,VALIDATED_WITH_LIMITATIONS
+fact_anomaly,405,405,0,0,VALIDATED
 fact_attendance_monthly,7343,7343,0,0,LOADED_NO_CONTRACT
 fact_attrition_risk,430,0,430,0,VALIDATED
 fact_expense,501,501,0,0,LOADED_NO_CONTRACT

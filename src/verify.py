@@ -126,7 +126,7 @@ def main():
         "workbook_csv_values_match": value_match,
         "workbook_csv_comparison": comparison,
         "quarantine_examples": quarantine_examples,
-        "limitations": ["Anomaly record_id source feature datasets are absent.", "Anomaly reason_code allowed list is unpublished.", "Two anomaly model labels are owner-approved exceptions.", "Tables without contracts are raw ingestion only."]}
+        "limitations": ["Anomaly references use verified supplied attendance/payroll facts; feature datasets are not supplied.", "Anomaly reason_code membership uses the project-approved fixed 11-code list, not a published company-wide list.", "Two anomaly model labels are owner-approved exceptions.", "Tables without contracts are raw ingestion only."]}
     evidence_path = log_dir / "pq01_verification.json"
     evidence_path.write_text(json.dumps(evidence, indent=2, default=str), encoding="utf-8")
     with (log_dir / "row_count_summary.csv").open("w", encoding="utf-8", newline="") as handle:

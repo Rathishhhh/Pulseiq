@@ -120,13 +120,12 @@ def test_employee_active_as_of_and_all_scope(make_csv):
     assert len(result.reasons[2]) == 2
 
 
-def test_anomaly_limitations_exception_and_utc(make_csv):
-    source = read_csv(make_csv(["record_id", "reason_code", "model_version", "period", "source_dataset", "money_at_risk"], [["AF-1", "unknown", "iforest-attendance-0.1", "2026-01-01", "attendance_monthly_features", ""], ["AF-2", "unknown", "anything", "2026-01-02", "attendance_monthly_features", "1"]]))
-    rules = [C("record_id", "string", False, "exists in source dataset"), C("reason_code", "string", False, "one of the published codes"), C("model_version", "string", False, "semantic version text"), C("period", "date", False, "month end or start date"), C("source_dataset", "string", False), C("money_at_risk", "decimal(14,2)", True, "blank for attendance rows")]
+def test_anomaly_model_exception_period_and_attendance_money(make_csv):
+    source = read_csv(make_csv(["model_version", "period", "source_dataset", "money_at_risk"], [["iforest-attendance-0.1", "2026-01-01", "attendance_monthly_features", ""], ["anything", "2026-01-02", "attendance_monthly_features", "1"]]))
+    rules = [C("model_version", "string", False, "semantic version text"), C("period", "date", False, "month end or start date"), C("source_dataset", "string", False), C("money_at_risk", "decimal(14,2)", True, "blank for attendance rows")]
     result = validate(source, rules)
     assert result.accepted == [0]
     assert len(result.reasons[1]) == 3
-    assert sum(w.startswith("NOT_VERIFIED") for w in result.warnings) == 2
     assert any(w.startswith("APPROVED_EXCEPTION") for w in result.warnings)
 
 

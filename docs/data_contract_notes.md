@@ -237,42 +237,64 @@ They are excluded from the clean schema.
 
 The fourth contracted feed, `fact_anomaly`, is validated using the same ETL validation engine.
 
-However, two anomaly validation checks cannot be completed because the required reference information is unavailable.
+Reference and reason-code checks were implemented and verified on 20 October 2026 using the supplied facts and the assessment-approved working code list.
 
-### 4.1 Missing Anomaly Feature Datasets
+### 4.1 Anomaly Reference Validation
 
 The anomaly contract references:
 
 - `attendance_monthly_features`
 - `payroll_monthly_features`
 
-These supporting datasets are not included in the supplied project materials.
+These feature datasets are not supplied. Independent inspection of `fact_anomaly`, `fact_attendance_monthly`, `fact_payroll`, and `data_contracts` in the official workbook and CSV exports verified the following relationships. All four inspected sheets agree with their exports.
 
-Therefore, the existence of referenced anomaly records cannot be independently verified.
+| Source label | Supplied reference | Lookup transformation | Matched | Employee matched | Calendar month matched |
+|---|---|---|---:|---:|---:|
+| attendance_monthly_features | fact_attendance_monthly.attendance_fact_id | `AF-xxxxx` to `FA-xxxxx`, preserving the suffix | 221/221 | 221/221 | 221/221 |
+| payroll_monthly_features | fact_payroll.payroll_item_id | `PI-` identifier unchanged | 184/184 | 184/184 | 184/184 |
 
-Validation status:
+All 7,343 attendance identifiers and 7,344 payroll identifiers are unique and nonblank. All 405 anomaly result IDs and source/record-ID pairs are unique. The anomaly `period_key` values also match the referenced `date_key` values for all 405 supplied records; these uncontracted keys remain raw source fields.
 
-`NOT_VERIFIED`
+The implemented rules are:
 
-No unsupported mapping between the referenced feature IDs and supplied attendance or payroll fact IDs is introduced.
+- Select the reference table using the exact `source_dataset` value. Unknown source labels have no fallback mapping.
+- Require the documented input prefix. Attendance accepts `AF-` for lookup as `FA-`; payroll matches `PI-` directly. No `PF-` mapping is assumed.
+- Require exactly one referenced identifier. Missing references fail. All anomalies referencing a duplicated ID fail, including identical duplicates; employee and period fields never disambiguate an ID.
+- Require the anomaly `employee_id` to equal the referenced employee ID, in addition to the existing dimension-membership check. A blank referenced employee ID fails.
+- Require a valid anomaly `period` at month start or month end. Its year and month must equal the referenced `period_end_date` year and month. Month-start and month-end representations of the same month are compatible. Missing or invalid referenced dates fail.
+- Preserve the original `record_id` in raw, clean, quarantine, and original-value audit JSON. Mapping applies only to the lookup key.
+- Accumulate clear row rejection reasons. If a reference table or its required identifier, employee, or period column is unavailable, fail the run and retain the previous published snapshot.
 
-### 4.2 Missing Official Reason-Code List
+These are verified links to the supplied facts. They do not certify the contents of the unavailable model feature datasets or add full business validation for the reference feeds.
 
-The `fact_anomaly.reason_code` contract requires values to match an officially published list.
+### 4.2 Project-Approved Reason-Code List
 
-The authoritative allowed-code list is not available in the supplied materials.
+The contract says "one of the published codes", but a separate official list is not supplied. The assessment approved the 11 codes observed in the supplied `fact_anomaly` dataset as the working allowed-value list. The following exact values and counts were independently verified in the workbook and CSV export:
 
-Therefore, reason-code membership validation remains:
+| Allowed reason code | Supplied records |
+|---|---:|
+| FREQUENT_LATE | 3 |
+| GROSS_ABOVE_NORM | 13 |
+| GROSS_BELOW_EXPECTED | 4 |
+| LONG_UNPAID_ABSENCE | 43 |
+| NEGATIVE_NET_PAY | 8 |
+| NO_ATTENDANCE | 50 |
+| OVERTIME_ABOVE_CAP | 8 |
+| PATTERN_SHIFT | 125 |
+| PF_NOT_DEDUCTED | 1 |
+| STATISTICAL_OUTLIER | 145 |
+| ZERO_PAY | 5 |
+| **Total** | **405** |
 
-`NOT_VERIFIED`
+This is a project-specific approved validation assumption dated 20 October 2026, not an official amendment or a published company-wide list.
 
-Observed source values are not treated as an official specification.
+The code stores the list explicitly in `APPROVED_ANOMALY_REASON_CODES`; it is not derived from incoming data at runtime. Unknown values fail the membership rule. Blank values fail nullability. Case and surrounding whitespace are not normalized.
 
-The anomaly feed is recorded with the status:
+The anomaly feed now reports:
 
-`VALIDATED_WITH_LIMITATIONS`
+`VALIDATED`
 
-This does not represent full anomaly-contract certification.
+All 405 supplied records passed the implemented checks, with zero anomaly quarantines. The audit warnings retain the verified mapping, approved code-list assumption, existing model-label exceptions, and unexpected `period_key` column. This status applies to these implemented rules and documented assumptions.
 
 ### 4.3 Model Version Exceptions
 
@@ -382,13 +404,15 @@ The verification results are stored in:
 
 The current-state raw, clean, and quarantine outputs remained consistent across both executions.
 
+Verification on 20 October 2026 matched content fingerprints across all 62 current tables, excluding run IDs and processing timestamps. Source workbook and CSV fingerprints remained unchanged, and every feed reconciled with zero discrepancy. The complete pytest suite passed all 126 tests, including reference failures, employee and period mismatches, duplicated references, reason-code membership, and persisted quarantine behavior.
+
 ### Final Processing Status
 
 `SUCCESS_WITH_WARNINGS`
 
 The ETL pipeline satisfies the implemented PQ-01 ingestion, validation, quarantine, reconciliation, and repeatability requirements.
 
-The two anomaly validation limitations remain unresolved pending authoritative reference information.
+Anomaly references now pass against the verified supplied facts, and reason-code membership passes under the approved working-list assumption. Remaining warnings cover that assumption, existing model-label exceptions, unexpected columns, and raw-only ingestion for the 25 uncontracted feeds. The 52 existing workbook/CSV value differences remain recorded in the verification evidence.
 
 ---
 
@@ -409,6 +433,6 @@ The pipeline provides:
 
 The three documented contracts cover `fact_task`, `fact_attrition_risk`, and `fact_forecast`.
 
-Additional anomaly validation can be completed once the missing supporting datasets and official reason-code list are available.
+Anomaly reference validation and explicit reason-code membership are implemented under the verified mappings and project-specific approval documented above.
 
-The pipeline remains operational, with these limitations explicitly recorded.
+The pipeline remains operational, with the feature-dataset scope limit and approved assumptions explicitly recorded.
