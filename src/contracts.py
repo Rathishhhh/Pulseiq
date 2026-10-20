@@ -26,6 +26,22 @@ CONTRACT_HEADER = (
     "feed", "column_name", "data_type", "nullable", "rule_or_allowed_values", "description",
 )
 APPROVED_MODEL_LABELS = frozenset({"iforest-attendance-0.1", "iforest-payroll-0.1"})
+# Project-specific assessment approval, 2026-10-20. This fixed list was verified
+# against the supplied workbook and CSV; do not learn allowed values at runtime.
+APPROVED_ANOMALY_REASON_CODES = frozenset({
+    "FREQUENT_LATE", "GROSS_ABOVE_NORM", "GROSS_BELOW_EXPECTED",
+    "LONG_UNPAID_ABSENCE", "NEGATIVE_NET_PAY", "NO_ATTENDANCE",
+    "OVERTIME_ABOVE_CAP", "PATTERN_SHIFT", "PF_NOT_DEDUCTED",
+    "STATISTICAL_OUTLIER", "ZERO_PAY",
+})
+# Verified supplied-fact references: source label -> table, key, input/output
+# prefixes. These resolve references only; the scored record_id stays intact.
+ANOMALY_REFERENCES = {
+    "attendance_monthly_features": (
+        "fact_attendance_monthly", "attendance_fact_id", "AF-", "FA-"),
+    "payroll_monthly_features": (
+        "fact_payroll", "payroll_item_id", "PI-", "PI-"),
+}
 
 
 @dataclass(frozen=True)

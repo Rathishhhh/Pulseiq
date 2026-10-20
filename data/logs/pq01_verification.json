@@ -2,11 +2,11 @@
   "verification_passed": true,
   "runs": [
     [
-      "20261019T102622_6d638372",
+      "20261020T064802_2d389825",
       "SUCCESS_WITH_WARNINGS"
     ],
     [
-      "20261019T102626_487cd84c",
+      "20261020T064806_362a69f3",
       "SUCCESS_WITH_WARNINGS"
     ]
   ],
@@ -3471,8 +3471,8 @@
         "_pq_record_number": 1,
         "_pq_line_end": 2,
         "_pq_original_json": "{\"columns\": [\"prediction_id\", \"employee_id\", \"as_of_date_key\", \"department_id\", \"as_of_date\", \"risk_score_12m\", \"risk_band\", \"top_reason_1\", \"top_reason_2\", \"top_reason_3\", \"model_version\", \"model_note\", \"employee_key\"], \"values\": [\"AR-0001\", \"EMP-0002\", \"20260930\", \"D08\", \"2026-09-30\", \"0.035\", \"Low\", \"Total experience years (31.8)\", \"Low engagement score (2.2/5)\", \"Wfh share 3m (0.9)\", \"attrition-logreg-baseline-0.1\", \"Baseline demo model: a support signal for HR, never a decision. Bands: High = top 10%, Medium = next 20%.\", \"100009\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: as_of_date: as_of_date differs within batch (all non-null dates quarantined)\"]"
       },
@@ -3494,8 +3494,8 @@
         "_pq_record_number": 2,
         "_pq_line_end": 3,
         "_pq_original_json": "{\"columns\": [\"prediction_id\", \"employee_id\", \"as_of_date_key\", \"department_id\", \"as_of_date\", \"risk_score_12m\", \"risk_band\", \"top_reason_1\", \"top_reason_2\", \"top_reason_3\", \"model_version\", \"model_note\", \"employee_key\"], \"values\": [\"AR-0002\", \"EMP-0004\", \"20260930\", \"D03\", \"2026-09-30\", \"0.074\", \"Low\", \"Low engagement score (1.0/5)\", \"Total experience years (18.5)\", \"Pay is 0.90x the role midpoint\", \"attrition-logreg-baseline-0.1\", \"Baseline demo model: a support signal for HR, never a decision. Bands: High = top 10%, Medium = next 20%.\", \"100025\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: as_of_date: as_of_date differs within batch (all non-null dates quarantined)\"]"
       },
@@ -3517,8 +3517,8 @@
         "_pq_record_number": 3,
         "_pq_line_end": 4,
         "_pq_original_json": "{\"columns\": [\"prediction_id\", \"employee_id\", \"as_of_date_key\", \"department_id\", \"as_of_date\", \"risk_score_12m\", \"risk_band\", \"top_reason_1\", \"top_reason_2\", \"top_reason_3\", \"model_version\", \"model_note\", \"employee_key\"], \"values\": [\"AR-0003\", \"EMP-0011\", \"20260930\", \"D07\", \"2026-09-30\", \"0.035\", \"Low\", \"Low engagement score (2.2/5)\", \"Long commute (44 km)\", \"Total experience years (13.8)\", \"attrition-logreg-baseline-0.1\", \"Baseline demo model: a support signal for HR, never a decision. Bands: High = top 10%, Medium = next 20%.\", \"100050\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: as_of_date: as_of_date differs within batch (all non-null dates quarantined)\"]"
       }
@@ -3545,8 +3545,8 @@
         "_pq_record_number": 2741,
         "_pq_line_end": 2742,
         "_pq_original_json": "{\"columns\": [\"task_id\", \"team_id\", \"sprint_id\", \"assignee_employee_id\", \"task_type\", \"priority\", \"story_points\", \"created_date\", \"started_date\", \"due_date\", \"completed_date\", \"status\", \"reopened_count\", \"cycle_time_days\", \"is_overdue_at_cutoff\", \"completed_on_time\"], \"values\": [\"TASK-02741\", \"T15\", \"SP-04\", \"EMP-0483\", \"Bug\", \"P3\", \"5\", \"2025-05-10\", \"2025-05-22\", \"2025-05-30\", \"2025-05-19\", \"Done\", \"0\", \"-3.0\", \"N\", \"N\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: completed_date: must be >= started_date\"]"
       },
@@ -3571,8 +3571,8 @@
         "_pq_record_number": 2895,
         "_pq_line_end": 2896,
         "_pq_original_json": "{\"columns\": [\"task_id\", \"team_id\", \"sprint_id\", \"assignee_employee_id\", \"task_type\", \"priority\", \"story_points\", \"created_date\", \"started_date\", \"due_date\", \"completed_date\", \"status\", \"reopened_count\", \"cycle_time_days\", \"is_overdue_at_cutoff\", \"completed_on_time\"], \"values\": [\"TASK-02895\", \"T02\", \"SP-05\", \"EMP-0501\", \"Bug\", \"P2\", \"3\", \"2025-05-30\", \"2025-06-03\", \"2025-06-13\", \"2025-06-02\", \"Done\", \"0\", \"-1.0\", \"N\", \"Y\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: completed_date: must be >= started_date\"]"
       },
@@ -3597,16 +3597,16 @@
         "_pq_record_number": 3925,
         "_pq_line_end": 3926,
         "_pq_original_json": "{\"columns\": [\"task_id\", \"team_id\", \"sprint_id\", \"assignee_employee_id\", \"task_type\", \"priority\", \"story_points\", \"created_date\", \"started_date\", \"due_date\", \"completed_date\", \"status\", \"reopened_count\", \"cycle_time_days\", \"is_overdue_at_cutoff\", \"completed_on_time\"], \"values\": [\"TASK-03925\", \"T08\", \"SP-06\", \"EMP-0255\", \"Bug\", \"P4\", \"13\", \"2025-06-16\", \"2025-06-16\", \"2025-06-27\", \"\", \"Done\", \"0\", \"\", \"N\", \"\"]}",
-        "_pq_run_id": "20261019T102626_487cd84c",
-        "_pq_processed_at": "2026-10-19 15:56:26.840578+05:30",
+        "_pq_run_id": "20261020T064806_362a69f3",
+        "_pq_processed_at": "2026-10-20 12:18:06.888241+05:30",
         "_pq_failure_level": "ROW",
         "_pq_errors_json": "[\"RULE: completed_date: required when status = Done\"]"
       }
     ]
   },
   "limitations": [
-    "Anomaly record_id source feature datasets are absent.",
-    "Anomaly reason_code allowed list is unpublished.",
+    "Anomaly references use verified supplied attendance/payroll facts; feature datasets are not supplied.",
+    "Anomaly reason_code membership uses the project-approved fixed 11-code list, not a published company-wide list.",
     "Two anomaly model labels are owner-approved exceptions.",
     "Tables without contracts are raw ingestion only."
   ]

@@ -1,10 +1,19 @@
 import csv
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pytest
 from openpyxl import Workbook
 
 from src.contracts import CONTRACT_HEADER, CONTRACTED_TABLES, SOURCE_TABLES
+
+
+def pytest_configure(config):
+    """Use a private session directory instead of a shared, stale temp root."""
+    if config.option.basetemp is None:
+        session_temp = TemporaryDirectory(prefix="pulseiq-pytest-")
+        config.option.basetemp = str(Path(session_temp.name) / "tests")
+        config.add_cleanup(session_temp.cleanup)
 
 
 @pytest.fixture

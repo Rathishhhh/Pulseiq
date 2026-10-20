@@ -11,7 +11,10 @@ import re
 
 import pandas as pd
 
-from .contracts import APPROVED_MODEL_LABELS, ColumnContract
+from .contracts import (
+    ANOMALY_REFERENCES, APPROVED_ANOMALY_REASON_CODES, APPROVED_MODEL_LABELS,
+    ColumnContract,
+)
 
 
 @dataclass
@@ -178,6 +181,18 @@ def validate(source: Source, contracts: list[ColumnContract],
         for employee_id, hire, exit_date in employees[["employee_id", "hire_date", "exit_date"]].itertuples(index=False, name=None):
             active.setdefault(employee_id, set()).add((date.fromisoformat(hire), None if is_blank(exit_date) else date.fromisoformat(exit_date)))
 
+    anomaly_references = {}
+    if any(c.rule == "exists in source dataset" for c in contracts):
+        for dataset, (table, key, _, _) in ANOMALY_REFERENCES.items():
+            reference = require(table, [key, "employee_id", "period_end_date"])
+            lookup = {}
+            for identifier, employee, period in reference[[key, "employee_id", "period_end_date"]].itertuples(index=False, name=None):
+                if not is_blank(identifier):
+                    # Keep every occurrence, including identical duplicates.
+                    # Employee/month matches must never disambiguate an ID.
+                    lookup.setdefault(identifier, []).append((employee, period))
+            anomaly_references[dataset] = lookup
+
     for contract in contracts:
         name, rule = contract.name, contract.rule
         if name not in typed:
@@ -186,9 +201,9 @@ def validate(source: Source, contracts: list[ColumnContract],
         duplicates = frame[name].duplicated(keep=False).tolist() if rule.startswith("unique") else []
         batch_dates = {v for v in typed[name] if v is not None} if rule == "same for the whole batch" else set()
         if rule == "exists in source dataset":
-            warn("NOT_VERIFIED: record_id existence; attendance_monthly_features and payroll_monthly_features are not supplied. No AF/PF-to-FA/PI mapping is documented.")
+            warn("VERIFIED_MAPPING: anomaly references use supplied attendance facts (AF- to FA-) and payroll facts (PI- unchanged); original record_id preserved.")
         if rule == "one of the published codes":
-            warn("NOT_VERIFIED: reason_code membership; no authoritative allowed-code list is supplied. Observed values are not treated as a contract.")
+            warn("APPROVED_ASSUMPTION: anomaly reason_code uses the fixed 11 supplied codes approved for this project (2026-10-20), not a published company-wide list.")
         if rule == "semantic version text":
             warn("APPROVED_EXCEPTION: anomaly model_version also accepts iforest-attendance-0.1 and iforest-payroll-0.1 (project owner approval, 2026-10-19).")
         for i, value in enumerate(typed[name]):
@@ -266,7 +281,44 @@ def validate(source: Source, contracts: list[ColumnContract],
             elif rule == "semantic version text":
                 if value not in APPROVED_MODEL_LABELS and not SEMVER.fullmatch(value):
                     fail("expected semantic version or explicitly approved model label")
-            elif rule in {"", "plain English", "text", "UTC", "blank only when To Do", "exists in source dataset", "one of the published codes"}:
+            elif rule == "exists in source dataset":
+                dataset = row.get("source_dataset")
+                config = ANOMALY_REFERENCES.get(dataset)
+                if config is None:
+                    fail(f"unsupported source_dataset {dataset!r}; no reference mapping")
+                    continue
+                table, key, input_prefix, output_prefix = config
+                if not value.startswith(input_prefix) or len(value) == len(input_prefix):
+                    fail(f"expected {input_prefix} identifier for {dataset}")
+                    continue
+                identifier = output_prefix + value[len(input_prefix):]
+                matches = anomaly_references[dataset].get(identifier, [])
+                target = f"{table}.{key}={identifier!r}"
+                if not matches:
+                    fail(f"reference not found: {target}")
+                    continue
+                if len(matches) != 1:
+                    fail(f"ambiguous reference: {target} has {len(matches)} rows; duplicate IDs are not resolved")
+                    continue
+                employee, period = matches[0]
+                if is_blank(employee):
+                    fail(f"referenced {table}.employee_id is missing")
+                elif other("employee_id") is not None and employee != other("employee_id"):
+                    fail(f"employee_id mismatch: anomaly {other('employee_id')!r}, referenced {employee!r} ({target})")
+                try:
+                    reference_period = parse_value(period, "date")
+                except (ValueError, TypeError):
+                    reference_period = None
+                if reference_period is None:
+                    fail(f"referenced {table}.period_end_date is missing or invalid: {period!r}")
+                elif other("period") is not None:
+                    anomaly_period = other("period")
+                    if (anomaly_period.year, anomaly_period.month) != (reference_period.year, reference_period.month):
+                        fail(f"period month mismatch: anomaly {anomaly_period:%Y-%m}, referenced {reference_period:%Y-%m} ({target})")
+            elif rule == "one of the published codes":
+                if value not in APPROVED_ANOMALY_REASON_CODES:
+                    fail(f"unknown reason_code {value!r}; project-approved values: {', '.join(sorted(APPROVED_ANOMALY_REASON_CODES))}")
+            elif rule in {"", "plain English", "text", "UTC", "blank only when To Do"}:
                 pass  # Prose has no language classifier; UTC is enforced during parsing.
             else:
                 raise ValueError(f"Unsupported contract rule: {name}: {rule}")
