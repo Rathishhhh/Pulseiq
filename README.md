@@ -1,162 +1,682 @@
-# PulseIQ Analytics - PQ-01
+# PulseIQ Analytics
 
-Repeatable Python/DuckDB ingestion and data-contract validation for the fictional
-Zenith Nova Technologies dataset in the Fobes Skill Aura Workforce program.
-This implementation covers **PQ-01 only**: raw loading, contract checks,
-quarantine, reconciliation, execution logs and automated verification.
+## Project Overview
 
-## Run locally
+PulseIQ Analytics is a data analytics solution developed for Zenith Nova Technologies as part of the Fobes Skill Aura Workforce program.
 
-Use Python 3.11 or newer. From `E:\Fobes skill\Data Analyst` in PowerShell:
+The project aims to build a reliable analytics system that integrates workforce, payroll, finance, attendance, productivity, and AI-generated business data.
+
+The complete solution will include data ingestion, validation, a star-schema warehouse, automated data-quality checks, governed business metrics, interactive dashboards, and reporting capabilities.
+
+This repository follows the revised PulseIQ Analytics project requirements.
+
+### Current Implementation
+
+**Phase 1 - Data Foundations and Governance**
+
+**PQ-01 - ETL Pipeline and Data Contracts**
+
+PQ-01 establishes the data processing foundation by implementing a repeatable Python ETL pipeline using DuckDB.
+
+The pipeline loads the official project datasets, validates contracted fields, separates invalid records, maintains execution logs, and verifies data integrity through automated testing.
+
+The implementation supports the subsequent warehouse, data-quality, metric, and dashboard development tasks.
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | ETL development and automation |
+| pandas | Data processing and validation |
+| DuckDB | Local analytical database |
+| SQL | Data loading, querying, and validation |
+| pytest | Automated testing |
+| openpyxl | Excel workbook processing |
+| Git | Version control |
+| GitHub | Repository management and collaboration |
+| VS Code | Development environment |
+
+The project uses Python 3.11 or newer.
+
+The implementation environment uses Python 3.13.5.
+
+Additional technologies, including Streamlit and Plotly, will be introduced in later tasks according to the revised project requirements.
+
+---
+
+## Project Structure
+
+```text
+Data Analyst/
+|
+|-- 03_Data/
+|   |-- PulseIQ_Dataset.xlsx
+|   |-- csv/
+|       |-- Official source CSV files
+|
+|-- data/
+|   |-- pulseiq.duckdb
+|   |-- logs/
+|
+|-- docs/
+|   |-- data_contract_notes.md
+|
+|-- src/
+|   |-- __init__.py
+|   |-- contracts.py
+|   |-- database.py
+|   |-- etl.py
+|   |-- validation.py
+|   |-- verify.py
+|
+|-- tests/
+|   |-- Automated test files
+|
+|-- .gitignore
+|-- pytest.ini
+|-- README.md
+|-- requirements.txt
+```
+
+### Directory Descriptions
+
+**03_Data/**
+
+Contains the official PulseIQ Analytics project dataset.
+
+The Excel workbook provides the source data and supporting documentation.
+
+The `csv` directory contains the individual CSV exports used by the ETL pipeline.
+
+Original source files remain unchanged during processing.
+
+**src/**
+
+Contains the Python modules responsible for loading, validating, processing, and verifying data.
+
+**tests/**
+
+Contains automated tests for the ETL pipeline, data validation, quarantine handling, reconciliation, and repeatability.
+
+**data/**
+
+Contains the generated DuckDB database and execution outputs.
+
+**data/logs/**
+
+Contains pipeline execution logs, row-count summaries, verification results, and automated test evidence.
+
+**docs/**
+
+Contains required technical documentation, including data contract notes.
+
+---
+
+## PQ-01 - ETL Pipeline and Data Contracts
+
+### Objective
+
+Build a repeatable ETL pipeline that loads the supplied data into DuckDB and validates the applicable columns against their official data contracts.
+
+The pipeline must ensure that:
+
+- Required source files are loaded.
+- Contracted fields are validated.
+- Invalid records are identified.
+- Rejected records are quarantined.
+- Rejection reasons are preserved.
+- Input and output row counts reconcile.
+- Repeated executions do not duplicate current records.
+- Automated tests verify expected behavior.
+- Processing results remain traceable.
+
+### Source Dataset
+
+The implementation uses:
+
+`03_Data/PulseIQ_Dataset.xlsx`
+
+and the corresponding CSV exports located in:
+
+`03_Data/csv/`
+
+The project dataset contains information related to:
+
+- Employees and departments
+- Roles and organizational structure
+- Attendance and leave
+- Payroll and compensation
+- Finance and accounting
+- Invoices and payments
+- Team productivity
+- AI-generated anomalies
+- Attrition risk
+- Forecasts
+- Business targets and reference information
+
+### Source Data Processing
+
+The ETL pipeline processes 29 CSV files.
+
+These consist of:
+
+| Source category | Number of feeds |
+|---|---:|
+| Fact feeds | 12 |
+| Dimension feeds | 11 |
+| Target feeds | 2 |
+| Governance and reference feeds | 4 |
+| **Total** | **29** |
+
+All source files are loaded into the DuckDB raw schema.
+
+Only four feeds have official column-level contracts available in the supplied data:
+
+- `fact_anomaly`
+- `fact_attrition_risk`
+- `fact_forecast`
+- `fact_task`
+
+These four feeds undergo contract-based validation.
+
+The remaining 25 feeds are loaded into the raw schema without additional unsupported column-level validation rules.
+
+Their successful ingestion does not imply that all business-level validation checks have been completed.
+
+Further warehouse and data-quality validation will be implemented in the subsequent tasks.
+
+---
+
+## ETL Architecture
+
+The implementation follows a structured data processing workflow.
+
+```text
+Official CSV Sources
+        |
+        v
+Python ETL Pipeline
+        |
+        v
+DuckDB Raw Schema
+        |
+        v
+Data Contract Validation
+        |
+        +----------------------+
+        |                      |
+        v                      v
+Valid Records           Invalid Records
+        |                      |
+        v                      v
+Clean Schema            Quarantine Schema
+        |                      |
+        +-----------+----------+
+                    |
+                    v
+              Audit Schema
+                    |
+                    v
+          Reconciliation and Logs
+```
+
+### Database Schemas
+
+The DuckDB database uses four logical schemas.
+
+#### 1. Raw Schema
+
+The raw schema stores the imported source data.
+
+Source values are preserved as text to maintain their original representation.
+
+This includes:
+
+- Leading zeros
+- Blank values
+- Original identifiers
+- Source column values
+- Original formatting where preserved in CSV text
+
+The raw layer provides traceability back to the supplied datasets.
+
+#### 2. Clean Schema
+
+The clean schema contains records that successfully pass their applicable data contract checks.
+
+Accepted contracted fields are converted into their required data types.
+
+Only validated contracted feeds are published into this schema during PQ-01.
+
+#### 3. Quarantine Schema
+
+The quarantine schema stores records that fail validation.
+
+It preserves the original record and records the reasons for rejection.
+
+Quarantine information includes:
+
+- Source table
+- Source row reference
+- Original source values
+- Validation failure reasons
+- Pipeline run identifier
+- Processing timestamp
+
+Records containing multiple validation failures retain the applicable rejection reasons.
+
+#### 4. Audit Schema
+
+The audit schema stores pipeline execution and reconciliation information.
+
+It maintains:
+
+- Pipeline run identifiers
+- Execution timestamps
+- Processing status
+- Source row counts
+- Accepted row counts
+- Quarantined row counts
+- Historical execution records
+
+This provides an audit trail for ETL operations.
+
+---
+
+## Data Contract Validation
+
+The official `data_contracts` worksheet defines the validation requirements.
+
+The pipeline applies documented checks, including:
+
+- Required column validation
+- Data type validation
+- Nullability checks
+- Allowed-value checks
+- Numeric range validation
+- Date validation
+- Format validation
+- Uniqueness requirements
+- Documented conditional rules
+- Available reference integrity checks
+
+Validation rules are based on the supplied official contracts.
+
+Additional unsupported business rules are not introduced.
+
+### Unexpected Columns
+
+When a source feed contains an unexpected column:
+
+1. The original column remains preserved in the raw data.
+2. The pipeline records a warning.
+3. The unexpected column is excluded from the validated output unless the contract specifies otherwise.
+
+This approach preserves source information while protecting the clean schema from undocumented changes.
+
+### Missing Required Columns
+
+When a contracted source is missing a required column:
+
+1. A schema validation failure is recorded.
+2. The original source records are preserved.
+3. The affected records are quarantined with appropriate reasons.
+4. The feed is not reported as successfully validated.
+5. A missing field is not silently manufactured.
+
+---
+
+## Quarantine and Reconciliation
+
+Records that violate applicable data contracts are stored in quarantine.
+
+No input record should disappear silently during processing.
+
+For each processed source:
+
+```text
+Rows In = Rows Passed + Rows Quarantined
+```
+
+This equation is checked automatically.
+
+If the counts do not reconcile, the pipeline reports a failure.
+
+### Final PQ-01 Processing Results
+
+The verified processing summary is:
+
+| Metric | Record count |
+|---|---:|
+| Total input records | 62,770 |
+| Accepted records | 62,320 |
+| Quarantined records | 450 |
+| Unaccounted records | 0 |
+
+The accepted total includes 32,995 records from uncontracted feeds that passed raw ingestion only.
+
+The remaining 29,325 accepted records belong to contracted feeds that passed the implemented validation checks.
+
+### Contracted Feed Results
+
+| Feed | Input | Accepted | Quarantined |
+|---|---:|---:|---:|
+| fact_anomaly | 405 | 405 | 0 |
+| fact_attrition_risk | 430 | 0 | 430 |
+| fact_forecast | 72 | 72 | 0 |
+| fact_task | 28,868 | 28,848 | 20 |
+
+The remaining 25 feeds contain 32,995 records, all accepted for raw ingestion.
+
+### Identified Validation Failures
+
+**Attrition Risk**
+
+The `fact_attrition_risk` dataset contains two prediction dates:
+
+- 425 records dated 2026-09-30
+- 5 records dated 2026-03-31
+
+The official contract requires a single prediction date for the batch.
+
+Because the supplied data does not identify an authoritative date, all 430 records are quarantined with an explicit batch-validation reason.
+
+**Task Completion Validation**
+
+The `fact_task` dataset contains 20 rejected records:
+
+- 12 records have completion dates earlier than their start dates.
+- 8 records marked Done have missing completion dates.
+
+These records remain available in quarantine with their rejection reasons.
+
+---
+
+## Pipeline Repeatability
+
+The ETL pipeline is designed to support repeated execution against the same source dataset.
+
+Current raw, clean, and quarantine tables are refreshed consistently.
+
+Historical audit records are retained separately.
+
+The pipeline uses transactional publication to prevent incomplete operational updates from replacing valid current-state tables.
+
+### Repeatability Verification
+
+Two consecutive ETL executions were completed.
+
+Verification compared:
+
+- Raw table counts
+- Clean table counts
+- Quarantine table counts
+- Current-state table contents
+- Source file fingerprints
+- Relevant validation results
+
+The verification reported matching current-state contents across 62 tables.
+
+Repeated execution did not introduce duplicate current-state records.
+
+---
+
+## Environment Setup
+
+### Prerequisites
+
+Install:
+
+- Python 3.11 or newer
+- Git
+- VS Code or another suitable code editor
+
+### Step 1 - Open the Project Directory
+
+Open PowerShell in the project root.
+
+```powershell
+cd "E:\Fobes skill\Data Analyst"
+```
+
+### Step 2 - Create a Virtual Environment
 
 ```powershell
 python -m venv .venv
+```
+
+### Step 3 - Install Dependencies
+
+```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+The required Python packages are installed into the project-local virtual environment.
+
+### Step 4 - Run the ETL Pipeline
+
+```powershell
 .\.venv\Scripts\python.exe -m src.etl
 ```
 
-The environment in this workspace uses Python 3.13.5. If `python` is unavailable
-on PATH, use the installed interpreter's full path for the first command.
-Environment activation is unnecessary. Dependencies install into `.venv` only.
-The requirements use the official starter's DuckDB/pandas/openpyxl baseline,
-add pytest and the DuckDB timezone dependency pytz, and defer the starter's
-dashboard, reporting and API packages to their applicable later tasks.
+This command performs the required loading and validation workflow.
 
-The ETL command works from the project root, loads all 29 required CSVs and writes
-`data/pulseiq.duckdb`. A run takes approximately a few seconds on this workspace;
-the workbook comparison in full verification takes longer. Source files must
-remain stable during execution. Avoid concurrent writers to the DuckDB file.
+The generated DuckDB database is stored at:
 
-## Data flow and implementation
+`data/pulseiq.duckdb`
 
-```text
-03_Data/csv/ (29 explicitly listed feeds) ──> raw (all original fields as VARCHAR)
-                                                   │
-03_Data/PulseIQ_Dataset.xlsx: data_contracts ──> contract validation
-                                                   ├──> clean (4 typed feeds)
-                                                   ├──> quarantine (original values + all reasons)
-                                                   └──> audit + data/logs (counts and run status)
-```
-
-- `src/contracts.py`: source manifest, authoritative workbook contract reader,
-  exported-contract agreement and `top_reason_1..3` expansion.
-- `src/validation.py`: strict CSV loading, types, nullability, enums, uniqueness,
-  formats, ranges, documented dates/conditions and contract reference checks.
-- `src/database.py`: quoted SQL identifiers, typed output, raw/quarantine storage
-  and persisted-count reconciliation.
-- `src/etl.py`: command-line entry point, transactional publication and logs.
-- `src/verify.py`: workbook/CSV inspection, two real ETL executions, table
-  fingerprints, source hashes and evidence generation.
-- `tests/`: isolated synthetic fixtures, validation/integration/failure tests and
-  repeatability tests. `pytest.ini` places temporary test files inside the project.
-- `docs/data_contract_notes.md`: contracts for three tables and documented policies.
-
-All 12 fact feeds, 11 dimension feeds, two target feeds and four governance/reference
-CSVs are loaded. The fixed manifest excludes answer keys. Loading dimension exports
-provides raw reference values for explicitly contracted lookups; no star-schema
-warehouse, SCD reconstruction, quality-check suite or metric views are built here.
-
-Only four feeds have official column contracts: `fact_anomaly`,
-`fact_attrition_risk`, `fact_forecast` and `fact_task`. The 42 contract rows expand
-to 44 physical columns. All other feeds are `LOADED_NO_CONTRACT` and stay in raw;
-their passed count means successful ingestion, **not business validation**. The
-existing planted errors in uncontracted feeds are left for PQ-03.
-
-CSV source values are preserved literally, including blanks, leading zeros and
-`NA` text. CSV has no declared storage types; raw uses VARCHAR. Each run's JSON
-summary records source headers/counts, dictionary types where available and actual
-contract types. Unexpected contracted-feed columns remain in raw/quarantine,
-generate warnings and are excluded from clean. Missing contracted columns cause
-`SCHEMA_FAILED`, retain raw rows and quarantine every row with schema reasons;
-no substitute source columns or apparently valid clean table are manufactured.
-
-Each raw/quarantine row carries source table, one-based data-record number,
-physical CSV end-line, original column/value JSON, run ID and UTC processing time.
-Quarantine additionally records failure level and a JSON array of reasons. Ragged
-rows keep their full original value list and fail row-width validation. Unreadable
-CSV syntax or invalid headers fail the run explicitly before publication.
-
-Raw, clean and current quarantine snapshots are replaced together in a transaction.
-Operational failures roll the snapshot back and retain a failed audit run. A schema
-failure publishes inspectable raw/quarantine evidence, removes the stale clean
-table and returns a failed run. `audit.pipeline_runs` and `audit.table_counts`
-retain execution history. Reruns replace current quarantine; they do not append
-duplicate current rows. This is full-refresh ETL; incremental loading is optional
-in the guide and is not implemented.
-
-## Verification and evidence
-
-Run the test suite:
+### Step 5 - Run Automated Tests
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-Regenerate automated test evidence and the two-run verification:
+### Step 6 - Run Full Verification
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -q --junitxml=data/logs/pytest_results.xml | Tee-Object data/logs/pytest.log
-.\.venv\Scripts\python.exe -m src.verify | Tee-Object data/logs/verification.log
+.\.venv\Scripts\python.exe -m src.verify
 ```
 
-The full verification compares all 29 allowed workbook sheets with their CSVs,
-then executes the real pipeline twice. It compares counts and content hashes for
-all 62 current raw/clean/quarantine tables, excluding only execution run IDs and
-processing timestamps. It checks unchanged workbook/CSV hashes and the named
-official reference files. It does not read answer-key worksheets or the vault.
+The verification process checks the supplied data, pipeline consistency, and repeatability.
 
-Evidence is preserved in `data/logs/`:
+---
 
-- `etl_<run_id>.log` and `summary_<run_id>.json`: execution, types, warnings and reasons.
-- `row_count_summary.csv`: every feed's incoming/passed/quarantined counts and status.
-- `pq01_verification.json`: both run IDs, both snapshots, source/reference hashes,
-  workbook discrepancies and original quarantined-row samples.
-- `verification.log`, `pytest.log`, `pytest_results.xml`: actual verification/test output.
+## Automated Testing
 
-Every table must satisfy `rows_in = rows_passed + rows_quarantined`; a discrepancy
-raises an error and fails the run. Structural/operational failures return exit
-code 1. Successfully accounted-for row rejections return exit code 0, with explicit
-quarantine counts. Current runs are `SUCCESS_WITH_WARNINGS`, reflecting the
-limitations below; this does not claim every anomaly reference rule was verified.
+Automated testing is implemented using pytest.
 
-The verified dataset contains 62,770 rows: 62,320 passed ingestion/validation and
-450 quarantined. Typed clean tables contain 29,325 accepted contracted records.
-The count CSV provides the complete per-table breakdown. The 430-row attrition
-batch has two as-of dates (425 rows at 2026-09-30; five at 2026-03-31), violating its
-single-date contract. The entire batch is quarantined rather than choosing the
-majority as authoritative. In tasks, 12 completions precede their start and eight
-Done tasks lack completion dates; these 20 rows are quarantined.
+The test suite covers:
 
-The official PQ-01 task asks for working ETL and a log, not a screenshot. No manual
-evidence capture is required. Git initialization, staging and publication remain
-manual owner responsibilities.
+- Source loading
+- Required columns
+- Data types
+- Nullable constraints
+- Allowed values
+- Quarantine behavior
+- Rejection reasons
+- Row-count reconciliation
+- Unexpected columns
+- Missing columns
+- Empty source handling
+- Repeatability
+- Multiple validation failures
+- Invalid record handling
 
-## Documented limitations and source discrepancies
+### Test Results
 
-1. Anomaly `record_id` points to `attendance_monthly_features` or
-   `payroll_monthly_features`, which are absent. No mapping from their AF/PF IDs
-   to the supplied attendance/payroll fact IDs is documented. Existence is
-   explicitly `NOT_VERIFIED`; no guessed mapping is used.
-2. Anomaly `reason_code` says “one of the published codes,” but no authoritative
-   allowed-code list is supplied. Membership is `NOT_VERIFIED`; observed codes
-   are not treated as a specification. Non-null/string checks still apply.
-3. On 19 October 2026, the owner approved the supplied anomaly model labels
-   `iforest-attendance-0.1` and `iforest-payroll-0.1` as exceptions to the semantic
-   version wording. Those two exact labels and standard semantic versions pass;
-   arbitrary other labels fail. The exception is logged every run.
-4. Workbook/CSV headers, dimensions and row counts match. Existing value differences
-   are retained and recorded: 42 text `dim_account.parent_code` values are `1000`
-   (or another account code) in Excel versus `1000.0` in CSV; one
-   `dq_checks_catalog.tolerance` and nine `metric_dictionary.minimum_group_size`
-   cells are `n/a` in Excel versus blank in CSV. They affect uncontracted raw
-   references; no sources are rewritten. Exact locations are in the verification JSON.
-5. The overview names an older workbook filename and broad project-wide tooling.
-   The active `PulseIQ_Dataset.xlsx`, its README/contracts, the specific PQ-01
-   playbook and the owner's revised scope govern this implementation. Generic
-   kit Git/daily-log directions are superseded by the owner's manual-Git and
-   no-development-diary instructions.
+| Test metric | Result |
+|---|---|
+| Automated tests | 48 |
+| Passed | 48 |
+| Failed | 0 |
+| Repeatability | Passed |
+| Row-count reconciliation | Passed |
 
-PQ-01's pipeline and evidence are delivered with the two unavailable anomaly
-reference checks explicitly outstanding. Full anomaly-contract certification
-requires the feature datasets and the published reason-code list. PQ-02 and later
-tasks remain outside this implementation.
+The final verification reported successful test execution.
+
+---
+
+## Verification Evidence
+
+The project maintains execution evidence under:
+
+`data/logs/`
+
+Important generated evidence includes:
+
+| File | Purpose |
+|---|---|
+| row_count_summary.csv | Source, accepted, and quarantined record counts |
+| pq01_verification.json | Full verification results |
+| pytest.log | Automated test execution output |
+| pytest_results.xml | Machine-readable test results |
+| verification.log | Repeatability verification output |
+| etl run logs | Individual pipeline execution details |
+
+The official PQ-01 evidence requirements also include:
+
+- Screenshot of the ETL count summary
+- Data contract notes for three tables
+
+The three-table documentation is available in:
+
+`docs/data_contract_notes.md`
+
+The required screenshot should be captured from an actual execution summary and retained with the Phase 1 evidence.
+
+---
+
+## Documented Limitations
+
+### 1. Missing Anomaly Feature Datasets
+
+The `fact_anomaly` contract references:
+
+- `attendance_monthly_features`
+- `payroll_monthly_features`
+
+These supporting datasets were not found in the supplied project materials.
+
+Consequently, the referenced anomaly record identifiers cannot be independently verified against those source datasets.
+
+This validation remains:
+
+`NOT_VERIFIED`
+
+No unsupported identifier mappings are assumed.
+
+### 2. Missing Official Reason-Code List
+
+The anomaly contract requires `reason_code` values to match the published allowed values.
+
+However, the official permitted-value list was not found in the supplied materials.
+
+The pipeline continues to validate the available field requirements, but approved-value membership remains:
+
+`NOT_VERIFIED`
+
+Observed dataset values are not treated as an authoritative allowed-value list.
+
+### 3. Model Version Format
+
+The anomaly dataset contains model labels such as:
+
+- `iforest-attendance-0.1`
+- `iforest-payroll-0.1`
+
+These labels differ from the standard three-part semantic-version format.
+
+The two supplied labels are accepted as documented exceptions.
+
+Other model labels continue to be evaluated against the implemented version requirements.
+
+### 4. Excel and CSV Differences
+
+The source comparison identified 52 existing value differences between the Excel workbook and corresponding CSV exports.
+
+These include:
+
+- 42 account-parent identifiers represented differently as text.
+- 10 values represented as `n/a` in Excel and blank in CSV.
+
+Original source files remain unchanged.
+
+The discrepancies are recorded in the verification evidence.
+
+### 5. Validation Scope
+
+PQ-01 performs contract-based validation for the four officially contracted feeds.
+
+The remaining feeds are loaded into the raw schema.
+
+Additional data-quality checks, warehouse relationships, and governed metrics are addressed in subsequent project tasks.
+
+---
+
+## PQ-01 Completion Summary
+
+| Requirement | Status |
+|---|---|
+| Source data ingestion | Completed |
+| DuckDB raw data loading | Completed |
+| Contract-based validation | Implemented with documented limitations |
+| Quarantine handling | Completed |
+| Rejection reasons | Completed |
+| Row-count reconciliation | Passed |
+| Single-command execution | Completed |
+| Repeatability | Passed |
+| Automated testing | 48 tests passed |
+| Three-table contract documentation | Completed |
+| Execution logs | Generated |
+| Anomaly reference validation | Pending supporting reference data |
+| Official reason-code validation | Pending approved-value list |
+
+### Pipeline Status
+
+`SUCCESS_WITH_WARNINGS`
+
+The ETL implementation and automated verification are operational.
+
+The outstanding warnings concern reference information unavailable in the supplied dataset.
+
+These limitations are documented rather than silently ignored.
+
+The pipeline can support continued development while the missing validation references are clarified.
+
+---
+
+## Upcoming Development
+
+The next tasks in the revised PulseIQ Analytics project are:
+
+**PQ-02 - Star-Schema Warehouse**
+
+Build the dimensional warehouse, implement the required keys, handle employee history, and verify fact-to-dimension relationships.
+
+**PQ-03 - Data Quality Gatekeeper**
+
+Implement the official automated data-quality checks and produce a validation report.
+
+**PQ-04 - Governed Metric Layer**
+
+Create reusable SQL views for the 28 official business metrics.
+
+**PQ-05 - Workforce and Headcount Dashboard**
+
+Develop the first workforce analytics dashboard using the governed metric layer.
+
+These tasks will extend the validated data foundation established during PQ-01.
+
+---
+
+## Conclusion
+
+PQ-01 establishes the initial data engineering foundation for PulseIQ Analytics.
+
+The implementation provides repeatable source ingestion, contract validation, quarantine management, row-count reconciliation, execution auditing, and automated verification.
+
+The pipeline processes the official revised project dataset while preserving source data and documenting validation limitations.
+
+This foundation supports further development of the analytical warehouse, governed metrics, data-quality controls, and interactive business dashboards.
