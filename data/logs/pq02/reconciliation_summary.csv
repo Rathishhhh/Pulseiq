@@ -1,0 +1,24 @@
+table,source,source_rows,pq01_eligible_rows,pq01_quarantined_rows,derived_rows,warehouse_expected_rows,warehouse_rows,difference,status,validation_scope,grain
+dim_account,raw.dim_account,47,47,0,0,47,47,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one account
+dim_client,raw.dim_client,28,28,0,0,28,28,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one client
+dim_date,raw.dim_date,2557,2557,0,90,2647,2647,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one calendar day
+dim_department,raw.dim_department,11,11,0,0,11,11,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one department
+dim_employee,raw.dim_employee,1606,1606,0,0,1606,1606,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one effective-dated employee version
+dim_leave_type,raw.dim_leave_type,6,6,0,0,6,6,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one leave type
+dim_location,raw.dim_location,9,9,0,0,9,9,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one work location
+dim_role,raw.dim_role,58,58,0,0,58,58,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one role
+dim_sprint,raw.dim_sprint,38,38,0,0,38,38,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one sprint
+dim_team,raw.dim_team,16,16,0,0,16,16,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one team
+dim_vendor,raw.dim_vendor,30,30,0,0,30,30,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one vendor
+fact_anomaly,clean.fact_anomaly,405,405,0,0,405,405,0,PASS,CONTRACT_ACCEPTED; extra raw fields are not contract-validated,one scored anomaly result
+fact_attendance_monthly,raw.fact_attendance_monthly,7343,7343,0,0,7343,7343,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one supplied employee-month record
+fact_attrition_risk,clean.fact_attrition_risk,430,0,430,0,0,0,0,PASS,CONTRACT_ACCEPTED; extra raw fields are not contract-validated,one accepted employee risk prediction
+fact_expense,raw.fact_expense,501,501,0,0,501,501,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one expense bill
+fact_forecast,clean.fact_forecast,72,72,0,0,72,72,0,PASS,CONTRACT_ACCEPTED; extra raw fields are not contract-validated,one metric/scope/month forecast
+fact_headcount_monthly,raw.fact_headcount_monthly,891,891,0,0,891,891,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one department-month
+fact_invoice,raw.fact_invoice,743,743,0,0,743,743,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one invoice
+fact_invoice_payment,raw.fact_invoice_payment,709,709,0,0,709,709,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one received payment
+fact_leave,raw.fact_leave,3441,3441,0,0,3441,3441,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one leave request
+fact_ledger,raw.fact_ledger,6784,6784,0,0,6784,6784,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one journal line
+fact_payroll,raw.fact_payroll,7344,7344,0,0,7344,7344,0,PASS,RAW_INGESTION_ONLY; warehouse checks do not certify business quality,one supplied employee-payroll-month item
+fact_task,clean.fact_task,28868,28848,20,0,28848,28848,0,PASS,CONTRACT_ACCEPTED; extra raw fields are not contract-validated,one accepted task

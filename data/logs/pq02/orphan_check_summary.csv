@@ -1,0 +1,2 @@
+table,key,affected_rows,expected_reference,issue_code,origin,reason,downstream_impact,correction,explained,safe_to_publish
+fact_payroll,employee_key,2,dim_employee.employee_key,SOURCE_EMPLOYEE_ABSENT,SOURCE_MISSING_REFERENCE,Both the supplied employee version key and person identity are absent from the source employee dimension.,Payroll remains in totals; employee/history joins cannot attribute it. Inner joins would omit it.,No verified employee version exists. Preserve the supplied key and mark the row unresolved.,True,True
