@@ -26,6 +26,10 @@ The implementation supports the subsequent warehouse, data-quality, metric, and 
 
 The warehouse build uses PQ-01 output to create 11 dimensions and 12 facts in DuckDB's `dw` schema, with four identity/reporting projection views. Supplied employee-history keys are preserved. All eligible rows reconcile, task assignee identity is separated from historical-attribution uncertainty, and payroll reporting separates recorded, employee-attributed and unattributed amounts. The clarified PQ-02 warehouse acceptance checks pass; explained source abnormalities remain visible for later investigation and are not presented as resolved business facts.
 
+**PQ-03 - Data Quality Gatekeeper**
+
+PQ-03 implements all 14 official SQL checks, persistent DuckDB quality history, severity-based gates, coordinated loading and guarded aggregate queries. Source-quality failures remain visible alongside successful warehouse engineering. Catalog interpretations, privacy coverage and outstanding certification limits are documented in [PQ-03 data quality](docs/pq03_data_quality.md) and [rule decisions](docs/pq03_rule_decisions.md).
+
 ---
 
 ## Technology Stack
@@ -232,7 +236,7 @@ Clean Schema            Quarantine Schema
 
 ### Database Schemas
 
-The DuckDB database uses four logical schemas.
+PQ-01 uses four logical schemas; PQ-02 adds `dw` and PQ-03 adds `dq`.
 
 #### 1. Raw Schema
 
@@ -794,13 +798,69 @@ Both complete pytest runs passed all 169 tests (126 PQ-01 and 43 PQ-02): 232.13 
 
 ---
 
+## PQ-03 - Data Quality Gatekeeper
+
+The SQL suite lives under `sql/dq/`; `src.dq` records PASS, FAIL, ERROR and
+NOT_EVALUATED separately. `dq.dq_runs`, `dq.dq_results`, `dq.dq_violations` and
+`dq.dq_check_versions` retain execution history. General summaries contain counts
+and remediation guidance; detailed source identifiers and monetary evidence
+remain in the privileged database tables.
+
+```powershell
+# Evaluate the current snapshot without reloading PQ-01/PQ-02.
+.\.venv\Scripts\python.exe -m src.dq --batch-date 2026-09-30
+# Coordinated execution for subsequent loads.
+.\.venv\Scripts\python.exe -m src.pipeline --batch-date 2026-09-30
+# Verify execution, retries, audit integrity and upstream preservation.
+.\.venv\Scripts\python.exe -m src.verify_dq --batch-date 2026-09-30
+```
+
+Use the actual declared batch date. A blocked quality command exits 1 after
+saving evidence; it does not alter facts to force PASS. Verification reports
+engineering success separately from business-quality results. Daily, hourly,
+query-time and explicit historical replay modes are documented in
+[the operating guide](docs/pq03_data_quality.md). No unattended schedule is active.
+
+Minimum-group enforcement currently protects only the registered M09/M22
+application adapters. PQ-04 must integrate other metrics and reporting surfaces;
+future dashboards and direct database access are not claimed protected.
+The subsequent official-validation request authorized only
+`unlock_PQ-03_dq_known_issues.csv`. After the user supplied its location, all 11
+official issues were reconciled to exact records in both original and current
+persisted results. The CSV was used only as validation data. See
+[rule decisions](docs/pq03_rule_decisions.md) for the investigation and outstanding
+owner confirmations. No unrelated answer key was opened.
+
+Verification on 21 October 2026 passed all 325 regression tests (169 existing
+and 156 PQ-03), with zero failures, errors or skips. Independent execution,
+persistence, retry and preservation checks passed. The reference data-quality
+result was 2 PASS and 12 FAIL, with no ERROR or NOT_EVALUATED results; the quality
+gate correctly remains BLOCK. Original source hashes, PQ-01 current tables,
+warehouse contents and earlier evidence were preserved. Detailed results and
+local evidence paths are in the [PQ-03 operating guide](docs/pq03_data_quality.md).
+
+Subsequent investigation verified the duplicate financial impact, isolated the
+June INR 18,450 ledger excess and explained all four additional mismatched
+months. C11's 410 findings comprise five stale predictions and 405 operationally
+stale anomaly scores. No implementation correction was established. Current
+operational outcomes are 1 PASS and 13 FAIL because C13 has since crossed the
+24-hour freshness boundary; earlier results and clocks remain preserved.
+Official reconciliation is complete: **11 EXACT_MATCH**, with no established
+false negative or implementation defect. Additional valid findings remain
+visible. The recommendation is **READY FOR COMMIT** for manual review; the
+business-quality gate remains **BLOCK**. No Git publication action was performed.
+Restricted exact-record evidence is preserved in
+`data/logs/pq03/official_reconciliation_20261021T081023.json` and `.md`;
+the earlier provisional investigation was retained unchanged.
+Targeted revalidation passed 156 tests and the complete regression passed all 325
+tests again, with zero failures, errors or skips. Independent execution and
+pre-existing audit-history preservation checks also passed.
+
+---
+
 ## Upcoming Development
 
 The next tasks in the revised PulseIQ Analytics project are:
-
-**PQ-03 - Data Quality Gatekeeper**
-
-Implement the official automated data-quality checks and produce a validation report.
 
 **PQ-04 - Governed Metric Layer**
 
