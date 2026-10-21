@@ -3,7 +3,7 @@
 import argparse
 import calendar
 from collections import Counter, defaultdict
-from contextlib import redirect_stdout
+from contextlib import nullcontext, redirect_stdout
 import csv
 from datetime import date
 import io
@@ -134,10 +134,10 @@ def write_summary_csv(path, rows, fields):
         writer.writerows(rows)
 
 
-def check_source_payloads(database):
+def check_source_payloads(database, *, connection=None):
     """Compare every original field of every retained source row, including dates."""
     result = []
-    with duckdb.connect(str(database), read_only=True) as con:
+    with (nullcontext(connection) if connection is not None else duckdb.connect(str(database), read_only=True)) as con:
         # PQ-01 interprets naive source timestamps as UTC. DuckDB otherwise
         # uses the machine/session zone when casting them to TIMESTAMPTZ.
         con.execute("SET TimeZone='UTC'")
