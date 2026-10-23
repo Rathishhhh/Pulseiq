@@ -131,6 +131,13 @@ def query_private(database, metric_id, group_by=(), filters=None, *, request_id=
     """
     import duckdb
     from .dq import data_fingerprint, run_quality
+    # PQ-03's legacy integration example cannot substitute for PQ-04's full
+    # authorization boundary. Keep its standalone PQ-03 behavior and checks.
+    with duckdb.connect(str(database),read_only=True) as con:
+        installed = con.execute("""SELECT count(*) FROM information_schema.tables
+            WHERE table_schema='metrics' AND table_name='metric_metadata'""").fetchone()[0]
+        if installed:
+            raise PrivacyError('PQ-04 reporting requires the trusted B5 boundary')
     request = dict(metric_id=metric_id,group_by=tuple(group_by),filters=dict(filters or {}))
     report = run_quality(database,evidence_dir,mode='query',request_id=request_id,
                          evaluation_at=evaluation_at,privacy_requests=[request])
