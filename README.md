@@ -858,13 +858,120 @@ pre-existing audit-history preservation checks also passed.
 
 ---
 
+## PQ-04 B1-B6 - Governed Metric Layer and Acceptance Preparation
+
+Stages B1/B2 add validated official metadata for all 28 metrics and fifteen
+internal DuckDB views for M01-M15. Headcount, hires and exits use effective employee
+history and reconcile to the supplied department-month counters. Attrition
+calculations preserve exact components, use the official denominators and
+explicitly identify incomplete rolling windows, missing inputs and zero
+denominators. B2 adds exact payroll/LOP sums, recorded versus attributed payroll
+reconciliation, distinct-employee cost and aggregate-component payroll and
+attendance rates. B3 adds finance/receivables views M16-M21: ledger revenue,
+net profit, margin, ledger payroll share, DSO and snapshot overdue balances.
+The targeted M20 correction uses documented invoice/AR journals to establish
+GST-inclusive credit sales. M20 is IMPLEMENTED; its official result remains
+unavailable because the preserved negative balance is invalid. M21 supports only
+the documented 30 September 2026 snapshot and blocks unsafe client cells,
+including the preserved negative INR 100 balance. B4 adds M22-M28 task
+completion, on-time delivery, velocity, cycle time, supplied anomaly flag share,
+accepted high-risk share and headcount forecast MAPE. Task metrics remain
+provisional sample-feed results; anomaly shares have unverified scored-population
+coverage. Risk predictions remain unavailable because all 430 source predictions
+are quarantined. Forecast MAPE remains unavailable because future forecast months
+have no actual headcount. No missing results or approvals are invented.
+The ambiguous paid-employee
+cohort remains explicitly unapproved; no positive-pay filter is invented.
+
+Deployment is transactional and restricted to explicitly selected disposable
+database copies. The main persisted database is protected. Existing ETL,
+warehouse and quality checks remain intact. B5 adds trusted caller authorization,
+signed full-quality provenance, freshness/integrity validation and fixed reporting
+products with contributor protection. The legacy M09/M22 query adapter refuses
+access on metric-enabled databases. The official full business-quality gate
+remains BLOCK and certified official reporting remains unavailable.
+
+The deployment/verifier CLI defaults to B4; Python callers explicitly select
+`stage='B4'` (or B2/B3) to extend the retained B1 API default. All deployment uses copies.
+See [the metric operating guide](docs/pq04_governed_metrics.md) for catalog fields,
+source mappings, commands, verification and remaining stages.
+
+### Historical stage verification (B3-B6)
+
+The following counts describe the recorded stage runs, not new results from this documentation update.
+
+B3 verification passed all 530 regression tests, including 59 B3 tests, and
+matched 35,858 independent calculation results. Official sources, the main
+database, prior evidence and quality history were preserved in that run.
+Finance calculations retain exact monetary components and the documented
+receivables snapshot; source defects keep official reporting blocked.
+
+B4's dedicated suite passed 72 tests, the combined B1-B4 suite passed 277,
+and all 602 repository tests passed with zero failures, errors or skips.
+Independent verification matched 38,386 results across M01-M28; all 15 final
+preservation checks passed. Separately labeled controlled fixtures verify
+all seven B4 formulas, including unavailable real-data risk and forecast cases.
+Reporting remains BLOCKED_B4. The [operating guide](docs/pq04_governed_metrics.md)
+records source limits, percentage conventions, evaluation scopes and evidence.
+
+B5 final verification passed 133 dedicated tests, 410 combined B1-B5 tests and
+all 735 repository tests, with zero failures, errors or skips. The completed
+dedicated run was recovered and hash-validated; interrupted broader runs were
+completed separately. Refreshed independent verification matched 38,386 official
+copy and 92 synthetic results; both governance oracles and all 26 preservation
+checks passed. Official quality remains BLOCK and no official release approval
+exists. B5 uses trusted caller authorization, signed full-quality provenance
+and fixed reporting products with minimum-group and inference protection.
+B6 final audit verified 277 metric tests, 133 governance tests and all 735
+repository tests, with zero failures, errors or skips. Power-interruption
+recovery found complete XML, exit code 0 and matching implementation hashes;
+no duplicate regression run was needed at B6 recovery. At that audit, M20 was
+partial and the five owner checks were pending. The later M20 audit completed
+its implementation; its official data result remains unavailable. All five owner
+checks were subsequently completed on 2026-10-23 using synthetic verification
+data. The all-28 official numeric-data outcome remains incomplete.
+B6 reviewed all 28 metrics, privacy controls and preservation. The
+[28-metric audit](docs/pq04_metric_audit.csv),
+[manual worksheets](docs/pq04_manual_verification.md) and
+[Excel workbook](docs/evidence/pq04_b6_manual_checks.xlsx) retain the SQL review
+and synthetic calculation evidence.
+The verdict is READY WITH DOCUMENTED LIMITATIONS; official reporting remains
+blocked. The five manual checks are complete; broader acceptance and Git review
+remain. PQ-05 has not been implemented.
+
+---
+
+## Targeted M20 correction
+
+The [M20 audit and correction](docs/pq04_m20_targeted_audit.md) supersedes the
+historical B3-B6 partial label. The official invoice journal links establish
+credit sales for the supported 30 September 2026 snapshot. All 28 metric
+definitions remain intact. The negative balance and full PQ-03 BLOCK continue
+to prevent official DSO and certified reporting. M20 implementation is completed;
+its official data result is unavailable. The official gate remains **BLOCK
+(1 PASS / 13 FAIL)**, with all documented limitations intact.
+
+The final M20 audit recorded 20 targeted, 70 finance, 23 authorization and 751
+repository tests passing. These are recorded engineering results from that audit;
+no test suite was rerun for this documentation update. Historical B6 reports and
+JSON remain unchanged. The synthetic workbook now records all five owner checks
+as completed on **2026-10-23**; see the [manual verification record](docs/pq04_manual_verification.md).
+
 ## Upcoming Development
 
 The next tasks in the revised PulseIQ Analytics project are:
 
 **PQ-04 - Governed Metric Layer**
 
-Create reusable SQL views for the 28 official business metrics.
+The B6 engineering audit is complete with documented limitations. All five owner
+calculator checks were completed on 2026-10-23 using synthetic verification data.
+Remaining acceptance work is to review unresolved business/source limitations,
+the proposed cleanup and the full uncommitted scope before any human-controlled
+Git submission.
+M20 is implemented with official data unavailable; official M27/M28 numeric results remain unavailable. The full
+official quality gate remains BLOCK and no official publication is authorized.
+Broader dashboard scopes and production hosting controls need separate review.
+PQ-05 has not been implemented.
 
 **PQ-05 - Workforce and Headcount Dashboard**
 
