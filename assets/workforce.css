@@ -1,0 +1,23 @@
+html, body, [data-testid="stApp"], input, button, select { font-family: Arial, sans-serif; }
+h1, h2, h3, [data-testid="stMetricValue"] { color: #1F3864; font-weight: 700; }
+h1 { font-size: 2rem !important; }
+h3 { font-size: 1.08rem !important; font-weight: 600 !important; line-height: 1.4 !important; }
+[data-testid="stMainBlockContainer"] { max-width: 1440px; padding-top: 2rem; }
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] [data-testid="stMetric"]),
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] [data-testid="stPlotlyChart"]) {
+  background: white; border: 1px solid #D9DEE5 !important; border-radius: 8px;
+}
+[class*="st-key-company_chart_"] { background: white; border: 1px solid #D9DEE5 !important; border-radius: 8px; }
+.takeaway { color: #4B5563; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; margin: 10px 0; }
+.chart-title { color: #1F3864; font-size: 17px !important; font-weight: 600; line-height: 1.4; }
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] [data-testid="stMetric"]) { padding: 12px; }
+[data-testid="stMetricValue"] { font-size: 2rem; }
+[data-testid="stCaptionContainer"] { color: #7F7F7F; font-size: 14px; }
+[data-testid="stCaptionContainer"] p { color: #7F7F7F !important; opacity: 1; }
+[data-testid="stDataFrame"] th { color: #1F3864; }
+@media (max-width: 767px) {
+ [data-testid="stMainBlockContainer"] { padding: 4rem 1rem 1.25rem; }
+ [data-testid="stHorizontalBlock"] { flex-wrap: wrap; gap: 1rem; }
+ [data-testid="stColumn"] { width: 100% !important; flex: 1 1 100% !important; min-width: 0 !important; }
+ h1 { font-size: 1.65rem !important; }
+}

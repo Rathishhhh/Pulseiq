@@ -45,7 +45,7 @@ assert set(TABLES) == set(DIM_TABLES + FACT_TABLES)
 
 # Projections/reporting treatments only; no invented employee members or metrics.
 REPORTING_VIEWS = ('employee_identity', 'payroll_all_recorded',
-                   'payroll_employee_attributed', 'payroll_unattributed')
+                   'payroll_employee_attributed', 'payroll_unattributed', 'dim_date_fiscal')
 
 # These date roles follow the README join map and data_dictionary meanings.
 # A monthly anomaly/forecast/headcount key denotes month end, even when the

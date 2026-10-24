@@ -1,0 +1,25 @@
+{
+  "desktop_metrics": [
+    "441",
+    "+43",
+    "+10.8%",
+    "80",
+    "37",
+    "2.16"
+  ],
+  "hiring_exit_ratio": "2.16",
+  "automatic_local_access": true,
+  "five_questions": true,
+  "charts": 6,
+  "no_technical_banners": true,
+  "insights_below_charts": true,
+  "desktop_overflow": false,
+  "august_headcount": "427",
+  "august_ratio": "Unavailable",
+  "engineering_headcount": "167",
+  "engineering_ratio": "1.94",
+  "mobile_stacked": true,
+  "mobile_overflow": false,
+  "proxy_requires_authentication": true,
+  "browser_errors": []
+}

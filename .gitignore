@@ -12,6 +12,8 @@ __pycache__/
 # Generated DuckDB files
 data/*.duckdb
 data/*.duckdb.wal
+data/pq05_demo/
+data/remediation/
 
 # Temporary test files
 data/test_tmp/

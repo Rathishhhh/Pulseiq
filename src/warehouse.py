@@ -365,6 +365,12 @@ def source_task_identity_check(con):
 
 def publish_reporting_views(con):
     """Safe person-identity and payroll projections, without changing any fact."""
+    con.execute('''CREATE OR REPLACE VIEW dw.dim_date_fiscal AS
+        SELECT d.*,'FY'||(year(fiscal_day)-CASE WHEN month(fiscal_day)<4 THEN 1 ELSE 0 END)::VARCHAR
+            ||'-'||right((year(fiscal_day)+CASE WHEN month(fiscal_day)>=4 THEN 1 ELSE 0 END)::VARCHAR,2)
+            ||' Q'||(1+floor(((month(fiscal_day)+8)%12)/3))::INTEGER::VARCHAR AS fiscal_quarter_label
+        FROM dw.dim_date d CROSS JOIN LATERAL
+            (SELECT try_strptime(d.date_key::VARCHAR,'%Y%m%d')::DATE AS fiscal_day) f''')
     con.execute('''CREATE OR REPLACE VIEW dw.employee_identity AS
         SELECT DISTINCT employee_id FROM dw.dim_employee''')
     verified = '''e.employee_key IS NOT NULL AND f.employee_id=e.employee_id
@@ -517,6 +523,13 @@ def warehouse_snapshot(con):
     con.execute("SET TimeZone='UTC'")
     result = {}
     for table in (*TABLES, *REPORTING_VIEWS):
+        # Old preserved warehouses predate this optional Level-up. Include the
+        # extension whenever present, so removing it from a NEW saved snapshot
+        # still changes the fingerprint and fails lineage verification. Never
+        # omit a missing original mandatory table/view.
+        if table == 'dim_date_fiscal' and not con.execute('''SELECT count(*)
+            FROM information_schema.tables WHERE table_schema='dw' AND table_name=?''', [table]).fetchone()[0]:
+            continue
         columns = [(r[0], r[1]) for r in con.execute(f'DESCRIBE dw.{quote(table)}').fetchall()]
         rows = con.execute(f'SELECT * FROM dw.{quote(table)} ORDER BY ALL').fetchall()
         result[table] = dict(rows=len(rows), columns=columns, sha256=hashlib.sha256(

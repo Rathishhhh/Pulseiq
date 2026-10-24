@@ -63,6 +63,12 @@ def test_all_tables_primary_keys_types_and_join_cardinality(warehouse_db):
     assert {row['table'] for row in result['tables']} == set(DIM_TABLES+FACT_TABLES)
     assert len(result['relationships']) == len(RELATIONSHIPS)
     assert all(row['rows'] == row['joined_rows'] for row in result['relationships'])
+    with duckdb.connect(str(warehouse_db),read_only=True) as con:
+        observed=con.execute('''SELECT date_key,fiscal_quarter_label FROM dw.dim_date_fiscal
+            WHERE date_key IN (20250331,20250401,20250630,20250701,20251231,20260101) ORDER BY 1''').fetchall()
+        assert observed==[(20250331,'FY2024-25 Q4'),(20250401,'FY2025-26 Q1'),
+            (20250630,'FY2025-26 Q1'),(20250701,'FY2025-26 Q2'),
+            (20251231,'FY2025-26 Q3'),(20260101,'FY2025-26 Q4')]
     with duckdb.connect(str(warehouse_db)) as con:
         constraints = con.execute("SELECT table_name,constraint_column_names FROM duckdb_constraints() WHERE schema_name='dw' AND constraint_type='PRIMARY KEY'").fetchall()
         assert {name: tuple(columns) for name, columns in constraints} == {name: spec.primary_key for name, spec in TABLES.items()}
@@ -72,6 +78,16 @@ def test_all_tables_primary_keys_types_and_join_cardinality(warehouse_db):
         assert con.execute('DESCRIBE dw.dim_employee').fetchone()[1] == 'BIGINT'
         types = dict((r[0],r[1]) for r in con.execute('DESCRIBE dw.fact_payroll').fetchall())
         assert types['gross_pay'].startswith('DECIMAL') and types['period_end_date'] == 'DATE'
+
+
+def test_new_fiscal_view_cannot_be_removed_from_a_verified_snapshot(warehouse_db):
+    from src.dq import lineage
+    assert build(warehouse_db)['published']
+    with duckdb.connect(str(warehouse_db)) as con:
+        con.execute("SET TimeZone='UTC'")
+        assert lineage(con)[3]['status'] == 'PASS'
+        con.execute('DROP VIEW dw.dim_date_fiscal')
+        assert lineage(con)[3]['status'] == 'ERROR'
 
 
 def test_contract_reconciliation_and_quarantine_exclusion(warehouse_db):

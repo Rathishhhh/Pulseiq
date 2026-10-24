@@ -6,6 +6,29 @@ without changing PQ-01/PQ-02 business data or acceptance behavior. Existing
 
 ## Architecture
 
+### Source checks and remediated reporting
+
+Original-source checks deliberately include rejected records, so planted defects
+remain detectable after downstream remediation. The historical **1 PASS / 13
+FAIL, BLOCK** snapshot and its evidence are unchanged. A fresh ingestion of the
+same sources yields **2 PASS / 12 FAIL** because ingestion freshness genuinely
+passes; no prediction timestamp or historical result is rewritten.
+
+The separate remediated layer currently evaluates to **11 PASS / 2 FAIL / 1
+NOT_EVALUATED**, with the global gate still BLOCK. C01 retains the unresolved
+June payroll/ledger discrepancy. C14 retains small-group candidate findings;
+the release interface protects those candidates, so this is not a disclosure
+incident. C11 remains NOT_EVALUATED without accepted current AI inputs.
+C04 now correctly runs its unchanged orphan SQL across accepted facts: a present
+but empty accepted AI table does not prevent evaluation of the populated facts.
+All relationships and primary keys are independently verified as well.
+
+Quality applies to the calculation's actual dependencies. The authenticated
+internal workforce product can use its independently validated reporting scope;
+it does not claim a full-gate approval or production certification. See
+[company-data remediation](company_data_remediation.md) for the eleven treatments,
+counts, downstream availability and current verification evidence.
+
 ```text
 Official CSVs and workbook contract metadata
   -> existing PQ-01 raw/clean/quarantine/audit load
