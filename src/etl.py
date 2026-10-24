@@ -47,7 +47,7 @@ def make_logger(log_dir, run_id):
 
 
 def run_pipeline(source_dir=None, workbook=None, database=None, log_dir=None,
-                 *, tables=SOURCE_TABLES):
+                 *, tables=SOURCE_TABLES, dictionary_types=False, incremental=False):
     """Replace current snapshots atomically; retain separate audit runs.
 
     The default manifest is mandatory. The tables argument supports isolated
@@ -88,12 +88,39 @@ def run_pipeline(source_dir=None, workbook=None, database=None, log_dir=None,
         context = {table: source.frame for table, source in sources.items()}
         con.execute("BEGIN TRANSACTION")
         in_transaction = True
+        cache=None
+        if incremental:
+            from .incremental_etl import PartitionCache
+            cache=PartitionCache(con,sources,contracts,hashes[workbook],dictionary_types)
+        else:
+            # A full rebuild invalidates decisions captured by an older cache.
+            con.execute('DROP TABLE IF EXISTS audit.incremental_partitions')
+            con.execute('DROP TABLE IF EXISTS audit.incremental_snapshots')
         for table, source in sources.items():
             rules = contracts.get(table, [])
-            validation = validate(source, rules, context) if rules else Validation(
+            validation = validate(source, rules, context) if rules and not cache else Validation(
                 [list(source.row_errors.get(i, [])) for i in range(len(source.frame))], {},
                 ["NO_CONTRACT: loaded as raw only; passed count is ingestion acceptance, not business validation."], [])
-            counts = publish_source(con, table, source, validation, rules, run_id, started)
+            coverage=None
+            incremental_info=None
+            if cache:
+                validation,coverage,incremental_info=cache.prepare(table,source,context)
+            elif dictionary_types:
+                from .dictionary_validation import supplement
+                coverage=supplement(table,source,validation,rules,
+                                    context['data_dictionary'].to_dict('records'))
+            if cache and incremental_info['snapshot_intact'] and not incremental_info['changed_partitions'] and not incremental_info['removed_partitions']:
+                # Retain accepted business rows. Only current-snapshot provenance
+                # changes, as required by the PQ-02/PQ-03 single-run lineage.
+                for schema in ('raw','quarantine'):
+                    con.execute(f'UPDATE {schema}."{table}" SET _pq_run_id=?,_pq_processed_at=?',[run_id,started])
+                counts=(len(source.frame),len(validation.accepted),len(validation.rejected),0)
+                incremental_info['publication']='Business tables reused; snapshot provenance advanced'
+            elif cache and incremental_info['snapshot_intact'] and incremental_info['reused_partitions'] and incremental_info['month_column'] and not validation.schema_errors and (not rules or incremental_info['month_column'] in {c.name for c in rules}):
+                counts=cache.publish_delta(table,source,validation,rules,run_id,started,incremental_info)
+            else:
+                counts = publish_source(con, table, source, validation, rules, run_id, started)
+            if cache: cache.store(table)
             rows_in, passed, quarantined, difference = counts
             if validation.schema_errors:
                 status = "SCHEMA_FAILED"
@@ -120,6 +147,10 @@ def run_pipeline(source_dir=None, workbook=None, database=None, log_dir=None,
                            context["data_dictionary"]["sheet"] == table, ["column", "data_type"]].itertuples(index=False, name=None))
                            if "data_dictionary" in context and {"sheet", "column", "data_type"} <= set(context["data_dictionary"].columns) else {},
                        "contract_types": {c.name: c.data_type for c in rules}}
+            if coverage is not None:
+                summary['dictionary_validation']=coverage
+            if incremental_info is not None:
+                summary['incremental']=incremental_info
             summaries.append(summary)
             logger.info("%-28s IN=%6d PASSED=%6d QUARANTINED=%5d DELTA=%d %s", table, *counts, status)
             for warning in validation.warnings:
@@ -143,7 +174,8 @@ def run_pipeline(source_dir=None, workbook=None, database=None, log_dir=None,
                     sum(s["rows_passed"] for s in summaries), sum(s["rows_quarantined"] for s in summaries))
         result = {"run_id": run_id, "status": status, "error": error,
                   "started_at": started.isoformat(), "finished_at": datetime.now(timezone.utc).isoformat(),
-                  "database": str(database), "tables": summaries}
+                  "database": str(database), "tables": summaries,
+                  "mode":"PARTITION_INCREMENTAL" if incremental else "FULL"}
     except Exception as error:
         if in_transaction:
             con.execute("ROLLBACK")
@@ -166,8 +198,11 @@ def main():
     parser.add_argument("--workbook", type=Path, default=ROOT / "03_Data/PulseIQ_Dataset.xlsx")
     parser.add_argument("--database", type=Path, default=ROOT / "data/pulseiq.duckdb")
     parser.add_argument("--log-dir", type=Path, default=ROOT / "data/logs")
+    parser.add_argument('--mode',choices=['full','incremental'],default='full')
+    parser.add_argument('--dictionary-types',action='store_true')
     args = parser.parse_args()
-    return 1 if run_pipeline(args.source_dir, args.workbook, args.database, args.log_dir)["status"] == "FAILED" else 0
+    return 1 if run_pipeline(args.source_dir, args.workbook, args.database, args.log_dir,
+                            incremental=args.mode=='incremental',dictionary_types=args.dictionary_types)["status"] == "FAILED" else 0
 
 
 if __name__ == "__main__":

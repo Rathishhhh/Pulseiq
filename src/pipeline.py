@@ -11,14 +11,14 @@ from .warehouse import build_warehouse
 
 
 def run_all(database=None, evidence_dir=None, *, batch_date, policy='critical',
-            source_dir=None, workbook=None, evaluation_at=None):
+            source_dir=None, workbook=None, evaluation_at=None, incremental=False):
     database = Path(database or ROOT/'data/pulseiq.duckdb')
     evidence_dir = Path(evidence_dir or database.parent/'logs/pq03')
     attempt = evidence_dir/f'load_{uuid4().hex}'
     etl,warehouse,error = None,None,None
     stage = 'ETL'
     try:
-        etl = run_pipeline(source_dir=source_dir,workbook=workbook,database=database,log_dir=attempt/'etl')
+        etl = run_pipeline(source_dir=source_dir,workbook=workbook,database=database,log_dir=attempt/'etl',incremental=incremental)
         if etl['status']=='FAILED':
             error = 'ETL_FAILED'
         else:
@@ -40,6 +40,7 @@ def main():
     parser.add_argument('--evidence-dir',type=Path)
     parser.add_argument('--batch-date',type=date.fromisoformat,required=True)
     parser.add_argument('--policy',choices=['critical','all'],default='critical')
+    parser.add_argument('--incremental',action='store_true')
     result = run_all(**vars(parser.parse_args()))
     print(f"Coordinated load gate={result['gate_decision']}")
     return int(result['gate_decision']=='BLOCK')

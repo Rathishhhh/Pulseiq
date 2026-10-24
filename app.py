@@ -1,0 +1,12 @@
+"""PQ-05 multipage Streamlit entry point."""
+
+from pathlib import Path
+import streamlit as st
+
+st.set_page_config(page_title='PulseIQ | Workforce',page_icon='📊',layout='wide')
+st.html('<style>'+ (Path(__file__).parent/'assets/workforce.css').read_text()+'</style>')
+page=st.navigation([
+    st.Page('pages/1_Workforce.py',title='Workforce & headcount',default=True),
+    st.Page('pages/2_Data_and_definitions.py',title='Data & definitions'),
+])
+page.run()
