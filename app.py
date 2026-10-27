@@ -7,6 +7,7 @@ st.set_page_config(page_title='PulseIQ | Workforce',page_icon='📊',layout='wid
 st.html('<style>'+ (Path(__file__).parent/'assets/workforce.css').read_text()+'</style>')
 page=st.navigation([
     st.Page('pages/1_Workforce.py',title='Workforce & headcount',default=True),
+    st.Page('pages/3_Attendance_and_leave.py',title='Attendance & leave trends'),
     st.Page('pages/2_Data_and_definitions.py',title='Data & definitions'),
 ])
 page.run()

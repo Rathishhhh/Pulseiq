@@ -21,7 +21,8 @@ def code_hashes():
     modules=('reporting_remediation','reporting_quality','reporting_integrity','company_reporting','verify_reporting','custom_metrics',
              'dictionary_validation','workforce_privacy','etl','incremental_etl','warehouse','warehouse_schema','validation','database','contracts',
              'metrics','metric_catalog','metric_inputs','metric_finance','metric_productivity',
-             'dq','dq_catalog','dq_privacy','dq_storage','verify_metrics','verify_metric_productivity','verify_warehouse')
+             'dq','dq_catalog','dq_privacy','dq_storage','verify_metrics','verify_metric_productivity','verify_warehouse',
+             'reporting_corrections','attendance_calendar','attendance_metrics','attendance_reporting','attendance_privacy')
     paths=[ROOT/'src'/f'{name}.py' for name in modules]+list((ROOT/'sql').rglob('*.sql'))
     paths += [ROOT/'03_Data/PulseIQ_Dataset.xlsx',*[ROOT/'03_Data/csv'/f'{name}.csv'
         for name in ('metric_dictionary','data_dictionary','data_contracts','dq_checks_catalog')]]
@@ -33,8 +34,16 @@ def signature(key,payload):
 
 
 def ledger_state(con):
-    return hashlib.sha256(json.dumps(con.execute('SELECT * FROM disclosures ORDER BY query_key').fetchall(),
-                                    default=str,separators=(',',':')).encode()).hexdigest()
+    history=con.execute('SELECT * FROM disclosures ORDER BY query_key').fetchall()
+    extra=con.execute("SELECT count(*) FROM information_schema.tables WHERE table_name='pq06_quantitative_atoms' AND table_schema='main'").fetchone()[0]
+    state={'disclosures':history,'pq06_quantitative_atoms':con.execute('SELECT * FROM pq06_quantitative_atoms ORDER BY atom_key').fetchall()} if extra else history
+    reproof=con.execute("SELECT count(*) FROM information_schema.tables WHERE table_name='pq06_quantitative_reproofs' AND table_schema='main'").fetchone()[0]
+    if reproof:
+        state['pq06_quantitative_reproofs']=con.execute('SELECT * FROM pq06_quantitative_reproofs ORDER BY atom_key,proof_code').fetchall()
+    partitions=con.execute("SELECT count(*) FROM information_schema.tables WHERE table_name='pq06_leave_partitions' AND table_schema='main'").fetchone()[0]
+    if partitions:
+        state['pq06_leave_partitions']=con.execute('SELECT * FROM pq06_leave_partitions ORDER BY atom_key,proof_code').fetchall()
+    return hashlib.sha256(json.dumps(state,default=str,separators=(',',':')).encode()).hexdigest()
 
 
 def check_ledger(parent,con):
