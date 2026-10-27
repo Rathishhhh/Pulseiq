@@ -1,212 +1,186 @@
 # PulseIQ Analytics
 
-PulseIQ Analytics turns the supplied Zenith Nova Technologies workforce,
-attendance, payroll, finance and productivity exports into reproducible business
-analysis. PQ-01 through PQ-05 provide ingestion, a DuckDB warehouse, data-quality
-detection, evidence-based remediation, 28 governed metrics and an interactive
-Streamlit workforce dashboard.
+PulseIQ Analytics turns the supplied **Zenith Nova Technologies** workforce, attendance, payroll, finance, and productivity exports into reproducible business analysis. **PQ-01 through PQ-07** cover ingestion, a DuckDB star-schema warehouse, data-quality detection and remediation, 28 governed metric views, and interactive Streamlit dashboards for workforce, attendance and leave, and attrition analytics.
 
 ```text
 Original CSV / Excel (preserved)
-  → PQ-01 ETL, validation and quarantine
-  → PQ-02 DuckDB star-schema warehouse
+  → PQ-01: ETL, validation, and quarantine
+  → PQ-02: DuckDB star-schema warehouse
   → PQ-03: 14 source quality checks
   → Traceable remediation and reporting-data revalidation
-  → PQ-04: 28 governed SQL metric views + reconciled workforce mix views
+  → PQ-04: 28 governed SQL metric views + workforce mix views
   → PQ-05: Streamlit / Plotly workforce dashboard
+  → PQ-06: Attendance and leave analytics dashboard
+  → PQ-07: Actual attrition analytics + labelled historical predicted risk
 ```
 
-The default **Cleaned Company Data** dashboard supports internal review of
-validated workforce aggregates. It is not production-certified. Unresolved
-financial/AI dependencies remain unavailable where relevant; they do not turn
-verified workforce results into missing data. Original quality history remains
-**BLOCK, 1 PASS / 13 FAIL**. See [remediation and limitations](docs/company_data_remediation.md).
+The default **Cleaned Company Data** dashboards support internal review of validated, authorized workforce aggregates; **Synthetic Demonstration** is separate. The project is **not production-certified**. Original source-quality history remains **BLOCK (1 PASS / 13 FAIL)**; the corrected reporting layer's latest reported quality status is **BLOCK (12 PASS / 1 FAIL / 1 NOT_EVALUATED)**. The unresolved finance issue and current AI-feed freshness/evaluation limitation remain open; these do not invalidate separately verified workforce data or authorized historical analyses. See [remediation and limitations](docs/company_data_remediation.md).
 
 ## Run locally
 
-Use Python 3.12 or newer (required by the pinned privacy solver); verification
-uses Python 3.13.5. Run from this repository
-in PowerShell. To create a fresh environment, use your installed Python
-interpreter (the verified installation on this Windows machine is shown):
+Use Python **3.12 or newer** (the pinned privacy solver requires it). Project verification has used Python **3.13.5**. In PowerShell, from the repository root:
 
 ```powershell
+# Only if a new virtual environment is needed:
 & 'D:\Anaconda navigator\python.exe' -m venv .venv
-```
 
-For this checkout's existing environment, start here:
-
-```powershell
+# With the existing environment:
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m src.reporting_remediation
 .\.venv\Scripts\python.exe -m src.local_dashboard
 ```
 
-Open <http://127.0.0.1:8501>. Direct interpreter commands work without activating
-PowerShell scripts or changing execution policy. The Windows Store `python`/`py`
-aliases were unavailable in the verification shell; the explicit paths above
-were used. Use `.\.venv\Scripts\python.exe -m src.local_dashboard --port 8511`
-if port 8501 is occupied.
+Open <http://127.0.0.1:8501>. Direct interpreter commands do not require PowerShell activation or execution-policy changes. If port 8501 is occupied, the existing launcher supports `--port 8511`:
 
-The remediation command runs ingestion, warehouse construction, original DQ,
-remediation, all reporting checks and independent verification on a new private
-database. It never rewrites the supplied sources or main historical database.
-Every build preserves reconciliation, exceptions and correction provenance.
-Rebuild when verification becomes more than 24 hours old.
+```powershell
+.\.venv\Scripts\python.exe -m src.local_dashboard --port 8511
+```
 
-The local launcher binds **127.0.0.1 only**, rotates the private owner credential,
-and enables automatic local access without copying a token. It rejects automatic
-access for forwarded/proxy-marked requests or non-loopback Host/Origin. Do not
-publish or reverse-proxy this local-owner launcher. Externally bound deployments
-retain explicit authentication; production SSO and organizational approvals are
-not implemented. Secrets, databases and persistent disclosure history are ignored
-under `data/remediation/`; do not delete history to change suppression.
+The remediation command builds a new private reporting database with ingestion, warehouse construction, original data-quality evaluation, source-evidenced corrections, reporting checks and reconciliation. It does **not** rewrite supplied sources or the original historical database. Refresh when verification becomes more than 24 hours old.
+
+**Local access and privacy:** The local-owner launcher binds to `127.0.0.1`, rotates its private credential, and only permits automatic owner access from the local machine. Do **not** publish or reverse-proxy this launcher. External deployments require explicit authentication; production SSO and organizational approvals are **not implemented**. Private databases, credentials and retained disclosure histories live under ignored locations such as `data/remediation/`. Do not delete disclosure history to change suppression. Existing minimum-group-size and inference-disclosure rules apply to authorized aggregates; this README does not claim an unverified CEO/HR/manager role-permission matrix.
 
 ## What is implemented
 
 | Task | Result |
 | --- | --- |
-| PQ-01 | All 29 feeds ingested; official contracts and opt-in dictionary types checked; 62,770 incoming = 62,320 accepted + 450 quarantined. Warnings without an official contract remain explicit. |
-| PQ-02 | 11 dimensions and 12 facts; employee-key history and event attribution; primary-key, relationship and row reconciliation checks. Unproven identities/history remain exceptions. |
-| PQ-03 | All 14 original SQL checks and history preserved; 11 planted categories verified against original data. Recoverable corrections have source evidence; invalid/stale inputs are quarantined or excluded. |
-| PQ-04 | All 28 official definitions and complete catalog retained; independent Python/Decimal calculations and five worked company checks. The five completed synthetic owner checks remain intact. Workforce counts use the dictionary minimum of five people, with complementary and repeated-query protection. |
-| PQ-05 | Five visible CEO questions, dynamic KPIs, monthly trend, department/location/work-mode charts, optional levels, department/date filters and numerical insights below charts. Arial, navy/blue/orange styling and responsive mobile layout. Synthetic Demonstration remains clearly separate. |
+| **PQ-01** | 29 feeds ingested; official contracts and opt-in dictionary types checked. **62,770 incoming = 62,320 accepted + 450 quarantined**. Warnings lacking an official contract remain explicit. |
+| **PQ-02** | **11 dimensions and 12 facts**, historical employee keys, event-effective attribution, and key/relationship/row reconciliation. Unproven identity/history remains in exceptions. |
+| **PQ-03** | All **14 original SQL data-quality checks** and quality history preserved; 11 planted issue categories verified. Corrections require evidence; invalid or stale records are excluded or quarantined. |
+| **PQ-04** | All **28 official governed SQL metric definitions** retained, with independent Python/Decimal checks. Workforce disclosure protection includes minimum groups, complementary constraints, and repeated-query history. Some company-feed metrics remain legitimately unavailable. |
+| **PQ-05** | Interactive workforce dashboard with five CEO questions, KPIs, headcount trend, department/location/work-mode charts, filters, numerical findings, responsive layout and a supplementary hiring-to-exit ratio. |
+| **PQ-06** | Attendance and leave dashboard with KPI cards and eight visualizations; meaningful authorized company/department-month results, documented restrictions, desktop/mobile verification and privacy checks. |
+| **PQ-07** | Attrition dashboard with monthly/department exits and rates, historical tenure at exit, voluntary/other exit split, exactly three numerical findings, and a separate **“Predicted, not certain”** section with authorized **September 30, 2026 historical group-level** predicted-risk results. |
 
-Default company scope: **January–September 2026**, closing at **30 September 2026**.
-The governed result is **441 employees**, opening **398**, **80 hires**, **37 exits**,
-and **+43 (+10.8%)** growth. The dashboard recalculates these values from its
-selected scope; no business result is hardcoded in presentation code.
+### PQ-05 — Workforce dashboard
+
+**Default company scope:** January–September 2026, ending September 30, 2026. Verified reporting figures: **441 employees** at period end, **398** at opening, **80 hires**, **37 exits**, and **+43 employees (+10.8%)** growth. Results are calculated for the selected scope, not hardcoded.
 
 | CEO question | Default company answer |
 | --- | --- |
-| How many employees do we currently have? | 441 at September month end. |
-| How has our workforce changed over time? | All nine monthly headcounts shown; +43 employees (+10.8%) during the period. |
-| Which departments have the largest workforce? | Engineering leads with 167; smaller protected categories are combined in Other. |
-| How is our workforce distributed across location tiers? | Tier 1: 404; Tier 2: 26; Tier 3: 11. |
-| How is our workforce distributed by work mode? | Hybrid: 199; Onsite: 145; Remote: 97. |
+| Current headcount | **441** at September month end. |
+| Workforce change | Nine monthly headcounts; **+43 (+10.8%)** over the period. |
+| Largest department | Engineering leads with **167**; smaller protected categories are combined where required. |
+| Location mix | Tier 1 **404**, Tier 2 **26**, Tier 3 **11**. |
+| Work mode | Hybrid **199**, Onsite **145**, Remote **97**. |
 
-Filters apply to ending-month stock/mix and selected-period hires/exits.
-Unsupported small or inferable counts remain unavailable, never estimated.
-See [dashboard methodology, filters and screenshots](docs/pq05_workforce_dashboard.md).
+Date and department filters govern the selected scopes. Unsupported small or inferable counts are not estimated. See [PQ-05 methodology and screenshots](docs/pq05_workforce_dashboard.md).
 
-## Phase 1 mini challenge: Hiring-to-Exit Ratio
+### Phase 1 mini challenge — Hiring-to-Exit Ratio
 
-The supplementary **Hiring-to-Exit Ratio** answers how many employees were hired
-for every employee who left: **total M02 hires ÷ total M03 exits**, using the same
-selected months, departments and governed population. It appears below the
-workforce movement KPI row in Cleaned Company Data. It is a custom metric, separate
-from the unchanged 28 official definitions and catalog.
+The supplementary **Hiring-to-Exit Ratio** is **M02 hires ÷ M03 exits** for the same selected months, departments and governed population. It is a **custom metric**, not a modification of the 28 official views, and is implemented in [`sql/custom/hiring_to_exit_ratio.sql`](sql/custom/hiring_to_exit_ratio.sql) as `reporting_custom.hiring_to_exit_ratio`.
 
-Reusable view: `reporting_custom.hiring_to_exit_ratio`, defined in
-[`sql/custom/hiring_to_exit_ratio.sql`](sql/custom/hiring_to_exit_ratio.sql).
-Department/month rows carry additive hire/exit inputs; larger scopes divide
-their sums, never average monthly ratios. Missing inputs withhold the result.
-Zero exits display **Not defined**, without a zero or infinite ratio.
-Both underlying counts must independently pass the existing privacy guard,
-including complementary and retained-history checks, before the ratio is shown.
+Aggregate scopes use **sum of hires ÷ sum of exits** (not the average of monthly ratios). If exits are zero, the result is **Not defined**. Both input counts must pass privacy restrictions, including complementary and retained disclosure checks. For January–September 2026, all departments: **80 ÷ 37 = 2.162162…**, displayed as **2.16 hires per exit**. This is a verified calculation, not an assertion of project-owner sign-off.
 
-For **January–September 2026, all departments**, verified company data gives
-**80 hires / 37 exits = 2.162162…**, displayed as **2.16 hires per exit**.
-The card explains: “For every employee who exited, approximately 2.16 employees
-were hired.” All inputs, the value and the explanation respond to filters.
-To repeat the calculator check, select this scope, confirm Hires **80** and
-Exits **37**, then calculate **80 ÷ 37**, rounding only the final answer to two
-decimals. Automated SQL/Python verification is not project-owner sign-off.
+Evidence: [KPI](docs/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png) · [Full dashboard](docs/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png).
 
-[KPI screenshot](docs/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png)
-and [full dashboard](docs/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png).
-Remediated quality remains **12 PASS / 1 FAIL / 1 NOT_EVALUATED**; the financial,
-AI and production-certification limitations remain unchanged.
+### PQ-06 — Attendance and leave analytics
 
-## Verify
+The attendance/leave dashboard separates observed attendance, lateness, overtime and approved leave metrics, using governed inputs and existing disclosure protection. The previously verified **January–September 2026** company-level scope showed:
+
+- **93.9104% attendance rate**.
+- **4,918 late arrivals**.
+- **3,855 approved leave days**.
+
+Where broader sensitive rates were not authorized, the dashboard supplied explicitly scoped, authorized alternatives rather than implying they represented the entire company: **7.1404% late rate for September 2026 (company-month only)** and **174.0 overtime hours for Operations & IT in September 2026 (department-month only)**. These values must not be compared as though they share identical populations and time windows. Remaining restrictions reflect existing quality/privacy rules; absent or withheld company-wide results are not fabricated.
+
+PQ-06 was reviewed with focused tests, independent SQL reconciliation, and desktop/mobile browser checks before being merged. Existing project-level finance/AI quality limitations remain open.
+
+### PQ-07 — Attrition analytics
+
+**Default verified actual-attrition scope:** October 2025–September 2026, all departments (distinct from PQ-05's January–September default).
+
+| Actual attrition indicator | Verified result |
+| --- | ---: |
+| Employee exits | **57** |
+| Weighted monthly attrition | **1.1676%** |
+| Voluntary exits | **50** |
+| Other exits | **7** |
+| Exits from Engineering | **21** |
+| Departures after 1 to under 5 years' tenure | **39** |
+
+Six actual-attrition charts cover monthly exits, monthly attrition rate, departmental exits, departmental attrition rates, tenure at exit and voluntary/other exits. Governed metric inputs and historical employee records drive calculations. Months with protected small exit counts intentionally remain gaps rather than showing invented zeros or an interpolated trend. **Marketing genuinely has 0 exits and 0.00% attrition** for the selected period. The **17 exits** in pooled “Other selected departments” can be disclosed, but their attrition percentage is **Restricted** by complementary/inference-disclosure safeguards; it must not be reconstructed from underlying denominators.
+
+**Predicted, not certain — historical snapshot (September 30, 2026):** The prediction feed contains **425 records for September 30** (plus **five separate older records for March 31**, not part of the September snapshot). These are modelled **future-exit risk estimates**, **not actual departures on either snapshot date**. Of the September records, **43** are classified High, **86** Medium and **296** Low. Grouped high-risk shares from governed **M27** are:
+
+| Authorized reporting group | High-risk share |
+| --- | ---: |
+| Engineering | **7.36%** |
+| Customer Support | **34.48%** |
+| Other authorized departments, combined | **5.39%** |
+
+All ten represented departments meet the M27 **minimum group size of 10**, but complementary high/non-high disclosure protection requires combining eight departments. Users cannot split that protected remainder through filters. No names, employee IDs, individual scores or prediction reasons are exposed. The historical snapshot is **not represented as current**: **DQ-C11 remains NOT_EVALUATED**, the **current feed is empty**, and the global quality gate is still **BLOCK**. The historical reporting path does not change those statuses or fabricate new predictions.
+
+**Three source-reconciled business findings:**
+
+1. **Engineering:** 21 of 57 exits (**36.8%**); weighted monthly attrition **1.1382%**, compared with **1.1676%** overall.
+2. **October 2025:** 10 exits and **2.5381%** attrition, highest among the seven authorized nonzero monthly observations; restricted months cannot be ranked.
+3. **Tenure:** 39 of 57 exits (**68.4%**) were among employees with 1 to under 5 years of tenure. This is an exit distribution, **not** a tenure-specific attrition rate.
+
+PQ-07's last reported checks passed **90/90 focused tests**, **1/1 presentation AppTest**, and **154 independent numerical comparisons without mismatch**. Desktop (1440px), mobile (390px), and local-owner browser checks reported seven functioning charts and no browser errors. The previously completed **1,041-test full regression** was **not rerun after the final historical-risk correction**; do not misrepresent it as post-correction evidence.
+
+Evidence: [PQ-07 methodology and verification](docs/pq07_attrition.md) · [Desktop dashboard](docs/screenshots/pq07_historical_20261027/attrition_desktop.png) · [Mobile dashboard](docs/screenshots/pq07_historical_20261027/attrition_mobile.png).
+
+## Verification
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m pip check
-# Optional browser evidence, with the local dashboard running:
+
+# Optional browser evidence, with local dashboard running:
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 .\.venv\Scripts\python.exe scripts/capture_company_dashboard.py
 ```
 
-The Phase 1 mini-challenge regression passed **261 tests / 0 failures / 0 skips /
-0 errors**, exit **0**, in **547.04 seconds**. It includes custom calculations,
-remediation, dashboard AppTest, privacy and original DQ checks/execution. Current
-company browser checks pass the new KPI, five CEO questions, both filters,
-authentication and 390px mobile layout. SQL and independent Python/Decimal agree.
-Evidence: `data/logs/mini_challenge_20261024/` and the screenshots linked above.
+**Historical verification evidence (not all from the same code revision):**
 
-The full repository regression on **23 October 2026** passed **831 tests**, exit
-**0**; that is historical evidence. The subsequent Phase 1 acceptance audit
-completed a new **892-test** full run, described below.
-Its targeted suite passed **80** tests and final presentation recheck passed **2**.
-See [PQ-05 verification and evidence](docs/pq05_workforce_dashboard.md#verification).
-Earlier 817-pass remediation and 790/39-test synthetic results are historical.
+- Phase 1 mini challenge: **261 tests passed**, 0 failures/errors/skips (547.04 seconds); screenshots and evidence in `data/logs/mini_challenge_20261024/`.
+- Full repository regression on October 23: **831 passed**; subsequent Phase 1 acceptance full regression: **892 passed**, 0 failures/errors/skips (1,663.73 seconds), plus 80 targeted tests and a two-test presentation recheck.
+- PQ-06: final reported **1,020 tests passed** with 2,191 independent SQL comparisons, plus browser/privacy verification.
+- PQ-07 initial implementation: **1,041-test full regression passed** with 141 initial SQL checks; final targeted historical-prediction correction: **90 focused tests, one presentation test, and 154 numerical comparisons passed**, with no final full-regression rerun.
+
+See linked per-task documentation for calculation methods, permissions, scope, reproducible checks and screenshots. Test results do not constitute production certification or managerial approval.
 
 ## Project structure and documentation
 
 | Path | Purpose |
 | --- | --- |
-| `03_Data/` | Original CSV/Excel and official dictionaries/contracts; never edited by remediation. |
-| `src/etl.py`, `src/warehouse.py`, `src/pipeline.py` | Existing PQ-01/PQ-02/PQ-03 entry points. |
-| `src/reporting_remediation.py`, `src/reporting_quality.py` | Reproducible corrected reporting layer and revalidation. |
-| `sql/dq/`, `sql/metrics/`, `sql/dashboard/` | Original 14 checks, 28 metric definitions and governed workforce extensions. |
-| `src/company_reporting.py`, `src/workforce_privacy.py` | Authorized aggregate API and persistent count-inference control. |
-| `app.py`, `pages/`, `assets/`, `src/company_dashboard.py` | Streamlit pages, Plotly charts and shared visual styling. |
-| `tests/`, `scripts/` | Automated regression and independent/browser verification. |
-| `docs/`, `data/logs/` | Documentation, screenshots and local verification evidence. |
+| `03_Data/` | Preserved source CSV/Excel exports and official dictionaries/contracts. |
+| `src/etl.py`, `src/warehouse.py`, `src/pipeline.py` | ETL, warehouse and pipeline entry points. |
+| `src/reporting_remediation.py`, `src/reporting_quality.py` | Corrected reporting layer and quality revalidation. |
+| `sql/dq/`, `sql/metrics/`, `sql/dashboard/` | Original quality checks, 28 governed metrics and dashboard SQL. |
+| `src/company_reporting.py`, `src/workforce_privacy.py` | Authorized aggregate reporting and inference-disclosure protection. |
+| `app.py`, `pages/`, `assets/`, `src/company_dashboard.py` | Streamlit/Plotly application, navigation and shared styling. |
+| `pages/4_Attrition.py`, `src/attrition_metrics.py`, `src/attrition_reporting.py`, `src/attrition_charts.py` | PQ-07 attrition page, governed reporting logic and chart rendering. |
+| `tests/`, `scripts/` | Regression suites, reconciliation and browser evidence utilities. |
+| `docs/`, `data/logs/` | Methodology, screenshots and local evidence. |
 
 - [PQ-01 evidence](data/logs/pq01_verification.json) and [contract notes](docs/data_contract_notes.md).
-- [PQ-02 star schema and reconciliation](docs/pq02_star_schema.md).
-- [PQ-03 quality checks](docs/pq03_data_quality.md).
-- [Company-data remediation](docs/company_data_remediation.md).
-- [PQ-04 governed metrics](docs/pq04_governed_metrics.md), [metric catalog/audit](docs/pq04_metric_audit.csv) and [manual checks](docs/pq04_manual_verification.md).
-- [Verified availability of all 28 metrics and exact unresolved inputs](docs/PQ04_Metric_Data_Availability_Issues.md).
-- [PQ-05 dashboard and screenshots](docs/pq05_workforce_dashboard.md).
+- [PQ-02 star schema](docs/pq02_star_schema.md).
+- [PQ-03 data-quality checks](docs/pq03_data_quality.md).
+- [Company-data remediation and limitations](docs/company_data_remediation.md).
+- [PQ-04 governed metrics](docs/pq04_governed_metrics.md), [metric audit](docs/pq04_metric_audit.csv), [manual checks](docs/pq04_manual_verification.md) and [metric availability issues](docs/PQ04_Metric_Data_Availability_Issues.md).
+- [PQ-05 workforce dashboard](docs/pq05_workforce_dashboard.md).
+- PQ-06 attendance/leave dashboard and evidence: see the existing task-specific files in the repository.
+- [PQ-07 attrition dashboard and verification](docs/pq07_attrition.md).
 
-Production certification, Finance resolution of the June ledger discrepancy and
-fresh contract-valid AI inputs remain outstanding. This repository does not
-claim production identity integration or an automatic source-refresh scheduler.
+## Phase 1 acceptance corrections — October 24, 2026
 
-## Phase 1 acceptance corrections — 24 October 2026
+The [requirement matrix](docs/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026) documents the supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and Deliver requirements. At that checkpoint, Core completion was **2/2, 2/2, 2/2, 1/2, 2/2**; each task's Level-up was implemented and tested. PQ-04's remaining core requirement was blocked by source limitations: all 28 views executed, but only 26 produced numeric **current company-feed** outputs. M27 had no accepted current prediction batch, and M28's 60 eligible forecasts had no matching actual headcounts. **PQ-07 subsequently added an explicitly historical, independently validated M27 group-level view without changing the current-feed status.**
 
-The [requirement matrix](docs/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026)
-records each supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and
-Deliver requirement. Core completion is **2/2, 2/2, 2/2, 1/2, 2/2** respectively;
-each task's single Level-up is implemented and tested. PQ-04's remaining Core
-item is blocked by genuine input limitations: all 28 views execute, but only
-26 have numeric company results. M27 has no accepted current prediction batch;
-M28's 60 eligible forecasts have no matching actual headcounts. See the
-[all-metric evidence and exact source requests](docs/PQ04_Metric_Data_Availability_Issues.md).
+M26's historical anomaly metric retains accepted prior scored events even after expiration from the current feed; its SQL/formula was not altered. At that checkpoint, 36 historical/provisional groups calculated. **DQ-C11 remains NOT_EVALUATED**. The corrected reporting quality gate remains **BLOCK**, including the unresolved **INR 18,450** June financial discrepancy. M20/M21 were valid for the supported September snapshot; unsupported company outputs remained explicitly unavailable.
 
-M26's historical anomaly metric now retains accepted past scored events even
-when they expire from the current feed. Its original SQL/formula is unchanged;
-36 historical/provisional groups now calculate correctly. Current-feed freshness
-still fails eligibility: DQ-C11 remains NOT_EVALUATED. Quality remains
-**12 PASS / 1 FAIL / 1 NOT_EVALUATED**, gate **BLOCK**, with June's **INR 18,450**
-financial conflict unresolved. M20/M21 are valid for the supported September
-snapshot; earlier reports about unavailable original-data outputs are preserved.
-
-The optional incremental pipeline merges affected months atomically and reuses
-unchanged records/validation decisions. Reference changes, cross-month duplicate
-IDs and cache tampering invalidate affected decisions. Whole mixed-date risk
-batches are never partitioned to manufacture acceptance. Complete source/hash
-scans and current-run lineage remain mandatory. Example on a separate database:
+The optional incremental pipeline atomically merges affected months while reusing unchanged validated records/decisions; reference changes, cross-month duplicates or cache tampering invalidate affected decisions. Mixed-date risk batches are **not** partitioned to manufacture current-feed acceptance; source/hash scans and lineage remain mandatory. Example using a separate database:
 
 ```powershell
 .\.venv\Scripts\python.exe -m src.pipeline --database data/incremental_review.duckdb --evidence-dir data/logs/incremental_review --batch-date 2026-09-30 --incremental
 ```
 
-The command still returns **1** for a genuine critical quality failure. ETL-only
-mode is `python -m src.etl --mode incremental`; full mode remains the default.
-`dw.dim_date_fiscal` and `reporting.dim_date_fiscal` add April-start financial
-year/quarter labels. Dedicated source-oracle tests now cover each of the 28
-official metrics. Focused verification passed **57 tests**, exit **0**; final
-full regression passed **892 tests / 0 failures / 0 errors / 0 skipped**, exit
-**0**, in **1,663.73 seconds**. The fiscal compatibility recheck passed **3**
-tests; these counts overlap the full run. Browser and preservation evidence is in
-`data/logs/phase1_acceptance_20261024/` and the linked acceptance matrix.
+The command returns exit code **1** for a genuine critical quality failure. ETL-only mode is `python -m src.etl --mode incremental`; full mode is default. Fiscal reporting tables `dw.dim_date_fiscal` and `reporting.dim_date_fiscal` use an April-start financial year/quarter. The Phase 1 acceptance run passed **57 focused tests** and **892 full-regression tests**, with subsequent fiscal compatibility checks (three tests; counts may overlap). Browser and evidence files are in `data/logs/phase1_acceptance_20261024/`.
 
-The current dashboard retains all five CEO questions and the **2.16** custom
-Hiring-to-Exit Ratio. [Current screenshot](docs/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png).
-No new owner calculator approval or production certification is asserted.
-Git publication remains manual; no commit, push, merge, PR or branch switch
-was performed. Full Phase 1 acceptance is not claimed with these open limits.
+## Limitations and next steps
+
+- This is **not production-certified**: organizational SSO approvals, scheduled automatic refresh and production identity integration are not implemented.
+- The **June finance source discrepancy** and current AI-feed quality/freshness limitation remain unresolved. The separate, labelled **historical September 30 risk snapshot** is not a replacement for a valid current prediction feed.
+- Some low-count and inferable workforce metrics are deliberately suppressed under applicable minimum-group and disclosure-history rules, even for authenticated users.
+- PQ-07 has passed reported implementation checks but, as of the supplied evidence, **Git staging/commit/PR/merge for PQ-07 had not yet been completed**. Git publication remains a manual project-owner action. No claim of full project completion or production approval is made.
