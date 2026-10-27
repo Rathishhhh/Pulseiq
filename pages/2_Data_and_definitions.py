@@ -47,8 +47,10 @@ forwarded/proxy headers cannot receive automatic access. Never publish or proxy
 this local-owner launcher. Externally accessible deployments require explicit
 authentication; production SSO remains outstanding.
 
-**Current reporting quality:** 12 PASS / 1 FAIL / 1 NOT_EVALUATED. C01 retains the
-June ledger discrepancy. C14 passes suppression enforcement at the authenticated
+**Reporting quality:** quality belongs to the selected immutable generation.
+The corrected reporting generation resolves the corroborated June posting error;
+historical generations retain their original discrepancy and timestamps.
+C14 passes suppression enforcement at the authenticated
 workforce interface; small candidates remain in the restricted audit, separate
 from actual disclosure violations. C11 cannot evaluate empty current AI feeds. C04 runs against
 accepted facts despite the empty AI table and finds no employee orphans. These
@@ -67,3 +69,35 @@ results. Expired AI scores are not refreshed artificially; M27 lacks accepted
 predictions and M28 lacks matching actuals. No values are invented.
 The five PQ-04 owner checks were completed on 2026-10-23 using synthetic data.
 ''')
+
+from src.attendance_calendar import REGIONAL_LIMITATION
+
+st.subheader('Attendance & leave methodology')
+st.markdown('''
+**M13 attendance rate** retains employee scheduled days as its denominator.
+Calendar working-day counts describe the supplied company calendar and never
+replace employee schedules. **M14** is late check-ins divided by present days.
+Recorded overtime hours come from attendance, independently of payroll pay.
+
+**Approved leave days by request start month** uses recorded duration and the
+supplied historical employee key. Cross-month requests remain in the start month;
+approved requests are not evidence of leave taken. Duration discrepancies and
+unsupported attribution remain explicit limitations. The seven reviewed maternity
+requests retain their recorded 130 weekday-equivalent days across 26 weeks;
+no verified policy requires company-holiday deductions. The nine reviewed version
+crossings have contiguous history in the same department, without splitting or
+duplicating recorded days.
+
+Company-calendar holidays and long weekends provide context for monthly
+attendance, not daily attendance observations or causes of a change. Long
+weekends require at least three consecutive verified non-working days with a
+source-flagged holiday. Unknown calendar flags are unavailable. Corrected company
+PQ-06 review requires fresh intact evidence, explicit attendance/leave source
+checks and quantitative disclosure proofs for each displayed output. The global
+quality status remains visible; this is not full-company approval. Workforce-only
+review approval alone does not authorize these measures. Fixed department-month
+groups prevent filter differencing; leave-type groups are restricted to company
+level. Unsafe values remain unavailable. Legacy and synthetic generations retain
+the full gate and conservative whole-profile proof.
+''')
+st.info(REGIONAL_LIMITATION)

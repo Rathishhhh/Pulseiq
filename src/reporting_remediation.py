@@ -12,6 +12,7 @@ import hashlib
 import json
 from pathlib import Path
 import secrets
+import os
 from uuid import uuid4
 
 import duckdb
@@ -228,9 +229,11 @@ def apply_metric_limitations(con,quality):
         con.execute('UPDATE reporting_metrics.metric_metadata SET availability_status=? WHERE metric_id=?',[status,mid])
 
 
-def build(parent=DATA, *, source_dir=None, workbook=None):
+def build(parent=DATA, *, source_dir=None, workbook=None, corrections=False, activate=True):
     from .reporting_quality import evaluate_reporting
     parent=Path(parent)
+    pointer=parent/'latest.json'
+    previous_pointer=pointer.read_bytes() if pointer.exists() else None
     generation=parent/uuid4().hex
     generation.mkdir(parents=True)
     source=Path(source_dir or ROOT/'03_Data/csv')
@@ -247,8 +250,19 @@ def build(parent=DATA, *, source_dir=None, workbook=None):
     now=datetime.now(timezone.utc)
     with duckdb.connect(str(db)) as con:
         remediate(con,evaluated_at=now)
+        correction_report=None
+        if corrections:
+            from .reporting_corrections import apply
+            correction_report=apply(con,source,Path(workbook or source.parent/'PulseIQ_Dataset.xlsx'),now)
         deploy_reporting_metrics(con)
         quality=evaluate_reporting(con,now)
+        if corrections:
+            required=('DQ-C04','DQ-C05','DQ-C06','DQ-C10','DQ-C12','DQ-C13')
+            selected={r['check_id']:r['status'] for r in quality['checks'] if r['check_id'] in required}
+            quality['attendance_scope']=dict(status='SOURCE_CHECKS_PASS_PRIVACY_REQUIRED' if
+                set(selected)==set(required) and all(v=='PASS' for v in selected.values()) else 'BLOCK',
+                checks=selected,privacy_boundary='PQ06_QUANTITATIVE_V2',global_gate=quality['gate'],
+                basis='Dependency-scoped authenticated internal review; not a full-company approval')
         apply_metric_limitations(con,quality)
         from .verify_reporting import verify
         verification=verify(con)
@@ -273,21 +287,43 @@ def build(parent=DATA, *, source_dir=None, workbook=None):
                 etl=etl,warehouse=warehouse,original_quality=original,reporting_quality=quality,
                 remediation=summary,reconciliation=reconciliation,metric_results=metric_results,
                 independent_verification=verification,evaluated_at=now.isoformat())
+    if corrections:
+        report['corrections']=correction_report
     (generation/'report.json').write_text(json.dumps(report,indent=2,default=str),encoding='utf-8')
     from .reporting_integrity import seal
     seal(parent,generation)
-    # Publication is of a local, uncertified artifact pointer, never an approval.
-    (parent/'latest.json').write_text(json.dumps({'generation':generation.name}),encoding='utf-8')
     token_path=parent/'owner_token.txt'
     if not token_path.exists():
         token_path.write_text(secrets.token_urlsafe(32),encoding='utf-8')
+    # Publish only after every verification, receipt and credential is ready.
+    # Compare-and-switch prevents an older concurrent build replacing a newer
+    # pointer. Failed candidates and old generations remain available for audit.
+    if activate:
+        lock=parent/'publication.lock'
+        try:
+            descriptor=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY)
+        except FileExistsError:
+            raise RuntimeError('Another reporting publication is in progress; candidate retained') from None
+        try:
+            os.close(descriptor)
+            if (pointer.read_bytes() if pointer.exists() else None)!=previous_pointer:
+                raise RuntimeError('Reporting pointer changed during build; candidate retained, not activated')
+            pending=parent/f'latest.{generation.name}.pending'
+            with pending.open('w',encoding='utf-8') as handle:
+                json.dump({'generation':generation.name},handle)
+                handle.flush();os.fsync(handle.fileno())
+            os.replace(pending,pointer)
+        finally:
+            lock.unlink()
     return report
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=DATA)
+    parser.add_argument('--pq06-corrections',action='store_true')
+    parser.add_argument('--no-activate',action='store_true')
     args=parser.parse_args()
-    result=build(args.output)
+    result=build(args.output,corrections=args.pq06_corrections,activate=not args.no_activate)
     print(json.dumps({'generation':result['generation'],'original_quality':result['original_quality']['counts'],
         'reporting_quality':result['reporting_quality']['counts'],'owner_token_file':str(args.output/'owner_token.txt')},indent=2))
