@@ -21,24 +21,121 @@ The default **Cleaned Company Data** dashboards support internal review of valid
 Use Python **3.12 or newer** (the pinned privacy solver requires it). Project verification has used Python **3.13.5**. In PowerShell, from the repository root:
 
 ```powershell
-# Only if a new virtual environment is needed:
-& 'D:\Anaconda navigator\python.exe' -m venv .venv
+# Create a fresh virtual environment if you do not already have one.
+py -3 -m venv .venv
 
-# With the existing environment:
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m src.reporting_remediation
-.\.venv\Scripts\python.exe -m src.local_dashboard
+# Activate the environment and install the project dependencies.
+. .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+
+# Build the private reporting database and local owner credential.
+python -m src.reporting_remediation
+
+# Start the localhost-only dashboard.
+python -m src.local_dashboard
 ```
 
 Open <http://127.0.0.1:8501>. Direct interpreter commands do not require PowerShell activation or execution-policy changes. If port 8501 is occupied, the existing launcher supports `--port 8511`:
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.local_dashboard --port 8511
+python -m src.local_dashboard --port 8511
 ```
 
 The remediation command builds a new private reporting database with ingestion, warehouse construction, original data-quality evaluation, source-evidenced corrections, reporting checks and reconciliation. It does **not** rewrite supplied sources or the original historical database. Refresh when verification becomes more than 24 hours old.
 
 **Local access and privacy:** The local-owner launcher binds to `127.0.0.1`, rotates its private credential, and only permits automatic owner access from the local machine. Do **not** publish or reverse-proxy this launcher. External deployments require explicit authentication; production SSO and organizational approvals are **not implemented**. Private databases, credentials and retained disclosure histories live under ignored locations such as `data/remediation/`. Do not delete disclosure history to change suppression. Existing minimum-group-size and inference-disclosure rules apply to authorized aggregates; this README does not claim an unverified CEO/HR/manager role-permission matrix.
+
+## External Reviewer — Local Installation and Access
+
+This repository is designed for a private GitHub review workflow, not a hosted public deployment. An authorized reviewer can install and run the project on their own computer without using the project owner's passwords, `.env` file, or previously generated local databases.
+
+### Prerequisites
+
+- Windows 10 or 11 with PowerShell
+- Python 3.12 or newer (3.13.5 is the verified environment)
+- GitHub repository access granted by the repository owner
+- A local clone of the private repository
+
+### 1) Clone the repository
+
+```powershell
+git clone https://github.com/<owner>/PulseIQ.git
+cd PulseIQ
+```
+
+### 2) Create and activate a virtual environment
+
+```powershell
+py -3 -m venv .venv
+. .\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+```
+
+### 3) Install dependencies
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+### 4) Initialize the local reporting database and credentials
+
+```powershell
+python -m src.reporting_remediation
+```
+
+This creates the private reporting database under `data/remediation/`, validates the source data, executes the existing data-quality checks, rebuilds the reporting warehouse, and generates the local-owner credential used by the localhost-only launcher. The repository remains private; no credentials are committed.
+
+### 5) Launch PulseIQ locally
+
+```powershell
+python -m src.local_dashboard
+```
+
+Then open <http://127.0.0.1:8501> in the browser. If port 8501 is already in use, run:
+
+```powershell
+python -m src.local_dashboard --port 8511
+```
+
+### 6) How local authentication works
+
+- The launcher binds only to `127.0.0.1`.
+- It creates a fresh local credential under `data/remediation/owner_token.txt` during `python -m src.reporting_remediation`.
+- The Streamlit app automatically authenticates when it is running through the dedicated localhost-only launcher.
+- A reviewer does not need the owner's personal `.env`, tokens, or prior database files.
+- GitHub repository access is separate from local app access. A clone is not a centrally managed service login.
+
+### 7) Refresh the reporting verification after 24 hours
+
+```powershell
+python -m src.reporting_remediation
+```
+
+This regenerates the private reporting data and reauthorizes the local reporting view. The refresh preserves the original data-quality gate and disclosure-history protections.
+
+### 8) Restart or stop the app
+
+```powershell
+# Stop the running Streamlit process in the terminal window with Ctrl+C.
+# To restart:
+python -m src.local_dashboard
+```
+
+### Troubleshooting
+
+- `python -m src.reporting_remediation` fails because data files are missing: make sure you cloned the full repository and that `03_Data/` and `data/` are present.
+- The browser says the app is unavailable: rerun `python -m src.reporting_remediation` and then start `python -m src.local_dashboard` again.
+- Port 8501 is already in use: launch with `--port 8511`.
+- Authentication is rejected: ensure the app is started through the local-owner launcher and not via a public web server or proxy.
+- The project is not production-certified: some source-quality issues, AI-feed limitations, and finance exceptions remain explicitly documented in the project docs.
+
+### Known limitations
+
+- The repository remains private and is not intended for public deployment.
+- External authentication, SSO, and hosted reviewer access are not implemented.
+- Some company metrics are intentionally unavailable when disclosure or data-quality constraints apply.
+- The reporting layer requires a fresh local remediation/regeneration after the 24-hour verification window expires.
 
 ## What is implemented
 
@@ -51,6 +148,7 @@ The remediation command builds a new private reporting database with ingestion, 
 | **PQ-05** | Interactive workforce dashboard with five CEO questions, KPIs, headcount trend, department/location/work-mode charts, filters, numerical findings, responsive layout and a supplementary hiring-to-exit ratio. |
 | **PQ-06** | Attendance and leave dashboard with KPI cards and eight visualizations; meaningful authorized company/department-month results, documented restrictions, desktop/mobile verification and privacy checks. |
 | **PQ-07** | Attrition dashboard with monthly/department exits and rates, historical tenure at exit, voluntary/other exit split, exactly three numerical findings, and a separate **“Predicted, not certain”** section with authorized **September 30, 2026 historical group-level** predicted-risk results. |
+| **PQ-08** | Team Productivity page: governed velocity, cycle time and on-time delivery; blocked, reopened and overdue work; team/sprint filters, three numerical findings and fair-comparison context across 16 teams and 38 sprints. See [definitions, two-team verification and desktop/mobile evidence](docs/pq08_team_productivity.md). |
 
 ### PQ-05 — Workforce dashboard
 
