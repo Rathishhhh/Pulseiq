@@ -282,3 +282,17 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 - The **June finance source discrepancy** and current AI-feed quality/freshness limitation remain unresolved. The separate, labelled **historical September 30 risk snapshot** is not a replacement for a valid current prediction feed.
 - Some low-count and inferable workforce metrics are deliberately suppressed under applicable minimum-group and disclosure-history rules, even for authenticated users.
 - PQ-07 has passed reported implementation checks but, as of the supplied evidence, **Git staging/commit/PR/merge for PQ-07 had not yet been completed**. Git publication remains a manual project-owner action. No claim of full project completion or production approval is made.
+
+## PQ-09 — Payroll Cost & Reconciliation
+
+The authenticated **Cleaned Company Data** payroll page uses governed M07–M09 and official department-month M10. Multi-month filters show the selected-period extension: total employer cost divided by distinct verified payroll employees over the whole selection. It adds monthly trends, department/role comparisons, numerical findings and an exact company-month reference comparison. The default January–September 2026 employer cost is **INR 454,911,413.80**; all **54** monthly monetary comparisons match the authorized PQ-09 key. Departmental totals are independently source-verified; that key supplies no departmental reference.
+
+The corrected reporting generation reconciles all 18 payroll months to the ledger, including the source-backed June correction already implemented before PQ-09. Earlier historical notes about the unresolved June difference describe older generations. Originals remain preserved, and the current AI-feed gate remains `NOT_EVALUATED` / global `BLOCK`. All ten default department groups pass the official five-employee rule and the additional individual-payroll protection checks. The previous historical-count uncertainty rule was an extra engineering safeguard; it is no longer used to suppress otherwise safe M10 values. Fixed monetary blocks, complementary role pools, authentication and signed history remain enforced.
+
+See [PQ-09 definitions, reconciliation and acceptance](docs/pq09_payroll_cost.md). For local inspection while preserving the existing owner credential:
+
+```powershell
+.venv\Scripts\python.exe -m src.local_dashboard --port 8529 --reuse-credential
+```
+
+No individual salary route or production certification is provided. Git publication remains a manual project-owner action.
