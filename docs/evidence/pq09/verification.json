@@ -1,0 +1,173 @@
+{
+  "task": "PQ-09",
+  "branch": "pq-09-payroll-cost",
+  "generated_at": "2026-10-28T10:06:31.282057+00:00",
+  "status": "INTERNAL_REVIEW_VERIFIED_NOT_PRODUCTION_CERTIFIED",
+  "focused": {
+    "collected": 80,
+    "passed": 80,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "time_seconds": 174.722
+  },
+  "post_presentation": {
+    "collected": 2,
+    "passed": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "time_seconds": 80.867,
+    "note": "two reruns within the affected test set"
+  },
+  "regression": {
+    "collected": 1101,
+    "passed": 1101,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "time_seconds": 2410.463
+  },
+  "independent": {
+    "comparisons": 23551,
+    "by_category": {
+      "governed_employee_month_money": 22020,
+      "governed_department_components": 396,
+      "independent_department_month_sql": 792,
+      "payroll_ledger_month": 18,
+      "official_monthly_paid_population": 18,
+      "official_monthly_money": 54,
+      "displayed_selection_money": 18,
+      "displayed_cost_per_employee": 16,
+      "displayed_monthly_money": 117,
+      "displayed_department_money": 102
+    },
+    "mismatches": 0,
+    "exit_code": 0,
+    "official_monthly_money_matches": 54,
+    "official_monthly_population_matches": 18
+  },
+  "browser": {
+    "exit_code": 0,
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "charts": 3,
+    "cards": 4,
+    "numerical_label_collisions": 0,
+    "horizontal_overflow": false,
+    "mobile_kpi_clipping": false,
+    "console_errors": 0,
+    "previous_dashboards": {
+      "Workforce & headcount": 6,
+      "Attendance & leave trends": 8,
+      "Attrition Analytics": 7,
+      "Team Productivity": 6
+    },
+    "filters": [
+      "default company",
+      "single department",
+      "multiple departments default",
+      "single month",
+      "multiple months default",
+      "combined department and month",
+      "empty department selection"
+    ]
+  },
+  "default_scope": {
+    "period": "2026-01 through 2026-09",
+    "source_cutoff": "2026-09-30",
+    "gross": "448695299.91",
+    "net": "395522854.46",
+    "employer": "454911413.80",
+    "cost_per_employee_display": "951697.52",
+    "reference_difference": "0.00"
+  },
+  "source_population": {
+    "original": 7344,
+    "accepted": 7340,
+    "excluded": 4,
+    "exact_duplicates": 2,
+    "unresolved_employee_references": 2
+  },
+  "preservation": {
+    "protected_files_unchanged": true,
+    "source_sql_original_tests_unchanged": true,
+    "all_prior_generations_credentials_database_git_index_unchanged": true,
+    "retained_history": {
+      "disclosures": {
+        "original_rows": 771,
+        "current_rows": 834,
+        "all_original_rows_preserved": true
+      },
+      "pq06_quantitative_atoms": {
+        "original_rows": 916,
+        "current_rows": 1096,
+        "all_original_rows_preserved": true
+      },
+      "pq06_quantitative_reproofs": {
+        "original_rows": 888,
+        "current_rows": 1181,
+        "all_original_rows_preserved": true
+      },
+      "pq06_leave_partitions": {
+        "original_rows": 162,
+        "current_rows": 216,
+        "all_original_rows_preserved": true
+      }
+    }
+  },
+  "quality": {
+    "passed": 13,
+    "failed": 0,
+    "errors": 0,
+    "not_evaluated": 1,
+    "global_gate": "BLOCK"
+  },
+  "limitations": [
+    "Official PQ-09 reference supplies company-month totals only; departmental source checks are separate.",
+    "Some M10 rates are restricted by retained count-disclosure history.",
+    "Formal production population approval remains pending; current AI feed remains NOT_EVALUATED.",
+    "Direct subpage reloads can produce Streamlit base-URL discovery 404 probes; normal app navigation has zero browser errors."
+  ],
+  "staging_manifest": [
+    "README.md",
+    "app.py",
+    "src/attendance_privacy.py",
+    "src/local_dashboard.py",
+    "pages/6_Payroll.py",
+    "src/payroll_metrics.py",
+    "src/payroll_reporting.py",
+    "src/payroll_charts.py",
+    "src/payroll_reconciliation.py",
+    "tests/test_payroll.py",
+    "scripts/verify_pq09.py",
+    "scripts/capture_pq09.py",
+    "docs/pq09_payroll_cost.md",
+    "docs/evidence/pq09/payroll_desktop.png",
+    "docs/evidence/pq09/payroll_mobile.png",
+    "docs/evidence/pq09/payroll_department_month.png",
+    "docs/evidence/pq09/verification.json"
+  ],
+  "no_git_write_operations": true,
+  "evidence_sha256": {
+    "README.md": "83b26c0c650a483650efd1e60e2da32fb1993bb6da0bb8b464290717e064982d",
+    "app.py": "3885bdbb3dcd2276774a49b10410752aebd227dc2d63a882bbd677f221aad6e5",
+    "src/attendance_privacy.py": "66fcc965cf37e12cc8b069bc68bbe7567178d05c0dddacd1a4566cc51ef72a86",
+    "src/local_dashboard.py": "6acdca578c5c006072342cea9d5b751fdfab0fc17e4e1d99b7b4344a411a3219",
+    "pages/6_Payroll.py": "00bf330e0dcf1ec44b62ce250d11b0e5538bd5e43f2f8fe3c2a9ab7dec55f521",
+    "src/payroll_metrics.py": "e291c161e41e77f03980e7c7ba4e9aafd24bd9a4ec632f268d3025a6719fdabd",
+    "src/payroll_reporting.py": "8391b1b13919f0a8ec856f629c321717a59ee8705c73b081e29b321bb4927821",
+    "src/payroll_charts.py": "072149421abdcc3fbc1296d7295aebf5bcc6d29f907a82b777f1c03520cd26c5",
+    "src/payroll_reconciliation.py": "2fa962e78691d60a26a05f833c5f2899b63d6aa67ae394482a73ebebf0ee7c55",
+    "tests/test_payroll.py": "00d91ab674ecfb317500b3dbda370af5f27fcac3779c8ce1b7a6d7d2537e505f",
+    "scripts/verify_pq09.py": "bd5536c6a8ee02af25fa7dbdcce2eb30b845e9cd2acba8061cd01a301bc0b0c3",
+    "scripts/capture_pq09.py": "80a207a6758a39137decffdd6835731890331e3cd681b51fbafe38d7dfa9d19f",
+    "docs/pq09_payroll_cost.md": "ee02c85bbd55e3bfc6375657f219313753615fd120540e29859a87895db9f60c",
+    "docs/evidence/pq09/payroll_desktop.png": "d4157501208bea047a67f05d0bef6676f99890d9a7fdddde34e1ecea4fa39598",
+    "docs/evidence/pq09/payroll_mobile.png": "f4a3de98b75b95ee46ce2a7b22a73545ccad9e04db2bfefc62ba94d81deef447",
+    "docs/evidence/pq09/payroll_department_month.png": "d93b5f401710b38ff181e3c4b78d02516a0f8cfbc6cbdc3035c5ad7822189c26"
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "task": "PQ-09 M10 official-policy alignment",
+  "generated_at": "2026-10-29T08:04:20.341624+00:00",
+  "status": "READY_FOR_MANUAL_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+  "focused": {
+    "tests": 97,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time_seconds": 154.549
+  },
+  "focused_exit_code": 0,
+  "full_regression": {
+    "command": [
+      "E:\\Fobes skill\\Data Analyst\\.venv\\Scripts\\python.exe",
+      "-u",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=E:\\Fobes skill\\Data Analyst\\data\\logs\\pq09_m10_policy\\full.xml"
+    ],
+    "started_at": "2026-10-29T07:28:40.107220+00:00",
+    "exit_code": 0,
+    "finished_at": "2026-10-29T08:01:09.384430+00:00",
+    "junit": {
+      "tests": "1118",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1946.957"
+    }
+  },
+  "independent": {
+    "comparisons": 28008,
+    "mismatches": 0,
+    "categories": {
+      "governed_employee_month_money": 22020,
+      "governed_department_components": 396,
+      "independent_department_month_sql": 792,
+      "independent_role_history_population": 1,
+      "independent_role_month_sql": 3078,
+      "payroll_ledger_month": 18,
+      "signed_official_monthly_money": 54,
+      "displayed_selection_money": 18,
+      "displayed_cost_per_employee": 40,
+      "displayed_selected_distinct_denominator": 6,
+      "displayed_monthly_money": 117,
+      "displayed_company_month_denominator": 39,
+      "displayed_company_month_rate": 39,
+      "displayed_department_money": 102,
+      "displayed_department_period_denominator": 34,
+      "displayed_m10_month_numerator": 300,
+      "displayed_m10_month_denominator": 300,
+      "displayed_m10_month_rate": 300,
+      "displayed_role_money": 336,
+      "internal_role_population_reconciliation": 18
+    }
+  },
+  "official_m10": {
+    "formula": "SUM(employer_cost) / COUNT(DISTINCT employee_id)",
+    "grain": "Department x month",
+    "minimum": 5
+  },
+  "selected_period_extension": {
+    "formula": "SUM(selected employer_cost) / COUNT(DISTINCT selected employee_id)",
+    "averages_of_ratios": false
+  },
+  "rule_provenance": {
+    "official": [
+      "metric_dictionary:M10",
+      "dq_checks_catalog:DQ-C14",
+      "02_Task_Playbook.html:PQ-04/PQ-09"
+    ],
+    "removed_additional_m10_veto": "zero/at-least-five uncertainty for every historical employment intersection",
+    "retained_additional_safeguards": [
+      "authentication",
+      "immutable signed history",
+      "complete disjoint monetary blocks",
+      "protected role complements",
+      "joint financial ambiguity proofs"
+    ]
+  },
+  "financial_totals_unchanged_all_six_scenarios": true,
+  "findings_unchanged_all_six_scenarios": true,
+  "role_results_unchanged_all_six_scenarios": true,
+  "previous_dashboards_default_metrics_unchanged": true,
+  "default_totals": {
+    "gross": "448695299.91",
+    "net": "395522854.46",
+    "employer": "454911413.80",
+    "cost_per_employee": "951697.5184100418410041841004",
+    "payroll_employees": 478
+  },
+  "default_department_rates": [
+    {
+      "key": "group-0",
+      "label": "Engineering",
+      "gross": "180084281.64",
+      "net": "159223354.22",
+      "employer": "182454254.11",
+      "cost_per_employee": "997017.7820218579234972677596",
+      "payroll_employees": 183,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-1",
+      "label": "Customer Support",
+      "gross": "24912870.53",
+      "net": "23662915.49",
+      "employer": "25663642.50",
+      "cost_per_employee": "413929.7177419354838709677419",
+      "payroll_employees": 62,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-2",
+      "label": "Data & AI",
+      "gross": "54769504.61",
+      "net": "48791293.47",
+      "employer": "55544937.04",
+      "cost_per_employee": "1009907.946181818181818181818",
+      "payroll_employees": 55,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-3",
+      "label": "Sales",
+      "gross": "68276595.26",
+      "net": "59023678.42",
+      "employer": "68989618.01",
+      "cost_per_employee": "1352737.608039215686274509804",
+      "payroll_employees": 51,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-4",
+      "label": "Operations & IT",
+      "gross": "19757121.02",
+      "net": "17985779.18",
+      "employer": "20132673.83",
+      "cost_per_employee": "610081.0251515151515151515152",
+      "payroll_employees": 33,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-5",
+      "label": "Product & Design",
+      "gross": "36935108.23",
+      "net": "31819926.49",
+      "employer": "37303128.26",
+      "cost_per_employee": "1332254.580714285714285714286",
+      "payroll_employees": 28,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-6",
+      "label": "Human Resources",
+      "gross": "13791896.43",
+      "net": "12311903.65",
+      "employer": "14069468.13",
+      "cost_per_employee": "611716.0056521739130434782609",
+      "payroll_employees": 23,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-7",
+      "label": "Finance & Accounts",
+      "gross": "21346847.92",
+      "net": "18003430.33",
+      "employer": "21577293.64",
+      "cost_per_employee": "1078864.682",
+      "payroll_employees": 20,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-8",
+      "label": "Marketing",
+      "gross": "12276123.79",
+      "net": "10969362.33",
+      "employer": "12476647.80",
+      "cost_per_employee": "959742.1384615384615384615385",
+      "payroll_employees": 13,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    },
+    {
+      "key": "group-9",
+      "label": "Other departments",
+      "gross": "16544950.48",
+      "net": "13731210.88",
+      "employer": "16699750.48",
+      "cost_per_employee": "1391645.873333333333333333333",
+      "payroll_employees": 12,
+      "status": "AVAILABLE",
+      "rate_status": "AVAILABLE",
+      "rate_reason": "Five-person minimum and individual-payroll protection passed."
+    }
+  ],
+  "default_monthly_m10_observations": 90,
+  "department_source_audit": [
+    {
+      "department": "Engineering",
+      "minimum_monthly_raw": 154,
+      "minimum_monthly_verified": 154,
+      "numerator": "182454254.11",
+      "denominator": 183,
+      "selected_period_cost_per_employee": "997017.7820218579234972677596",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 13,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false
+    },
+    {
+      "department": "Customer Support",
+      "minimum_monthly_raw": 53,
+      "minimum_monthly_verified": 53,
+      "numerator": "25663642.50",
+      "denominator": 62,
+      "selected_period_cost_per_employee": "413929.7177419354838709677419",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 8,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 3,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Data & AI",
+      "minimum_monthly_raw": 47,
+      "minimum_monthly_verified": 47,
+      "numerator": "55544937.04",
+      "denominator": 55,
+      "selected_period_cost_per_employee": "1009907.946181818181818181818",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 6,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 3,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Sales",
+      "minimum_monthly_raw": 42,
+      "minimum_monthly_verified": 42,
+      "numerator": "68989618.01",
+      "denominator": 51,
+      "selected_period_cost_per_employee": "1352737.608039215686274509804",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 6,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 4,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Operations & IT",
+      "minimum_monthly_raw": 24,
+      "minimum_monthly_verified": 24,
+      "numerator": "20132673.83",
+      "denominator": 33,
+      "selected_period_cost_per_employee": "610081.0251515151515151515152",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 5,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 4,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Product & Design",
+      "minimum_monthly_raw": 24,
+      "minimum_monthly_verified": 24,
+      "numerator": "37303128.26",
+      "denominator": 28,
+      "selected_period_cost_per_employee": "1332254.580714285714285714286",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 7,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 2,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Human Resources",
+      "minimum_monthly_raw": 17,
+      "minimum_monthly_verified": 17,
+      "numerator": "14069468.13",
+      "denominator": 23,
+      "selected_period_cost_per_employee": "611716.0056521739130434782609",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 6,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 3,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Finance & Accounts",
+      "minimum_monthly_raw": 15,
+      "minimum_monthly_verified": 15,
+      "numerator": "21577293.64",
+      "denominator": 20,
+      "selected_period_cost_per_employee": "1078864.682",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 15,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false,
+      "derived_small_employment_count": 3,
+      "small_cohort_payroll_reconstructible": false,
+      "exact_cohort_payroll_counterexample_verified": true
+    },
+    {
+      "department": "Marketing",
+      "minimum_monthly_raw": 13,
+      "minimum_monthly_verified": 13,
+      "numerator": "12476647.80",
+      "denominator": 13,
+      "selected_period_cost_per_employee": "959742.1384615384615384615385",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 13,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false
+    },
+    {
+      "department": "Other departments",
+      "minimum_monthly_raw": 10,
+      "minimum_monthly_verified": 10,
+      "numerator": "16699750.48",
+      "denominator": 12,
+      "selected_period_cost_per_employee": "1391645.873333333333333333333",
+      "all_salary_blocks_safe": true,
+      "minimum_salary_refinement_block": 10,
+      "old_rule": "large-group payroll count must preserve uncertainty in every small employment-history intersection",
+      "old_rule_explicit_in_official_sources": false
+    }
+  ],
+  "exact_actual_cohort_payroll_ambiguity_proofs": 7,
+  "individual_payroll_ambiguity": {
+    "records": 7340,
+    "two_alternative_allocations_per_record": true,
+    "all_block_totals_counts_ratios_and_permissions_unchanged": true
+  },
+  "count_inference_limitation": "Small employment-count remainders may be inferred; no guarantee of uncertainty about all derived employment counts. These differences do not supply cohort payroll.",
+  "remaining_default_m10_restrictions": [],
+  "role_pools_retained": true,
+  "role_cost_per_employee_released": false,
+  "browser": {
+    "desktop_metrics": [
+      "INR 448,695,299.91",
+      "INR 395,522,854.46",
+      "INR 454,911,413.80",
+      "INR 951,697.52"
+    ],
+    "default_department_rates": 10,
+    "selected_period_label": true,
+    "desktop_overflow": false,
+    "findings": [
+      "1. Employer cost moved from INR 43,356,745.90 in Jan 2026 to INR 55,519,621.87 in Sep 2026 (+28.05%). This is a payroll movement, not a budget variance.",
+      "2. Engineering accounts for INR 182,454,254.11, or 40.11% of selected employer cost. Cost concentration alone does not establish overspending.",
+      "3. Employer contributions add INR 6,216,113.89 above gross payroll (1.39% of gross) in this selection; take-home pay is INR 395,522,854.46."
+    ],
+    "reference_match": true,
+    "empty_departments": true,
+    "support_april2025_metrics": [
+      "INR 2,995,773.40",
+      "INR 2,868,591.55",
+      "INR 3,070,909.23",
+      "INR 61,418.18"
+    ],
+    "department_reference_limitation": true,
+    "exact_values_tables": true,
+    "monthly_m10_table": true,
+    "exact_role_values_table": true,
+    "mobile_metrics": [
+      "INR 448,695,299.91",
+      "INR 395,522,854.46",
+      "INR 454,911,413.80",
+      "INR 951,697.52"
+    ],
+    "mobile_department_rates": 10,
+    "mobile_overflow": false,
+    "mobile_metric_stacking": true,
+    "mobile_metric_clipping": false,
+    "mobile_chart_stacking": true,
+    "previous_dashboards": {
+      "Workforce & headcount": {
+        "charts": 6,
+        "metrics": [
+          "441",
+          "+43",
+          "+10.8%",
+          "80",
+          "37",
+          "2.16"
+        ]
+      },
+      "Attendance & leave trends": {
+        "charts": 8,
+        "metrics": [
+          "93.9104%",
+          "4,918",
+          "7.1404%",
+          "174.0",
+          "3,855"
+        ]
+      },
+      "Attrition Analytics": {
+        "charts": 7,
+        "metrics": [
+          "57",
+          "1.1676%",
+          "50"
+        ]
+      },
+      "Team Productivity": {
+        "charts": 6,
+        "metrics": [
+          "1,169",
+          "4.8 days",
+          "92.4%",
+          "11",
+          "11"
+        ]
+      }
+    },
+    "browser_errors": []
+  },
+  "browser_chart_checks": {
+    "no_text_collisions": true,
+    "role_legend_no_overlap": true
+  },
+  "preservation": {
+    "missing": [],
+    "changed": [
+      "src/payroll_charts.py",
+      "src/payroll_reporting.py",
+      "pages/6_Payroll.py",
+      "tests/test_payroll.py",
+      "docs/pq09_payroll_cost.md",
+      "scripts/capture_pq09.py",
+      "scripts/verify_pq09.py",
+      "README.md"
+    ],
+    "unexpected": [],
+    "original_signed_rows_retained": {
+      "disclosures": true,
+      "pq06_quantitative_atoms": true,
+      "pq06_quantitative_reproofs": true,
+      "pq06_leave_partitions": true
+    },
+    "counts": {
+      "disclosures": {
+        "before": 899,
+        "after": 1112
+      },
+      "pq06_quantitative_atoms": {
+        "before": 1096,
+        "after": 1096
+      },
+      "pq06_quantitative_reproofs": {
+        "before": 1361,
+        "after": 1591
+      },
+      "pq06_leave_partitions": {
+        "before": 216,
+        "after": 216
+      }
+    },
+    "official_instructions_unchanged": true,
+    "sources_original_databases_credentials_reference_git_index_preserved": true,
+    "passed": true
+  },
+  "source_population": {
+    "accepted": 7340,
+    "excluded_exact_duplicates": 2,
+    "excluded_unresolved_references": 2
+  },
+  "reference": {
+    "reused_existing_signed_receipt": true,
+    "receipt_unchanged": true,
+    "official_monetary_matches": 54,
+    "departmental_official_reference_available": false
+  },
+  "official_instruction_sources": {
+    "00_START_HERE.html": {
+      "path": "E:\\fobes skill 2\\00_START_HERE.html",
+      "sha256": "4781e07213c0f892a503f757c484c73ec76881ddbdb336b47b613bda16f09374"
+    },
+    "01_Project_Overview.html": {
+      "path": "E:\\fobes skill 2\\01_Project_Overview.html",
+      "sha256": "04861f669c451a82241ab36776f48b6e5c08a993b8aa87afa92ae982b384d790"
+    },
+    "02_Task_Playbook.html": {
+      "path": "E:\\fobes skill 2\\02_Task_Playbook.html",
+      "sha256": "ad8b8c530328e8106cd1adfe1ecd6f261391d8716e8b2b2082ff922ff125e8c6"
+    }
+  },
+  "git": {
+    "branch": "pq-09-payroll-cost",
+    "index_unchanged": true,
+    "git_writes_performed": false
+  },
+  "files_modified": {
+    "README.md": "Only PQ-09 text: correct monthly/selected-period distinction and identify the narrowed extra safeguard.",
+    "src/payroll_reporting.py": "Official group minimum plus exact financial safety proof, signed denominator audit and monthly M10 output.",
+    "src/payroll_charts.py": "Explicit selected-period versus department-month chart labels.",
+    "pages/6_Payroll.py": "All authorized rates, exact denominators, monthly M10 table and accurate privacy explanation.",
+    "tests/test_payroll.py": "Regression tests for count-only over-suppression, retained monetary protection and native monthly/period reconciliation.",
+    "scripts/verify_pq09.py": "Independent selected-period and monthly M10 numerators, denominators and ratios.",
+    "scripts/capture_pq09.py": "Verify ten rates at desktop/phone widths and the monthly M10 table.",
+    "docs/pq09_payroll_cost.md": "Official provenance, additional-safeguard distinction, seven counterexamples, actual values and final acceptance.",
+    "docs/evidence/pq09/m10_policy/payroll_department_month.png": "New actual-company screenshot; prior evidence unchanged.",
+    "docs/evidence/pq09/m10_policy/payroll_desktop.png": "New actual-company screenshot; prior evidence unchanged.",
+    "docs/evidence/pq09/m10_policy/payroll_mobile.png": "New actual-company screenshot; prior evidence unchanged.",
+    "docs/evidence/pq09/m10_policy/payroll_roles_desktop.png": "New actual-company screenshot; prior evidence unchanged.",
+    "docs/evidence/pq09/m10_policy/payroll_roles_mobile.png": "New actual-company screenshot; prior evidence unchanged.",
+    "docs/evidence/pq09/m10_policy/verification.json": "Compact policy-alignment evidence and deliverable hashes."
+  },
+  "deliverable_hashes": {
+    "README.md": "ac45e0add1186eb9b1de1bc536f7fdccafe2f3445b8b7b3f0b3e900e0a835274",
+    "src/payroll_reporting.py": "8f1d5432b2113edc770cadbcc6d6aeed8b892604a5f9cb67ccb6752b4f41d0e3",
+    "src/payroll_charts.py": "df1b300825a4e1d8fb068135d51cdca37eb6f9f612be906818cd3387b66841db",
+    "pages/6_Payroll.py": "15202571bd49023655493333e2fabd2a4a636f9fb202c46f5689841c7c63a759",
+    "tests/test_payroll.py": "5830768f3506e6946aaec041e8a47e675279df79cfd7bfd553517ee1fc546101",
+    "scripts/verify_pq09.py": "98fa69c549a64272c70f94a30d5ca299a6a03935a162c28e3d26d66517ae8aaf",
+    "scripts/capture_pq09.py": "6eaadc8ecb18446c8d954562a16bc9bb0dca192fe9aed8d3b77aa9c9c8fe68d8",
+    "docs/pq09_payroll_cost.md": "d54a9ed571b8ace79478b475e9b199de736b32278989c336e1e4d747c861a64a",
+    "docs/evidence/pq09/m10_policy/payroll_department_month.png": "6986186991b2753106372e86908f4a1575a67fd1ce81cee1c176bdec37bdc84e",
+    "docs/evidence/pq09/m10_policy/payroll_desktop.png": "ffb6b7fbe6c2d03bca41a0339b2d2a51de5c9be1d2091bbacf2a85a0f58f4b89",
+    "docs/evidence/pq09/m10_policy/payroll_mobile.png": "2874969fc42ea4feda00ac5b8abf4fde9204c6f57b6795a755ab2605eee16fa5",
+    "docs/evidence/pq09/m10_policy/payroll_roles_desktop.png": "37e82f280fbdb7d3e0236bf8453e6c8845cb600dacf04c9f7f4e6608222d9594",
+    "docs/evidence/pq09/m10_policy/payroll_roles_mobile.png": "7b0612c6e74f9d163bc815e7ed9ada778c91c50e98a1258ab32760a4e136572f"
+  }
+}

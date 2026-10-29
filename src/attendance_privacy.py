@@ -43,12 +43,14 @@ def validate_count_history(ledger):
             parsed=json.loads(key);weights=json.loads(text)
             label=parsed[2]
             first=label[0] if isinstance(label,list) and label else None
-            direct=isinstance(first,str) and first in ('catalog','default','M01','M02','M03')
+            direct=isinstance(first,str) and first in ('catalog','default','M01','M02','M03','PQ09_PAYROLL_DISTINCT')
             mix=(isinstance(first,list) and len(label)==3 and label[1] in
                  ('department_name','location_tier','work_mode','employee_level') and len(first)==2
                  and (first[0]=='catalog' or date.fromisoformat(first[0]).day==1))
             valid=(parsed[0]=='company-remediation-owner-preview-v1' and (direct or mix))
             if not valid or any(type(w) is not int or w<0 for w in weights.values()) or sum(weights.values())!=value:
+                deny('PQ06_UNSUPPORTED_DISCLOSURE_HISTORY')
+            if first=='PQ09_PAYROLL_DISTINCT' and any(w!=1 for w in weights.values()):
                 deny('PQ06_UNSUPPORTED_DISCLOSURE_HISTORY')
         except (TypeError,ValueError,KeyError,IndexError):
             deny('PQ06_UNSUPPORTED_DISCLOSURE_HISTORY')

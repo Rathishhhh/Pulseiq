@@ -1,0 +1,270 @@
+{
+  "task": "PQ-09 final corrections",
+  "generated_at": "2026-10-29T05:39:42.450874+00:00",
+  "status": "READY_FOR_MANUAL_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+  "focused": {
+    "tests": 90,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time_seconds": 203.489
+  },
+  "focused_exit_code": 0,
+  "full_regression": {
+    "command": [
+      "E:\\Fobes skill\\Data Analyst\\.venv\\Scripts\\python.exe",
+      "-u",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=E:\\Fobes skill\\Data Analyst\\data\\logs\\pq09_corrections\\full.xml"
+    ],
+    "started_at": "2026-10-29T05:02:02.701502+00:00",
+    "exit_code": 0,
+    "finished_at": "2026-10-29T05:38:00.936026+00:00",
+    "junit": {
+      "tests": "1111",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2156.129"
+    }
+  },
+  "independent": {
+    "comparisons": 26968,
+    "mismatches": 0,
+    "categories": {
+      "governed_employee_month_money": 22020,
+      "governed_department_components": 396,
+      "independent_department_month_sql": 792,
+      "independent_role_history_population": 1,
+      "independent_role_month_sql": 3078,
+      "payroll_ledger_month": 18,
+      "signed_official_monthly_money": 54,
+      "displayed_selection_money": 18,
+      "displayed_cost_per_employee": 18,
+      "displayed_monthly_money": 117,
+      "displayed_department_money": 102,
+      "displayed_role_money": 336,
+      "internal_role_population_reconciliation": 18
+    }
+  },
+  "default_totals": {
+    "gross": "448695299.91",
+    "net": "395522854.46",
+    "employer": "454911413.80",
+    "cost_per_employee": "951697.5184100418410041841004"
+  },
+  "authorized_default_distinct_payroll_employees": 478,
+  "default_department_rate_restrictions": [
+    {
+      "department": "Customer Support",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Data & AI",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Sales",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Operations & IT",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Product & Design",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Human Resources",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    },
+    {
+      "department": "Finance & Accounts",
+      "reason": "Employer cost divided by this rate would reveal a distinct payroll count restricted by signed historical count releases."
+    }
+  ],
+  "full_window_restored_rates": {
+    "Engineering": {
+      "allowed_against_starting_history": true
+    },
+    "Customer Support": {
+      "allowed_against_starting_history": true
+    }
+  },
+  "role_groups": {
+    "authorized": 31,
+    "standalone": 21,
+    "fixed_pools": 10,
+    "restricted": 0
+  },
+  "browser": {
+    "desktop_metrics": [
+      "INR 448,695,299.91",
+      "INR 395,522,854.46",
+      "INR 454,911,413.80",
+      "INR 951,697.52"
+    ],
+    "desktop_overflow": false,
+    "findings": [
+      "1. Employer cost moved from INR 43,356,745.90 in Jan 2026 to INR 55,519,621.87 in Sep 2026 (+28.05%). This is a payroll movement, not a budget variance.",
+      "2. Engineering accounts for INR 182,454,254.11, or 40.11% of selected employer cost. Cost concentration alone does not establish overspending.",
+      "3. Employer contributions add INR 6,216,113.89 above gross payroll (1.39% of gross) in this selection; take-home pay is INR 395,522,854.46."
+    ],
+    "reference_match": true,
+    "empty_departments": true,
+    "support_april2025_metrics": [
+      "INR 2,995,773.40",
+      "INR 2,868,591.55",
+      "INR 3,070,909.23",
+      "Unavailable"
+    ],
+    "department_reference_limitation": true,
+    "exact_values_tables": true,
+    "exact_role_values_table": true,
+    "mobile_metrics": [
+      "INR 448,695,299.91",
+      "INR 395,522,854.46",
+      "INR 454,911,413.80",
+      "INR 951,697.52"
+    ],
+    "mobile_overflow": false,
+    "mobile_metric_stacking": true,
+    "mobile_metric_clipping": false,
+    "mobile_chart_stacking": true,
+    "previous_dashboards": {
+      "Workforce & headcount": {
+        "charts": 6,
+        "metrics": [
+          "441",
+          "+43",
+          "+10.8%",
+          "80",
+          "37",
+          "2.16"
+        ]
+      },
+      "Attendance & leave trends": {
+        "charts": 8,
+        "metrics": [
+          "93.9104%",
+          "4,918",
+          "7.1404%",
+          "174.0",
+          "3,855"
+        ]
+      },
+      "Attrition Analytics": {
+        "charts": 7,
+        "metrics": [
+          "57",
+          "1.1676%",
+          "50"
+        ]
+      },
+      "Team Productivity": {
+        "charts": 6,
+        "metrics": [
+          "1,169",
+          "4.8 days",
+          "92.4%",
+          "11",
+          "11"
+        ]
+      }
+    },
+    "browser_errors": []
+  },
+  "browser_chart_checks": {
+    "all_four_charts": true,
+    "no_text_collisions": true,
+    "role_legend_no_overlap": true
+  },
+  "preservation": {
+    "missing": [],
+    "changed": [
+      "src/payroll_charts.py",
+      "src/payroll_metrics.py",
+      "src/payroll_reporting.py",
+      "pages/6_Payroll.py",
+      "tests/test_payroll.py",
+      "docs/pq09_payroll_cost.md"
+    ],
+    "unexpected": [],
+    "original_signed_rows_retained": {
+      "disclosures": true,
+      "pq06_quantitative_atoms": true,
+      "pq06_quantitative_reproofs": true,
+      "pq06_leave_partitions": true
+    },
+    "counts": {
+      "disclosures": {
+        "before": 834,
+        "after": 899
+      },
+      "pq06_quantitative_atoms": {
+        "before": 1096,
+        "after": 1096
+      },
+      "pq06_quantitative_reproofs": {
+        "before": 1181,
+        "after": 1361
+      },
+      "pq06_leave_partitions": {
+        "before": 216,
+        "after": 216
+      }
+    },
+    "sources_original_databases_credentials_reference_git_index_preserved": true,
+    "passed": true
+  },
+  "source_population": {
+    "accepted": 7340,
+    "excluded_exact_duplicates": 2,
+    "excluded_unresolved_references": 2
+  },
+  "reference": {
+    "reused_existing_signed_receipt": true,
+    "receipt_unchanged": true,
+    "official_monetary_matches": 54,
+    "departmental_official_reference_available": false
+  },
+  "git": {
+    "branch": "pq-09-payroll-cost",
+    "index_unchanged": true,
+    "git_writes_performed": false
+  },
+  "files_modified": {
+    "src/payroll_metrics.py": "Historical role joins and stable complementary role pools over governed payroll amounts.",
+    "src/payroll_reporting.py": "Signed role-refinement proofs, filtered role releases, precise M10 reasons and history-checked pooled alternative.",
+    "src/payroll_charts.py": "Styled grouped role chart, wrapped labels and separate mobile legend.",
+    "pages/6_Payroll.py": "Role section and exact table, precise rate notices and authorized larger-aggregate guidance.",
+    "tests/test_payroll.py": "Historical attribution, aggregation, complementary privacy, replay, filtered reconciliation and chart regressions.",
+    "scripts/verify_pq09.py": "Independent source/SQL role reconciliation and signed-reference reuse without reopening the answer key.",
+    "scripts/capture_pq09.py": "Four-chart browser acceptance, role trace/table checks and legend overlap checks.",
+    "docs/pq09_payroll_cost.md": "Department-by-department causes, role methodology, final evidence and remaining limits.",
+    "docs/evidence/pq09/corrections/payroll_department_month.png": "New actual-company browser screenshot; original evidence retained.",
+    "docs/evidence/pq09/corrections/payroll_desktop.png": "New actual-company browser screenshot; original evidence retained.",
+    "docs/evidence/pq09/corrections/payroll_mobile.png": "New actual-company browser screenshot; original evidence retained.",
+    "docs/evidence/pq09/corrections/payroll_roles_desktop.png": "New actual-company browser screenshot; original evidence retained.",
+    "docs/evidence/pq09/corrections/payroll_roles_mobile.png": "New actual-company browser screenshot; original evidence retained.",
+    "docs/evidence/pq09/corrections/verification.json": "Compact correction acceptance evidence; no private counts or payroll rows."
+  },
+  "deliverable_hashes": {
+    "src/payroll_metrics.py": "6712dec0446672abe8124bb6d53390b2f1fc633865afcd7b7d60d57e4382572c",
+    "src/payroll_reporting.py": "f666e1489de10b35af702a0c2976dcefdba71b6480cd99187b13b996ed279319",
+    "src/payroll_charts.py": "ae3c3d890f67979073114da40621599b02c956202b124679d53e2fbaf9be70c7",
+    "pages/6_Payroll.py": "3af955b68e0f883e7aca049ffda033b53da8c9b227b098c6c5f8025cf4a4490e",
+    "tests/test_payroll.py": "8caa7c03e53da2148a5919d6c4508de469c981d01c0a6b5ab96e5a1c6634076b",
+    "scripts/verify_pq09.py": "ec8e5908f6c2780b6c580783d1c9644a6d43a0fb2a0785ba8ac9220f5041981a",
+    "scripts/capture_pq09.py": "6e34356bfbf8b1038f9042616d724b8b8b14262ba8b84f1a8667ff0bc1a3e359",
+    "docs/pq09_payroll_cost.md": "5acbfd8995f086ebaf030e6332c130d3f0bd9b6db647a2c6b0c01619501d2e81",
+    "docs/evidence/pq09/corrections/payroll_department_month.png": "274d602841a675c872b5fceaf66d6efd7409ca6cb390ea3baee4af0fd3020291",
+    "docs/evidence/pq09/corrections/payroll_desktop.png": "bd7ebdbe44edefdb6d36755d6536b0f9d23c04ae66ac2bdbc4cde647f39a8588",
+    "docs/evidence/pq09/corrections/payroll_mobile.png": "bbaab6ec7a001bd3f761cdc553c05786c44ae427ec616a33fca33e014b4286d2",
+    "docs/evidence/pq09/corrections/payroll_roles_desktop.png": "80c8ec95f432d61a9a81ffab078dfb5bb226baf5558cec5eaa8f01221e00b10b",
+    "docs/evidence/pq09/corrections/payroll_roles_mobile.png": "571fa5532fd67fd962d3165ef7b7271c52034680bdbc95e5cdd212c6090e85a8"
+  }
+}
