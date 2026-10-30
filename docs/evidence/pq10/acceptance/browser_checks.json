@@ -1,0 +1,664 @@
+{
+  "desktop": [
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            43436000,
+            45708000,
+            47894000,
+            61375000,
+            47491000,
+            54653000,
+            49373000,
+            50305000,
+            56161000
+          ],
+          "customdata": [
+            "INR 43,436,000.00",
+            "INR 45,708,000.00",
+            "INR 47,894,000.00",
+            "INR 61,375,000.00",
+            "INR 47,491,000.00",
+            "INR 54,653,000.00",
+            "INR 49,373,000.00",
+            "INR 50,305,000.00",
+            "INR 56,161,000.00"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            43356745.9,
+            44044038.71,
+            49088022.23,
+            62168025.5,
+            47694768.74,
+            54664233.35,
+            48980037.26,
+            49395920.24,
+            55519621.87
+          ],
+          "customdata": [
+            "INR 43,356,745.90",
+            "INR 44,044,038.71",
+            "INR 49,088,022.23",
+            "INR 62,168,025.50",
+            "INR 47,694,768.74",
+            "INR 54,664,233.35",
+            "INR 48,980,037.26",
+            "INR 49,395,920.24",
+            "INR 55,519,621.87"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            -79254.1,
+            -1663961.29,
+            1194022.23,
+            793025.5,
+            203768.74,
+            11233.35,
+            -392962.74,
+            -909079.76,
+            -641378.13
+          ],
+          "customdata": [
+            "INR -79,254.10",
+            "INR -1,663,961.29",
+            "INR 1,194,022.23",
+            "INR 793,025.50",
+            "INR 203,768.74",
+            "INR 11,233.35",
+            "INR -392,962.74",
+            "INR -909,079.76",
+            "INR -641,378.13"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>Actual minus budget</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            12739000,
+            13720000,
+            16735000,
+            20484000,
+            21602000,
+            25307000,
+            36956000,
+            55759000,
+            70720000,
+            182374000
+          ],
+          "y": [
+            "Marketing",
+            "Human Resources",
+            "Other departments",
+            "Operations & IT",
+            "Finance & Accounts",
+            "Customer Support",
+            "Product & Design",
+            "Data & AI",
+            "Sales",
+            "Engineering"
+          ],
+          "customdata": [
+            "INR 12,739,000.00",
+            "INR 13,720,000.00",
+            "INR 16,735,000.00",
+            "INR 20,484,000.00",
+            "INR 21,602,000.00",
+            "INR 25,307,000.00",
+            "INR 36,956,000.00",
+            "INR 55,759,000.00",
+            "INR 70,720,000.00",
+            "INR 182,374,000.00"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            12476647.8,
+            14069468.13,
+            16699750.48,
+            20132673.83,
+            21577293.64,
+            25663642.5,
+            37303128.26,
+            55544937.04,
+            68989618.01,
+            182454254.11
+          ],
+          "y": [
+            "Marketing",
+            "Human Resources",
+            "Other departments",
+            "Operations & IT",
+            "Finance & Accounts",
+            "Customer Support",
+            "Product & Design",
+            "Data & AI",
+            "Sales",
+            "Engineering"
+          ],
+          "customdata": [
+            "INR 12,476,647.80",
+            "INR 14,069,468.13",
+            "INR 16,699,750.48",
+            "INR 20,132,673.83",
+            "INR 21,577,293.64",
+            "INR 25,663,642.50",
+            "INR 37,303,128.26",
+            "INR 55,544,937.04",
+            "INR 68,989,618.01",
+            "INR 182,454,254.11"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            -1730381.99,
+            -351326.17,
+            -262352.2,
+            -214062.96,
+            -35249.52,
+            -24706.36,
+            80254.11,
+            347128.26,
+            349468.13,
+            356642.5
+          ],
+          "y": [
+            "Sales",
+            "Operations & IT",
+            "Marketing",
+            "Data & AI",
+            "Other departments",
+            "Finance & Accounts",
+            "Engineering",
+            "Product & Design",
+            "Human Resources",
+            "Customer Support"
+          ],
+          "customdata": [
+            [
+              "INR -1,730,381.99",
+              "-2.4468%"
+            ],
+            [
+              "INR -351,326.17",
+              "-1.7151%"
+            ],
+            [
+              "INR -262,352.20",
+              "-2.0594%"
+            ],
+            [
+              "INR -214,062.96",
+              "-0.3839%"
+            ],
+            [
+              "INR -35,249.52",
+              "-0.2106%"
+            ],
+            [
+              "INR -24,706.36",
+              "-0.1144%"
+            ],
+            [
+              "INR 80,254.11",
+              "0.0440%"
+            ],
+            [
+              "INR 347,128.26",
+              "0.9393%"
+            ],
+            [
+              "INR 349,468.13",
+              "2.5471%"
+            ],
+            [
+              "INR 356,642.50",
+              "1.4093%"
+            ]
+          ],
+          "hovertemplate": "%{y}<br>Variance %{customdata[0]}<br>%{customdata[1]}<extra></extra>"
+        }
+      ]
+    }
+  ],
+  "financial_tables": 2,
+  "kpi_and_source_tables": 2,
+  "september_rendered_kpi_values": 40,
+  "retained_pooled_actuals": 27,
+  "2026-02-01_rendered_kpi_values": 40,
+  "2026-04-01_rendered_kpi_values": 40,
+  "empty_selection": true,
+  "support_april2025": [
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Apr 2025"
+          ],
+          "y": [
+            3191000
+          ],
+          "customdata": [
+            "INR 3,191,000.00"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            "Apr 2025"
+          ],
+          "y": [
+            3070909.23
+          ],
+          "customdata": [
+            "INR 3,070,909.23"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Apr 2025"
+          ],
+          "y": [
+            -120090.77
+          ],
+          "customdata": [
+            "INR -120,090.77"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>Actual minus budget</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            3191000
+          ],
+          "y": [
+            "Customer Support"
+          ],
+          "customdata": [
+            "INR 3,191,000.00"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            3070909.23
+          ],
+          "y": [
+            "Customer Support"
+          ],
+          "customdata": [
+            "INR 3,070,909.23"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            -120090.77
+          ],
+          "y": [
+            "Customer Support"
+          ],
+          "customdata": [
+            [
+              "INR -120,090.77",
+              "-3.7634%"
+            ]
+          ],
+          "hovertemplate": "%{y}<br>Variance %{customdata[0]}<br>%{customdata[1]}<extra></extra>"
+        }
+      ]
+    }
+  ],
+  "empty_kpis": true,
+  "one_kpi": true,
+  "mobile": [
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            43436000,
+            45708000,
+            47894000,
+            61375000,
+            47491000,
+            54653000,
+            49373000,
+            50305000,
+            56161000
+          ],
+          "customdata": [
+            "INR 43,436,000.00",
+            "INR 45,708,000.00",
+            "INR 47,894,000.00",
+            "INR 61,375,000.00",
+            "INR 47,491,000.00",
+            "INR 54,653,000.00",
+            "INR 49,373,000.00",
+            "INR 50,305,000.00",
+            "INR 56,161,000.00"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            43356745.9,
+            44044038.71,
+            49088022.23,
+            62168025.5,
+            47694768.74,
+            54664233.35,
+            48980037.26,
+            49395920.24,
+            55519621.87
+          ],
+          "customdata": [
+            "INR 43,356,745.90",
+            "INR 44,044,038.71",
+            "INR 49,088,022.23",
+            "INR 62,168,025.50",
+            "INR 47,694,768.74",
+            "INR 54,664,233.35",
+            "INR 48,980,037.26",
+            "INR 49,395,920.24",
+            "INR 55,519,621.87"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026",
+            "Jul 2026",
+            "Aug 2026",
+            "Sep 2026"
+          ],
+          "y": [
+            -79254.1,
+            -1663961.29,
+            1194022.23,
+            793025.5,
+            203768.74,
+            11233.35,
+            -392962.74,
+            -909079.76,
+            -641378.13
+          ],
+          "customdata": [
+            "INR -79,254.10",
+            "INR -1,663,961.29",
+            "INR 1,194,022.23",
+            "INR 793,025.50",
+            "INR 203,768.74",
+            "INR 11,233.35",
+            "INR -392,962.74",
+            "INR -909,079.76",
+            "INR -641,378.13"
+          ],
+          "hovertemplate": "%{x}<br>%{customdata}<extra>Actual minus budget</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            12739000,
+            13720000,
+            16735000,
+            20484000,
+            21602000,
+            25307000,
+            36956000,
+            55759000,
+            70720000,
+            182374000
+          ],
+          "y": [
+            "Marketing",
+            "Human Resources",
+            "Other departments",
+            "Operations & IT",
+            "Finance & Accounts",
+            "Customer Support",
+            "Product & Design",
+            "Data & AI",
+            "Sales",
+            "Engineering"
+          ],
+          "customdata": [
+            "INR 12,739,000.00",
+            "INR 13,720,000.00",
+            "INR 16,735,000.00",
+            "INR 20,484,000.00",
+            "INR 21,602,000.00",
+            "INR 25,307,000.00",
+            "INR 36,956,000.00",
+            "INR 55,759,000.00",
+            "INR 70,720,000.00",
+            "INR 182,374,000.00"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        },
+        {
+          "x": [
+            12476647.8,
+            14069468.13,
+            16699750.48,
+            20132673.83,
+            21577293.64,
+            25663642.5,
+            37303128.26,
+            55544937.04,
+            68989618.01,
+            182454254.11
+          ],
+          "y": [
+            "Marketing",
+            "Human Resources",
+            "Other departments",
+            "Operations & IT",
+            "Finance & Accounts",
+            "Customer Support",
+            "Product & Design",
+            "Data & AI",
+            "Sales",
+            "Engineering"
+          ],
+          "customdata": [
+            "INR 12,476,647.80",
+            "INR 14,069,468.13",
+            "INR 16,699,750.48",
+            "INR 20,132,673.83",
+            "INR 21,577,293.64",
+            "INR 25,663,642.50",
+            "INR 37,303,128.26",
+            "INR 55,544,937.04",
+            "INR 68,989,618.01",
+            "INR 182,454,254.11"
+          ],
+          "hovertemplate": "%{y}<br>%{customdata}<extra>%{fullData.name}</extra>"
+        }
+      ]
+    },
+    {
+      "clipped": [],
+      "traces": [
+        {
+          "x": [
+            -1730381.99,
+            -351326.17,
+            -262352.2,
+            -214062.96,
+            -35249.52,
+            -24706.36,
+            80254.11,
+            347128.26,
+            349468.13,
+            356642.5
+          ],
+          "y": [
+            "Sales",
+            "Operations & IT",
+            "Marketing",
+            "Data & AI",
+            "Other departments",
+            "Finance & Accounts",
+            "Engineering",
+            "Product & Design",
+            "Human Resources",
+            "Customer Support"
+          ],
+          "customdata": [
+            [
+              "INR -1,730,381.99",
+              "-2.4468%"
+            ],
+            [
+              "INR -351,326.17",
+              "-1.7151%"
+            ],
+            [
+              "INR -262,352.20",
+              "-2.0594%"
+            ],
+            [
+              "INR -214,062.96",
+              "-0.3839%"
+            ],
+            [
+              "INR -35,249.52",
+              "-0.2106%"
+            ],
+            [
+              "INR -24,706.36",
+              "-0.1144%"
+            ],
+            [
+              "INR 80,254.11",
+              "0.0440%"
+            ],
+            [
+              "INR 347,128.26",
+              "0.9393%"
+            ],
+            [
+              "INR 349,468.13",
+              "2.5471%"
+            ],
+            [
+              "INR 356,642.50",
+              "1.4093%"
+            ]
+          ],
+          "hovertemplate": "%{y}<br>Variance %{customdata[0]}<br>%{customdata[1]}<extra></extra>"
+        }
+      ]
+    }
+  ],
+  "mobile_card_clipping": false,
+  "browser_errors": []
+}

@@ -11,6 +11,7 @@ page=st.navigation([
     st.Page('pages/4_Attrition.py',title='Attrition Analytics'),
     st.Page('pages/5_Team_productivity.py',title='Team Productivity'),
     st.Page('pages/6_Payroll.py',title='Payroll Cost & Reconciliation'),
+    st.Page('pages/7_Budget_vs_actual.py',title='Budget vs Actual & KPI Targets'),
     st.Page('pages/2_Data_and_definitions.py',title='Data & definitions'),
 ])
 page.run()

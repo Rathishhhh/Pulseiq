@@ -1,0 +1,1338 @@
+{
+  "task": "PQ-10",
+  "scope": "Authenticated internal review; global AI gate BLOCK; not production certification",
+  "source_audit": {
+    "budget_payroll_dept_month": {
+      "rows": 198,
+      "departments": [
+        "D00",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10"
+      ],
+      "first_month": "2025-04-01",
+      "last_month": "2026-09-01",
+      "nulls": {
+        "department_id": 0,
+        "month": 0,
+        "budget_payroll_cost": 0
+      },
+      "duplicates": 0,
+      "orphans": 0
+    },
+    "kpi_targets": {
+      "rows": 180,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10"
+      ],
+      "first_month": "2025-04-01",
+      "last_month": "2026-09-01",
+      "nulls": {
+        "month": 0,
+        "department_id": 0,
+        "attendance_rate_target": 0,
+        "overtime_share_target_pct": 0,
+        "attrition_monthly_target_pct": 0,
+        "task_completion_target_pct": 18
+      },
+      "duplicates": 0,
+      "orphans": 0
+    }
+  },
+  "financial_default": {
+    "actual": "454911413.80",
+    "budget": "456396000.00",
+    "variance": "-1484586.20",
+    "variance_pct": "-0.3252846650715606622319214016",
+    "budget_status": "AVAILABLE",
+    "classification": "UNDERSPEND"
+  },
+  "displayed_financial_groups": 10,
+  "full_period_summary": {
+    "start": "2025-04-01",
+    "end": "2026-09-01",
+    "financial_group_months": 180,
+    "totals": {
+      "actual": "861586392.42",
+      "budget": "862030000.00",
+      "variance": "-443607.58",
+      "variance_pct": "-0.05146080530839993967727341276",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    "kpi_summary": {
+      "met": 491,
+      "evaluated": 588,
+      "amber": 46,
+      "red": 51,
+      "no_target": 72,
+      "not_evaluated": 60
+    },
+    "reconciliation": {
+      "status": "EXACT",
+      "difference": "0.00",
+      "pq09": "MATCH"
+    }
+  },
+  "departments": [
+    {
+      "key": "group-0",
+      "label": "Engineering",
+      "actual": "182454254.11",
+      "budget": "182374000.00",
+      "variance": "80254.11",
+      "variance_pct": "0.04400523649204382203603583844",
+      "budget_status": "AVAILABLE",
+      "classification": "OVERSPEND"
+    },
+    {
+      "key": "group-1",
+      "label": "Customer Support",
+      "actual": "25663642.50",
+      "budget": "25307000.00",
+      "variance": "356642.50",
+      "variance_pct": "1.409264235191844153791441103",
+      "budget_status": "AVAILABLE",
+      "classification": "OVERSPEND"
+    },
+    {
+      "key": "group-2",
+      "label": "Data & AI",
+      "actual": "55544937.04",
+      "budget": "55759000.00",
+      "variance": "-214062.96",
+      "variance_pct": "-0.3839074588855610753420972399",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    {
+      "key": "group-3",
+      "label": "Sales",
+      "actual": "68989618.01",
+      "budget": "70720000.00",
+      "variance": "-1730381.99",
+      "variance_pct": "-2.446807112556561085972850679",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    {
+      "key": "group-4",
+      "label": "Operations & IT",
+      "actual": "20132673.83",
+      "budget": "20484000.00",
+      "variance": "-351326.17",
+      "variance_pct": "-1.715124829134934583089240383",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    {
+      "key": "group-5",
+      "label": "Product & Design",
+      "actual": "37303128.26",
+      "budget": "36956000.00",
+      "variance": "347128.26",
+      "variance_pct": "0.9393014936681459032362809828",
+      "budget_status": "AVAILABLE",
+      "classification": "OVERSPEND"
+    },
+    {
+      "key": "group-6",
+      "label": "Human Resources",
+      "actual": "14069468.13",
+      "budget": "13720000.00",
+      "variance": "349468.13",
+      "variance_pct": "2.547143804664723032069970845",
+      "budget_status": "AVAILABLE",
+      "classification": "OVERSPEND"
+    },
+    {
+      "key": "group-7",
+      "label": "Finance & Accounts",
+      "actual": "21577293.64",
+      "budget": "21602000.00",
+      "variance": "-24706.36",
+      "variance_pct": "-0.1143707064160725858716785483",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    {
+      "key": "group-8",
+      "label": "Marketing",
+      "actual": "12476647.80",
+      "budget": "12739000.00",
+      "variance": "-262352.20",
+      "variance_pct": "-2.059441086427506083680037680",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    },
+    {
+      "key": "group-9",
+      "label": "Other departments",
+      "actual": "16699750.48",
+      "budget": "16735000.00",
+      "variance": "-35249.52",
+      "variance_pct": "-0.2106335225575141918135643860",
+      "budget_status": "AVAILABLE",
+      "classification": "UNDERSPEND"
+    }
+  ],
+  "kpi_summary": {
+    "met": 244,
+    "evaluated": 297,
+    "amber": 23,
+    "red": 30,
+    "no_target": 36,
+    "not_evaluated": 27
+  },
+  "hand_calculations": [
+    {
+      "department": "Engineering",
+      "month": "2026-03-01",
+      "source_budget": "17135000",
+      "source_actual": "18392959.45",
+      "hand_variance": "1257959.45",
+      "hand_variance_pct": "7.341461628246279544791362708",
+      "dashboard_variance": "1257959.45",
+      "difference": "0.00",
+      "status": "PASS",
+      "dashboard_variance_pct": "7.341461628246279544791362708",
+      "percentage_difference": "0E-27"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-01-01",
+      "source_budget": "18266000",
+      "source_actual": "18070071.07",
+      "hand_variance": "-195928.93",
+      "hand_variance_pct": "-1.072642778933537720354757473",
+      "dashboard_variance": "-195928.93",
+      "difference": "0.00",
+      "status": "PASS",
+      "dashboard_variance_pct": "-1.072642778933537720354757473",
+      "percentage_difference": "0E-27"
+    },
+    {
+      "department": "Customer Support",
+      "month": "2026-01-01",
+      "source_budget": "2472000",
+      "source_actual": "2581584.59",
+      "hand_variance": "109584.59",
+      "hand_variance_pct": "4.433033576051779935275080906",
+      "dashboard_variance": "109584.59",
+      "difference": "0.00",
+      "status": "PASS",
+      "dashboard_variance_pct": "4.433033576051779935275080906",
+      "percentage_difference": "0E-27"
+    }
+  ],
+  "independent": {
+    "comparisons": 4778,
+    "mismatches": 0,
+    "scenarios": [
+      "default",
+      "all_18_months",
+      "single_month",
+      "support_april2025",
+      "two_departments",
+      "strict_targets"
+    ],
+    "categories": {
+      "excluded_population": 1,
+      "source_monthly_actual": 295,
+      "source_monthly_budget": 295,
+      "source_monthly_variance": 295,
+      "source_monthly_variance_pct": 295,
+      "period_rollup_actual": 43,
+      "period_rollup_budget": 43,
+      "period_rollup_variance": 43,
+      "period_ratio": 43,
+      "company_rollup": 6,
+      "source_target_units": 1180,
+      "independent_attendance_formula": 295,
+      "independent_direction_boundary": 1180,
+      "independent_overtime_formula": 295,
+      "independent_attrition_formula": 197,
+      "independent_tasks_formula": 266,
+      "preserved_pq09_gross": 1,
+      "preserved_pq09_net": 1,
+      "preserved_pq09_employer": 1,
+      "preserved_company_cpe": 1,
+      "pq09_exact_actual": 1,
+      "official_reference": 1
+    },
+    "exit_code": 0
+  },
+  "reconciliation": {
+    "gross": "448695299.91",
+    "net": "395522854.46",
+    "employer": "454911413.80",
+    "cost_per_employee": "951697.5184100418410041841004"
+  },
+  "recommendations": [
+    {
+      "department": "Customer Support",
+      "overspend": "356642.50",
+      "variance_pct": "1.409264235191844153791441103",
+      "text": "Customer Support: investigate INR 356,642.50 overspend (1.41%); employer cost INR 25,663,642.50 against INR 25,307,000.00.  7 of 9 selected months are over budget; the largest monthly gap is INR 120,683.97 in Jun 2026. 5 monthly KPI comparisons are red; protect delivery while investigating costs. Finance and HR should reconcile the monthly payroll-to-plan bridge, starting with the largest monthly gap and separating staffing, pay mix and baseline timing. These are hypotheses, not established causes. Confirm approved vacancies and any freeze with the budget owner before changing the baseline. Agree an action owner and a monthly cost forecast; measure progress by the next two monthly INR variances against the unchanged source budget and any separately approved revision."
+    },
+    {
+      "department": "Human Resources",
+      "overspend": "349468.13",
+      "variance_pct": "2.547143804664723032069970845",
+      "text": "Human Resources: investigate INR 349,468.13 overspend (2.55%); employer cost INR 14,069,468.13 against INR 13,720,000.00.  7 of 9 selected months are over budget; the largest monthly gap is INR 128,554.39 in Mar 2026. 6 monthly KPI comparisons are red; protect delivery while investigating costs. Finance and HR should reconcile the monthly payroll-to-plan bridge, starting with the largest monthly gap and separating staffing, pay mix and baseline timing. These are hypotheses, not established causes. Confirm approved vacancies and any freeze with the budget owner before changing the baseline. Agree an action owner and a monthly cost forecast; measure progress by the next two monthly INR variances against the unchanged source budget and any separately approved revision."
+    }
+  ],
+  "restrictions": [
+    {
+      "department": "Engineering",
+      "month": "2026-02-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-04-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-05-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-06-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-07-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Engineering",
+      "month": "2026-09-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Customer Support",
+      "month": "2026-05-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Customer Support",
+      "month": "2026-06-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Data & AI",
+      "month": "2026-02-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Data & AI",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Sales",
+      "month": "2026-02-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Sales",
+      "month": "2026-07-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Sales",
+      "month": "2026-08-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Sales",
+      "month": "2026-09-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Operations & IT",
+      "month": "2026-01-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Operations & IT",
+      "month": "2026-02-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Operations & IT",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Operations & IT",
+      "month": "2026-04-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Product & Design",
+      "month": "2026-04-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Product & Design",
+      "month": "2026-07-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Human Resources",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Human Resources",
+      "month": "2026-06-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Human Resources",
+      "month": "2026-07-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Finance & Accounts",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Finance & Accounts",
+      "month": "2026-04-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Finance & Accounts",
+      "month": "2026-06-01",
+      "metric": "M04",
+      "actual_reason": "PQ07_EXIT_OR_HISTORY_PRIVACY",
+      "target_reason": "CONFIGURED"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-01-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-01-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-01-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-01-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-02-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-02-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-02-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-02-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-03-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-03-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-03-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-03-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-04-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-04-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-04-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-04-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-05-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-05-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-05-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-05-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-06-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-06-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-06-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-06-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-07-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-07-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-07-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-07-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-08-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-08-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-08-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-08-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-09-01",
+      "metric": "M13",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-09-01",
+      "metric": "M11",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-09-01",
+      "metric": "M04",
+      "actual_reason": "AVAILABLE",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    },
+    {
+      "department": "Other departments",
+      "month": "2026-09-01",
+      "metric": "M22",
+      "actual_reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+      "target_reason": "PARTIAL_POOLED_TARGET_COVERAGE"
+    }
+  ],
+  "privacy_audit": {
+    "default": {
+      "categories": {
+        "M03_EXIT_POPULATION_BELOW_FIVE": 27
+      },
+      "affected": [
+        {
+          "department": "Engineering",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2026-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-01-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        }
+      ]
+    },
+    "all_18_months": {
+      "categories": {
+        "M03_EXIT_POPULATION_BELOW_FIVE": 61,
+        "M04_OPENING_BELOW_TEN": 3
+      },
+      "affected": [
+        {
+          "department": "Engineering",
+          "month": "2025-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-11-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2025-12-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Engineering",
+          "month": "2026-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2025-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2025-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2025-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2025-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2026-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Customer Support",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2025-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2025-12-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Data & AI",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2025-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2025-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2025-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2025-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2025-11-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Sales",
+          "month": "2026-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-08-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-09-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-11-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2025-12-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-01-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-02-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Operations & IT",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2025-11-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2025-12-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Product & Design",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Human Resources",
+          "month": "2026-07-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2025-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-03-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-04-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Finance & Accounts",
+          "month": "2026-06-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Marketing",
+          "month": "2025-05-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        },
+        {
+          "department": "Other departments",
+          "month": "2025-04-01",
+          "reason": "M04_OPENING_BELOW_TEN"
+        },
+        {
+          "department": "Other departments",
+          "month": "2025-05-01",
+          "reason": "M04_OPENING_BELOW_TEN"
+        },
+        {
+          "department": "Other departments",
+          "month": "2025-06-01",
+          "reason": "M04_OPENING_BELOW_TEN"
+        },
+        {
+          "department": "Other departments",
+          "month": "2025-10-01",
+          "reason": "M03_EXIT_POPULATION_BELOW_FIVE"
+        }
+      ]
+    }
+  },
+  "tests": {
+    "targeted": {
+      "tests": 89,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 89,
+      "seconds": 162.813
+    },
+    "full": {
+      "tests": 1170,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 1170,
+      "seconds": 2416.455
+    }
+  },
+  "full_command": [
+    "E:\\Fobes skill\\Data Analyst\\.venv\\Scripts\\python.exe",
+    "-u",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=data/logs/pq10/full_final.xml"
+  ],
+  "full_exit_code": 0,
+  "targeted_exit_code": 0,
+  "earlier_full_regression": {
+    "tests": 1170,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 1169,
+    "seconds": 2346.764,
+    "exit_code": 1,
+    "failed_test": "test_dashboard_modules_have_no_warehouse_or_raw_access",
+    "correction": "Moved cache ledger validation from the page into the authenticated reporting service; original test unchanged"
+  },
+  "browser": {
+    "passed": true,
+    "widths": [
+      1440,
+      390
+    ],
+    "errors": [],
+    "chart_count": 4,
+    "default_department_groups": 10,
+    "exact_financial_tables": 2,
+    "kpi_source_tables": 2,
+    "empty_departments": true,
+    "empty_kpis": true,
+    "one_kpi": true,
+    "department_month_filter": "support_april2025",
+    "mobile_card_clipping": false,
+    "screenshots": {
+      "budget_desktop.png": {
+        "width": 1440,
+        "height": 5086
+      },
+      "budget_mobile.png": {
+        "width": 390,
+        "height": 7012
+      },
+      "department_ranking.png": {
+        "width": 978,
+        "height": 421
+      },
+      "kpi_status_matrix.png": {
+        "width": 978,
+        "height": 388
+      },
+      "financial_verification_table.png": {
+        "width": 978,
+        "height": 892
+      },
+      "department_month.png": {
+        "width": 1440,
+        "height": 4547
+      }
+    },
+    "exit_code": 0
+  },
+  "preservation": {
+    "baseline_files": 217,
+    "all_present": true,
+    "baseline_changed": [
+      "app.py",
+      "README.md"
+    ],
+    "original_sources_prior_modules_tests_evidence_and_git_index_unchanged": true,
+    "signed_reporting_database_unchanged": true,
+    "owner_credential_unchanged": true,
+    "git_diff_check_exit_code": 0,
+    "ledger_unchanged_by_regression": true,
+    "ledger_counts": {
+      "disclosures": 1117,
+      "pq06_quantitative_atoms": 1096,
+      "pq06_quantitative_reproofs": 1596,
+      "pq06_leave_partitions": 216
+    }
+  },
+  "deliverable_hashes": {
+    ".gitignore": "61ca0cf1bc248632d49001a08d089ff6254856f503fffb3b6013963371b5a053",
+    "README.md": "968a1d1ab50e04b30f4f5ec2e9d029d7e7bb48334a4ccec4952b2725e6501a89",
+    "app.py": "4c3f1462201cca2f7b1dca1a9cd3639a8e0edd12d3a49185d8b0e4286f38f3d8",
+    "src/budget_warehouse.py": "1c55e36252bf8fbb8ada3c1036ab2bcae5acef22ed709043029de8485fa0ef4d",
+    "src/budget_metrics.py": "a3454ae2e3cf42687364e670d795caeed9115eb72edd55f2fad031dffde8d8de",
+    "src/budget_reporting.py": "3a200950da8b3d42c6e8944e4c1688964b7d1c108f37e11292c4d481722219d4",
+    "src/budget_charts.py": "369c1167cc5754dbcef2872f84eae140aa0dd39da68319fab0b371ceb54ff466",
+    "pages/7_Budget_vs_actual.py": "16a889f30486363e95e59cf6b8a8e51408bd1c255fdb37129d53af568d5611b2",
+    "tests/test_budget.py": "3ccbc70c60075a6afb17d8e3585cf932e351547b6a416d6b70b475021e188ace",
+    "scripts/verify_pq10.py": "78919402be2792936b303e9f751cdad43cc9aafdbd9bf65b94756faf88f0436f",
+    "scripts/capture_pq10.py": "3e3b68fb93fb09c6e48960d4bec9e3f28ba2bf2c87ab97c3e2e75bbec8b5fbd0",
+    "docs/pq10_budget_vs_actual.md": "fefd3d01333b20b67fca116cf12afdef398366b7364a24b9f4a6476c1e31f39c",
+    "docs/evidence/pq10/budget_desktop.png": "aa3d23048405dce066e504b55543e4b7467da020fd0f0f8d20070534f3b447b8",
+    "docs/evidence/pq10/budget_mobile.png": "f243f1918c27eac0c306855d504c0c36d9850495c8e96103bf72450119e864c2",
+    "docs/evidence/pq10/department_ranking.png": "c74fca96b233e6e39efb1b37f53cdd6ff61f344d566bc09197bd98213acb0d43",
+    "docs/evidence/pq10/kpi_status_matrix.png": "3b56b8810f509e439ee774f50eb4158d04e60f3d61d28ecda2ef4db35695e818",
+    "docs/evidence/pq10/financial_verification_table.png": "f509a38be67bd8dc107acc8fc034120a543aa1335ebb1c82dd3be964f60c7938",
+    "docs/evidence/pq10/department_month.png": "f2ab0450e61848cf792b15e3aefc4defb03cac648431490d8939d2f042daa816"
+  }
+}

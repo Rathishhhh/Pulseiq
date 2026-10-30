@@ -296,3 +296,9 @@ See [PQ-09 definitions, reconciliation and acceptance](docs/pq09_payroll_cost.md
 ```
 
 No individual salary route or production certification is provided. Git publication remains a manual project-owner action.
+
+## PQ-10 — Budget vs Actual & KPI Targets
+
+The authenticated page compares the original source payroll budget with validated M09 employer cost, ranks INR and percentage variances, and evaluates monthly attendance, overtime, attrition and task-completion targets. All ten existing financial groups display actual values. January–September 2026 actual is **INR 454,911,413.80**, against **INR 456,396,000.00** budget; variance (actual minus budget) is **INR −1,484,586.20**. Missing targets are excluded from scoring, and a clearly labelled hypothetical baseline panel addresses hiring-freeze interpretation without inventing a revision.
+
+Prepare the additive, validated warehouse with `.venv\Scripts\python.exe -m src.budget_warehouse`, then use the existing local dashboard launcher above. Source data, prior signed generations and owner credentials are preserved. See [PQ-10 definitions, privacy review and acceptance](docs/pq10_budget_vs_actual.md) and [aggregate evidence](docs/evidence/pq10/verification.json). Global AI quality limitations and the internal-review boundary remain unchanged.
