@@ -1,0 +1,333 @@
+{
+  "tests": {
+    "targeted": {
+      "tests": 112,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 106.071,
+      "junit_sha256": "3a752e4881a2db1877a6f0a259073c1bfa63fe2152e3e30792d46845a5338e21",
+      "junit_file": "data\\logs\\pq10_acceptance\\targeted.xml",
+      "exit_code": 0
+    },
+    "full": {
+      "tests": 1172,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1961.517,
+      "junit_sha256": "317482ef92298a8c82072adab29f519040dcd795282e8d0c395dde98dc9e570e",
+      "junit_file": "data\\logs\\pq10_acceptance\\full.xml",
+      "exit_code": 0
+    }
+  },
+  "numerical": {
+    "comparisons": 5055,
+    "mismatches": 0,
+    "exit_code": 0
+  },
+  "acceptance_audit_exit_code": 0,
+  "browser": {
+    "exit_code": 0,
+    "console_page_errors": [],
+    "checks": [
+      "desktop",
+      "financial_tables",
+      "kpi_and_source_tables",
+      "september_rendered_kpi_values",
+      "retained_pooled_actuals",
+      "2026-02-01_rendered_kpi_values",
+      "2026-04-01_rendered_kpi_values",
+      "empty_selection",
+      "support_april2025",
+      "empty_kpis",
+      "one_kpi",
+      "mobile",
+      "mobile_card_clipping",
+      "browser_errors"
+    ]
+  },
+  "before_after_coverage": {
+    "before": {
+      "met": 244,
+      "evaluated": 297,
+      "amber": 23,
+      "red": 30,
+      "no_target": 36,
+      "not_evaluated": 27
+    },
+    "after": {
+      "met": 257,
+      "evaluated": 310,
+      "amber": 23,
+      "red": 30,
+      "no_target": 9,
+      "not_evaluated": 41
+    }
+  },
+  "baseline_files": 237,
+  "changed_baseline_files": [
+    "src\\budget_reporting.py",
+    "pages\\7_Budget_vs_actual.py",
+    "tests\\test_budget.py",
+    "docs\\pq10_budget_vs_actual.md",
+    "data\\pq10.duckdb",
+    "data\\pq10.json",
+    "data\\remediation\\latest.json"
+  ],
+  "preservation": {
+    "passed": true,
+    "baseline_files": 237,
+    "changed_baseline_files": [
+      "src\\budget_reporting.py",
+      "pages\\7_Budget_vs_actual.py",
+      "tests\\test_budget.py",
+      "docs\\pq10_budget_vs_actual.md",
+      "data\\pq10.duckdb",
+      "data\\pq10.json",
+      "data\\remediation\\latest.json"
+    ],
+    "rejected_host_only_count_prototype": {
+      "rejected_atoms": 27,
+      "rejection_annotations": 27,
+      "client_release": false,
+      "final_service_uses_prototype": false,
+      "reason": "Exact identities depended on private employee-cohort membership; they do not establish inference from public observations.",
+      "ledger_state": "4eb5b8f07ade0f577f9d4db93fd46f8f672529b631b8eabb35146b143c9bc3b1",
+      "archive": "data\\logs\\pq10_acceptance\\rejected_count_ledger.duckdb",
+      "archive_sha256": "3fe06eec0eb130a3b8648c200f6da94a4e81bc81950e895a3b02cff7d075effe",
+      "archive_ledger_state": "4eb5b8f07ade0f577f9d4db93fd46f8f672529b631b8eabb35146b143c9bc3b1",
+      "active_ledger_state": "b8f97e892364625230c7880f56a47f86c9791154262f872a84dc67c4a4a1c879",
+      "active_research_atoms": 0,
+      "disposition": "27 host-only research atoms and 27 rejection annotations preserved in separate signed research ledger; all genuine active disclosure records retained"
+    },
+    "original_ledger_rows_unchanged": true,
+    "appended_attendance_refinements": 5,
+    "original_ledger_state": "1d1890698c49977c276ff4ee5a51eb283d3ec060f7f8401032f1c8d3430a2f50",
+    "pre_refresh_ledger_state": "67513628c69e9d115a7a3914394174664f0165af4a7d26c5f3601e4015e33fcd",
+    "final_ledger_state": "e04128cbc7ae1294d3757facfc36ceed0ce6973ec6dc54877335e07d147c2ab5",
+    "final_history_counts": {
+      "disclosures": 1390,
+      "pq06_quantitative_atoms": 1096,
+      "pq06_quantitative_reproofs": 1826,
+      "pq06_leave_partitions": 216
+    },
+    "new_generation_appended_history_rows": {
+      "disclosures": 273,
+      "pq06_quantitative_atoms": 0,
+      "pq06_quantitative_reproofs": 225,
+      "pq06_leave_partitions": 0
+    },
+    "source_workbook_csvs_and_prior_tasks_unchanged": true,
+    "owner_credentials_unchanged": true,
+    "git_index_unchanged": true,
+    "reporting_refresh": {
+      "passed": true,
+      "old_generation": "a5a25f0a96f94dd28ae39cce9463cb45",
+      "new_generation": "bfb1a13c4d31441d8947fe238f3eab54",
+      "seconds": 75.26812099991366,
+      "source_hashes_unchanged": true,
+      "business_tables_unchanged": [
+        "fact_payroll",
+        "fact_headcount_monthly",
+        "fact_attendance_monthly",
+        "dim_employee"
+      ],
+      "old_generation_sha": "6ad6b18fb609320853287a011c666eefde40c935cd13b321b6be80d1b2907e99",
+      "quality": {
+        "PASS": 13,
+        "FAIL": 0,
+        "ERROR": 0,
+        "NOT_EVALUATED": 1
+      },
+      "budget_source_audit": {
+        "budget_payroll_dept_month": {
+          "rows": 198,
+          "departments": [
+            "D00",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10"
+          ],
+          "first_month": "2025-04-01",
+          "last_month": "2026-09-01",
+          "nulls": {
+            "department_id": 0,
+            "month": 0,
+            "budget_payroll_cost": 0
+          },
+          "duplicates": 0,
+          "orphans": 0
+        },
+        "kpi_targets": {
+          "rows": 180,
+          "departments": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10"
+          ],
+          "first_month": "2025-04-01",
+          "last_month": "2026-09-01",
+          "nulls": {
+            "month": 0,
+            "department_id": 0,
+            "attendance_rate_target": 0,
+            "overtime_share_target_pct": 0,
+            "attrition_monthly_target_pct": 0,
+            "task_completion_target_pct": 18
+          },
+          "duplicates": 0,
+          "orphans": 0
+        }
+      }
+    },
+    "business_table_comparisons": {
+      "fact_payroll": {
+        "exact": true,
+        "rows": 7340,
+        "columns": [
+          "payroll_item_id",
+          "run_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "period_end_date",
+          "department_id",
+          "role_id",
+          "payable_days",
+          "lop_days",
+          "overtime_hours_paid",
+          "variable_pay_type",
+          "monthly_fixed_gross",
+          "basic",
+          "hra",
+          "conveyance",
+          "medical",
+          "special_allowance",
+          "earned_fixed_pay",
+          "overtime_pay",
+          "variable_pay",
+          "gross_pay",
+          "pf_employee",
+          "esi_employee",
+          "professional_tax",
+          "tds",
+          "other_deductions",
+          "total_deductions",
+          "net_pay",
+          "pf_employer",
+          "esi_employer",
+          "employer_cost",
+          "headcount_flag",
+          "_wh_reference_status",
+          "_wh_reference_issues"
+        ]
+      },
+      "fact_headcount_monthly": {
+        "exact": true,
+        "rows": 891,
+        "columns": [
+          "date_key",
+          "month_start_date",
+          "department_id",
+          "headcount_start",
+          "hires",
+          "exits",
+          "voluntary_exits",
+          "transfers_in",
+          "transfers_out",
+          "headcount_end",
+          "attrition_rate_monthly_pct",
+          "_wh_reference_status",
+          "_wh_reference_issues"
+        ]
+      },
+      "fact_attendance_monthly": {
+        "exact": true,
+        "rows": 7339,
+        "columns": [
+          "attendance_fact_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "department_id",
+          "scheduled_days",
+          "present_days",
+          "wfh_days",
+          "half_days_unpaid",
+          "paid_leave_days",
+          "unpaid_absence_days",
+          "late_arrivals",
+          "avg_hours_worked",
+          "overtime_hours",
+          "attendance_rate",
+          "period_end_date",
+          "_wh_reference_status",
+          "_wh_reference_issues"
+        ]
+      },
+      "dim_employee": {
+        "exact": true,
+        "rows": 1606,
+        "columns": [
+          "employee_key",
+          "employee_id",
+          "full_name",
+          "gender",
+          "date_of_birth",
+          "hire_date",
+          "exit_date",
+          "employment_status",
+          "employment_type",
+          "department_id",
+          "role_id",
+          "role_title",
+          "job_level",
+          "manager_id",
+          "work_location",
+          "work_mode",
+          "highest_education",
+          "valid_from",
+          "valid_to",
+          "is_current",
+          "change_reason"
+        ]
+      }
+    },
+    "runtime_changes": "Documented 24-hour verification refresh and PQ-10 source-bound extension reauthorization; old artifacts retained"
+  },
+  "deliverable_sha256": {
+    "src\\budget_reporting.py": "e41472a4f638cca0fd85a136c463b5c7ca47beec64facc580e69973d2c9592d3",
+    "src\\budget_privacy.py": "da0c6f550e00d8842a00d7a7c730426ed99c6f5cdb021d6eeb8a3499d0671268",
+    "pages\\7_Budget_vs_actual.py": "8595a97ea56996df66340cfa32d690972326b10fd5b19a8c9b6c035d17603183",
+    "tests\\test_budget.py": "2b5403ee1a822a7ef38b8b3a83a161287b462e38bd7db4e2d90a5e4770327a26",
+    "scripts\\verify_pq10.py": "42aa57d9802362b15b44a1df56b8ba8c7771f2194a7cce80694f68365f70322c",
+    "scripts\\capture_pq10.py": "8fecb60ff599518ad58fe431bd6d5bb090570a9dda3a2591a8e9189080a4bca2",
+    "scripts\\audit_pq10_acceptance.py": "0e6078167b64dcbfed0ff67a427747fa5405301f4f166922deb105cec8f2976b",
+    "docs\\pq10_final_acceptance.md": "3d96b161bdb59866672afe35a08c39d71f010c994dab6d8a065d8a637de1eb31",
+    "docs\\evidence\\pq10\\acceptance\\audit.json": "6f9bbb473d3550c6bf1801f6c7847aac8e7a8809865bb684f7efd85a0426b5c5",
+    "docs\\evidence\\pq10\\acceptance\\browser_checks.json": "570b08bbdda1b8fde2c11f6221960bfdee7fc3151052d1f314836042dc920881",
+    "docs\\evidence\\pq10\\acceptance\\budget_desktop.png": "014f7d9a33b525b71228f4215d5d71b05d813111a356a681e5f88e3aa986f60b",
+    "docs\\evidence\\pq10\\acceptance\\budget_mobile.png": "fc06ebaad4edabb733ebf0c5b3cd34e780e5b09a6e051a55d479bc2985cec993",
+    "docs\\evidence\\pq10\\acceptance\\department_month.png": "922457fc8c4acac97141b57e43f2b164d45a093fcee5358516f43819b5878368",
+    "docs\\evidence\\pq10\\acceptance\\department_ranking.png": "c74fca96b233e6e39efb1b37f53cdd6ff61f344d566bc09197bd98213acb0d43",
+    "docs\\evidence\\pq10\\acceptance\\financial_verification_table.png": "1751c61ac67a68c3ecf5bd63becb4941e842f3aa4352d674b6bf5fd937cbc930",
+    "docs\\evidence\\pq10\\acceptance\\kpi_status_matrix.png": "52c4f759913072b6c8bb97d2545529afc8aa09fef5a6cf82f81fb4de3c3a6314",
+    "docs\\evidence\\pq10\\acceptance\\noncomparable_36.csv": "2e7caf9370020a45e94480d204a31b8b9f46d5c6be8d110eeba8a3127bc16e85",
+    "docs\\evidence\\pq10\\acceptance\\reporting_refresh.json": "70685ecc2c8b368672240f0240fab80eb8d3e6d688e85c98d42e52173b2213ac"
+  }
+}
