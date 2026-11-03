@@ -1,0 +1,3833 @@
+{
+  "passed": true,
+  "checks": {
+    "desktop_september": {
+      "kpis": [
+        "INR 80,268,200.00",
+        "INR 65,615,715.87",
+        "INR 14,985,979.13",
+        "18.67%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                49168204.89,
+                5427458.71,
+                2385000,
+                1871350,
+                1111350,
+                1073040,
+                954000,
+                728355.29,
+                634500,
+                433740,
+                375230,
+                369360,
+                350000,
+                318000,
+                212000,
+                192996.43,
+                8524,
+                2606.55
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Recruitment Costs",
+                "Software Subscriptions",
+                "Employer PF<br>Contribution",
+                "Travel & Conveyance",
+                "Utilities",
+                "Professional Fees",
+                "Training & Development",
+                "Depreciation",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 49,168,204.89",
+                  "74.93%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 5,427,458.71",
+                  "8.27%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,385,000.00",
+                  "3.63%",
+                  3
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,871,350.00",
+                  "2.85%",
+                  4
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 1,111,350.00",
+                  "1.69%",
+                  5
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 1,073,040.00",
+                  "1.64%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 954,000.00",
+                  "1.45%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 728,355.29",
+                  "1.11%",
+                  8
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 634,500.00",
+                  "0.97%",
+                  9
+                ],
+                [
+                  "Utilities",
+                  "INR 433,740.00",
+                  "0.66%",
+                  10
+                ],
+                [
+                  "Professional Fees",
+                  "INR 375,230.00",
+                  "0.57%",
+                  11
+                ],
+                [
+                  "Training & Development",
+                  "INR 369,360.00",
+                  "0.56%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.53%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 318,000.00",
+                  "0.48%",
+                  14
+                ],
+                [
+                  "Office Supplies",
+                  "INR 212,000.00",
+                  "0.32%",
+                  15
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 192,996.43",
+                  "0.29%",
+                  16
+                ],
+                [
+                  "Bank Charges",
+                  "INR 8,524.00",
+                  "0.01%",
+                  17
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 2,606.55",
+                  "0.00%",
+                  18
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                2074800,
+                1801320,
+                954000,
+                926130,
+                770670,
+                488320,
+                433740,
+                375230,
+                369360,
+                340680
+              ],
+              "y": [
+                "Marina Business Park<br>LLP",
+                "StratoHost<br>Infrastructure",
+                "DataLens Analytics<br>Licences",
+                "TalentBridge Search",
+                "BrandBridge Agency",
+                "SkyWay Travel Desk",
+                "Southern Power<br>Distribution",
+                "Prism Advisory<br>Services",
+                "LearnForge Academy",
+                "PixelPulse Media"
+              ],
+              "customdata": [
+                [
+                  "Marina Business Park LLP",
+                  "INR 2,074,800.00",
+                  "21.31%",
+                  1
+                ],
+                [
+                  "StratoHost Infrastructure",
+                  "INR 1,801,320.00",
+                  "18.50%",
+                  2
+                ],
+                [
+                  "DataLens Analytics Licences",
+                  "INR 954,000.00",
+                  "9.80%",
+                  3
+                ],
+                [
+                  "TalentBridge Search",
+                  "INR 926,130.00",
+                  "9.51%",
+                  4
+                ],
+                [
+                  "BrandBridge Agency",
+                  "INR 770,670.00",
+                  "7.91%",
+                  5
+                ],
+                [
+                  "SkyWay Travel Desk",
+                  "INR 488,320.00",
+                  "5.01%",
+                  6
+                ],
+                [
+                  "Southern Power Distribution",
+                  "INR 433,740.00",
+                  "4.45%",
+                  7
+                ],
+                [
+                  "Prism Advisory Services",
+                  "INR 375,230.00",
+                  "3.85%",
+                  8
+                ],
+                [
+                  "LearnForge Academy",
+                  "INR 369,360.00",
+                  "3.79%",
+                  9
+                ],
+                [
+                  "PixelPulse Media",
+                  "INR 340,680.00",
+                  "3.50%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "september_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 80,268,200.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 333,495.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 65,615,715.87"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 14,985,979.13"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "18.67%"
+      }
+    ],
+    "2025-04": {
+      "kpis": [
+        "INR 71,075,300.00",
+        "INR 64,761,237.08",
+        "INR 6,314,062.92",
+        "8.88%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                39777095.25,
+                12792087,
+                2384990,
+                2120000,
+                1631910,
+                1156760,
+                954000,
+                750460,
+                618963.94,
+                446770,
+                435120,
+                387860,
+                350000,
+                318000,
+                245070,
+                212000,
+                170928.18,
+                4905,
+                4317.71
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Insurance",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Software Subscriptions",
+                "Travel & Conveyance",
+                "Employer PF<br>Contribution",
+                "Recruitment Costs",
+                "Professional Fees",
+                "Utilities",
+                "Depreciation",
+                "Internet & Telecom",
+                "Training & Development",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 39,777,095.25",
+                  "61.42%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 12,792,087.00",
+                  "19.75%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,384,990.00",
+                  "3.68%",
+                  3
+                ],
+                [
+                  "Insurance",
+                  "INR 2,120,000.00",
+                  "3.27%",
+                  4
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,631,910.00",
+                  "2.52%",
+                  5
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 1,156,760.00",
+                  "1.79%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 954,000.00",
+                  "1.47%",
+                  7
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 750,460.00",
+                  "1.16%",
+                  8
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 618,963.94",
+                  "0.96%",
+                  9
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 446,770.00",
+                  "0.69%",
+                  10
+                ],
+                [
+                  "Professional Fees",
+                  "INR 435,120.00",
+                  "0.67%",
+                  11
+                ],
+                [
+                  "Utilities",
+                  "INR 387,860.00",
+                  "0.60%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.54%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 318,000.00",
+                  "0.49%",
+                  14
+                ],
+                [
+                  "Training & Development",
+                  "INR 245,070.00",
+                  "0.38%",
+                  15
+                ],
+                [
+                  "Office Supplies",
+                  "INR 212,000.00",
+                  "0.33%",
+                  16
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 170,928.18",
+                  "0.26%",
+                  17
+                ],
+                [
+                  "Bank Charges",
+                  "INR 4,905.00",
+                  "0.01%",
+                  18
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 4,317.71",
+                  "0.01%",
+                  19
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                2314340,
+                2120000,
+                1359420,
+                938490,
+                882530,
+                486000,
+                446770,
+                435120,
+                342120,
+                272490
+              ],
+              "y": [
+                "Marina Business Park<br>LLP",
+                "Medicare Group Health<br>Cover",
+                "StratoHost<br>Infrastructure",
+                "PixelPulse Media",
+                "CodeCraft Tools",
+                "CityCabs Corporate",
+                "HireWell Consultants",
+                "Lexicon Legal<br>Associates",
+                "Southern Power<br>Distribution",
+                "NimbusCloud Services"
+              ],
+              "customdata": [
+                [
+                  "Marina Business Park LLP",
+                  "INR 2,314,340.00",
+                  "20.96%",
+                  1
+                ],
+                [
+                  "Medicare Group Health Cover",
+                  "INR 2,120,000.00",
+                  "19.20%",
+                  2
+                ],
+                [
+                  "StratoHost Infrastructure",
+                  "INR 1,359,420.00",
+                  "12.31%",
+                  3
+                ],
+                [
+                  "PixelPulse Media",
+                  "INR 938,490.00",
+                  "8.50%",
+                  4
+                ],
+                [
+                  "CodeCraft Tools",
+                  "INR 882,530.00",
+                  "7.99%",
+                  5
+                ],
+                [
+                  "CityCabs Corporate",
+                  "INR 486,000.00",
+                  "4.40%",
+                  6
+                ],
+                [
+                  "HireWell Consultants",
+                  "INR 446,770.00",
+                  "4.05%",
+                  7
+                ],
+                [
+                  "Lexicon Legal Associates",
+                  "INR 435,120.00",
+                  "3.94%",
+                  8
+                ],
+                [
+                  "Southern Power Distribution",
+                  "INR 342,120.00",
+                  "3.10%",
+                  9
+                ],
+                [
+                  "NimbusCloud Services",
+                  "INR 272,490.00",
+                  "2.47%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "2025-04_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 71,075,300.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 0.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 64,761,237.08"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 6,314,062.92"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "8.88%"
+      }
+    ],
+    "2026-03": {
+      "kpis": [
+        "INR 74,883,800.00",
+        "INR 59,644,117.23",
+        "INR 15,477,354.77",
+        "20.67%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                43431023.4,
+                4791893.16,
+                2208960,
+                2141760,
+                1758080,
+                921060,
+                883580,
+                673592.18,
+                622440,
+                413810,
+                399070,
+                360240,
+                350000,
+                294530,
+                196350,
+                186107.41,
+                6215,
+                5406.08
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Professional Fees",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Software Subscriptions",
+                "Employer PF<br>Contribution",
+                "Travel & Conveyance",
+                "Utilities",
+                "Recruitment Costs",
+                "Training & Development",
+                "Depreciation",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 43,431,023.40",
+                  "72.82%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 4,791,893.16",
+                  "8.03%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,208,960.00",
+                  "3.70%",
+                  3
+                ],
+                [
+                  "Professional Fees",
+                  "INR 2,141,760.00",
+                  "3.59%",
+                  4
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,758,080.00",
+                  "2.95%",
+                  5
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 921,060.00",
+                  "1.54%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 883,580.00",
+                  "1.48%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 673,592.18",
+                  "1.13%",
+                  8
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 622,440.00",
+                  "1.04%",
+                  9
+                ],
+                [
+                  "Utilities",
+                  "INR 413,810.00",
+                  "0.69%",
+                  10
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 399,070.00",
+                  "0.67%",
+                  11
+                ],
+                [
+                  "Training & Development",
+                  "INR 360,240.00",
+                  "0.60%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.59%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 294,530.00",
+                  "0.49%",
+                  14
+                ],
+                [
+                  "Office Supplies",
+                  "INR 196,350.00",
+                  "0.33%",
+                  15
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 186,107.41",
+                  "0.31%",
+                  16
+                ],
+                [
+                  "Bank Charges",
+                  "INR 6,215.00",
+                  "0.01%",
+                  17
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 5,406.08",
+                  "0.01%",
+                  18
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                1758080,
+                1601140,
+                921060,
+                607820,
+                466490,
+                357260,
+                341760,
+                335560,
+                331400,
+                305230
+              ],
+              "y": [
+                "StratoHost<br>Infrastructure",
+                "Marina Business Park<br>LLP",
+                "PixelPulse Media",
+                "Garden City Workspaces",
+                "Collabora Suite",
+                "SkillSphere Training",
+                "Ledger & Co Chartered<br>Accountants",
+                "StayWell Corporate<br>Hotels",
+                "TalentBridge Search",
+                "MetroWater Services"
+              ],
+              "customdata": [
+                [
+                  "StratoHost Infrastructure",
+                  "INR 1,758,080.00",
+                  "20.93%",
+                  1
+                ],
+                [
+                  "Marina Business Park LLP",
+                  "INR 1,601,140.00",
+                  "19.06%",
+                  2
+                ],
+                [
+                  "PixelPulse Media",
+                  "INR 921,060.00",
+                  "10.97%",
+                  3
+                ],
+                [
+                  "Garden City Workspaces",
+                  "INR 607,820.00",
+                  "7.24%",
+                  4
+                ],
+                [
+                  "Collabora Suite",
+                  "INR 466,490.00",
+                  "5.55%",
+                  5
+                ],
+                [
+                  "SkillSphere Training",
+                  "INR 357,260.00",
+                  "4.25%",
+                  6
+                ],
+                [
+                  "Ledger & Co Chartered Accountants",
+                  "INR 341,760.00",
+                  "4.07%",
+                  7
+                ],
+                [
+                  "StayWell Corporate Hotels",
+                  "INR 335,560.00",
+                  "3.99%",
+                  8
+                ],
+                [
+                  "TalentBridge Search",
+                  "INR 331,400.00",
+                  "3.95%",
+                  9
+                ],
+                [
+                  "MetroWater Services",
+                  "INR 305,230.00",
+                  "3.63%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "2026-03_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 74,883,800.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 237,672.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 59,644,117.23"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 15,477,354.77"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "20.67%"
+      }
+    ],
+    "2026-04": {
+      "kpis": [
+        "INR 83,447,700.00",
+        "INR 71,999,728.50",
+        "INR 11,447,971.50",
+        "13.72%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                47061105.91,
+                14259540.22,
+                2385000,
+                2120000,
+                1798680,
+                1281900,
+                954000,
+                679229.62,
+                525730,
+                462970,
+                408700,
+                360250,
+                350000,
+                318000,
+                212000,
+                165578.79,
+                5633,
+                2570.96,
+                -1351160
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Insurance",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Software Subscriptions",
+                "Employer PF<br>Contribution",
+                "Travel & Conveyance",
+                "Utilities",
+                "Training & Development",
+                "Recruitment Costs",
+                "Depreciation",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution",
+                "Professional Fees"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 47,061,105.91",
+                  "65.36%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 14,259,540.22",
+                  "19.80%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,385,000.00",
+                  "3.31%",
+                  3
+                ],
+                [
+                  "Insurance",
+                  "INR 2,120,000.00",
+                  "2.94%",
+                  4
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,798,680.00",
+                  "2.50%",
+                  5
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 1,281,900.00",
+                  "1.78%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 954,000.00",
+                  "1.33%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 679,229.62",
+                  "0.94%",
+                  8
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 525,730.00",
+                  "0.73%",
+                  9
+                ],
+                [
+                  "Utilities",
+                  "INR 462,970.00",
+                  "0.64%",
+                  10
+                ],
+                [
+                  "Training & Development",
+                  "INR 408,700.00",
+                  "0.57%",
+                  11
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 360,250.00",
+                  "0.50%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.49%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 318,000.00",
+                  "0.44%",
+                  14
+                ],
+                [
+                  "Office Supplies",
+                  "INR 212,000.00",
+                  "0.29%",
+                  15
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 165,578.79",
+                  "0.23%",
+                  16
+                ],
+                [
+                  "Bank Charges",
+                  "INR 5,633.00",
+                  "0.01%",
+                  17
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 2,570.96",
+                  "0.00%",
+                  18
+                ],
+                [
+                  "Professional Fees",
+                  "INR -1,351,160.00",
+                  "-1.88%",
+                  19
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                2036310,
+                1798680,
+                1400580,
+                1161980,
+                954000,
+                719420,
+                462970,
+                448840,
+                408700,
+                348690
+              ],
+              "y": [
+                "Skyline Realty<br>Holdings",
+                "NimbusCloud Services",
+                "Suraksha General<br>Insurance",
+                "EventSpark Productions",
+                "DataLens Analytics<br>Licences",
+                "Medicare Group Health<br>Cover",
+                "Southern Power<br>Distribution",
+                "Prism Advisory<br>Services",
+                "LearnForge Academy",
+                "Marina Business Park<br>LLP"
+              ],
+              "customdata": [
+                [
+                  "Skyline Realty Holdings",
+                  "INR 2,036,310.00",
+                  "18.06%",
+                  1
+                ],
+                [
+                  "NimbusCloud Services",
+                  "INR 1,798,680.00",
+                  "15.95%",
+                  2
+                ],
+                [
+                  "Suraksha General Insurance",
+                  "INR 1,400,580.00",
+                  "12.42%",
+                  3
+                ],
+                [
+                  "EventSpark Productions",
+                  "INR 1,161,980.00",
+                  "10.30%",
+                  4
+                ],
+                [
+                  "DataLens Analytics Licences",
+                  "INR 954,000.00",
+                  "8.46%",
+                  5
+                ],
+                [
+                  "Medicare Group Health Cover",
+                  "INR 719,420.00",
+                  "6.38%",
+                  6
+                ],
+                [
+                  "Southern Power Distribution",
+                  "INR 462,970.00",
+                  "4.11%",
+                  7
+                ],
+                [
+                  "Prism Advisory Services",
+                  "INR 448,840.00",
+                  "3.98%",
+                  8
+                ],
+                [
+                  "LearnForge Academy",
+                  "INR 408,700.00",
+                  "3.62%",
+                  9
+                ],
+                [
+                  "Marina Business Park LLP",
+                  "INR 348,690.00",
+                  "3.09%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "2026-04_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 83,447,700.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 0.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 71,999,728.50"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 11,447,971.50"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "13.72%"
+      }
+    ],
+    "all": {
+      "kpis": [
+        "INR 1,259,204,600.00",
+        "INR 1,036,246,464.42",
+        "INR 224,683,587.58",
+        "17.84%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                786905752.64,
+                59696588.35,
+                38154210,
+                27934680,
+                21422910,
+                15261680,
+                13017270,
+                11888910.15,
+                11418030,
+                11309390,
+                9110710,
+                6832160,
+                6300000,
+                5306170,
+                5087240,
+                3391480,
+                3024619.28,
+                114142,
+                70522
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Software Subscriptions",
+                "Professional Fees",
+                "Employer PF<br>Contribution",
+                "Insurance",
+                "Travel & Conveyance",
+                "Recruitment Costs",
+                "Utilities",
+                "Depreciation",
+                "Training & Development",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 786,905,752.64",
+                  "75.94%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 59,696,588.35",
+                  "5.76%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 38,154,210.00",
+                  "3.68%",
+                  3
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 27,934,680.00",
+                  "2.70%",
+                  4
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 21,422,910.00",
+                  "2.07%",
+                  5
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 15,261,680.00",
+                  "1.47%",
+                  6
+                ],
+                [
+                  "Professional Fees",
+                  "INR 13,017,270.00",
+                  "1.26%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 11,888,910.15",
+                  "1.15%",
+                  8
+                ],
+                [
+                  "Insurance",
+                  "INR 11,418,030.00",
+                  "1.10%",
+                  9
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 11,309,390.00",
+                  "1.09%",
+                  10
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 9,110,710.00",
+                  "0.88%",
+                  11
+                ],
+                [
+                  "Utilities",
+                  "INR 6,832,160.00",
+                  "0.66%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 6,300,000.00",
+                  "0.61%",
+                  13
+                ],
+                [
+                  "Training & Development",
+                  "INR 5,306,170.00",
+                  "0.51%",
+                  14
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 5,087,240.00",
+                  "0.49%",
+                  15
+                ],
+                [
+                  "Office Supplies",
+                  "INR 3,391,480.00",
+                  "0.33%",
+                  16
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 3,024,619.28",
+                  "0.29%",
+                  17
+                ],
+                [
+                  "Bank Charges",
+                  "INR 114,142.00",
+                  "0.01%",
+                  18
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 70,522.00",
+                  "0.01%",
+                  19
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                16879440,
+                14202760,
+                13731920,
+                12085460,
+                9578240,
+                9189310,
+                7696100,
+                6645690,
+                6527530,
+                5886650
+              ],
+              "y": [
+                "Skyline Realty<br>Holdings",
+                "StratoHost<br>Infrastructure",
+                "NimbusCloud Services",
+                "Marina Business Park<br>LLP",
+                "BrandBridge Agency",
+                "Garden City Workspaces",
+                "PixelPulse Media",
+                "Medicare Group Health<br>Cover",
+                "Ledger & Co Chartered<br>Accountants",
+                "DataLens Analytics<br>Licences"
+              ],
+              "customdata": [
+                [
+                  "Skyline Realty Holdings",
+                  "INR 16,879,440.00",
+                  "10.03%",
+                  1
+                ],
+                [
+                  "StratoHost Infrastructure",
+                  "INR 14,202,760.00",
+                  "8.44%",
+                  2
+                ],
+                [
+                  "NimbusCloud Services",
+                  "INR 13,731,920.00",
+                  "8.16%",
+                  3
+                ],
+                [
+                  "Marina Business Park LLP",
+                  "INR 12,085,460.00",
+                  "7.18%",
+                  4
+                ],
+                [
+                  "BrandBridge Agency",
+                  "INR 9,578,240.00",
+                  "5.69%",
+                  5
+                ],
+                [
+                  "Garden City Workspaces",
+                  "INR 9,189,310.00",
+                  "5.46%",
+                  6
+                ],
+                [
+                  "PixelPulse Media",
+                  "INR 7,696,100.00",
+                  "4.57%",
+                  7
+                ],
+                [
+                  "Medicare Group Health Cover",
+                  "INR 6,645,690.00",
+                  "3.95%",
+                  8
+                ],
+                [
+                  "Ledger & Co Chartered Accountants",
+                  "INR 6,527,530.00",
+                  "3.88%",
+                  9
+                ],
+                [
+                  "DataLens Analytics Licences",
+                  "INR 5,886,650.00",
+                  "3.50%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "all_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 1,259,204,600.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 1,725,452.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 1,036,246,464.42"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 224,683,587.58"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "17.84%"
+      }
+    ],
+    "tie_out_download": [
+      {
+        "metric": "Service revenue (M16)",
+        "period": "Apr 2025 \u2013 Sep 2026",
+        "calculated": "1259204600.00",
+        "reference": "",
+        "absolute_difference": "",
+        "status": "BLOCKED",
+        "reason": "README_HAS_NO_FINANCIAL_HEADLINES",
+        "tolerance": "0.01"
+      },
+      {
+        "metric": "Other income (4900)",
+        "period": "Apr 2025 \u2013 Sep 2026",
+        "calculated": "1725452.00",
+        "reference": "",
+        "absolute_difference": "",
+        "status": "BLOCKED",
+        "reason": "README_HAS_NO_FINANCIAL_HEADLINES",
+        "tolerance": "0.01"
+      },
+      {
+        "metric": "Total expenses",
+        "period": "Apr 2025 \u2013 Sep 2026",
+        "calculated": "1036246464.42",
+        "reference": "",
+        "absolute_difference": "",
+        "status": "BLOCKED",
+        "reason": "README_HAS_NO_FINANCIAL_HEADLINES",
+        "tolerance": "0.01"
+      },
+      {
+        "metric": "Net profit (M17)",
+        "period": "Apr 2025 \u2013 Sep 2026",
+        "calculated": "224683587.58",
+        "reference": "",
+        "absolute_difference": "",
+        "status": "BLOCKED",
+        "reason": "README_HAS_NO_FINANCIAL_HEADLINES",
+        "tolerance": "0.01"
+      }
+    ],
+    "hypotheses_opened": 3,
+    "mobile_september": {
+      "kpis": [
+        "INR 80,268,200.00",
+        "INR 65,615,715.87",
+        "INR 14,985,979.13",
+        "18.67%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                49168204.89,
+                5427458.71,
+                2385000,
+                1871350,
+                1111350,
+                1073040,
+                954000,
+                728355.29,
+                634500,
+                433740,
+                375230,
+                369360,
+                350000,
+                318000,
+                212000,
+                192996.43,
+                8524,
+                2606.55
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Recruitment Costs",
+                "Software Subscriptions",
+                "Employer PF<br>Contribution",
+                "Travel & Conveyance",
+                "Utilities",
+                "Professional Fees",
+                "Training & Development",
+                "Depreciation",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 49,168,204.89",
+                  "74.93%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 5,427,458.71",
+                  "8.27%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,385,000.00",
+                  "3.63%",
+                  3
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,871,350.00",
+                  "2.85%",
+                  4
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 1,111,350.00",
+                  "1.69%",
+                  5
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 1,073,040.00",
+                  "1.64%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 954,000.00",
+                  "1.45%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 728,355.29",
+                  "1.11%",
+                  8
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 634,500.00",
+                  "0.97%",
+                  9
+                ],
+                [
+                  "Utilities",
+                  "INR 433,740.00",
+                  "0.66%",
+                  10
+                ],
+                [
+                  "Professional Fees",
+                  "INR 375,230.00",
+                  "0.57%",
+                  11
+                ],
+                [
+                  "Training & Development",
+                  "INR 369,360.00",
+                  "0.56%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.53%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 318,000.00",
+                  "0.48%",
+                  14
+                ],
+                [
+                  "Office Supplies",
+                  "INR 212,000.00",
+                  "0.32%",
+                  15
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 192,996.43",
+                  "0.29%",
+                  16
+                ],
+                [
+                  "Bank Charges",
+                  "INR 8,524.00",
+                  "0.01%",
+                  17
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 2,606.55",
+                  "0.00%",
+                  18
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                2074800,
+                1801320,
+                954000,
+                926130,
+                770670,
+                488320,
+                433740,
+                375230,
+                369360,
+                340680
+              ],
+              "y": [
+                "Marina Business Park<br>LLP",
+                "StratoHost<br>Infrastructure",
+                "DataLens Analytics<br>Licences",
+                "TalentBridge Search",
+                "BrandBridge Agency",
+                "SkyWay Travel Desk",
+                "Southern Power<br>Distribution",
+                "Prism Advisory<br>Services",
+                "LearnForge Academy",
+                "PixelPulse Media"
+              ],
+              "customdata": [
+                [
+                  "Marina Business Park LLP",
+                  "INR 2,074,800.00",
+                  "21.31%",
+                  1
+                ],
+                [
+                  "StratoHost Infrastructure",
+                  "INR 1,801,320.00",
+                  "18.50%",
+                  2
+                ],
+                [
+                  "DataLens Analytics Licences",
+                  "INR 954,000.00",
+                  "9.80%",
+                  3
+                ],
+                [
+                  "TalentBridge Search",
+                  "INR 926,130.00",
+                  "9.51%",
+                  4
+                ],
+                [
+                  "BrandBridge Agency",
+                  "INR 770,670.00",
+                  "7.91%",
+                  5
+                ],
+                [
+                  "SkyWay Travel Desk",
+                  "INR 488,320.00",
+                  "5.01%",
+                  6
+                ],
+                [
+                  "Southern Power Distribution",
+                  "INR 433,740.00",
+                  "4.45%",
+                  7
+                ],
+                [
+                  "Prism Advisory Services",
+                  "INR 375,230.00",
+                  "3.85%",
+                  8
+                ],
+                [
+                  "LearnForge Academy",
+                  "INR 369,360.00",
+                  "3.79%",
+                  9
+                ],
+                [
+                  "PixelPulse Media",
+                  "INR 340,680.00",
+                  "3.50%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "mobile_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 80,268,200.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 333,495.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 65,615,715.87"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 14,985,979.13"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "18.67%"
+      }
+    ],
+    "mobile_april2026": {
+      "kpis": [
+        "INR 83,447,700.00",
+        "INR 71,999,728.50",
+        "INR 11,447,971.50",
+        "13.72%"
+      ],
+      "charts": [
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                71075300,
+                60215000,
+                70527700,
+                56760900,
+                63105200,
+                66995500,
+                68380100,
+                63200000,
+                66393200,
+                62791500,
+                64840700,
+                74883800,
+                83447700,
+                73039200,
+                81787200,
+                70034000,
+                81459400,
+                80268200
+              ],
+              "customdata": [
+                "INR 71,075,300.00",
+                "INR 60,215,000.00",
+                "INR 70,527,700.00",
+                "INR 56,760,900.00",
+                "INR 63,105,200.00",
+                "INR 66,995,500.00",
+                "INR 68,380,100.00",
+                "INR 63,200,000.00",
+                "INR 66,393,200.00",
+                "INR 62,791,500.00",
+                "INR 64,840,700.00",
+                "INR 74,883,800.00",
+                "INR 83,447,700.00",
+                "INR 73,039,200.00",
+                "INR 81,787,200.00",
+                "INR 70,034,000.00",
+                "INR 81,459,400.00",
+                "INR 80,268,200.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                64761237.08,
+                48380383.02,
+                54350743.35,
+                52066798.81,
+                50541083.75,
+                55415297.73,
+                55731128.42,
+                51932098.2,
+                56286760.26,
+                53470781.9,
+                52423992.71,
+                59644117.23,
+                71999728.5,
+                58419446.74,
+                65229001.35,
+                60645396.26,
+                59332753.24,
+                65615715.87
+              ],
+              "customdata": [
+                "INR 64,761,237.08",
+                "INR 48,380,383.02",
+                "INR 54,350,743.35",
+                "INR 52,066,798.81",
+                "INR 50,541,083.75",
+                "INR 55,415,297.73",
+                "INR 55,731,128.42",
+                "INR 51,932,098.20",
+                "INR 56,286,760.26",
+                "INR 53,470,781.90",
+                "INR 52,423,992.71",
+                "INR 59,644,117.23",
+                "INR 71,999,728.50",
+                "INR 58,419,446.74",
+                "INR 65,229,001.35",
+                "INR 60,645,396.26",
+                "INR 59,332,753.24",
+                "INR 65,615,715.87"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                6314062.92,
+                11834616.98,
+                16354682.65,
+                4694101.19,
+                12564116.25,
+                11889828.27,
+                12648971.58,
+                11267901.8,
+                10373050.74,
+                9320718.1,
+                12416707.29,
+                15477354.77,
+                11447971.5,
+                14619753.26,
+                16958520.65,
+                9388603.74,
+                22126646.76,
+                14985979.13
+              ],
+              "customdata": [
+                [
+                  "INR 6,314,062.92",
+                  "8.8836%"
+                ],
+                [
+                  "INR 11,834,616.98",
+                  "19.6539%"
+                ],
+                [
+                  "INR 16,354,682.65",
+                  "23.1890%"
+                ],
+                [
+                  "INR 4,694,101.19",
+                  "8.2700%"
+                ],
+                [
+                  "INR 12,564,116.25",
+                  "19.9098%"
+                ],
+                [
+                  "INR 11,889,828.27",
+                  "17.7472%"
+                ],
+                [
+                  "INR 12,648,971.58",
+                  "18.4980%"
+                ],
+                [
+                  "INR 11,267,901.80",
+                  "17.8290%"
+                ],
+                [
+                  "INR 10,373,050.74",
+                  "15.6237%"
+                ],
+                [
+                  "INR 9,320,718.10",
+                  "14.8439%"
+                ],
+                [
+                  "INR 12,416,707.29",
+                  "19.1496%"
+                ],
+                [
+                  "INR 15,477,354.77",
+                  "20.6685%"
+                ],
+                [
+                  "INR 11,447,971.50",
+                  "13.7187%"
+                ],
+                [
+                  "INR 14,619,753.26",
+                  "20.0163%"
+                ],
+                [
+                  "INR 16,958,520.65",
+                  "20.7349%"
+                ],
+                [
+                  "INR 9,388,603.74",
+                  "13.4058%"
+                ],
+                [
+                  "INR 22,126,646.76",
+                  "27.1628%"
+                ],
+                [
+                  "INR 14,985,979.13",
+                  "18.6699%"
+                ]
+              ],
+              "hovertemplate": "%{x}<br>%{customdata[0]}<br>Profit / service revenue %{customdata[1]}<extra>Net profit</extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                47061105.91,
+                14259540.22,
+                2385000,
+                2120000,
+                1798680,
+                1281900,
+                954000,
+                679229.62,
+                525730,
+                462970,
+                408700,
+                360250,
+                350000,
+                318000,
+                212000,
+                165578.79,
+                5633,
+                2570.96,
+                -1351160
+              ],
+              "y": [
+                "Salaries & Wages",
+                "Incentives & Bonus",
+                "Office Rent",
+                "Insurance",
+                "Cloud Hosting",
+                "Marketing &<br>Advertising",
+                "Software Subscriptions",
+                "Employer PF<br>Contribution",
+                "Travel & Conveyance",
+                "Utilities",
+                "Training & Development",
+                "Recruitment Costs",
+                "Depreciation",
+                "Internet & Telecom",
+                "Office Supplies",
+                "Overtime Expense",
+                "Bank Charges",
+                "Employer ESI<br>Contribution",
+                "Professional Fees"
+              ],
+              "customdata": [
+                [
+                  "Salaries & Wages",
+                  "INR 47,061,105.91",
+                  "65.36%",
+                  1
+                ],
+                [
+                  "Incentives & Bonus",
+                  "INR 14,259,540.22",
+                  "19.80%",
+                  2
+                ],
+                [
+                  "Office Rent",
+                  "INR 2,385,000.00",
+                  "3.31%",
+                  3
+                ],
+                [
+                  "Insurance",
+                  "INR 2,120,000.00",
+                  "2.94%",
+                  4
+                ],
+                [
+                  "Cloud Hosting",
+                  "INR 1,798,680.00",
+                  "2.50%",
+                  5
+                ],
+                [
+                  "Marketing & Advertising",
+                  "INR 1,281,900.00",
+                  "1.78%",
+                  6
+                ],
+                [
+                  "Software Subscriptions",
+                  "INR 954,000.00",
+                  "1.33%",
+                  7
+                ],
+                [
+                  "Employer PF Contribution",
+                  "INR 679,229.62",
+                  "0.94%",
+                  8
+                ],
+                [
+                  "Travel & Conveyance",
+                  "INR 525,730.00",
+                  "0.73%",
+                  9
+                ],
+                [
+                  "Utilities",
+                  "INR 462,970.00",
+                  "0.64%",
+                  10
+                ],
+                [
+                  "Training & Development",
+                  "INR 408,700.00",
+                  "0.57%",
+                  11
+                ],
+                [
+                  "Recruitment Costs",
+                  "INR 360,250.00",
+                  "0.50%",
+                  12
+                ],
+                [
+                  "Depreciation",
+                  "INR 350,000.00",
+                  "0.49%",
+                  13
+                ],
+                [
+                  "Internet & Telecom",
+                  "INR 318,000.00",
+                  "0.44%",
+                  14
+                ],
+                [
+                  "Office Supplies",
+                  "INR 212,000.00",
+                  "0.29%",
+                  15
+                ],
+                [
+                  "Overtime Expense",
+                  "INR 165,578.79",
+                  "0.23%",
+                  16
+                ],
+                [
+                  "Bank Charges",
+                  "INR 5,633.00",
+                  "0.01%",
+                  17
+                ],
+                [
+                  "Employer ESI Contribution",
+                  "INR 2,570.96",
+                  "0.00%",
+                  18
+                ],
+                [
+                  "Professional Fees",
+                  "INR -1,351,160.00",
+                  "-1.88%",
+                  19
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        },
+        {
+          "clipped": [],
+          "traces": [
+            {
+              "x": [
+                2036310,
+                1798680,
+                1400580,
+                1161980,
+                954000,
+                719420,
+                462970,
+                448840,
+                408700,
+                348690
+              ],
+              "y": [
+                "Skyline Realty<br>Holdings",
+                "NimbusCloud Services",
+                "Suraksha General<br>Insurance",
+                "EventSpark Productions",
+                "DataLens Analytics<br>Licences",
+                "Medicare Group Health<br>Cover",
+                "Southern Power<br>Distribution",
+                "Prism Advisory<br>Services",
+                "LearnForge Academy",
+                "Marina Business Park<br>LLP"
+              ],
+              "customdata": [
+                [
+                  "Skyline Realty Holdings",
+                  "INR 2,036,310.00",
+                  "18.06%",
+                  1
+                ],
+                [
+                  "NimbusCloud Services",
+                  "INR 1,798,680.00",
+                  "15.95%",
+                  2
+                ],
+                [
+                  "Suraksha General Insurance",
+                  "INR 1,400,580.00",
+                  "12.42%",
+                  3
+                ],
+                [
+                  "EventSpark Productions",
+                  "INR 1,161,980.00",
+                  "10.30%",
+                  4
+                ],
+                [
+                  "DataLens Analytics Licences",
+                  "INR 954,000.00",
+                  "8.46%",
+                  5
+                ],
+                [
+                  "Medicare Group Health Cover",
+                  "INR 719,420.00",
+                  "6.38%",
+                  6
+                ],
+                [
+                  "Southern Power Distribution",
+                  "INR 462,970.00",
+                  "4.11%",
+                  7
+                ],
+                [
+                  "Prism Advisory Services",
+                  "INR 448,840.00",
+                  "3.98%",
+                  8
+                ],
+                [
+                  "LearnForge Academy",
+                  "INR 408,700.00",
+                  "3.62%",
+                  9
+                ],
+                [
+                  "Marina Business Park LLP",
+                  "INR 348,690.00",
+                  "3.09%",
+                  10
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} \u00b7 %{customdata[2]} of population<br>Rank %{customdata[3]}<extra></extra>"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "individual_identifiers": false,
+      "theme": "dark",
+      "background": "rgb(14, 17, 23)"
+    },
+    "mobile_april_pnl": [
+      {
+        "Financial line": "Service revenue \u00b7 M16",
+        "Value": "INR 83,447,700.00"
+      },
+      {
+        "Financial line": "Other income \u00b7 interest",
+        "Value": "INR 0.00"
+      },
+      {
+        "Financial line": "Total expenses \u00b7 ledger",
+        "Value": "INR 71,999,728.50"
+      },
+      {
+        "Financial line": "Net profit \u00b7 M17",
+        "Value": "INR 11,447,971.50"
+      },
+      {
+        "Financial line": "Net profit / service revenue \u00b7 M18",
+        "Value": "13.72%"
+      }
+    ],
+    "browser_errors": []
+  }
+}

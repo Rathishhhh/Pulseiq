@@ -1,0 +1,733 @@
+{
+  "schema": {
+    "fact_ledger": [
+      [
+        "line_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "entry_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "date_key",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "entry_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "posting_period",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "financial_year",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "account_code",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "debit",
+        "DECIMAL(38,2)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "credit",
+        "DECIMAL(38,2)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "signed_amount_debit_positive",
+        "DECIMAL(38,2)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "cost_center_department_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "source_type",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "source_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_wh_reference_status",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_wh_reference_issues",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_record_number",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_run",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "dim_account": [
+      [
+        "account_code",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "account_name",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "account_type",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "normal_balance",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "parent_code",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "is_group",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "statement",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "is_active",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "parent_account_code",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_record_number",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_run",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "fact_expense": [
+      [
+        "expense_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "expense_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "expense_date_key",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "category_account",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "vendor_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "bill_reference",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "description",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "department_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "amount_excl_gst",
+        "DECIMAL(38,0)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "gst_rate_percent",
+        "DECIMAL(38,0)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "gst_amount",
+        "DECIMAL(38,1)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "total_amount",
+        "DECIMAL(38,1)",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "due_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "paid_date",
+        "DATE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "status",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "payment_mode",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "submitted_by",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "approved_by",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "ledger_entry_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "payment_ledger_entry_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_wh_reference_status",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_wh_reference_issues",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_record_number",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_run",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "dim_vendor": [
+      [
+        "vendor_id",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "vendor_name",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "primary_expense_account",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "payment_terms_days",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "city",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "gst_registration",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "is_active",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_record_number",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "_rem_source_run",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "source_counts": {
+    "fact_ledger": 6784,
+    "dim_account": 47,
+    "fact_expense": 501,
+    "dim_vendor": 30
+  },
+  "nulls": {
+    "fact_ledger": {
+      "line_id": 0,
+      "entry_id": 0,
+      "date_key": 0,
+      "entry_date": 0,
+      "posting_period": 0,
+      "financial_year": 0,
+      "account_code": 0,
+      "debit": 0,
+      "credit": 0,
+      "signed_amount_debit_positive": 0,
+      "cost_center_department_id": 5688,
+      "source_type": 0,
+      "source_id": 0
+    },
+    "dim_account": {
+      "account_code": 0,
+      "account_name": 0,
+      "account_type": 0,
+      "normal_balance": 0,
+      "parent_code": 5,
+      "is_group": 0,
+      "statement": 0,
+      "is_active": 0
+    },
+    "fact_expense": {
+      "expense_id": 0,
+      "expense_date": 0,
+      "expense_date_key": 0,
+      "category_account": 0,
+      "vendor_id": 0,
+      "bill_reference": 0,
+      "description": 0,
+      "department_id": 0,
+      "amount_excl_gst": 0,
+      "gst_rate_percent": 0,
+      "gst_amount": 0,
+      "total_amount": 0,
+      "due_date": 0,
+      "paid_date": 23,
+      "status": 0,
+      "payment_mode": 23,
+      "submitted_by": 0,
+      "approved_by": 0,
+      "ledger_entry_id": 0,
+      "payment_ledger_entry_id": 23
+    },
+    "dim_vendor": {
+      "vendor_id": 0,
+      "vendor_name": 0,
+      "primary_expense_account": 0,
+      "payment_terms_days": 0,
+      "city": 0,
+      "gst_registration": 0,
+      "is_active": 0
+    }
+  },
+  "period_start": "2025-04",
+  "period_end": "2026-09",
+  "months": 18,
+  "corrections_independently_corroborated": [
+    {
+      "line_id": "JL-005614",
+      "period": "2026-06",
+      "original": "19891524.18",
+      "corroborated": "19873074.18",
+      "difference": "-18450.00"
+    }
+  ],
+  "manual_entries": [
+    {
+      "line_id": "JL-004537",
+      "entry_id": "JE-001682",
+      "date_key": "20260331",
+      "entry_date": "2026-03-31",
+      "posting_period": "2026-03",
+      "financial_year": "2025-26",
+      "account_code": "5108",
+      "debit": "1800000.0",
+      "credit": "0.0",
+      "signed_amount_debit_positive": "1800000.0",
+      "cost_center_department_id": "D08",
+      "source_type": "MANUAL",
+      "source_id": "MJ-0001"
+    },
+    {
+      "line_id": "JL-004538",
+      "entry_id": "JE-001682",
+      "date_key": "20260331",
+      "entry_date": "2026-03-31",
+      "posting_period": "2026-03",
+      "financial_year": "2025-26",
+      "account_code": "2300",
+      "debit": "0.0",
+      "credit": "1800000.0",
+      "signed_amount_debit_positive": "-1800000.0",
+      "cost_center_department_id": "",
+      "source_type": "MANUAL",
+      "source_id": "MJ-0001"
+    },
+    {
+      "line_id": "JL-004573",
+      "entry_id": "JE-001697",
+      "date_key": "20260401",
+      "entry_date": "2026-04-01",
+      "posting_period": "2026-04",
+      "financial_year": "2026-27",
+      "account_code": "2300",
+      "debit": "1800000.0",
+      "credit": "0.0",
+      "signed_amount_debit_positive": "1800000.0",
+      "cost_center_department_id": "",
+      "source_type": "MANUAL",
+      "source_id": "MJ-0002"
+    },
+    {
+      "line_id": "JL-004574",
+      "entry_id": "JE-001697",
+      "date_key": "20260401",
+      "entry_date": "2026-04-01",
+      "posting_period": "2026-04",
+      "financial_year": "2026-27",
+      "account_code": "5108",
+      "debit": "0.0",
+      "credit": "1800000.0",
+      "signed_amount_debit_positive": "-1800000.0",
+      "cost_center_department_id": "D08",
+      "source_type": "MANUAL",
+      "source_id": "MJ-0002"
+    }
+  ],
+  "negative_expense_lines": [
+    {
+      "line_id": "JL-004574",
+      "entry_id": "JE-001697",
+      "date_key": "20260401",
+      "entry_date": "2026-04-01",
+      "posting_period": "2026-04",
+      "financial_year": "2026-27",
+      "account_code": "5108",
+      "debit": "0.0",
+      "credit": "1800000.0",
+      "signed_amount_debit_positive": "-1800000.0",
+      "cost_center_department_id": "D08",
+      "source_type": "MANUAL",
+      "source_id": "MJ-0002"
+    }
+  ],
+  "currency": "INR per data_dictionary; no per-row currency column",
+  "contracts": "Dictionary and warehouse grain; no dedicated financial feed contracts",
+  "hierarchy": {
+    "group_accounts": [
+      {
+        "account_code": "1000",
+        "account_name": "Assets",
+        "account_type": "ASSET",
+        "normal_balance": "DEBIT",
+        "parent_code": "",
+        "is_group": "Y",
+        "statement": "Balance Sheet",
+        "is_active": "Y"
+      },
+      {
+        "account_code": "2000",
+        "account_name": "Liabilities",
+        "account_type": "LIABILITY",
+        "normal_balance": "CREDIT",
+        "parent_code": "",
+        "is_group": "Y",
+        "statement": "Balance Sheet",
+        "is_active": "Y"
+      },
+      {
+        "account_code": "3000",
+        "account_name": "Equity",
+        "account_type": "EQUITY",
+        "normal_balance": "CREDIT",
+        "parent_code": "",
+        "is_group": "Y",
+        "statement": "Balance Sheet",
+        "is_active": "Y"
+      },
+      {
+        "account_code": "4000",
+        "account_name": "Income",
+        "account_type": "INCOME",
+        "normal_balance": "CREDIT",
+        "parent_code": "",
+        "is_group": "Y",
+        "statement": "Profit & Loss",
+        "is_active": "Y"
+      },
+      {
+        "account_code": "5000",
+        "account_name": "Expenses",
+        "account_type": "EXPENSE",
+        "normal_balance": "DEBIT",
+        "parent_code": "",
+        "is_group": "Y",
+        "statement": "Profit & Loss",
+        "is_active": "Y"
+      }
+    ],
+    "detail_expense_accounts": 19,
+    "real_example": {
+      "month": "2026-09",
+      "parent": "5000",
+      "detail_total": "65615715.87",
+      "derived_parent_total": "65615715.87",
+      "included_once": "65615715.87",
+      "incorrect_parent_plus_children": "131231431.74"
+    }
+  },
+  "join_inflation": 0,
+  "excluded_pnl_rows": {
+    "dim_account": 47,
+    "dim_vendor": 30,
+    "fact_ledger": 6784,
+    "fact_expense": 501,
+    "heading_ledger_rows_excluded": 0,
+    "pnl_ledger_rows_used": 1789,
+    "balance_sheet_rows_outside_pnl": 4995,
+    "unmapped_vendor_bills": 0,
+    "unmapped_category_bills": 0,
+    "bill_ledger_exceptions": 0
+  }
+}

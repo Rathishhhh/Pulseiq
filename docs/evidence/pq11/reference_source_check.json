@@ -1,0 +1,8 @@
+{
+  "workspace_workbook_sha256": "49935362af5d65ca1a737946961fe4ea3b0708ee2677e7eb38a4eafa8cbb917e",
+  "supplied_kit_workbook_sha256": "49935362af5d65ca1a737946961fe4ea3b0708ee2677e7eb38a4eafa8cbb917e",
+  "identical": true,
+  "worksheet": "README",
+  "headline_reference_status": "BLOCKED",
+  "reason": "README_HAS_NO_FINANCIAL_HEADLINES"
+}
