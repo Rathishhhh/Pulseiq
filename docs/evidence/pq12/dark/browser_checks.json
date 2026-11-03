@@ -1,0 +1,2041 @@
+{
+  "passed": true,
+  "theme": "dark",
+  "checks": {
+    "desktop_all": {
+      "kpis": [
+        "INR 139,394,278.00",
+        "INR 27,110,866.00",
+        "19.45%",
+        "52.08 days",
+        "INR 1,419,349,558.00",
+        "INR 1,150,512,648.55",
+        "INR 268,836,909.45"
+      ],
+      "charts": [
+        {
+          "traces": [
+            {
+              "x": [
+                112283412,
+                22133626,
+                0,
+                1940982,
+                3036258
+              ],
+              "y": [
+                "Not yet due / Current",
+                "0\u201330 days",
+                "31\u201360 days",
+                "61\u201390 days",
+                ">90 days"
+              ],
+              "customdata": [
+                [
+                  "INR 112,283,412.00",
+                  "80.55%",
+                  49
+                ],
+                [
+                  "INR 22,133,626.00",
+                  "15.88%",
+                  10
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 1,940,982.00",
+                  "1.39%",
+                  1
+                ],
+                [
+                  "INR 3,036,258.00",
+                  "2.18%",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{y}<br>%{customdata[0]} \u00b7 %{customdata[1]}<br>%{customdata[2]} invoices<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                121.25,
+                105.36363636363636,
+                95.625,
+                91.5,
+                89.56,
+                77.42424242424242,
+                71.14285714285714,
+                57.125,
+                56.52,
+                54.5
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "121.25",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "105.36",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "95.62",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "91.50",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "89.56",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "77.42",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "71.14",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "57.12",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "56.52",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "54.50",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                60,
+                45,
+                60,
+                60,
+                60,
+                45,
+                60,
+                45,
+                45,
+                45
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "60.00",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "45.00",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "60.00",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "60.00",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "60.00",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "45.00",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "60.00",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "45.00",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "45.00",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "45.00",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                7110208,
+                6097296,
+                3884442,
+                3632100,
+                1706870,
+                1647280,
+                1094096,
+                969912,
+                968662
+              ],
+              "y": [
+                "Marina Media Works",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Nordic Freight AB",
+                "Vaigai Foods & Beverages",
+                "Triveni Steel Industries",
+                "PeakEdge Education Pvt<br>Ltd",
+                "Tasman Retail Pty Ltd",
+                "Greenfield Realty Ltd"
+              ],
+              "customdata": [
+                [
+                  "Marina Media Works",
+                  "INR 7,110,208.00",
+                  11
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "INR 6,097,296.00",
+                  548
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "INR 3,884,442.00",
+                  12
+                ],
+                [
+                  "Nordic Freight AB",
+                  "INR 3,632,100.00",
+                  6
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "INR 1,706,870.00",
+                  18
+                ],
+                [
+                  "Triveni Steel Industries",
+                  "INR 1,647,280.00",
+                  438
+                ],
+                [
+                  "PeakEdge Education Pvt Ltd",
+                  "INR 1,094,096.00",
+                  3
+                ],
+                [
+                  "Tasman Retail Pty Ltd",
+                  "INR 969,912.00",
+                  7
+                ],
+                [
+                  "Greenfield Realty Ltd",
+                  "INR 968,662.00",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]}<br>Oldest %{customdata[2]} days past due<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                55450156.4,
+                72831547.22,
+                72924436,
+                87487517.78,
+                59702931.64,
+                93292012.96,
+                72328016.72,
+                96172729.6,
+                79953993.52,
+                65281665.84,
+                50672969.28,
+                56873404,
+                95373460.82,
+                73261410.26,
+                111828952.12,
+                113663012.32,
+                77916968.12,
+                84334373.4
+              ],
+              "customdata": [
+                "INR 55,450,156.40",
+                "INR 72,831,547.22",
+                "INR 72,924,436.00",
+                "INR 87,487,517.78",
+                "INR 59,702,931.64",
+                "INR 93,292,012.96",
+                "INR 72,328,016.72",
+                "INR 96,172,729.60",
+                "INR 79,953,993.52",
+                "INR 65,281,665.84",
+                "INR 50,672,969.28",
+                "INR 56,873,404.00",
+                "INR 95,373,460.82",
+                "INR 73,261,410.26",
+                "INR 111,828,952.12",
+                "INR 113,663,012.32",
+                "INR 77,916,968.12",
+                "INR 84,334,373.40"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                14772805.1,
+                73676419.38,
+                57466091.52,
+                68029905.35,
+                57074477.01,
+                57491477.05,
+                68381378.53,
+                61395605.22,
+                63874116.4,
+                67563339.56,
+                57998026.6,
+                60443801.11,
+                73760688.23,
+                77879171,
+                74093231.84,
+                80739137.25,
+                67188636.16,
+                68684341.24
+              ],
+              "customdata": [
+                "INR 14,772,805.10",
+                "INR 73,676,419.38",
+                "INR 57,466,091.52",
+                "INR 68,029,905.35",
+                "INR 57,074,477.01",
+                "INR 57,491,477.05",
+                "INR 68,381,378.53",
+                "INR 61,395,605.22",
+                "INR 63,874,116.40",
+                "INR 67,563,339.56",
+                "INR 57,998,026.60",
+                "INR 60,443,801.11",
+                "INR 73,760,688.23",
+                "INR 77,879,171.00",
+                "INR 74,093,231.84",
+                "INR 80,739,137.25",
+                "INR 67,188,636.16",
+                "INR 68,684,341.24"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                40677351.3,
+                -844872.16,
+                15458344.48,
+                19457612.43,
+                2628454.63,
+                35800535.91,
+                3946638.19,
+                34777124.38,
+                16079877.12,
+                -2281673.72,
+                -7325057.32,
+                -3570397.11,
+                21612772.59,
+                -4617760.74,
+                37735720.28,
+                32923875.07,
+                10728331.96,
+                15650032.16
+              ],
+              "customdata": [
+                "INR 40,677,351.30",
+                "INR -844,872.16",
+                "INR 15,458,344.48",
+                "INR 19,457,612.43",
+                "INR 2,628,454.63",
+                "INR 35,800,535.91",
+                "INR 3,946,638.19",
+                "INR 34,777,124.38",
+                "INR 16,079,877.12",
+                "INR -2,281,673.72",
+                "INR -7,325,057.32",
+                "INR -3,570,397.11",
+                "INR 21,612,772.59",
+                "INR -4,617,760.74",
+                "INR 37,735,720.28",
+                "INR 32,923,875.07",
+                "INR 10,728,331.96",
+                "INR 15,650,032.16"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>Net</extra>"
+            }
+          ],
+          "clipped": []
+        }
+      ],
+      "overflow": false,
+      "background": "rgb(14, 17, 23)",
+      "hover_verified": true,
+      "minimum_text_contrast": 10.656702669613761
+    },
+    "ageing_table": [
+      {
+        "Ageing": "Not yet due / Current",
+        "Outstanding INR": "INR 112,283,412.00",
+        "Share": "80.55%",
+        "Invoices": "49"
+      },
+      {
+        "Ageing": "0\u201330 days",
+        "Outstanding INR": "INR 22,133,626.00",
+        "Share": "15.88%",
+        "Invoices": "10"
+      },
+      {
+        "Ageing": "31\u201360 days",
+        "Outstanding INR": "INR 0.00",
+        "Share": "0.00%",
+        "Invoices": "0"
+      },
+      {
+        "Ageing": "61\u201390 days",
+        "Outstanding INR": "INR 1,940,982.00",
+        "Share": "1.39%",
+        "Invoices": "1"
+      },
+      {
+        "Ageing": ">90 days",
+        "Outstanding INR": "INR 3,036,258.00",
+        "Share": "2.18%",
+        "Invoices": "2"
+      }
+    ],
+    "collections_table": [
+      {
+        "Rank": "1",
+        "Client": "Marina Media Works",
+        "Overdue INR": "INR 7,110,208.00",
+        "Overdue share": "26.23%",
+        "Invoices": "2",
+        "Oldest days": "11"
+      },
+      {
+        "Rank": "2",
+        "Client": "Siruvani Agro Tech",
+        "Overdue INR": "INR 6,097,296.00",
+        "Overdue share": "22.49%",
+        "Invoices": "3",
+        "Oldest days": "548"
+      },
+      {
+        "Rank": "3",
+        "Client": "Kaveri Textiles Pvt Ltd",
+        "Overdue INR": "INR 3,884,442.00",
+        "Overdue share": "14.33%",
+        "Invoices": "1",
+        "Oldest days": "12"
+      },
+      {
+        "Rank": "4",
+        "Client": "Nordic Freight AB",
+        "Overdue INR": "INR 3,632,100.00",
+        "Overdue share": "13.40%",
+        "Invoices": "2",
+        "Oldest days": "6"
+      },
+      {
+        "Rank": "5",
+        "Client": "Vaigai Foods & Beverages",
+        "Overdue INR": "INR 1,706,870.00",
+        "Overdue share": "6.30%",
+        "Invoices": "1",
+        "Oldest days": "18"
+      },
+      {
+        "Rank": "6",
+        "Client": "Triveni Steel Industries",
+        "Overdue INR": "INR 1,647,280.00",
+        "Overdue share": "6.08%",
+        "Invoices": "1",
+        "Oldest days": "438"
+      },
+      {
+        "Rank": "7",
+        "Client": "PeakEdge Education Pvt Ltd",
+        "Overdue INR": "INR 1,094,096.00",
+        "Overdue share": "4.04%",
+        "Invoices": "1",
+        "Oldest days": "3"
+      },
+      {
+        "Rank": "8",
+        "Client": "Tasman Retail Pty Ltd",
+        "Overdue INR": "INR 969,912.00",
+        "Overdue share": "3.58%",
+        "Invoices": "1",
+        "Oldest days": "7"
+      },
+      {
+        "Rank": "9",
+        "Client": "Greenfield Realty Ltd",
+        "Overdue INR": "INR 968,662.00",
+        "Overdue share": "3.57%",
+        "Invoices": "1",
+        "Oldest days": "2"
+      }
+    ],
+    "september": {
+      "kpis": [
+        "INR 139,394,278.00",
+        "INR 27,110,866.00",
+        "19.45%",
+        "52.08 days",
+        "INR 84,334,373.40",
+        "INR 68,684,341.24",
+        "INR 15,650,032.16"
+      ],
+      "charts": [
+        {
+          "traces": [
+            {
+              "x": [
+                112283412,
+                22133626,
+                0,
+                1940982,
+                3036258
+              ],
+              "y": [
+                "Not yet due / Current",
+                "0\u201330 days",
+                "31\u201360 days",
+                "61\u201390 days",
+                ">90 days"
+              ],
+              "customdata": [
+                [
+                  "INR 112,283,412.00",
+                  "80.55%",
+                  49
+                ],
+                [
+                  "INR 22,133,626.00",
+                  "15.88%",
+                  10
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 1,940,982.00",
+                  "1.39%",
+                  1
+                ],
+                [
+                  "INR 3,036,258.00",
+                  "2.18%",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{y}<br>%{customdata[0]} \u00b7 %{customdata[1]}<br>%{customdata[2]} invoices<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                121.25,
+                105.36363636363636,
+                95.625,
+                91.5,
+                89.56,
+                77.42424242424242,
+                71.14285714285714,
+                57.125,
+                56.52,
+                54.5
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "121.25",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "105.36",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "95.62",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "91.50",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "89.56",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "77.42",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "71.14",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "57.12",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "56.52",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "54.50",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                60,
+                45,
+                60,
+                60,
+                60,
+                45,
+                60,
+                45,
+                45,
+                45
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "60.00",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "45.00",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "60.00",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "60.00",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "60.00",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "45.00",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "60.00",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "45.00",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "45.00",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "45.00",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                7110208,
+                6097296,
+                3884442,
+                3632100,
+                1706870,
+                1647280,
+                1094096,
+                969912,
+                968662
+              ],
+              "y": [
+                "Marina Media Works",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Nordic Freight AB",
+                "Vaigai Foods & Beverages",
+                "Triveni Steel Industries",
+                "PeakEdge Education Pvt<br>Ltd",
+                "Tasman Retail Pty Ltd",
+                "Greenfield Realty Ltd"
+              ],
+              "customdata": [
+                [
+                  "Marina Media Works",
+                  "INR 7,110,208.00",
+                  11
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "INR 6,097,296.00",
+                  548
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "INR 3,884,442.00",
+                  12
+                ],
+                [
+                  "Nordic Freight AB",
+                  "INR 3,632,100.00",
+                  6
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "INR 1,706,870.00",
+                  18
+                ],
+                [
+                  "Triveni Steel Industries",
+                  "INR 1,647,280.00",
+                  438
+                ],
+                [
+                  "PeakEdge Education Pvt Ltd",
+                  "INR 1,094,096.00",
+                  3
+                ],
+                [
+                  "Tasman Retail Pty Ltd",
+                  "INR 969,912.00",
+                  7
+                ],
+                [
+                  "Greenfield Realty Ltd",
+                  "INR 968,662.00",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]}<br>Oldest %{customdata[2]} days past due<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                84334373.4
+              ],
+              "customdata": [
+                "INR 84,334,373.40"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                68684341.24
+              ],
+              "customdata": [
+                "INR 68,684,341.24"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                15650032.16
+              ],
+              "customdata": [
+                "INR 15,650,032.16"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>Net</extra>"
+            }
+          ],
+          "clipped": []
+        }
+      ],
+      "overflow": false,
+      "background": "rgb(14, 17, 23)",
+      "hover_verified": true,
+      "minimum_text_contrast": 10.656702669613761
+    },
+    "client": {
+      "kpis": [
+        "INR 8,447,974.00",
+        "INR 0.00",
+        "0.00%",
+        "38.03 days",
+        "INR 306,911,628.00",
+        "INR 1,150,512,648.55"
+      ],
+      "charts": [
+        {
+          "traces": [
+            {
+              "x": [
+                8447974,
+                0,
+                0,
+                0,
+                0
+              ],
+              "y": [
+                "Not yet due / Current",
+                "0\u201330 days",
+                "31\u201360 days",
+                "61\u201390 days",
+                ">90 days"
+              ],
+              "customdata": [
+                [
+                  "INR 8,447,974.00",
+                  "100.00%",
+                  4
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ]
+              ],
+              "hovertemplate": "%{y}<br>%{customdata[0]} \u00b7 %{customdata[1]}<br>%{customdata[2]} invoices<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                38.03125
+              ],
+              "y": [
+                "Meridian Retail Pvt Ltd"
+              ],
+              "customdata": [
+                [
+                  "Meridian Retail Pvt Ltd",
+                  "38.03",
+                  128
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                30
+              ],
+              "y": [
+                "Meridian Retail Pvt Ltd"
+              ],
+              "customdata": [
+                [
+                  "Meridian Retail Pvt Ltd",
+                  "30.00",
+                  128
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                17027258.4,
+                10853693.1,
+                4571206.72,
+                20319919.78,
+                10498515.46,
+                15958854.54,
+                12272590,
+                13637142,
+                31375477.84,
+                18545134.88,
+                12055229.28,
+                15574112,
+                30148150.4,
+                19257859.6,
+                10302502.12,
+                29954420.36,
+                13909915.52,
+                20649646
+              ],
+              "customdata": [
+                "INR 17,027,258.40",
+                "INR 10,853,693.10",
+                "INR 4,571,206.72",
+                "INR 20,319,919.78",
+                "INR 10,498,515.46",
+                "INR 15,958,854.54",
+                "INR 12,272,590.00",
+                "INR 13,637,142.00",
+                "INR 31,375,477.84",
+                "INR 18,545,134.88",
+                "INR 12,055,229.28",
+                "INR 15,574,112.00",
+                "INR 30,148,150.40",
+                "INR 19,257,859.60",
+                "INR 10,302,502.12",
+                "INR 29,954,420.36",
+                "INR 13,909,915.52",
+                "INR 20,649,646.00"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                14772805.1,
+                73676419.38,
+                57466091.52,
+                68029905.35,
+                57074477.01,
+                57491477.05,
+                68381378.53,
+                61395605.22,
+                63874116.4,
+                67563339.56,
+                57998026.6,
+                60443801.11,
+                73760688.23,
+                77879171,
+                74093231.84,
+                80739137.25,
+                67188636.16,
+                68684341.24
+              ],
+              "customdata": [
+                "INR 14,772,805.10",
+                "INR 73,676,419.38",
+                "INR 57,466,091.52",
+                "INR 68,029,905.35",
+                "INR 57,074,477.01",
+                "INR 57,491,477.05",
+                "INR 68,381,378.53",
+                "INR 61,395,605.22",
+                "INR 63,874,116.40",
+                "INR 67,563,339.56",
+                "INR 57,998,026.60",
+                "INR 60,443,801.11",
+                "INR 73,760,688.23",
+                "INR 77,879,171.00",
+                "INR 74,093,231.84",
+                "INR 80,739,137.25",
+                "INR 67,188,636.16",
+                "INR 68,684,341.24"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        }
+      ],
+      "overflow": false,
+      "background": "rgb(14, 17, 23)",
+      "hover_verified": true,
+      "minimum_text_contrast": 10.656702669613761
+    },
+    "download_months": 18,
+    "mobile_all": {
+      "kpis": [
+        "INR 139,394,278.00",
+        "INR 27,110,866.00",
+        "19.45%",
+        "52.08 days",
+        "INR 1,419,349,558.00",
+        "INR 1,150,512,648.55",
+        "INR 268,836,909.45"
+      ],
+      "charts": [
+        {
+          "traces": [
+            {
+              "x": [
+                112283412,
+                22133626,
+                0,
+                1940982,
+                3036258
+              ],
+              "y": [
+                "Not yet due / Current",
+                "0\u201330 days",
+                "31\u201360 days",
+                "61\u201390 days",
+                ">90 days"
+              ],
+              "customdata": [
+                [
+                  "INR 112,283,412.00",
+                  "80.55%",
+                  49
+                ],
+                [
+                  "INR 22,133,626.00",
+                  "15.88%",
+                  10
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 1,940,982.00",
+                  "1.39%",
+                  1
+                ],
+                [
+                  "INR 3,036,258.00",
+                  "2.18%",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{y}<br>%{customdata[0]} \u00b7 %{customdata[1]}<br>%{customdata[2]} invoices<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                121.25,
+                105.36363636363636,
+                95.625,
+                91.5,
+                89.56,
+                77.42424242424242,
+                71.14285714285714,
+                57.125,
+                56.52,
+                54.5
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "121.25",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "105.36",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "95.62",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "91.50",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "89.56",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "77.42",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "71.14",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "57.12",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "56.52",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "54.50",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                60,
+                45,
+                60,
+                60,
+                60,
+                45,
+                60,
+                45,
+                45,
+                45
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "60.00",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "45.00",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "60.00",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "60.00",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "60.00",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "45.00",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "60.00",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "45.00",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "45.00",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "45.00",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                7110208,
+                6097296,
+                3884442,
+                3632100,
+                1706870,
+                1647280,
+                1094096,
+                969912,
+                968662
+              ],
+              "y": [
+                "Marina Media Works",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Nordic Freight AB",
+                "Vaigai Foods & Beverages",
+                "Triveni Steel Industries",
+                "PeakEdge Education Pvt<br>Ltd",
+                "Tasman Retail Pty Ltd",
+                "Greenfield Realty Ltd"
+              ],
+              "customdata": [
+                [
+                  "Marina Media Works",
+                  "INR 7,110,208.00",
+                  11
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "INR 6,097,296.00",
+                  548
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "INR 3,884,442.00",
+                  12
+                ],
+                [
+                  "Nordic Freight AB",
+                  "INR 3,632,100.00",
+                  6
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "INR 1,706,870.00",
+                  18
+                ],
+                [
+                  "Triveni Steel Industries",
+                  "INR 1,647,280.00",
+                  438
+                ],
+                [
+                  "PeakEdge Education Pvt Ltd",
+                  "INR 1,094,096.00",
+                  3
+                ],
+                [
+                  "Tasman Retail Pty Ltd",
+                  "INR 969,912.00",
+                  7
+                ],
+                [
+                  "Greenfield Realty Ltd",
+                  "INR 968,662.00",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]}<br>Oldest %{customdata[2]} days past due<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                55450156.4,
+                72831547.22,
+                72924436,
+                87487517.78,
+                59702931.64,
+                93292012.96,
+                72328016.72,
+                96172729.6,
+                79953993.52,
+                65281665.84,
+                50672969.28,
+                56873404,
+                95373460.82,
+                73261410.26,
+                111828952.12,
+                113663012.32,
+                77916968.12,
+                84334373.4
+              ],
+              "customdata": [
+                "INR 55,450,156.40",
+                "INR 72,831,547.22",
+                "INR 72,924,436.00",
+                "INR 87,487,517.78",
+                "INR 59,702,931.64",
+                "INR 93,292,012.96",
+                "INR 72,328,016.72",
+                "INR 96,172,729.60",
+                "INR 79,953,993.52",
+                "INR 65,281,665.84",
+                "INR 50,672,969.28",
+                "INR 56,873,404.00",
+                "INR 95,373,460.82",
+                "INR 73,261,410.26",
+                "INR 111,828,952.12",
+                "INR 113,663,012.32",
+                "INR 77,916,968.12",
+                "INR 84,334,373.40"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                14772805.1,
+                73676419.38,
+                57466091.52,
+                68029905.35,
+                57074477.01,
+                57491477.05,
+                68381378.53,
+                61395605.22,
+                63874116.4,
+                67563339.56,
+                57998026.6,
+                60443801.11,
+                73760688.23,
+                77879171,
+                74093231.84,
+                80739137.25,
+                67188636.16,
+                68684341.24
+              ],
+              "customdata": [
+                "INR 14,772,805.10",
+                "INR 73,676,419.38",
+                "INR 57,466,091.52",
+                "INR 68,029,905.35",
+                "INR 57,074,477.01",
+                "INR 57,491,477.05",
+                "INR 68,381,378.53",
+                "INR 61,395,605.22",
+                "INR 63,874,116.40",
+                "INR 67,563,339.56",
+                "INR 57,998,026.60",
+                "INR 60,443,801.11",
+                "INR 73,760,688.23",
+                "INR 77,879,171.00",
+                "INR 74,093,231.84",
+                "INR 80,739,137.25",
+                "INR 67,188,636.16",
+                "INR 68,684,341.24"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Apr 2025",
+                "May 2025",
+                "Jun 2025",
+                "Jul 2025",
+                "Aug 2025",
+                "Sep 2025",
+                "Oct 2025",
+                "Nov 2025",
+                "Dec 2025",
+                "Jan 2026",
+                "Feb 2026",
+                "Mar 2026",
+                "Apr 2026",
+                "May 2026",
+                "Jun 2026",
+                "Jul 2026",
+                "Aug 2026",
+                "Sep 2026"
+              ],
+              "y": [
+                40677351.3,
+                -844872.16,
+                15458344.48,
+                19457612.43,
+                2628454.63,
+                35800535.91,
+                3946638.19,
+                34777124.38,
+                16079877.12,
+                -2281673.72,
+                -7325057.32,
+                -3570397.11,
+                21612772.59,
+                -4617760.74,
+                37735720.28,
+                32923875.07,
+                10728331.96,
+                15650032.16
+              ],
+              "customdata": [
+                "INR 40,677,351.30",
+                "INR -844,872.16",
+                "INR 15,458,344.48",
+                "INR 19,457,612.43",
+                "INR 2,628,454.63",
+                "INR 35,800,535.91",
+                "INR 3,946,638.19",
+                "INR 34,777,124.38",
+                "INR 16,079,877.12",
+                "INR -2,281,673.72",
+                "INR -7,325,057.32",
+                "INR -3,570,397.11",
+                "INR 21,612,772.59",
+                "INR -4,617,760.74",
+                "INR 37,735,720.28",
+                "INR 32,923,875.07",
+                "INR 10,728,331.96",
+                "INR 15,650,032.16"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>Net</extra>"
+            }
+          ],
+          "clipped": []
+        }
+      ],
+      "overflow": false,
+      "background": "rgb(14, 17, 23)",
+      "hover_verified": true,
+      "minimum_text_contrast": 10.656702669613761
+    },
+    "mobile_september": {
+      "kpis": [
+        "INR 139,394,278.00",
+        "INR 27,110,866.00",
+        "19.45%",
+        "52.08 days",
+        "INR 84,334,373.40",
+        "INR 68,684,341.24",
+        "INR 15,650,032.16"
+      ],
+      "charts": [
+        {
+          "traces": [
+            {
+              "x": [
+                112283412,
+                22133626,
+                0,
+                1940982,
+                3036258
+              ],
+              "y": [
+                "Not yet due / Current",
+                "0\u201330 days",
+                "31\u201360 days",
+                "61\u201390 days",
+                ">90 days"
+              ],
+              "customdata": [
+                [
+                  "INR 112,283,412.00",
+                  "80.55%",
+                  49
+                ],
+                [
+                  "INR 22,133,626.00",
+                  "15.88%",
+                  10
+                ],
+                [
+                  "INR 0.00",
+                  "0.00%",
+                  0
+                ],
+                [
+                  "INR 1,940,982.00",
+                  "1.39%",
+                  1
+                ],
+                [
+                  "INR 3,036,258.00",
+                  "2.18%",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{y}<br>%{customdata[0]} \u00b7 %{customdata[1]}<br>%{customdata[2]} invoices<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                121.25,
+                105.36363636363636,
+                95.625,
+                91.5,
+                89.56,
+                77.42424242424242,
+                71.14285714285714,
+                57.125,
+                56.52,
+                54.5
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "121.25",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "105.36",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "95.62",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "91.50",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "89.56",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "77.42",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "71.14",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "57.12",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "56.52",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "54.50",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                60,
+                45,
+                60,
+                60,
+                60,
+                45,
+                60,
+                45,
+                45,
+                45
+              ],
+              "y": [
+                "Triveni Steel Industries",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Gulf Mercantile LLC",
+                "Zephyr Hospitality Group",
+                "Vaigai Foods & Beverages",
+                "Indus Power Utilities",
+                "Rheinwerk Systems GmbH",
+                "Coromandel Auto<br>Components",
+                "NorthStar Telecom Ltd"
+              ],
+              "customdata": [
+                [
+                  "Triveni Steel Industries",
+                  "60.00",
+                  12
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "45.00",
+                  11
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "60.00",
+                  40
+                ],
+                [
+                  "Gulf Mercantile LLC",
+                  "60.00",
+                  8
+                ],
+                [
+                  "Zephyr Hospitality Group",
+                  "60.00",
+                  25
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "45.00",
+                  33
+                ],
+                [
+                  "Indus Power Utilities",
+                  "60.00",
+                  14
+                ],
+                [
+                  "Rheinwerk Systems GmbH",
+                  "45.00",
+                  16
+                ],
+                [
+                  "Coromandel Auto Components",
+                  "45.00",
+                  25
+                ],
+                [
+                  "NorthStar Telecom Ltd",
+                  "45.00",
+                  42
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]} days \u00b7 %{customdata[2]} settled invoices<extra>%{fullData.name}</extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                7110208,
+                6097296,
+                3884442,
+                3632100,
+                1706870,
+                1647280,
+                1094096,
+                969912,
+                968662
+              ],
+              "y": [
+                "Marina Media Works",
+                "Siruvani Agro Tech",
+                "Kaveri Textiles Pvt Ltd",
+                "Nordic Freight AB",
+                "Vaigai Foods & Beverages",
+                "Triveni Steel Industries",
+                "PeakEdge Education Pvt<br>Ltd",
+                "Tasman Retail Pty Ltd",
+                "Greenfield Realty Ltd"
+              ],
+              "customdata": [
+                [
+                  "Marina Media Works",
+                  "INR 7,110,208.00",
+                  11
+                ],
+                [
+                  "Siruvani Agro Tech",
+                  "INR 6,097,296.00",
+                  548
+                ],
+                [
+                  "Kaveri Textiles Pvt Ltd",
+                  "INR 3,884,442.00",
+                  12
+                ],
+                [
+                  "Nordic Freight AB",
+                  "INR 3,632,100.00",
+                  6
+                ],
+                [
+                  "Vaigai Foods & Beverages",
+                  "INR 1,706,870.00",
+                  18
+                ],
+                [
+                  "Triveni Steel Industries",
+                  "INR 1,647,280.00",
+                  438
+                ],
+                [
+                  "PeakEdge Education Pvt Ltd",
+                  "INR 1,094,096.00",
+                  3
+                ],
+                [
+                  "Tasman Retail Pty Ltd",
+                  "INR 969,912.00",
+                  7
+                ],
+                [
+                  "Greenfield Realty Ltd",
+                  "INR 968,662.00",
+                  2
+                ]
+              ],
+              "hovertemplate": "%{customdata[0]}<br>%{customdata[1]}<br>Oldest %{customdata[2]} days past due<extra></extra>"
+            }
+          ],
+          "clipped": []
+        },
+        {
+          "traces": [
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                84334373.4
+              ],
+              "customdata": [
+                "INR 84,334,373.40"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                68684341.24
+              ],
+              "customdata": [
+                "INR 68,684,341.24"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>%{fullData.name}</extra>"
+            },
+            {
+              "x": [
+                "Sep 2026"
+              ],
+              "y": [
+                15650032.16
+              ],
+              "customdata": [
+                "INR 15,650,032.16"
+              ],
+              "hovertemplate": "%{x}<br>%{customdata}<extra>Net</extra>"
+            }
+          ],
+          "clipped": []
+        }
+      ],
+      "overflow": false,
+      "background": "rgb(14, 17, 23)",
+      "hover_verified": true,
+      "minimum_text_contrast": 10.656702669613761
+    }
+  },
+  "browser_errors": []
+}

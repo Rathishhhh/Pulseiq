@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "branch": "main",
+  "tracked_files": 306,
+  "historical_private_files": 84,
+  "changed_preexisting_files": [
+    "README.md",
+    "app.py"
+  ],
+  "retained_disclosure_rows": 4576,
+  "current_disclosure_rows": 4624,
+  "added_disclosure_rows": 48,
+  "disclosure_state_unchanged": false
+}
