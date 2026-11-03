@@ -1,0 +1,47 @@
+{
+  "focused": {
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 42,
+    "seconds": 15.169,
+    "command": ".venv\\Scripts\\python.exe -m pytest tests/test_profit_loss.py -q --junitxml=data/logs/pq11/focused_acceptance.xml",
+    "exit_code": 0
+  },
+  "full": {
+    "tests": 1214,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 1214,
+    "seconds": 1949.552,
+    "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=data/logs/pq11/regression_resumed.xml",
+    "exit_code": 0
+  },
+  "independent_command": ".venv\\Scripts\\python.exe scripts/verify_pq11.py",
+  "independent_exit_code": 0,
+  "independent_comparisons": 19858,
+  "independent_mismatches": 0,
+  "pip_check_exit_code": 0,
+  "git_diff_check_exit_code": 0,
+  "interrupted_runs": [
+    "regression.log: stopped before completion for final presentation changes",
+    "regression_release.log: power-cut interruption; no completed JUnit result"
+  ],
+  "chronology": "The resumed full regression verifies all existing tests and 42 PQ-11 tests. The final focused run additionally verifies the explicit C02/C08 dependency guards added while regression was running; prior-task code is unchanged.",
+  "browser": {
+    "light": true,
+    "dark": true,
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "errors": 0
+  },
+  "visual_inspection": {
+    "light_desktop": true,
+    "light_mobile": true,
+    "dark_desktop": true,
+    "dark_mobile": true,
+    "notes": "No chart/date-label overlap or page overflow. Wide evidence tables use internal horizontal scrolling on phones."
+  }
+}

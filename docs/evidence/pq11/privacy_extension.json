@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "existing_payroll_atoms": 180,
+  "existing_role_month_blocks": 558,
+  "minimum_block_employees": 5,
+  "protected_payroll_records_checked": 7340,
+  "source_rows_changed": 0,
+  "history_rows_changed": 0,
+  "method": "For each protected record, a joint cent transfer with another contributor in its existing approved role-month block changes individual fixed/gross/net/employer pay while preserving all old payroll aggregates and every new company-month ledger category/P&L observation. Counts, overtime, variable pay, PF, ESI, bills and vendors remain fixed.",
+  "scope": "Preserves existing individual gross/net/employer-pay uncertainty; company financial account lines retain their published classification and are not given an invented recipient minimum."
+}

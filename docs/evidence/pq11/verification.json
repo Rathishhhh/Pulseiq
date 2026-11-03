@@ -1,0 +1,535 @@
+{
+  "passed": true,
+  "comparisons": 19858,
+  "mismatches": 0,
+  "categories": {
+    "independent_corrected_source_line": 1789,
+    "ledger_posting_date_consistency": 6784,
+    "ledger_date_key": 6784,
+    "individual_bill_link_cardinality": 501,
+    "individual_bill_ex_gst": 501,
+    "individual_bill_date": 501,
+    "independent_governed_m18": 18,
+    "scope_revenue": 19,
+    "scope_other_income": 19,
+    "scope_expenses": 19,
+    "scope_profit": 19,
+    "scope_margin_pct": 19,
+    "pnl_revenue": 19,
+    "pnl_other_income": 19,
+    "pnl_expenses": 19,
+    "pnl_profit": 19,
+    "pnl_margin_pct": 19,
+    "categories_ranking": 19,
+    "categories_amount": 349,
+    "categories_share": 349,
+    "bill_categories_ranking": 19,
+    "bill_categories_amount": 216,
+    "bill_categories_share": 216,
+    "vendors_ranking": 19,
+    "vendors_amount": 385,
+    "vendors_share": 385,
+    "vendor_name": 385,
+    "top_ten_complete": 19,
+    "bill_overlap_control": 19,
+    "missing_reference_is_blocked": 19,
+    "three_findings": 19,
+    "three_hypotheses": 19,
+    "all_category_total": 19,
+    "category_change_ranking": 17,
+    "category_change_amount": 317
+  },
+  "verified_months": [
+    {
+      "period": "2025-04",
+      "revenue": "71075300.0",
+      "other_income": "0",
+      "expenses": "64761237.08",
+      "profit": "6314062.92",
+      "margin_pct": "8.883624719135902345821966281",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-05",
+      "revenue": "60215000.0",
+      "other_income": "0",
+      "expenses": "48380383.02",
+      "profit": "11834616.98",
+      "margin_pct": "19.65393503279913642780038196",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-06",
+      "revenue": "70527700.0",
+      "other_income": "177726.0",
+      "expenses": "54350743.35",
+      "profit": "16354682.65",
+      "margin_pct": "23.18902027146780626619044716",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-07",
+      "revenue": "56760900.0",
+      "other_income": "0",
+      "expenses": "52066798.81",
+      "profit": "4694101.19",
+      "margin_pct": "8.269955532769917319845175112",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-08",
+      "revenue": "63105200.0",
+      "other_income": "0",
+      "expenses": "50541083.75",
+      "profit": "12564116.25",
+      "margin_pct": "19.90979546851923454802456850",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-09",
+      "revenue": "66995500.0",
+      "other_income": "309626.0",
+      "expenses": "55415297.73",
+      "profit": "11889828.27",
+      "margin_pct": "17.74720431969311371659290549",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-10",
+      "revenue": "68380100.0",
+      "other_income": "0",
+      "expenses": "55731128.42",
+      "profit": "12648971.58",
+      "margin_pct": "18.49803024564164135472162223",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-11",
+      "revenue": "63200000.0",
+      "other_income": "0",
+      "expenses": "51932098.20",
+      "profit": "11267901.80",
+      "margin_pct": "17.82895854430379746835443038",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2025-12",
+      "revenue": "66393200.0",
+      "other_income": "266611.0",
+      "expenses": "56286760.26",
+      "profit": "10373050.74",
+      "margin_pct": "15.62366438129206003024406114",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-01",
+      "revenue": "62791500.0",
+      "other_income": "0",
+      "expenses": "53470781.90",
+      "profit": "9320718.10",
+      "margin_pct": "14.84391693143180207512163271",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-02",
+      "revenue": "64840700.0",
+      "other_income": "0",
+      "expenses": "52423992.71",
+      "profit": "12416707.29",
+      "margin_pct": "19.14955774690896304327374627",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-03",
+      "revenue": "74883800.0",
+      "other_income": "237672.0",
+      "expenses": "59644117.23",
+      "profit": "15477354.77",
+      "margin_pct": "20.66849541556384692016163710",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-04",
+      "revenue": "83447700.0",
+      "other_income": "0",
+      "expenses": "71999728.50",
+      "profit": "11447971.50",
+      "margin_pct": "13.71873820368925686388001107",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-05",
+      "revenue": "73039200.0",
+      "other_income": "0",
+      "expenses": "58419446.74",
+      "profit": "14619753.26",
+      "margin_pct": "20.01631077558352227297122641",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-06",
+      "revenue": "81787200.0",
+      "other_income": "400322.0",
+      "expenses": "65229001.35",
+      "profit": "16958520.65",
+      "margin_pct": "20.73493242218831308566621672",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-07",
+      "revenue": "70034000.0",
+      "other_income": "0",
+      "expenses": "60645396.26",
+      "profit": "9388603.74",
+      "margin_pct": "13.40577967844189964874203958",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-08",
+      "revenue": "81459400.0",
+      "other_income": "0",
+      "expenses": "59332753.24",
+      "profit": "22126646.76",
+      "margin_pct": "27.16279123096904715723415591",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "2026-09",
+      "revenue": "80268200.0",
+      "other_income": "333495.0",
+      "expenses": "65615715.87",
+      "profit": "14985979.13",
+      "margin_pct": "18.66988312930899160564208491",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    },
+    {
+      "period": "all",
+      "revenue": "1259204600.0",
+      "other_income": "1725452.0",
+      "expenses": "1036246464.42",
+      "profit": "224683587.58",
+      "margin_pct": "17.84329469412675271357807937",
+      "money_difference": "0",
+      "margin_difference": "0",
+      "status": "PASS"
+    }
+  ],
+  "governed_m18_float_residuals": [
+    {
+      "month": "2025-04",
+      "difference_pp": "-3.45821966281E-16"
+    },
+    {
+      "month": "2025-05",
+      "difference_pp": "-4.2780038196E-16"
+    },
+    {
+      "month": "2025-06",
+      "difference_pp": "1.73380955284E-15"
+    },
+    {
+      "month": "2025-07",
+      "difference_pp": "-3.19845175112E-16"
+    },
+    {
+      "month": "2025-08",
+      "difference_pp": "4.5197543150E-16"
+    },
+    {
+      "month": "2025-09",
+      "difference_pp": "1.28340709451E-15"
+    },
+    {
+      "month": "2025-10",
+      "difference_pp": "-1.35472162223E-15"
+    },
+    {
+      "month": "2025-11",
+      "difference_pp": "2.53164556962E-15"
+    },
+    {
+      "month": "2025-12",
+      "difference_pp": "-3.024406114E-17"
+    },
+    {
+      "month": "2026-01",
+      "difference_pp": "9.2487836729E-16"
+    },
+    {
+      "month": "2026-02",
+      "difference_pp": "1.95672625373E-15"
+    },
+    {
+      "month": "2026-03",
+      "difference_pp": "7.983836290E-17"
+    },
+    {
+      "month": "2026-04",
+      "difference_pp": "1.13611998893E-15"
+    },
+    {
+      "month": "2026-05",
+      "difference_pp": "7.2702877359E-16"
+    },
+    {
+      "month": "2026-06",
+      "difference_pp": "-3.08566621672E-15"
+    },
+    {
+      "month": "2026-07",
+      "difference_pp": "-6.4874203958E-16"
+    },
+    {
+      "month": "2026-08",
+      "difference_pp": "2.84276584409E-15"
+    },
+    {
+      "month": "2026-09",
+      "difference_pp": "3.9435791509E-16"
+    }
+  ],
+  "maximum_governed_m18_float_difference_pp": "3.08566621672E-15",
+  "internal_reconciliation_status": "PASS",
+  "readme_headline_status": "BLOCKED",
+  "full_scope_totals": {
+    "revenue": "1259204600.00",
+    "other_income": "1725452.00",
+    "expenses": "1036246464.42",
+    "profit": "224683587.58",
+    "margin_pct": "17.84329469412675271357807937"
+  },
+  "september_totals": {
+    "revenue": "80268200.00",
+    "other_income": "333495.00",
+    "expenses": "65615715.87",
+    "profit": "14985979.13",
+    "margin_pct": "18.66988312930899160564208491"
+  },
+  "source_counts": {
+    "fact_ledger": 6784,
+    "dim_account": 47,
+    "fact_expense": 501,
+    "dim_vendor": 30
+  },
+  "reporting_audit": {
+    "dim_account": 47,
+    "dim_vendor": 30,
+    "fact_ledger": 6784,
+    "fact_expense": 501,
+    "heading_ledger_rows_excluded": 0,
+    "pnl_ledger_rows_used": 1789,
+    "balance_sheet_rows_outside_pnl": 4995,
+    "unmapped_vendor_bills": 0,
+    "unmapped_category_bills": 0,
+    "bill_ledger_exceptions": 0
+  },
+  "readme": {
+    "status": "BLOCKED",
+    "reason": "README_HAS_NO_FINANCIAL_HEADLINES",
+    "financial_headlines": [],
+    "headline_rows": [
+      {
+        "row": 18,
+        "item": "Employees / history versions",
+        "value": "745 employees, 1,606 dimension versions (SCD Type 2)"
+      },
+      {
+        "row": 19,
+        "item": "Payroll fact",
+        "value": "7,344 rows (7,340 clean + 4 planted bad rows), 18 months"
+      },
+      {
+        "row": 20,
+        "item": "Attendance fact",
+        "value": "7,343 employee-month rows"
+      },
+      {
+        "row": 21,
+        "item": "Ledger fact",
+        "value": "6,784 journal lines"
+      },
+      {
+        "row": 22,
+        "item": "Invoices / expenses",
+        "value": "743 invoices, 501 expense bills"
+      },
+      {
+        "row": 23,
+        "item": "Tasks (sample board feed)",
+        "value": "28,868 tasks, 16 teams, 38 two-week sprints"
+      },
+      {
+        "row": 24,
+        "item": "Headcount history",
+        "value": "81 months by department (Jan 2020 to Sep 2026)"
+      },
+      {
+        "row": 25,
+        "item": "Metrics defined",
+        "value": "28 metrics in metric_dictionary"
+      },
+      {
+        "row": 26,
+        "item": "Quality checks",
+        "value": "14 checks in dq_checks_catalog"
+      },
+      {
+        "row": 27,
+        "item": "Planted problems",
+        "value": "11 (listed in dq_known_issues, to open after your own checks)"
+      }
+    ],
+    "worksheet": "README",
+    "reference_period": null,
+    "reference_currency": null,
+    "note": "No comparable financial amount, reporting period and definition are supplied. Finance reference required. No locked validation material was accessed."
+  },
+  "september_findings": [
+    "Aug 2026 \u2192 Sep 2026: service revenue changed by INR -1,191,200.00; net profit / service revenue moved from 27.16% to 18.67% (-8.49 pp). Compare cost growth before attributing the change to pricing or efficiency.",
+    "Sep 2026: Marina Business Park LLP leads vendor-bill spending at INR 2,074,800.00, 21.31% of all selected bills before GST. This concentration identifies a contract to review; it does not prove overpricing.",
+    "Sep 2026: top 10 vendors total INR 8,534,250.00 (87.64% of bill spending) versus total ledger expenses INR 65,615,715.87. Largest ledger category: Salaries & Wages at INR 49,168,204.89. Vendor bills cover only part of expenses; payroll, depreciation and adjustments require separate cost review."
+  ],
+  "hypotheses": [
+    {
+      "cause": "Delivery costs outpace sales",
+      "why": "Higher staffing cost or purchased services can absorb extra revenue.",
+      "data": "Employee/run costs, contractor hours and rates, project-level revenue, billable hours and utilization.",
+      "method": "Compare month-over-month cost growth with revenue; separate headcount, pay-rate and utilization effects.",
+      "support": "Partial: monthly ledger cost and service revenue are available; project utilization and contractor hours are absent."
+    },
+    {
+      "cause": "Sales shift toward lower-margin work",
+      "why": "More low-price or expensive-to-deliver work can dilute the overall profit ratio.",
+      "data": "Invoice service line, quantities, price/discount history, and matched project/client delivery costs.",
+      "method": "Bridge revenue mix, price and unit cost using consistent project attribution; test within each service line.",
+      "support": "Partial: M16 separates four service lines; matched project costs, quantities and discount history are absent."
+    },
+    {
+      "cause": "Overheads rise or prior-period credits reverse",
+      "why": "Cloud, rent, professional fees or a one-off reversal can offset sales growth.",
+      "data": "Account-month ledger, vendor bills, accrual/reversal links, usage quantities, contract rates and period-allocation schedules.",
+      "method": "Bridge account-level expense changes; inspect negative adjustments and compare normalized recurring costs.",
+      "support": "Partial: account changes, vendor bills and manual reversals are visible; usage, contract rates and allocation evidence are absent."
+    }
+  ],
+  "top_ten_all_months": [
+    {
+      "vendor_id": "V-001",
+      "vendor_name": "Skyline Realty Holdings",
+      "amount": "16879440",
+      "source_rows": 22,
+      "rank": 1,
+      "share_pct": "10.03259930269932829875884665"
+    },
+    {
+      "vendor_id": "V-009",
+      "vendor_name": "StratoHost Infrastructure",
+      "amount": "14202760",
+      "source_rows": 17,
+      "rank": 2,
+      "share_pct": "8.441666315494229191755188372"
+    },
+    {
+      "vendor_id": "V-008",
+      "vendor_name": "NimbusCloud Services",
+      "amount": "13731920",
+      "source_rows": 19,
+      "rank": 3,
+      "share_pct": "8.161814077761048959698460462"
+    },
+    {
+      "vendor_id": "V-003",
+      "vendor_name": "Marina Business Park LLP",
+      "amount": "12085460",
+      "source_rows": 18,
+      "rank": 4,
+      "share_pct": "7.183210910361992114757248511"
+    },
+    {
+      "vendor_id": "V-018",
+      "vendor_name": "BrandBridge Agency",
+      "amount": "9578240",
+      "source_rows": 15,
+      "rank": 5,
+      "share_pct": "5.692999527536862258718531854"
+    },
+    {
+      "vendor_id": "V-002",
+      "vendor_name": "Garden City Workspaces",
+      "amount": "9189310",
+      "source_rows": 14,
+      "rank": 6,
+      "share_pct": "5.461831974182079768586378286"
+    },
+    {
+      "vendor_id": "V-017",
+      "vendor_name": "PixelPulse Media",
+      "amount": "7696100",
+      "source_rows": 16,
+      "rank": 7,
+      "share_pct": "4.574315705586459060257802373"
+    },
+    {
+      "vendor_id": "V-028",
+      "vendor_name": "Medicare Group Health Cover",
+      "amount": "6645690",
+      "source_rows": 8,
+      "rank": 8,
+      "share_pct": "3.949985595491076663786161127"
+    },
+    {
+      "vendor_id": "V-020",
+      "vendor_name": "Ledger & Co Chartered Accountants",
+      "amount": "6527530",
+      "source_rows": 12,
+      "rank": 9,
+      "share_pct": "3.879755070449549656268059501"
+    },
+    {
+      "vendor_id": "V-013",
+      "vendor_name": "DataLens Analytics Licences",
+      "amount": "5886650",
+      "source_rows": 18,
+      "rank": 10,
+      "share_pct": "3.498836494885790104996893536"
+    }
+  ],
+  "all_vendor_bill_total": "168245930",
+  "ledger_outside_bills": "868000534.42"
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "changed_preexisting_files": [
+    "README.md"
+  ],
+  "old_private_files": 81,
+  "tracked_files_checked": 269,
+  "old_privacy_rows_preserved": 4528,
+  "privacy_state_unchanged": false,
+  "branch": "pq-11-profit-loss-expenses",
+  "git_changed_preexisting_files": [
+    "README.md",
+    "app.py"
+  ]
+}

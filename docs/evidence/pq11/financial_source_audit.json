@@ -1,0 +1,1240 @@
+{
+  "passed": true,
+  "generation": "23d7d78480a24711882d4d9cd5ba42b8",
+  "prior_generation": "bfb1a13c4d31441d8947fe238f3eab54",
+  "prior_evaluated_at": "2026-10-30T04:04:41.858611+00:00",
+  "correction_version": "pq06-corrections-v2",
+  "root_cause": "EXISTING_SOURCE_CORROBORATED_PAIRED_PAYROLL_POSTING_CORRECTION",
+  "workbook_june": {
+    "revenue": "81787200",
+    "other_income": "400322",
+    "expenses": "65247451.35",
+    "profit": "16940070.65",
+    "margin_pct": "20.71237388002034548193360330"
+  },
+  "validated_june": {
+    "revenue": "81787200.00",
+    "other_income": "400322.00",
+    "expenses": "65229001.35",
+    "profit": "16958520.65",
+    "margin_pct": "20.73493242218831308566621672"
+  },
+  "workbook_all": {
+    "revenue": "1259204600",
+    "other_income": "1725452",
+    "expenses": "1036264914.42",
+    "profit": "224665137.58",
+    "margin_pct": "17.84182948346916775875818751"
+  },
+  "validated_all": {
+    "revenue": "1259204600.00",
+    "other_income": "1725452.00",
+    "expenses": "1036246464.42",
+    "profit": "224683587.58",
+    "margin_pct": "17.84329469412675271357807937"
+  },
+  "changed_financial_fields": [
+    {
+      "line_id": "JL-005614",
+      "field": "debit",
+      "original": "19891524.18",
+      "validated": "19873074.18"
+    },
+    {
+      "line_id": "JL-005614",
+      "field": "signed_amount_debit_positive",
+      "original": "19891524.18",
+      "validated": "19873074.18"
+    },
+    {
+      "line_id": "JL-005643",
+      "field": "credit",
+      "original": "47061928.45",
+      "validated": "47043478.45"
+    },
+    {
+      "line_id": "JL-005643",
+      "field": "signed_amount_debit_positive",
+      "original": "-47061928.45",
+      "validated": "-47043478.45"
+    }
+  ],
+  "correction_events": [
+    {
+      "table_name": "fact_ledger",
+      "record_id": "JL-005614",
+      "field_name": "debit",
+      "action": "CORRECTED",
+      "original_json": "\"19891524.18\"",
+      "transformed_json": "\"19873074.18\"",
+      "rule": "PAYROLL_RUN_COMPONENT_CORROBORATION",
+      "proof_json": "{\"run_id\": \"PR-2026-06\", \"entry_id\": \"JE-002094\", \"component\": \"earned_fixed_pay\", \"expected\": \"19873074.18\", \"observed\": \"19891524.18\", \"paired_delta\": \"18450.00\", \"other_posting_components\": \"RECONCILED\", \"original_journal_balanced\": true}"
+    },
+    {
+      "table_name": "fact_ledger",
+      "record_id": "JL-005643",
+      "field_name": "credit",
+      "action": "CORRECTED",
+      "original_json": "\"47061928.45\"",
+      "transformed_json": "\"47043478.45\"",
+      "rule": "PAYROLL_RUN_COMPONENT_CORROBORATION",
+      "proof_json": "{\"run_id\": \"PR-2026-06\", \"entry_id\": \"JE-002094\", \"component\": \"net_pay\", \"expected\": \"47043478.45\", \"observed\": \"47061928.45\", \"paired_delta\": \"18450.00\", \"other_posting_components\": \"RECONCILED\", \"original_journal_balanced\": true}"
+    }
+  ],
+  "independent_journal_component_checks": [
+    {
+      "account_code": "5001",
+      "department": "D00",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 1,
+      "ledger_lines": [
+        "JL-005612"
+      ],
+      "workbook_posting": "503438",
+      "payroll_expected": "503438",
+      "validated_posting": "503438.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5001",
+      "department": "D01",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 159,
+      "ledger_lines": [
+        "JL-005614"
+      ],
+      "workbook_posting": "19891524.18",
+      "payroll_expected": "19873074.18",
+      "validated_posting": "19873074.18",
+      "original_difference": "18450.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D02",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 27,
+      "ledger_lines": [
+        "JL-005617"
+      ],
+      "workbook_posting": "4185533.02",
+      "payroll_expected": "4185533.02",
+      "validated_posting": "4185533.02",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D03",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 49,
+      "ledger_lines": [
+        "JL-005619"
+      ],
+      "workbook_posting": "5998162.44",
+      "payroll_expected": "5998162.44",
+      "validated_posting": "5998162.44",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D04",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 48,
+      "ledger_lines": [
+        "JL-005621"
+      ],
+      "workbook_posting": "5973666.34",
+      "payroll_expected": "5973666.34",
+      "validated_posting": "5973666.34",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D05",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 13,
+      "ledger_lines": [
+        "JL-005624"
+      ],
+      "workbook_posting": "1359628.8",
+      "payroll_expected": "1359628.80",
+      "validated_posting": "1359628.80",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D06",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 55,
+      "ledger_lines": [
+        "JL-005626"
+      ],
+      "workbook_posting": "2646988.19",
+      "payroll_expected": "2646988.19",
+      "validated_posting": "2646988.19",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D07",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 18,
+      "ledger_lines": [
+        "JL-005631"
+      ],
+      "workbook_posting": "1406297.16",
+      "payroll_expected": "1406297.16",
+      "validated_posting": "1406297.16",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D08",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 16,
+      "ledger_lines": [
+        "JL-005635"
+      ],
+      "workbook_posting": "2315522.98",
+      "payroll_expected": "2315522.98",
+      "validated_posting": "2315522.98",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D09",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 26,
+      "ledger_lines": [
+        "JL-005638"
+      ],
+      "workbook_posting": "2094516.7",
+      "payroll_expected": "2094516.70",
+      "validated_posting": "2094516.70",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5001",
+      "department": "D10",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 9,
+      "ledger_lines": [
+        "JL-005641"
+      ],
+      "workbook_posting": "1272956.27",
+      "payroll_expected": "1272956.27",
+      "validated_posting": "1272956.27",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5002",
+      "department": "D06",
+      "component": "overtime_pay",
+      "source_payroll_rows": 55,
+      "ledger_lines": [
+        "JL-005627"
+      ],
+      "workbook_posting": "79268.31",
+      "payroll_expected": "79268.31",
+      "validated_posting": "79268.31",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5002",
+      "department": "D07",
+      "component": "overtime_pay",
+      "source_payroll_rows": 18,
+      "ledger_lines": [
+        "JL-005632"
+      ],
+      "workbook_posting": "32658.75",
+      "payroll_expected": "32658.75",
+      "validated_posting": "32658.75",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5002",
+      "department": "D08",
+      "component": "overtime_pay",
+      "source_payroll_rows": 16,
+      "ledger_lines": [
+        "JL-005636"
+      ],
+      "workbook_posting": "16314.29",
+      "payroll_expected": "16314.29",
+      "validated_posting": "16314.29",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5002",
+      "department": "D09",
+      "component": "overtime_pay",
+      "source_payroll_rows": 26,
+      "ledger_lines": [
+        "JL-005639"
+      ],
+      "workbook_posting": "38413.07",
+      "payroll_expected": "38413.07",
+      "validated_posting": "38413.07",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5003",
+      "department": "D01",
+      "component": "variable_pay",
+      "source_payroll_rows": 159,
+      "ledger_lines": [
+        "JL-005615"
+      ],
+      "workbook_posting": "10000",
+      "payroll_expected": "10000",
+      "validated_posting": "10000.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5003",
+      "department": "D04",
+      "component": "variable_pay",
+      "source_payroll_rows": 48,
+      "ledger_lines": [
+        "JL-005622"
+      ],
+      "workbook_posting": "6140425.07",
+      "payroll_expected": "6140425.07",
+      "validated_posting": "6140425.07",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5003",
+      "department": "D06",
+      "component": "variable_pay",
+      "source_payroll_rows": 55,
+      "ledger_lines": [
+        "JL-005628"
+      ],
+      "workbook_posting": "15000",
+      "payroll_expected": "15000",
+      "validated_posting": "15000.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5003",
+      "department": "D07",
+      "component": "variable_pay",
+      "source_payroll_rows": 18,
+      "ledger_lines": [
+        "JL-005633"
+      ],
+      "workbook_posting": "10000",
+      "payroll_expected": "10000",
+      "validated_posting": "10000.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5004",
+      "department": "D00",
+      "component": "pf_employer",
+      "source_payroll_rows": 1,
+      "ledger_lines": [
+        "JL-005613"
+      ],
+      "workbook_posting": "1800",
+      "payroll_expected": "1800",
+      "validated_posting": "1800.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5004",
+      "department": "D01",
+      "component": "pf_employer",
+      "source_payroll_rows": 159,
+      "ledger_lines": [
+        "JL-005616"
+      ],
+      "workbook_posting": "260158",
+      "payroll_expected": "260158.00",
+      "validated_posting": "260158.00",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D02",
+      "component": "pf_employer",
+      "source_payroll_rows": 27,
+      "ledger_lines": [
+        "JL-005618"
+      ],
+      "workbook_posting": "43200",
+      "payroll_expected": "43200",
+      "validated_posting": "43200.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5004",
+      "department": "D03",
+      "component": "pf_employer",
+      "source_payroll_rows": 49,
+      "ledger_lines": [
+        "JL-005620"
+      ],
+      "workbook_posting": "85602.74",
+      "payroll_expected": "85602.74",
+      "validated_posting": "85602.74",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D04",
+      "component": "pf_employer",
+      "source_payroll_rows": 48,
+      "ledger_lines": [
+        "JL-005623"
+      ],
+      "workbook_posting": "83250.34",
+      "payroll_expected": "83250.34",
+      "validated_posting": "83250.34",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D05",
+      "component": "pf_employer",
+      "source_payroll_rows": 13,
+      "ledger_lines": [
+        "JL-005625"
+      ],
+      "workbook_posting": "22332.4",
+      "payroll_expected": "22332.40",
+      "validated_posting": "22332.40",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D06",
+      "component": "pf_employer",
+      "source_payroll_rows": 55,
+      "ledger_lines": [
+        "JL-005629"
+      ],
+      "workbook_posting": "80773.44",
+      "payroll_expected": "80773.44",
+      "validated_posting": "80773.44",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D07",
+      "component": "pf_employer",
+      "source_payroll_rows": 18,
+      "ledger_lines": [
+        "JL-005634"
+      ],
+      "workbook_posting": "31018.44",
+      "payroll_expected": "31018.44",
+      "validated_posting": "31018.44",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D08",
+      "component": "pf_employer",
+      "source_payroll_rows": 16,
+      "ledger_lines": [
+        "JL-005637"
+      ],
+      "workbook_posting": "25913.49",
+      "payroll_expected": "25913.49",
+      "validated_posting": "25913.49",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D09",
+      "component": "pf_employer",
+      "source_payroll_rows": 26,
+      "ledger_lines": [
+        "JL-005640"
+      ],
+      "workbook_posting": "41266.9",
+      "payroll_expected": "41266.90",
+      "validated_posting": "41266.90",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "5004",
+      "department": "D10",
+      "component": "pf_employer",
+      "source_payroll_rows": 9,
+      "ledger_lines": [
+        "JL-005642"
+      ],
+      "workbook_posting": "14400",
+      "payroll_expected": "14400",
+      "validated_posting": "14400.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "5005",
+      "department": "D06",
+      "component": "esi_employer",
+      "source_payroll_rows": 55,
+      "ledger_lines": [
+        "JL-005630"
+      ],
+      "workbook_posting": "2654.03",
+      "payroll_expected": "2654.03",
+      "validated_posting": "2654.03",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "2100",
+      "department": null,
+      "component": "net_pay",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005643"
+      ],
+      "workbook_posting": "47061928.45",
+      "payroll_expected": "47043478.45",
+      "validated_posting": "47043478.45",
+      "original_difference": "18450.00"
+    },
+    {
+      "account_code": "2110",
+      "department": null,
+      "component": "pf_employee+pf_employer",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005644"
+      ],
+      "workbook_posting": "1379431.5",
+      "payroll_expected": "1379431.50",
+      "validated_posting": "1379431.50",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "2120",
+      "department": null,
+      "component": "esi_employee+esi_employer",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005645"
+      ],
+      "workbook_posting": "3266.5",
+      "payroll_expected": "3266.50",
+      "validated_posting": "3266.50",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "2130",
+      "department": null,
+      "component": "tds",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005646"
+      ],
+      "workbook_posting": "6127956.9",
+      "payroll_expected": "6127956.90",
+      "validated_posting": "6127956.90",
+      "original_difference": "0.00"
+    },
+    {
+      "account_code": "2140",
+      "department": null,
+      "component": "professional_tax",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005647"
+      ],
+      "workbook_posting": "80600",
+      "payroll_expected": "80600",
+      "validated_posting": "80600.00",
+      "original_difference": "0"
+    },
+    {
+      "account_code": "1300",
+      "department": null,
+      "component": "other_deductions",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005648"
+      ],
+      "workbook_posting": "29500",
+      "payroll_expected": "29500",
+      "validated_posting": "29500.00",
+      "original_difference": "0"
+    }
+  ],
+  "original_component_exceptions": [
+    {
+      "account_code": "5001",
+      "department": "D01",
+      "component": "earned_fixed_pay",
+      "source_payroll_rows": 159,
+      "ledger_lines": [
+        "JL-005614"
+      ],
+      "workbook_posting": "19891524.18",
+      "payroll_expected": "19873074.18",
+      "validated_posting": "19873074.18",
+      "original_difference": "18450.00"
+    },
+    {
+      "account_code": "2100",
+      "department": null,
+      "component": "net_pay",
+      "source_payroll_rows": 421,
+      "ledger_lines": [
+        "JL-005643"
+      ],
+      "workbook_posting": "47061928.45",
+      "payroll_expected": "47043478.45",
+      "validated_posting": "47043478.45",
+      "original_difference": "18450.00"
+    }
+  ],
+  "monthly_comparison": [
+    {
+      "period": "2025-04",
+      "original": {
+        "revenue": "71075300",
+        "other_income": "0",
+        "expenses": "64761237.08",
+        "profit": "6314062.92",
+        "margin_pct": "8.883624719135902345821966281"
+      },
+      "validated": {
+        "revenue": "71075300.00",
+        "other_income": "0",
+        "expenses": "64761237.08",
+        "profit": "6314062.92",
+        "margin_pct": "8.883624719135902345821966281"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-05",
+      "original": {
+        "revenue": "60215000",
+        "other_income": "0",
+        "expenses": "48380383.02",
+        "profit": "11834616.98",
+        "margin_pct": "19.65393503279913642780038196"
+      },
+      "validated": {
+        "revenue": "60215000.00",
+        "other_income": "0",
+        "expenses": "48380383.02",
+        "profit": "11834616.98",
+        "margin_pct": "19.65393503279913642780038196"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-06",
+      "original": {
+        "revenue": "70527700",
+        "other_income": "177726",
+        "expenses": "54350743.35",
+        "profit": "16354682.65",
+        "margin_pct": "23.18902027146780626619044716"
+      },
+      "validated": {
+        "revenue": "70527700.00",
+        "other_income": "177726.00",
+        "expenses": "54350743.35",
+        "profit": "16354682.65",
+        "margin_pct": "23.18902027146780626619044716"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-07",
+      "original": {
+        "revenue": "56760900",
+        "other_income": "0",
+        "expenses": "52066798.81",
+        "profit": "4694101.19",
+        "margin_pct": "8.269955532769917319845175112"
+      },
+      "validated": {
+        "revenue": "56760900.00",
+        "other_income": "0",
+        "expenses": "52066798.81",
+        "profit": "4694101.19",
+        "margin_pct": "8.269955532769917319845175112"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-08",
+      "original": {
+        "revenue": "63105200",
+        "other_income": "0",
+        "expenses": "50541083.75",
+        "profit": "12564116.25",
+        "margin_pct": "19.90979546851923454802456850"
+      },
+      "validated": {
+        "revenue": "63105200.00",
+        "other_income": "0",
+        "expenses": "50541083.75",
+        "profit": "12564116.25",
+        "margin_pct": "19.90979546851923454802456850"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-09",
+      "original": {
+        "revenue": "66995500",
+        "other_income": "309626",
+        "expenses": "55415297.73",
+        "profit": "11889828.27",
+        "margin_pct": "17.74720431969311371659290549"
+      },
+      "validated": {
+        "revenue": "66995500.00",
+        "other_income": "309626.00",
+        "expenses": "55415297.73",
+        "profit": "11889828.27",
+        "margin_pct": "17.74720431969311371659290549"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-10",
+      "original": {
+        "revenue": "68380100",
+        "other_income": "0",
+        "expenses": "55731128.42",
+        "profit": "12648971.58",
+        "margin_pct": "18.49803024564164135472162223"
+      },
+      "validated": {
+        "revenue": "68380100.00",
+        "other_income": "0",
+        "expenses": "55731128.42",
+        "profit": "12648971.58",
+        "margin_pct": "18.49803024564164135472162223"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-11",
+      "original": {
+        "revenue": "63200000",
+        "other_income": "0",
+        "expenses": "51932098.20",
+        "profit": "11267901.80",
+        "margin_pct": "17.82895854430379746835443038"
+      },
+      "validated": {
+        "revenue": "63200000.00",
+        "other_income": "0",
+        "expenses": "51932098.20",
+        "profit": "11267901.80",
+        "margin_pct": "17.82895854430379746835443038"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2025-12",
+      "original": {
+        "revenue": "66393200",
+        "other_income": "266611",
+        "expenses": "56286760.26",
+        "profit": "10373050.74",
+        "margin_pct": "15.62366438129206003024406114"
+      },
+      "validated": {
+        "revenue": "66393200.00",
+        "other_income": "266611.00",
+        "expenses": "56286760.26",
+        "profit": "10373050.74",
+        "margin_pct": "15.62366438129206003024406114"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-01",
+      "original": {
+        "revenue": "62791500",
+        "other_income": "0",
+        "expenses": "53470781.90",
+        "profit": "9320718.10",
+        "margin_pct": "14.84391693143180207512163271"
+      },
+      "validated": {
+        "revenue": "62791500.00",
+        "other_income": "0",
+        "expenses": "53470781.90",
+        "profit": "9320718.10",
+        "margin_pct": "14.84391693143180207512163271"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-02",
+      "original": {
+        "revenue": "64840700",
+        "other_income": "0",
+        "expenses": "52423992.71",
+        "profit": "12416707.29",
+        "margin_pct": "19.14955774690896304327374627"
+      },
+      "validated": {
+        "revenue": "64840700.00",
+        "other_income": "0",
+        "expenses": "52423992.71",
+        "profit": "12416707.29",
+        "margin_pct": "19.14955774690896304327374627"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-03",
+      "original": {
+        "revenue": "74883800",
+        "other_income": "237672",
+        "expenses": "59644117.23",
+        "profit": "15477354.77",
+        "margin_pct": "20.66849541556384692016163710"
+      },
+      "validated": {
+        "revenue": "74883800.00",
+        "other_income": "237672.00",
+        "expenses": "59644117.23",
+        "profit": "15477354.77",
+        "margin_pct": "20.66849541556384692016163710"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-04",
+      "original": {
+        "revenue": "83447700",
+        "other_income": "0",
+        "expenses": "71999728.50",
+        "profit": "11447971.50",
+        "margin_pct": "13.71873820368925686388001107"
+      },
+      "validated": {
+        "revenue": "83447700.00",
+        "other_income": "0",
+        "expenses": "71999728.50",
+        "profit": "11447971.50",
+        "margin_pct": "13.71873820368925686388001107"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-05",
+      "original": {
+        "revenue": "73039200",
+        "other_income": "0",
+        "expenses": "58419446.74",
+        "profit": "14619753.26",
+        "margin_pct": "20.01631077558352227297122641"
+      },
+      "validated": {
+        "revenue": "73039200.00",
+        "other_income": "0",
+        "expenses": "58419446.74",
+        "profit": "14619753.26",
+        "margin_pct": "20.01631077558352227297122641"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-06",
+      "original": {
+        "revenue": "81787200",
+        "other_income": "400322",
+        "expenses": "65247451.35",
+        "profit": "16940070.65",
+        "margin_pct": "20.71237388002034548193360330"
+      },
+      "validated": {
+        "revenue": "81787200.00",
+        "other_income": "400322.00",
+        "expenses": "65229001.35",
+        "profit": "16958520.65",
+        "margin_pct": "20.73493242218831308566621672"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "-18450.00",
+        "profit": "18450.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-07",
+      "original": {
+        "revenue": "70034000",
+        "other_income": "0",
+        "expenses": "60645396.26",
+        "profit": "9388603.74",
+        "margin_pct": "13.40577967844189964874203958"
+      },
+      "validated": {
+        "revenue": "70034000.00",
+        "other_income": "0",
+        "expenses": "60645396.26",
+        "profit": "9388603.74",
+        "margin_pct": "13.40577967844189964874203958"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-08",
+      "original": {
+        "revenue": "81459400",
+        "other_income": "0",
+        "expenses": "59332753.24",
+        "profit": "22126646.76",
+        "margin_pct": "27.16279123096904715723415591"
+      },
+      "validated": {
+        "revenue": "81459400.00",
+        "other_income": "0",
+        "expenses": "59332753.24",
+        "profit": "22126646.76",
+        "margin_pct": "27.16279123096904715723415591"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    },
+    {
+      "period": "2026-09",
+      "original": {
+        "revenue": "80268200",
+        "other_income": "333495",
+        "expenses": "65615715.87",
+        "profit": "14985979.13",
+        "margin_pct": "18.66988312930899160564208491"
+      },
+      "validated": {
+        "revenue": "80268200.00",
+        "other_income": "333495.00",
+        "expenses": "65615715.87",
+        "profit": "14985979.13",
+        "margin_pct": "18.66988312930899160564208491"
+      },
+      "difference": {
+        "revenue": "0.00",
+        "other_income": "0.00",
+        "expenses": "0.00",
+        "profit": "0.00"
+      },
+      "status": "PASS"
+    }
+  ],
+  "unchanged_financial_months": 17,
+  "affected_financial_months": [
+    "2026-06"
+  ],
+  "ledger_rows": 6784,
+  "ledger_rows_rejected": 0,
+  "prior_reporting_financial_records_equal": true,
+  "june_workbook_payroll_rows": 421,
+  "june_payroll_rows_excluded": 0,
+  "june_payroll_employer_cost": "54664233.35",
+  "original_june_ledger_payroll_cost": "54682683.35",
+  "journal_balance_controls": {
+    "dw": {
+      "journal_entries": 2524,
+      "unbalanced_entries": 0,
+      "affected_journal": {
+        "entry_id": "JE-002094",
+        "debits": "54682683.35",
+        "credits": "54682683.35",
+        "difference": "0.00"
+      }
+    },
+    "reporting": {
+      "journal_entries": 2524,
+      "unbalanced_entries": 0,
+      "affected_journal": {
+        "entry_id": "JE-002094",
+        "debits": "54664233.35",
+        "credits": "54664233.35",
+        "difference": "0.00"
+      }
+    }
+  },
+  "validated_payroll_controls": [
+    {
+      "month": "2025-04",
+      "cost": "53363392.08",
+      "ledger_payroll": "53363392.08",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-05",
+      "cost": "40655815.02",
+      "ledger_payroll": "40655815.02",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-06",
+      "cost": "45894752.35",
+      "ledger_payroll": "45894752.35",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-07",
+      "cost": "42007407.81",
+      "ledger_payroll": "42007407.81",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-08",
+      "cost": "42379943.75",
+      "ledger_payroll": "42379943.75",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-09",
+      "cost": "47109100.73",
+      "ledger_payroll": "47109100.73",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-10",
+      "cost": "45106613.42",
+      "ledger_payroll": "45106613.42",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-11",
+      "cost": "42835467.20",
+      "ledger_payroll": "42835467.20",
+      "difference": "0.00"
+    },
+    {
+      "month": "2025-12",
+      "cost": "47322486.26",
+      "ledger_payroll": "47322486.26",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-01",
+      "cost": "43356745.90",
+      "ledger_payroll": "43356745.90",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-02",
+      "cost": "44044038.71",
+      "ledger_payroll": "44044038.71",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-03",
+      "cost": "49088022.23",
+      "ledger_payroll": "49088022.23",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-04",
+      "cost": "62168025.50",
+      "ledger_payroll": "62168025.50",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-05",
+      "cost": "47694768.74",
+      "ledger_payroll": "47694768.74",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-06",
+      "cost": "54664233.35",
+      "ledger_payroll": "54664233.35",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-07",
+      "cost": "48980037.26",
+      "ledger_payroll": "48980037.26",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-08",
+      "cost": "49395920.24",
+      "ledger_payroll": "49395920.24",
+      "difference": "0.00"
+    },
+    {
+      "month": "2026-09",
+      "cost": "55519621.87",
+      "ledger_payroll": "55519621.87",
+      "difference": "0.00"
+    }
+  ],
+  "quality_statuses": {
+    "original_quality": {
+      "DQ-C01": "FAIL",
+      "DQ-C02": "PASS",
+      "DQ-C08": "FAIL"
+    },
+    "reporting_quality": {
+      "DQ-C01": "PASS",
+      "DQ-C02": "PASS",
+      "DQ-C08": "PASS"
+    }
+  },
+  "vendor_bills": {
+    "rows": 501,
+    "matched": 501,
+    "exceptions": 0,
+    "pre_gst_total": "168245930",
+    "vendor_mappings": 30
+  },
+  "preservation": {
+    "passed": true,
+    "files_checked": 195,
+    "source_or_runtime_changes": 0,
+    "source_hashes": {
+      "03_Data\\PulseIQ_Dataset.xlsx": "49935362af5d65ca1a737946961fe4ea3b0708ee2677e7eb38a4eafa8cbb917e",
+      "03_Data\\csv\\budget_payroll_dept_month.csv": "4a30f8f0763586e8937a1f8d47ffd581300399b2270695d7f6bbb1325c28d97d",
+      "03_Data\\csv\\data_contracts.csv": "064128791a74b2fa9555594d281d908363ac122010ca4e1d91b8eb7c883ba7a7",
+      "03_Data\\csv\\data_dictionary.csv": "504ceeba34f68beca5fc359b755149b1defac47b0492b7c89fbf552825f65559",
+      "03_Data\\csv\\dim_account.csv": "840012398ded271bf41170555defbe217bcb0e23f0936cb684fae897b82fb543",
+      "03_Data\\csv\\dim_client.csv": "de844445c59ea2929315fa4c0075db309b126a95e11076addc736f44c9036fa1",
+      "03_Data\\csv\\dim_date.csv": "e82dd0ada72f3b1dc748424f86a83e75663825f6eaa0a28745504262cc94a9e5",
+      "03_Data\\csv\\dim_department.csv": "771e7bc967de3ecd988503b6c03cde6b9ec4fc74a734e2add6112d6f35e14aec",
+      "03_Data\\csv\\dim_employee.csv": "9e5be0252addb98eb6a6166d191577da5756558fccc07e726523651d5ff06ea3",
+      "03_Data\\csv\\dim_leave_type.csv": "0f23e932e6b99a16cee3d13a65cb8e33706f975bb42415c0dbab4aba47822bb6",
+      "03_Data\\csv\\dim_location.csv": "b32f2a7cd6eaee262eb7e1a067035f7b3aaba828d5fe6e4e32477574c4ed0d99",
+      "03_Data\\csv\\dim_role.csv": "a54a9a8af156cf9d1df401f4bc6353848530ff353b9adc81971edcb562c27191",
+      "03_Data\\csv\\dim_sprint.csv": "7079a0a97cdfa4caf817dcc3e73ea6751868f22503a59b99b4f3c93262f82f9d",
+      "03_Data\\csv\\dim_team.csv": "66e55343353c94f8c208532d93b0e8473272948f395f93d00e15b0322deb15fc",
+      "03_Data\\csv\\dim_vendor.csv": "af7b61d4ac57d99707b746e62d1720d58ca40f6a4c217188f006e8e2e0a4c7c2",
+      "03_Data\\csv\\dq_checks_catalog.csv": "a75d092792e8de1d6f701e9e7b6f6b006d78f90d442a0b49986ec12ed913164b",
+      "03_Data\\csv\\fact_anomaly.csv": "1343a5a4b175f67d6bc4572f049dc32d4441ac727686fcdba78a336f1ee9ce49",
+      "03_Data\\csv\\fact_attendance_monthly.csv": "f6ffb93c1612aa354b5cba53d931baf62e229f34205e7d919ab94933f51f3df4",
+      "03_Data\\csv\\fact_attrition_risk.csv": "0f5ec9a78792b87ea8e2f77787239d60f7b70ac52f2aad2c415873da62b010ec",
+      "03_Data\\csv\\fact_expense.csv": "efc144f8a3250fa6cca94591e14e93592365420947def9ecf704d8e005b98625",
+      "03_Data\\csv\\fact_forecast.csv": "543535047617a98451a4d643fdacae6c06636a08d61d3256af28e1e11efd7860",
+      "03_Data\\csv\\fact_headcount_monthly.csv": "0ca1b1fdeb4a5bfa3a0cb54e5de2bb6bb866189b7f8b8ca0a358100551bbe784",
+      "03_Data\\csv\\fact_invoice.csv": "0aca61972bb73b71140a2897c7210032afd7f15a8cf904ee29601910ee65b807",
+      "03_Data\\csv\\fact_invoice_payment.csv": "bbfb95ad103ab1bfbec411da02e62d48d3acb351558ad7d9e92acf43863dd023",
+      "03_Data\\csv\\fact_leave.csv": "fabb1ad1775b6768bf24c5b05b7ab51b18e41b7a6035fe2df6aa8a68e3d1cb82",
+      "03_Data\\csv\\fact_ledger.csv": "2da1eded71f0dd6aaf92903840a3891008daaf81a12d67e6c03c3dc3258095d8",
+      "03_Data\\csv\\fact_payroll.csv": "e08dc9732b8436325d3ac9291c17f373a47c1929b2ea6b4b8f687cb98e6ad089",
+      "03_Data\\csv\\fact_task.csv": "006e014be5ede6da89dfaf72ef94a39f6cc7577a187aa49ebfa922c60c1fb7b7",
+      "03_Data\\csv\\kpi_targets.csv": "9dbc8d191155e1455ed3569dad4f5f5f54eb226656d0115bdbd8197a6a80e15f",
+      "03_Data\\csv\\metric_dictionary.csv": "46b2a57f48df83cfec0a4eff900cbb8fe1d33cd862703c00ea3248611ac8ccfa"
+    }
+  },
+  "application_code_changes_necessary": false,
+  "locked_validation_materials_accessed": false,
+  "targeted_tests": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 45,
+    "seconds": 51.771,
+    "exit_code": 0
+  },
+  "signed_current_generation_integrity": "PASS"
+}
