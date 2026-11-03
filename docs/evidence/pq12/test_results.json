@@ -1,0 +1,16 @@
+{
+  "focused": {
+    "tests": "50",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "17.267"
+  },
+  "regression": {
+    "tests": "1262",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "2052.304"
+  }
+}

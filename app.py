@@ -13,6 +13,7 @@ page=st.navigation([
     st.Page('pages/6_Payroll.py',title='Payroll Cost & Reconciliation'),
     st.Page('pages/7_Budget_vs_actual.py',title='Budget vs Actual & KPI Targets'),
     st.Page('pages/8_Profit_and_loss.py',title='Profit & Loss and Expenses'),
+    st.Page('pages/9_Receivables_and_cash_flow.py',title='Receivables & Cash Flow'),
     st.Page('pages/2_Data_and_definitions.py',title='Data & definitions'),
 ])
 page.run()
