@@ -1,0 +1,162 @@
+[
+  {
+    "status": " M",
+    "path": "README.md"
+  },
+  {
+    "status": " M",
+    "path": "app.py"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/acceptance.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/authorized_summary.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/changed_files.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/browser_checks.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/comparison_chart_desktop.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/comparison_chart_mobile.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/cross_department_desktop.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/cross_department_engineering.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/cross_department_mobile.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/dark/cross_department_range.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/department_comparison.csv"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/files.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/focused_tests.xml"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/independence_preserved.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/browser_checks.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/comparison_chart_desktop.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/comparison_chart_mobile.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/cross_department_desktop.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/cross_department_engineering.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/cross_department_mobile.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/light/cross_department_range.png"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/manual_verification.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/preservation.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/reconciliation.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/regression_tests.xml"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/test_results.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/evidence/pq13/verification.json"
+  },
+  {
+    "status": "??",
+    "path": "docs/pq13_cross_department.md"
+  },
+  {
+    "status": "??",
+    "path": "pages/10_Cross_department.py"
+  },
+  {
+    "status": "??",
+    "path": "scripts/capture_pq13.py"
+  },
+  {
+    "status": "??",
+    "path": "scripts/inspect_pq13.py"
+  },
+  {
+    "status": "??",
+    "path": "scripts/reconcile_pq13.py"
+  },
+  {
+    "status": "??",
+    "path": "scripts/verify_pq13.py"
+  },
+  {
+    "status": "??",
+    "path": "sql/dashboard/cross_department.sql"
+  },
+  {
+    "status": "??",
+    "path": "src/cross_department_charts.py"
+  },
+  {
+    "status": "??",
+    "path": "src/cross_department_metrics.py"
+  },
+  {
+    "status": "??",
+    "path": "src/cross_department_reporting.py"
+  },
+  {
+    "status": "??",
+    "path": "tests/test_cross_department.py"
+  }
+]

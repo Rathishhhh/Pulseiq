@@ -1,0 +1,312 @@
+{
+  "status": "PASS_SCOPED_INTERNAL_REVIEW",
+  "completed_at": "2026-11-04T04:57:41.398534+00:00",
+  "requirements": [
+    {
+      "requirement": 1,
+      "status": "PASS",
+      "evidence": "Engineering, analytics, audit and design work recorded in sections 2\u201316"
+    },
+    {
+      "requirement": 2,
+      "status": "PASS",
+      "evidence": "Four-feed view and integrated page"
+    },
+    {
+      "requirement": 3,
+      "status": "PASS",
+      "evidence": "Numerical, regression, privacy and actual browser evidence"
+    },
+    {
+      "requirement": 4,
+      "status": "PASS",
+      "evidence": "Repository/spec/schema/metric investigation, section 2"
+    },
+    {
+      "requirement": 5,
+      "status": "PASS",
+      "evidence": "Clean branch baseline; earlier modules present"
+    },
+    {
+      "requirement": 6,
+      "status": "PASS",
+      "evidence": "DuckDB TEMP views, existing services/navigation/styles"
+    },
+    {
+      "requirement": 7,
+      "status": "PASS",
+      "evidence": "Only app.py and README existing files changed"
+    },
+    {
+      "requirement": 8,
+      "status": "PASS",
+      "evidence": "Read-only Git inspection; zero staged files"
+    },
+    {
+      "requirement": 9,
+      "status": "PASS",
+      "evidence": "Preservation certificate and retained source/private hashes"
+    },
+    {
+      "requirement": 10,
+      "status": "PASS",
+      "evidence": "Source schemas, counts, keys, null audit and coverage"
+    },
+    {
+      "requirement": 11,
+      "status": "PASS",
+      "evidence": "M01\u2013M04, M07/M09/M10/M11 and PQ-06 reused"
+    },
+    {
+      "requirement": 12,
+      "status": "PASS",
+      "evidence": "891 unique department_id + month keys"
+    },
+    {
+      "requirement": 13,
+      "status": "PASS",
+      "evidence": "Month normalization and dim_date validation tests"
+    },
+    {
+      "requirement": 14,
+      "status": "PASS",
+      "evidence": "employee_key joins and effective-history checks"
+    },
+    {
+      "requirement": 15,
+      "status": "PASS",
+      "evidence": "Independent per-feed SQL aggregates"
+    },
+    {
+      "requirement": 16,
+      "status": "PASS",
+      "evidence": "Opening/end/average headcount, hires/exits; duplicate rejection"
+    },
+    {
+      "requirement": 17,
+      "status": "PASS",
+      "evidence": "Existing reporting exclusions and PQ-09 releases"
+    },
+    {
+      "requirement": 18,
+      "status": "PASS",
+      "evidence": "Attendance overtime hours separate from monetary overtime"
+    },
+    {
+      "requirement": 19,
+      "status": "PASS",
+      "evidence": "Approved recorded days; documented existing request-start allocation"
+    },
+    {
+      "requirement": 20,
+      "status": "PASS",
+      "evidence": "Recorded overtime_pay; no hourly rate assumption or double count"
+    },
+    {
+      "requirement": 21,
+      "status": "PASS",
+      "evidence": "Ending headcount denominator; null/zero handling"
+    },
+    {
+      "requirement": 22,
+      "status": "PASS",
+      "evidence": "Official M04 and explicitly weighted monthly range rate"
+    },
+    {
+      "requirement": 23,
+      "status": "PASS",
+      "evidence": "Ratio-of-components tests"
+    },
+    {
+      "requirement": 24,
+      "status": "PASS",
+      "evidence": "693 missing-history rows remain null; covered zero activity distinct"
+    },
+    {
+      "requirement": 25,
+      "status": "PASS",
+      "evidence": "Observed union spine and unmatched-key audit"
+    },
+    {
+      "requirement": 26,
+      "status": "PASS",
+      "evidence": "Unique aggregate left joins, no silent key loss"
+    },
+    {
+      "requirement": 27,
+      "status": "PASS",
+      "evidence": "Join matches/unmatched counts and additive invariants"
+    },
+    {
+      "requirement": 28,
+      "status": "PASS",
+      "evidence": "Reusable readable SQL and documented lineage"
+    },
+    {
+      "requirement": 29,
+      "status": "PASS",
+      "evidence": "Immutable pre-reference seal, 16,667 checks and 39 tests"
+    },
+    {
+      "requirement": 30,
+      "status": "PASS",
+      "evidence": "Authorized key opened after independent evidence"
+    },
+    {
+      "requirement": 31,
+      "status": "PASS",
+      "evidence": "2,376 comparisons, exact keys and tolerances; leave absent from key"
+    },
+    {
+      "requirement": 32,
+      "status": "PASS",
+      "evidence": "Zero material numerical discrepancies to investigate"
+    },
+    {
+      "requirement": 33,
+      "status": "PASS",
+      "evidence": "No forced totals; empty numerical discrepancy file; explained coverage"
+    },
+    {
+      "requirement": 34,
+      "status": "PASS",
+      "evidence": "Existing app.py navigation entry"
+    },
+    {
+      "requirement": 35,
+      "status": "PASS",
+      "evidence": "One interactive cost/overtime/attrition comparison"
+    },
+    {
+      "requirement": 36,
+      "status": "PASS",
+      "evidence": "Area encoding, explicit units and identical-rate alternative"
+    },
+    {
+      "requirement": 37,
+      "status": "PASS",
+      "evidence": "Combined monthly table with headcounts, cost, hours, leave, exits/rates"
+    },
+    {
+      "requirement": 38,
+      "status": "PASS",
+      "evidence": "One selected cube for all components and download"
+    },
+    {
+      "requirement": 39,
+      "status": "PASS",
+      "evidence": "KPI/availability summary, cutoff, verification time and precise units"
+    },
+    {
+      "requirement": 40,
+      "status": "PASS",
+      "evidence": "Page-scoped styling; 1440px/390px light/dark browser evidence"
+    },
+    {
+      "requirement": 41,
+      "status": "PASS",
+      "evidence": "One chart; no empty fabricated metric cards or dual axes"
+    },
+    {
+      "requirement": 42,
+      "status": "PASS",
+      "evidence": "Four specific default numerical findings"
+    },
+    {
+      "requirement": 43,
+      "status": "PASS",
+      "evidence": "Explicit correlation/causation statement and alternatives"
+    },
+    {
+      "requirement": 44,
+      "status": "PASS",
+      "evidence": "Existing auth, minima, complements and signed history retained"
+    },
+    {
+      "requirement": 45,
+      "status": "PASS",
+      "evidence": "Useful default costs, department comparison and safe leave intensity"
+    },
+    {
+      "requirement": 46,
+      "status": "PASS",
+      "evidence": "45 focused tests and source mutation/presentation cases"
+    },
+    {
+      "requirement": 47,
+      "status": "PASS",
+      "evidence": "16,667 independent checks plus 66 representative source SQL comparisons"
+    },
+    {
+      "requirement": 48,
+      "status": "PASS",
+      "evidence": "45 final focused and 1,307 prior-to-visual-fix regression tests passed; exact chronology in section 11"
+    },
+    {
+      "requirement": 49,
+      "status": "PASS",
+      "evidence": "Both corrected Chrome runs passed all nine recorded checks"
+    },
+    {
+      "requirement": 50,
+      "status": "PASS",
+      "evidence": "Twelve screenshots captured; representative desktop/phone/theme views inspected"
+    },
+    {
+      "requirement": 51,
+      "status": "PASS",
+      "evidence": "Scoped README and this task report"
+    },
+    {
+      "requirement": 52,
+      "status": "PASS",
+      "evidence": "Safe table, reconciliation, source checks, screenshots and completed regression"
+    },
+    {
+      "requirement": 53,
+      "status": "PASS",
+      "evidence": "Reusable model; beginner explanations in sections 3, 5 and 10"
+    },
+    {
+      "requirement": 54,
+      "status": "PASS",
+      "evidence": "Numbered 18-part report"
+    },
+    {
+      "requirement": 55,
+      "status": "PASS",
+      "evidence": "Facts, limitations, assumptions and unestimated causal claims distinguished"
+    },
+    {
+      "requirement": 56,
+      "status": "PASS",
+      "evidence": "Exact counts, numerical evidence and file inventory"
+    },
+    {
+      "requirement": 57,
+      "status": "PASS",
+      "evidence": "This 60-item matrix and machine-readable acceptance"
+    },
+    {
+      "requirement": 58,
+      "status": "PASS",
+      "evidence": "Unstaged/uncommitted; suggested commit/PR and owner commands"
+    },
+    {
+      "requirement": 59,
+      "status": "PASS",
+      "evidence": "Implementation, debugging, numerical, browser, test and preservation work completed"
+    },
+    {
+      "requirement": 60,
+      "status": "PASS",
+      "evidence": "Useful governed reporting with completed evidence and explicit source/privacy limits"
+    }
+  ],
+  "limitations": [
+    "No official leave fields in PQ-13 reference",
+    "Existing request-start leave attribution; not daily consumption",
+    "Protected values remain withheld",
+    "Global current-AI quality BLOCK and production access limitations unchanged"
+  ]
+}

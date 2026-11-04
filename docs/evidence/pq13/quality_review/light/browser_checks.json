@@ -1,0 +1,558 @@
+{
+  "passed": true,
+  "theme": "light",
+  "checks": {
+    "desktop": {
+      "kpis": [
+        "INR 55,519,621.87",
+        "INR 192,996.43",
+        "1 / 10",
+        "10"
+      ],
+      "chart": {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1212.1457627118643,
+          1461.341,
+          1798.020588235294,
+          2127.1262068965516
+        ],
+        "y": [
+          "Engineering",
+          "Data & AI",
+          "Sales",
+          "Product & Design",
+          "Marketing",
+          "Other departments",
+          "Customer Support",
+          "Human Resources",
+          "Finance & Accounts",
+          "Operations & IT"
+        ],
+        "customdata": [
+          [
+            "Engineering",
+            21001404.24,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Data & AI",
+            6424889.62,
+            0,
+            "0.000%"
+          ],
+          [
+            "Sales",
+            11159004.22,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Product & Design",
+            4176418.79,
+            0,
+            "0.000%"
+          ],
+          [
+            "Marketing",
+            1381169.72,
+            0,
+            "0.000%"
+          ],
+          [
+            "Other departments",
+            2068622.45,
+            0,
+            "0.000%"
+          ],
+          [
+            "Customer Support",
+            2920847.37,
+            71516.6,
+            "0.000%"
+          ],
+          [
+            "Human Resources",
+            1635278.81,
+            29226.82,
+            "0.000%"
+          ],
+          [
+            "Finance & Accounts",
+            2424967.77,
+            30566.35,
+            "0.000%"
+          ],
+          [
+            "Operations & IT",
+            2327018.88,
+            61686.66,
+            "0.000%"
+          ]
+        ],
+        "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+        "size": [
+          21001404.24,
+          6424889.62,
+          11159004.22,
+          4176418.79,
+          1381169.72,
+          2068622.45,
+          2920847.37,
+          1635278.81,
+          2424967.77,
+          2327018.88
+        ],
+        "sizemode": "area",
+        "type": "scatter",
+        "barwidth": null,
+        "height": 480
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "download_rows": 10,
+    "rendered_monthly_grid_rows": 10,
+    "range": {
+      "kpis": [
+        "INR 454,911,413.80",
+        "INR 1,501,107.68",
+        "0 / 10",
+        "90"
+      ],
+      "chart": {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1299.4319477911647,
+          1368.484149659864,
+          1492.2664670658683,
+          1695.8609243697479
+        ],
+        "y": [
+          "Engineering",
+          "Data & AI",
+          "Sales",
+          "Product & Design",
+          "Marketing",
+          "Other departments",
+          "Customer Support",
+          "Finance & Accounts",
+          "Human Resources",
+          "Operations & IT"
+        ],
+        "customdata": [
+          [
+            "Engineering",
+            182454254.11,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Data & AI",
+            55544937.04,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Sales",
+            68989618.01,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Product & Design",
+            37303128.26,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Marketing",
+            12476647.8,
+            0,
+            "0.000%"
+          ],
+          [
+            "Other departments",
+            16699750.48,
+            0,
+            "0.000%"
+          ],
+          [
+            "Customer Support",
+            25663642.5,
+            647117.11,
+            "Protected / missing"
+          ],
+          [
+            "Finance & Accounts",
+            21577293.64,
+            201167.17,
+            "Protected / missing"
+          ],
+          [
+            "Human Resources",
+            14069468.13,
+            249208.5,
+            "Protected / missing"
+          ],
+          [
+            "Operations & IT",
+            20132673.83,
+            403614.9,
+            "Protected / missing"
+          ]
+        ],
+        "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+        "size": [
+          182454254.11,
+          55544937.04,
+          68989618.01,
+          37303128.26,
+          12476647.8,
+          16699750.48,
+          25663642.5,
+          21577293.64,
+          14069468.13,
+          20132673.83
+        ],
+        "sizemode": "area",
+        "type": "scatter",
+        "barwidth": null,
+        "height": 480
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "range_download_rows": 90,
+    "department": {
+      "kpis": [
+        "INR 21,001,404.24",
+        "INR 0.00",
+        "80.0",
+        "1"
+      ],
+      "chart": {
+        "x": [
+          21001404.24
+        ],
+        "y": [
+          "Engineering"
+        ],
+        "customdata": [
+          [
+            "INR 0.00",
+            "Protected / missing"
+          ]
+        ],
+        "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+        "size": null,
+        "sizemode": null,
+        "type": "bar",
+        "barwidth": 0.3,
+        "height": 200
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "department_download_rows": 1,
+    "mobile": {
+      "kpis": [
+        "INR 55,519,621.87",
+        "INR 192,996.43",
+        "1 / 10",
+        "10"
+      ],
+      "chart": {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1212.1457627118643,
+          1461.341,
+          1798.020588235294,
+          2127.1262068965516
+        ],
+        "y": [
+          "Engineering",
+          "Data & AI",
+          "Sales",
+          "Product & Design",
+          "Marketing",
+          "Other departments",
+          "Customer Support",
+          "Human Resources",
+          "Finance & Accounts",
+          "Operations & IT"
+        ],
+        "customdata": [
+          [
+            "Engineering",
+            21001404.24,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Data & AI",
+            6424889.62,
+            0,
+            "0.000%"
+          ],
+          [
+            "Sales",
+            11159004.22,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Product & Design",
+            4176418.79,
+            0,
+            "0.000%"
+          ],
+          [
+            "Marketing",
+            1381169.72,
+            0,
+            "0.000%"
+          ],
+          [
+            "Other departments",
+            2068622.45,
+            0,
+            "0.000%"
+          ],
+          [
+            "Customer Support",
+            2920847.37,
+            71516.6,
+            "0.000%"
+          ],
+          [
+            "Human Resources",
+            1635278.81,
+            29226.82,
+            "0.000%"
+          ],
+          [
+            "Finance & Accounts",
+            2424967.77,
+            30566.35,
+            "0.000%"
+          ],
+          [
+            "Operations & IT",
+            2327018.88,
+            61686.66,
+            "0.000%"
+          ]
+        ],
+        "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+        "size": [
+          21001404.24,
+          6424889.62,
+          11159004.22,
+          4176418.79,
+          1381169.72,
+          2068622.45,
+          2920847.37,
+          1635278.81,
+          2424967.77,
+          2327018.88
+        ],
+        "sizemode": "area",
+        "type": "scatter",
+        "barwidth": null,
+        "height": 480
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "mobile_download_rows": 10,
+    "mobile_range": {
+      "kpis": [
+        "INR 454,911,413.80",
+        "INR 1,501,107.68",
+        "0 / 10",
+        "90"
+      ],
+      "chart": {
+        "x": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1299.4319477911647,
+          1368.484149659864,
+          1492.2664670658683,
+          1695.8609243697479
+        ],
+        "y": [
+          "Engineering",
+          "Data & AI",
+          "Sales",
+          "Product & Design",
+          "Marketing",
+          "Other departments",
+          "Customer Support",
+          "Finance & Accounts",
+          "Human Resources",
+          "Operations & IT"
+        ],
+        "customdata": [
+          [
+            "Engineering",
+            182454254.11,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Data & AI",
+            55544937.04,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Sales",
+            68989618.01,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Product & Design",
+            37303128.26,
+            0,
+            "Protected / missing"
+          ],
+          [
+            "Marketing",
+            12476647.8,
+            0,
+            "0.000%"
+          ],
+          [
+            "Other departments",
+            16699750.48,
+            0,
+            "0.000%"
+          ],
+          [
+            "Customer Support",
+            25663642.5,
+            647117.11,
+            "Protected / missing"
+          ],
+          [
+            "Finance & Accounts",
+            21577293.64,
+            201167.17,
+            "Protected / missing"
+          ],
+          [
+            "Human Resources",
+            14069468.13,
+            249208.5,
+            "Protected / missing"
+          ],
+          [
+            "Operations & IT",
+            20132673.83,
+            403614.9,
+            "Protected / missing"
+          ]
+        ],
+        "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+        "size": [
+          182454254.11,
+          55544937.04,
+          68989618.01,
+          37303128.26,
+          12476647.8,
+          16699750.48,
+          25663642.5,
+          21577293.64,
+          14069468.13,
+          20132673.83
+        ],
+        "sizemode": "area",
+        "type": "scatter",
+        "barwidth": null,
+        "height": 480
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "mobile_department": {
+      "kpis": [
+        "INR 21,001,404.24",
+        "INR 0.00",
+        "80.0",
+        "1"
+      ],
+      "chart": {
+        "x": [
+          21001404.24
+        ],
+        "y": [
+          "Engineering"
+        ],
+        "customdata": [
+          [
+            "INR 0.00",
+            "Protected / missing"
+          ]
+        ],
+        "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+        "size": null,
+        "sizemode": null,
+        "type": "bar",
+        "barwidth": 0.3,
+        "height": 200
+      },
+      "hover_verified": true,
+      "leave_table_verified": true,
+      "overflow": false,
+      "clipped_ticks": [],
+      "minimum_contrast": 8.62619117088061,
+      "background": "rgb(245, 246, 248)"
+    },
+    "mobile_department_download_rows": 1,
+    "proxy_authentication_withheld": true
+  },
+  "browser_errors": []
+}

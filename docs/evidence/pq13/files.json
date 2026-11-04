@@ -1,0 +1,154 @@
+[
+  {
+    "path": "docs/evidence/pq13/acceptance.json",
+    "bytes": 9027
+  },
+  {
+    "path": "docs/evidence/pq13/authorized_summary.json",
+    "bytes": 3560
+  },
+  {
+    "path": "docs/evidence/pq13/changed_files.json",
+    "bytes": 3459
+  },
+  {
+    "path": "docs/evidence/pq13/dark/browser_checks.json",
+    "bytes": 9300
+  },
+  {
+    "path": "docs/evidence/pq13/dark/comparison_chart_desktop.png",
+    "bytes": 28019,
+    "pixels": [
+      980,
+      481
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/dark/comparison_chart_mobile.png",
+    "bytes": 23080,
+    "pixels": [
+      358,
+      481
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/dark/cross_department_desktop.png",
+    "bytes": 244794,
+    "pixels": [
+      1440,
+      2981
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/dark/cross_department_engineering.png",
+    "bytes": 146511,
+    "pixels": [
+      1440,
+      2559
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/dark/cross_department_mobile.png",
+    "bytes": 175317,
+    "pixels": [
+      390,
+      3776
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/dark/cross_department_range.png",
+    "bytes": 243844,
+    "pixels": [
+      1440,
+      2939
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/department_comparison.csv",
+    "bytes": 6190
+  },
+  {
+    "path": "docs/evidence/pq13/focused_tests.xml",
+    "bytes": 6437
+  },
+  {
+    "path": "docs/evidence/pq13/independence_preserved.json",
+    "bytes": 319
+  },
+  {
+    "path": "docs/evidence/pq13/light/browser_checks.json",
+    "bytes": 9309
+  },
+  {
+    "path": "docs/evidence/pq13/light/comparison_chart_desktop.png",
+    "bytes": 28586,
+    "pixels": [
+      980,
+      481
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/light/comparison_chart_mobile.png",
+    "bytes": 23680,
+    "pixels": [
+      358,
+      481
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/light/cross_department_desktop.png",
+    "bytes": 252249,
+    "pixels": [
+      1440,
+      2981
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/light/cross_department_engineering.png",
+    "bytes": 148074,
+    "pixels": [
+      1440,
+      2559
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/light/cross_department_mobile.png",
+    "bytes": 177254,
+    "pixels": [
+      390,
+      3776
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/light/cross_department_range.png",
+    "bytes": 251329,
+    "pixels": [
+      1440,
+      2939
+    ]
+  },
+  {
+    "path": "docs/evidence/pq13/manual_verification.json",
+    "bytes": 1097
+  },
+  {
+    "path": "docs/evidence/pq13/preservation.json",
+    "bytes": 293
+  },
+  {
+    "path": "docs/evidence/pq13/reconciliation.json",
+    "bytes": 36065
+  },
+  {
+    "path": "docs/evidence/pq13/regression_tests.xml",
+    "bytes": 176455
+  },
+  {
+    "path": "docs/evidence/pq13/test_results.json",
+    "bytes": 772
+  },
+  {
+    "path": "docs/evidence/pq13/verification.json",
+    "bytes": 2323
+  }
+]
