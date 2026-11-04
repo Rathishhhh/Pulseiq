@@ -1,0 +1,166 @@
+{
+  "result": "PASS",
+  "scope": "PQ-13 targeted final dashboard quality review",
+  "recorded_at": "2026-11-04T09:28:08.472792+00:00",
+  "modified_existing_files": [
+    "docs/pq13_cross_department.md",
+    "pages/10_Cross_department.py",
+    "scripts/capture_pq13.py",
+    "src/cross_department_charts.py",
+    "src/cross_department_metrics.py",
+    "tests/test_cross_department.py"
+  ],
+  "new_evidence_directory": "docs/evidence/pq13/quality_review",
+  "focused": {
+    "tests": 52,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 52,
+    "reported_seconds": 115.22,
+    "xml_seconds": 115.219,
+    "xml": "docs/evidence/pq13/quality_review/focused_tests_final.xml",
+    "log": "data/logs/pq13_quality_review/focused_final.log"
+  },
+  "full_regression": {
+    "tests": 1316,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 1316,
+    "reported_seconds": 2453.71,
+    "xml_seconds": 2453.679,
+    "xml": "docs/evidence/pq13/quality_review/regression_tests.xml",
+    "log": "data/logs/pq13_quality_review/regression.log"
+  },
+  "earlier_quality_pass_focused": {
+    "tests": 52,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 52,
+    "reported_seconds": 63.62,
+    "xml_seconds": 63.62,
+    "xml": "docs/evidence/pq13/quality_review/focused_tests.xml",
+    "log": "data/logs/pq13_quality_review/focused.log"
+  },
+  "owner_reported": {
+    "provenance": "Owner-reported in attached final quality-review request; no owner-run XML supplied",
+    "received_on": "2026-11-04",
+    "execution_timestamp": null,
+    "focused": {
+      "passed": 45,
+      "failed": 0,
+      "seconds": 65.63,
+      "errors": null,
+      "skipped": null
+    },
+    "full_regression": {
+      "passed": 1309,
+      "failed": 0,
+      "seconds": 2167.58,
+      "errors": null,
+      "skipped": null
+    },
+    "original_codex_xml_not_modified": true
+  },
+  "browsers": {
+    "passed": true,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "scenarios_per_theme": [
+      "desktop",
+      "range",
+      "department",
+      "mobile",
+      "mobile_range",
+      "mobile_department"
+    ],
+    "scenario_count": 12,
+    "screenshots": 16,
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "minimum_checked_contrast": 8.62619117088061,
+    "browser_errors": [],
+    "proxy_authentication_withheld": true,
+    "leave_tables_verified": true
+  },
+  "numerical_preservation": {
+    "passed": true,
+    "changed_files": [
+      "docs/pq13_cross_department.md",
+      "pages/10_Cross_department.py",
+      "scripts/capture_pq13.py",
+      "src/cross_department_charts.py",
+      "src/cross_department_metrics.py",
+      "tests/test_cross_department.py"
+    ],
+    "old_files": 367,
+    "private_files": 96,
+    "old_disclosure_rows": 4982,
+    "rows": 891,
+    "numerical_columns": 35,
+    "authorized_products_checked": 12,
+    "all_existing_numerical_values_and_masks_unchanged": true,
+    "old_pq13_evidence_unchanged": true,
+    "final_test_source_hashes": {
+      "pages/10_Cross_department.py": "dc728fdae36176b7792f5fb54cec80fe71b87f64d81264160ea4f6526b7ba5a0",
+      "src/cross_department_charts.py": "c4ddbba7ae7b21bdb7dbe5dcd154509e775674f0f1bc72cd9ce96608b7d8b880",
+      "src/cross_department_metrics.py": "571f0848f257f077edcc77f3f26ba88b70874d778a1f67931ab1d23565d564a1",
+      "tests/test_cross_department.py": "4b64297c798598d773c901c66df0b8adfe9155760275fb00f6ed1a3cf98abe46",
+      "scripts/capture_pq13.py": "152d15280397084102fd636758b46e00def84fd7d463a5c9fe05e3ba7c1058c1"
+    },
+    "staged_files": 0
+  },
+  "leave_investigation": {
+    "classification": {
+      "A": "Established PQ-06 quantitative and complementary suppression applies",
+      "B": "No new unnecessarily restrictive PQ-13 privacy rule identified",
+      "C": "Range intensity additionally depends on every authorized ending-headcount month"
+    },
+    "september": {
+      "intensity_groups_available": 1,
+      "total_groups": 10,
+      "engineering_approved_days": "80",
+      "other_group_totals": "Privacy withheld under existing category/month partitions"
+    },
+    "january_september": {
+      "intensity_groups_available": 0,
+      "total_groups": 10,
+      "engineering_approved_days": "1211",
+      "engineering_ending_headcount_unavailable_months": [
+        "2026-04",
+        "2026-07"
+      ]
+    },
+    "source_coverage_gap": false,
+    "protected_values_reconstructed": false,
+    "privacy_rules_changed": false,
+    "context": "Already authorized approved day totals shown separately; no per-head denominator substitution",
+    "rules": [
+      "src/attendance_privacy.py:scalar_witnesses",
+      "src/attendance_privacy.py:leave_partition",
+      "src/attendance_privacy.py:authorize_product.mask",
+      "src/cross_department_metrics.py:summarize"
+    ]
+  },
+  "temporary_servers_stopped": {
+    "8536": true,
+    "8537": true
+  },
+  "git": {
+    "staged_files": 0,
+    "committed": false,
+    "pushed": false,
+    "branch_switched": false
+  },
+  "limitations": [
+    "Established privacy masks remain, including protected period leave denominators.",
+    "Official PQ-13 reference has no leave fields.",
+    "Existing request-start leave convention and global AI quality restriction remain.",
+    "Owner verification XML and exact execution timestamp were not supplied."
+  ],
+  "exploratory_browser_attempts": "Superseded by completed final certificates; timeout, module reload during an edit, and obsolete selector diagnostics remain in ignored logs."
+}

@@ -1,0 +1,56 @@
+{
+  "checks": 66,
+  "matches": 66,
+  "mismatches": 0,
+  "representative_keys": [
+    [
+      "D01",
+      "2026-09-01"
+    ],
+    [
+      "D06",
+      "2026-06-01"
+    ],
+    [
+      "D04",
+      "2026-03-01"
+    ],
+    [
+      "D10",
+      "2025-10-01"
+    ],
+    [
+      "D00",
+      "2026-09-01"
+    ],
+    [
+      "D01",
+      "2020-01-01"
+    ]
+  ],
+  "scope": "Normal, high cost, highest raw combined-period attrition, small group and headcount-only history. Restricted values retained host-only.",
+  "source_counts": {
+    "fact_headcount_monthly": {
+      "raw": 891,
+      "warehouse": 891,
+      "reporting": 891
+    },
+    "fact_payroll": {
+      "raw": 7344,
+      "warehouse": 7344,
+      "reporting": 7340
+    },
+    "fact_attendance_monthly": {
+      "raw": 7343,
+      "warehouse": 7343,
+      "reporting": 7339
+    },
+    "fact_leave": {
+      "raw": 3441,
+      "warehouse": 3441,
+      "reporting": 3441
+    }
+  },
+  "detail": "data/logs/pq13/manual_source_checks.json",
+  "null_audit": "data/logs/pq13/source_audit.json"
+}

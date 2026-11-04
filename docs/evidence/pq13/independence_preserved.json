@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "initial_sql_unchanged": true,
+  "sealed_initial_calculations_unchanged": true,
+  "independent_checks": 16667,
+  "reference_comparisons": 2376,
+  "notes": "Subsequent changes affected chart presentation, insight wording and verification coverage; initial numerical evidence is immutable."
+}

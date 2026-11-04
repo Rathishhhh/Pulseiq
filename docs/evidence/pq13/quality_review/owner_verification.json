@@ -1,0 +1,20 @@
+{
+  "provenance": "Owner-reported in attached final quality-review request; no owner-run XML supplied",
+  "received_on": "2026-11-04",
+  "execution_timestamp": null,
+  "focused": {
+    "passed": 45,
+    "failed": 0,
+    "seconds": 65.63,
+    "errors": null,
+    "skipped": null
+  },
+  "full_regression": {
+    "passed": 1309,
+    "failed": 0,
+    "seconds": 2167.58,
+    "errors": null,
+    "skipped": null
+  },
+  "original_codex_xml_not_modified": true
+}

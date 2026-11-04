@@ -1,0 +1,2417 @@
+{
+  "verdict": "READY TO COMMIT",
+  "scope": "PQ-13 historical authenticated internal analytics; no production certification",
+  "audited_at": "2026-11-04T11:49:38.581166+00:00",
+  "application_code_changed": false,
+  "modified_files": [
+    "README.md",
+    "docs/pq13_cross_department.md"
+  ],
+  "new_files": [
+    "docs/evidence/pq13/independent_audit/verification.json",
+    "docs/evidence/pq13/independent_audit/tests.xml"
+  ],
+  "reference": {
+    "filename": "unlock_PQ-13_reference_summary_dept_month.csv",
+    "sha256": "4ce5aa01c68dade0cfb074c5df3e0d3765fef1e8a1e43823bdef66745e8dadb8",
+    "schema_inferred": [
+      {
+        "name": "department_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "month",
+        "type": "DATE"
+      },
+      {
+        "name": "employer_cost",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "gross_pay",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "overtime_pay",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "employees_paid",
+        "type": "BIGINT"
+      },
+      {
+        "name": "overtime_hours",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "late_arrivals",
+        "type": "BIGINT"
+      },
+      {
+        "name": "attendance_rate",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "headcount_end",
+        "type": "BIGINT"
+      },
+      {
+        "name": "hires",
+        "type": "BIGINT"
+      },
+      {
+        "name": "exits",
+        "type": "BIGINT"
+      },
+      {
+        "name": "attrition_rate_monthly_pct",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tasks",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tasks_done",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "story_points_done",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "task_completion_rate_pct",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cost_per_head",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "overtime_share_pct",
+        "type": "DOUBLE"
+      }
+    ],
+    "columns": [
+      "department_id",
+      "month",
+      "employer_cost",
+      "gross_pay",
+      "overtime_pay",
+      "employees_paid",
+      "overtime_hours",
+      "late_arrivals",
+      "attendance_rate",
+      "headcount_end",
+      "hires",
+      "exits",
+      "attrition_rate_monthly_pct",
+      "tasks",
+      "tasks_done",
+      "story_points_done",
+      "task_completion_rate_pct",
+      "cost_per_head",
+      "overtime_share_pct"
+    ],
+    "rows": 198,
+    "departments": 11,
+    "months": 18,
+    "first_month": "2025-04-01",
+    "last_month": "2026-09-01",
+    "duplicate_keys": 0,
+    "null_counts": {
+      "department_id": 0,
+      "month": 0,
+      "employer_cost": 0,
+      "gross_pay": 0,
+      "overtime_pay": 0,
+      "employees_paid": 0,
+      "overtime_hours": 0,
+      "late_arrivals": 0,
+      "attendance_rate": 0,
+      "headcount_end": 0,
+      "hires": 0,
+      "exits": 0,
+      "attrition_rate_monthly_pct": 0,
+      "tasks": 36,
+      "tasks_done": 36,
+      "story_points_done": 36,
+      "task_completion_rate_pct": 36,
+      "cost_per_head": 0,
+      "overtime_share_pct": 0
+    }
+  },
+  "analytical_coverage": {
+    "rows": 891,
+    "columns": 35,
+    "matched_keys": 198,
+    "output_only_keys": 693,
+    "reference_only_keys": 0,
+    "historical_keys_verified": true
+  },
+  "required_reconciliation": {
+    "comparisons": 2376,
+    "matches": 2376,
+    "mismatches": 0,
+    "by_field": {
+      "employer_cost": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005"
+      },
+      "gross_pay": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005"
+      },
+      "overtime_pay": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005"
+      },
+      "employees_paid": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0"
+      },
+      "overtime_hours": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "1E-9"
+      },
+      "attendance_rate": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.00005"
+      },
+      "headcount_end": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0"
+      },
+      "hires": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0"
+      },
+      "exits": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0"
+      },
+      "attrition_rate_monthly_pct": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005000001"
+      },
+      "cost_per_head": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005000001"
+      },
+      "overtime_share_pct": {
+        "comparisons": 198,
+        "matches": 198,
+        "tolerance": "0.005000001"
+      }
+    }
+  },
+  "source_integrity": {
+    "comparisons": 19602,
+    "mismatches": 0,
+    "source_counts": {
+      "fact_headcount_monthly": {
+        "raw": 891,
+        "dw": 891,
+        "reporting": 891
+      },
+      "fact_payroll": {
+        "raw": 7344,
+        "dw": 7344,
+        "reporting": 7340
+      },
+      "fact_attendance_monthly": {
+        "raw": 7343,
+        "dw": 7343,
+        "reporting": 7339
+      },
+      "fact_leave": {
+        "raw": 3441,
+        "dw": 3441,
+        "reporting": 3441
+      }
+    },
+    "null_counts": {
+      "fact_headcount_monthly": {
+        "date_key": 0,
+        "month_start_date": 0,
+        "department_id": 0,
+        "headcount_start": 0,
+        "hires": 0,
+        "exits": 0,
+        "voluntary_exits": 0,
+        "transfers_in": 0,
+        "transfers_out": 0,
+        "headcount_end": 0,
+        "attrition_rate_monthly_pct": 0
+      },
+      "fact_payroll": {
+        "payroll_item_id": 0,
+        "run_id": 0,
+        "employee_id": 0,
+        "date_key": 0,
+        "employee_key": 0,
+        "period_end_date": 0,
+        "department_id": 0,
+        "role_id": 0,
+        "payable_days": 0,
+        "lop_days": 0,
+        "overtime_hours_paid": 0,
+        "variable_pay_type": 6188,
+        "monthly_fixed_gross": 0,
+        "basic": 0,
+        "hra": 0,
+        "conveyance": 0,
+        "medical": 0,
+        "special_allowance": 0,
+        "earned_fixed_pay": 0,
+        "overtime_pay": 0,
+        "variable_pay": 0,
+        "gross_pay": 0,
+        "pf_employee": 0,
+        "esi_employee": 0,
+        "professional_tax": 0,
+        "tds": 0,
+        "other_deductions": 0,
+        "total_deductions": 0,
+        "net_pay": 0,
+        "pf_employer": 0,
+        "esi_employer": 0,
+        "employer_cost": 0,
+        "headcount_flag": 0
+      },
+      "fact_attendance_monthly": {
+        "attendance_fact_id": 0,
+        "employee_id": 0,
+        "date_key": 0,
+        "employee_key": 0,
+        "department_id": 0,
+        "scheduled_days": 0,
+        "present_days": 0,
+        "wfh_days": 0,
+        "half_days_unpaid": 0,
+        "paid_leave_days": 0,
+        "unpaid_absence_days": 0,
+        "late_arrivals": 0,
+        "avg_hours_worked": 0,
+        "overtime_hours": 0,
+        "attendance_rate": 0,
+        "period_end_date": 0
+      },
+      "fact_leave": {
+        "leave_request_id": 0,
+        "employee_id": 0,
+        "employee_key": 0,
+        "leave_type_code": 0,
+        "start_date_key": 0,
+        "end_date_key": 0,
+        "start_date": 0,
+        "end_date": 0,
+        "days": 0,
+        "status": 0,
+        "applied_on": 0,
+        "decided_on": 34,
+        "approver_id": 12,
+        "reason": 0
+      }
+    },
+    "extra_integrity": {
+      "fact_payroll_native_key_duplicate": 0,
+      "fact_payroll_identity_mismatch": 0,
+      "fact_attendance_monthly_native_key_duplicate": 0,
+      "fact_attendance_monthly_identity_mismatch": 0,
+      "fact_leave_native_key_duplicate": 0,
+      "fact_leave_identity_mismatch": 0,
+      "leave_start_calendar": 0,
+      "leave_end_calendar": 0,
+      "payroll_components": 0,
+      "history_opening": 0,
+      "history_ending": 0,
+      "history_hired": 0,
+      "history_exited": 0
+    },
+    "existing_invariants": {
+      "dim_employee_duplicate": 0,
+      "dim_department_duplicate": 0,
+      "dim_date_duplicate": 0,
+      "fact_headcount_monthly_duplicate": 0,
+      "fact_payroll_duplicate": 0,
+      "fact_attendance_monthly_duplicate": 0,
+      "fact_leave_duplicate": 0,
+      "fact_payroll_history": 0,
+      "fact_payroll_calendar": 0,
+      "fact_attendance_monthly_history": 0,
+      "fact_attendance_monthly_calendar": 0,
+      "leave_history": 0,
+      "headcount_calendar": 0,
+      "headcount_balance": 0,
+      "headcount_grain": 0,
+      "payroll_grain": 0,
+      "attendance_grain": 0,
+      "leave_grain": 0,
+      "spine_grain": 0,
+      "department_month_grain": 0,
+      "orphan_department": 0,
+      "M01_alignment": 0,
+      "M02_alignment": 0,
+      "M03_alignment": 0,
+      "M04_alignment": 0
+    },
+    "join_coverage": [
+      {
+        "source": "headcount",
+        "spine_rows": 891,
+        "matched": 891,
+        "unmatched": 0
+      },
+      {
+        "source": "payroll",
+        "spine_rows": 891,
+        "matched": 198,
+        "unmatched": 693
+      },
+      {
+        "source": "attendance",
+        "spine_rows": 891,
+        "matched": 198,
+        "unmatched": 693
+      },
+      {
+        "source": "leave",
+        "spine_rows": 891,
+        "matched": 188,
+        "unmatched": 703
+      }
+    ]
+  },
+  "original_csv_checks": {
+    "passed": true,
+    "comparisons": 2079,
+    "mismatches": 0,
+    "payroll_exclusions": 4,
+    "attendance_exclusions": 4,
+    "leave_approved_records": 3088,
+    "historical_employee_key_attribution": true
+  },
+  "leave_validation": {
+    "requests": 3088,
+    "days": "7276",
+    "cross_month_requests": 158,
+    "official_reference_contains_leave": false
+  },
+  "additional_reference_fields": {
+    "late_arrivals": {
+      "comparisons": 198,
+      "matches": 198,
+      "mismatches": 0,
+      "matched_null_pairs": 0
+    },
+    "tasks": {
+      "month_basis": "Sprint start month",
+      "reference_count_population": "All original CSV tasks except Cancelled",
+      "reference_rate_rounding": "One decimal percentage point; tolerance 0.050000001",
+      "original_csv": {
+        "tasks": {
+          "matches": 198,
+          "mismatches": 0,
+          "comparisons": 198
+        },
+        "tasks_done": {
+          "matches": 198,
+          "mismatches": 0,
+          "comparisons": 198
+        },
+        "story_points_done": {
+          "matches": 198,
+          "mismatches": 0,
+          "comparisons": 198
+        },
+        "task_completion_rate_pct": {
+          "matches": 198,
+          "mismatches": 0,
+          "comparisons": 198
+        }
+      },
+      "validated_reporting": {
+        "tasks": {
+          "matches": 179,
+          "mismatches": 19,
+          "comparisons": 198
+        },
+        "tasks_done": {
+          "matches": 179,
+          "mismatches": 19,
+          "comparisons": 198
+        },
+        "story_points_done": {
+          "matches": 179,
+          "mismatches": 19,
+          "comparisons": 198
+        },
+        "task_completion_rate_pct": {
+          "matches": 185,
+          "mismatches": 13,
+          "comparisons": 198
+        }
+      },
+      "matched_absences_per_field": 36,
+      "quarantined_records": 20,
+      "affected_department_months": 19,
+      "quarantine_reasons": {
+        "quarantined": 20,
+        "done": 20,
+        "missing_completed_date": 8,
+        "missing_started_date": 0,
+        "completed_before_started": 12,
+        "created_after_started": 0,
+        "error_field_mentions": {
+          "assignee_employee_id": 0,
+          "completed_date": 20,
+          "started_date": 12,
+          "created_date": 0,
+          "priority": 0,
+          "story_points": 0,
+          "due_date": 0
+        }
+      },
+      "all_count_and_point_differences_explained_by_quarantine": true,
+      "task_reference_requires_invalid_rows_to_match": true,
+      "required_by_original_pq13": false,
+      "implementation_extended": false
+    }
+  },
+  "privacy": {
+    "passed": true,
+    "authorization_denials": [
+      {
+        "case": "unauthenticated",
+        "denied": true,
+        "reason": "UNAUTHENTICATED"
+      },
+      {
+        "case": "native_D00",
+        "denied": true,
+        "reason": "UNAUTHORIZED_SCOPE"
+      },
+      {
+        "case": "native_D10",
+        "denied": true,
+        "reason": "UNAUTHORIZED_SCOPE"
+      },
+      {
+        "case": "invalid_month_day",
+        "denied": true,
+        "reason": "INVALID_PERIOD"
+      },
+      {
+        "case": "reversed_range",
+        "denied": true,
+        "reason": "INVALID_PERIOD"
+      }
+    ],
+    "authorized_groups": [
+      [
+        "group-0",
+        "Engineering"
+      ],
+      [
+        "group-1",
+        "Customer Support"
+      ],
+      [
+        "group-2",
+        "Data & AI"
+      ],
+      [
+        "group-3",
+        "Sales"
+      ],
+      [
+        "group-4",
+        "Operations & IT"
+      ],
+      [
+        "group-5",
+        "Product & Design"
+      ],
+      [
+        "group-6",
+        "Human Resources"
+      ],
+      [
+        "group-7",
+        "Finance & Accounts"
+      ],
+      [
+        "group-8",
+        "Marketing"
+      ],
+      [
+        "group-9",
+        "Other departments"
+      ]
+    ],
+    "unchanged_objects": 15,
+    "cases": [
+      "default",
+      "range",
+      "department"
+    ],
+    "leave_availability": {
+      "default": {
+        "days_available": 1,
+        "intensity_available": 1,
+        "selected_groups": 10
+      },
+      "range": {
+        "days_available": 1,
+        "intensity_available": 0,
+        "selected_groups": 10
+      },
+      "department": {
+        "days_available": 1,
+        "intensity_available": 1,
+        "selected_groups": 1
+      }
+    },
+    "privacy_policy_changed": false
+  },
+  "staged_publication_review": {
+    "passed": true,
+    "evidence_files": 53,
+    "total_bytes": 4769122,
+    "largest_bytes": 282038,
+    "all_text_content_parsed": true,
+    "pngs_visually_inspected": 28,
+    "secret_or_employee_record_findings": 0,
+    "exact_duplicates": [],
+    "absolute_path_assessment": "Original reference filename in reconciliation.json is necessary provenance; no user-profile paths",
+    "files": [
+      {
+        "path": "docs/evidence/pq13/acceptance.json",
+        "bytes": 8716,
+        "sha256": "7208035b9c04c1ef06ef1fbd142c623abe8b3f8175343ea8c484e2e271dce2f0",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/authorized_summary.json",
+        "bytes": 3474,
+        "sha256": "7a78c08f7a5726da04c6fd0187db1eabf42c478aa8f9cab3a29e7448aa693731",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/changed_files.json",
+        "bytes": 3298,
+        "sha256": "b804aef7cd6afc896137a54740d2d1b61067c8e64d30c86f87db97af8d4422f1",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/dark/browser_checks.json",
+        "bytes": 8910,
+        "sha256": "eca7f94117af243218dd2bafad6d967a8ad3ff571985f51f36de18047cc7b61c",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/dark/comparison_chart_desktop.png",
+        "bytes": 28019,
+        "sha256": "dcd2d4cc76bd9029946d414714f55284a3b5a6fc4e14cb19686c9fa6025896a5",
+        "format": ".png",
+        "pixels": [
+          980,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/dark/comparison_chart_mobile.png",
+        "bytes": 23080,
+        "sha256": "9aabe216b4f9ce50d817c93cdeb783995562556e05318eefa02f3509911c0fde",
+        "format": ".png",
+        "pixels": [
+          358,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/dark/cross_department_desktop.png",
+        "bytes": 244794,
+        "sha256": "b2f432f98b5ab0c746d796a6dfb25c36cc0759b4d48249e9cbf168106898915e",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2981
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/dark/cross_department_engineering.png",
+        "bytes": 146511,
+        "sha256": "551c9531fe3387c842df474b5adb0628d121e5b96add9157ebefc958761cd033",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2559
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/dark/cross_department_mobile.png",
+        "bytes": 175317,
+        "sha256": "78215c13162120390a663373d0b9f0a952a882f19d2cf5f72cfd27b825dd3c12",
+        "format": ".png",
+        "pixels": [
+          390,
+          3776
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/dark/cross_department_range.png",
+        "bytes": 243844,
+        "sha256": "1fb9997373de416914ec9c2943820c2dce30f610390f24e7fec31028bb9d481f",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2939
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/department_comparison.csv",
+        "bytes": 6179,
+        "sha256": "d54c283f8579c74cafd04896a6e898236093c0db45ab6df1f36119bceedea70b",
+        "format": ".csv",
+        "rows": 10,
+        "columns": [
+          "key",
+          "label",
+          "month",
+          "employer_cost",
+          "gross_pay",
+          "paid_employees",
+          "headcount_start",
+          "headcount_end",
+          "hires",
+          "exits",
+          "average_headcount",
+          "overtime_hours",
+          "leave_days",
+          "attendance_rate",
+          "overtime_cost",
+          "overtime_cost_per_paid_employee",
+          "overtime_hours_per_head",
+          "leave_days_per_head",
+          "attrition_pct",
+          "status"
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/files.json",
+        "bytes": 2866,
+        "sha256": "203b9a6f10db9b750dcb2dbd119f3d2146bbbd65c0aaf6676158852f9ed98aab",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/focused_tests.xml",
+        "bytes": 6437,
+        "sha256": "315ca1f8cd9ed0f7690119396a5bbc577d539ba93bd17ae1a72465acfac685b6",
+        "format": ".xml",
+        "test_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "45",
+            "time": "63.671",
+            "timestamp": "2026-11-04T10:24:56.487855+05:30",
+            "hostname": "JARVIS"
+          }
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/independence_preserved.json",
+        "bytes": 312,
+        "sha256": "3baa63853b744240242659e26326d19906a231157e0e8ff745fb5a0de5e1ac7d",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/light/browser_checks.json",
+        "bytes": 8919,
+        "sha256": "fd971a73cb4b9a37fbb2af8027102420c042bd491ec923dee055d2e66abdebd2",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/light/comparison_chart_desktop.png",
+        "bytes": 28586,
+        "sha256": "d9ed2cbf8565b5d5c259b9e5fcd96849351a665d4b5a668b1444ff209e2e17df",
+        "format": ".png",
+        "pixels": [
+          980,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/light/comparison_chart_mobile.png",
+        "bytes": 23680,
+        "sha256": "e776874c3668948abc3dd7c1771d539ee0e34b18df42088b60e682793721924b",
+        "format": ".png",
+        "pixels": [
+          358,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/light/cross_department_desktop.png",
+        "bytes": 252249,
+        "sha256": "5fb616a45ac1d8702b2400bf9ac0f8316957730c35ad35ac4db401f057b3f93a",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2981
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/light/cross_department_engineering.png",
+        "bytes": 148074,
+        "sha256": "3427800b4b0b8369b81e30e5ce5c320d5f616b363ad623147a370f5853ba8b21",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2559
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/light/cross_department_mobile.png",
+        "bytes": 177254,
+        "sha256": "fea72fe51f604dbb0d069782660958434f4b8664e75924fa4f061560ef9a464a",
+        "format": ".png",
+        "pixels": [
+          390,
+          3776
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/light/cross_department_range.png",
+        "bytes": 251329,
+        "sha256": "55b8fdde1a70fb6ca934cb060a1d36d71c1ba5de6618c7b4d4f13978901d6198",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2939
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/manual_verification.json",
+        "bytes": 1042,
+        "sha256": "255fdf7ba23544eb0e26284058c0a7884044a5d7bf9f6e4f07ece27bd58537ea",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/preservation.json",
+        "bytes": 281,
+        "sha256": "4281d5866a2e9879bcaa7393e2e644d564923a0e21b27045a679f2b487d39fb2",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/acceptance.json",
+        "bytes": 5502,
+        "sha256": "8816df3e92f3c95b88e3213f3fedea1e7c42b561dfde58d65ebadff1c2eda8be",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/artifact_manifest.json",
+        "bytes": 4182,
+        "sha256": "dce7644bc5cd38f0497a451943740c10b6176451d9f580177723e0c2d3a4656f",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/browser_checks.json",
+        "bytes": 12974,
+        "sha256": "dede1cdc0166cf8e89ec2a5af5ee6fb3b34b26cda9ee79665ab0dcda6c169075",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/comparison_chart_desktop.png",
+        "bytes": 20837,
+        "sha256": "6051a843bdccb89406fc44d6c10a05080ddb999abc5b2056af1cdabd6983dc6d",
+        "format": ".png",
+        "pixels": [
+          980,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/comparison_chart_mobile.png",
+        "bytes": 18830,
+        "sha256": "18d99c887788e4722ef400a81b39550e064b16bfbdd2988357ac8a38471f1df5",
+        "format": ".png",
+        "pixels": [
+          358,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_desktop.png",
+        "bytes": 267848,
+        "sha256": "209fba439076a3ac89abc0da8ffdf419589ce34e4661dba21acad325a4c8b355",
+        "format": ".png",
+        "pixels": [
+          1440,
+          3389
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_engineering.png",
+        "bytes": 150846,
+        "sha256": "50b55c804cee3b768f3b257f2ad3af25ebd363a4c97cc150d3244c65e608fadf",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2396
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_engineering_mobile.png",
+        "bytes": 120640,
+        "sha256": "e22a866a3517348829006caaf1cc981e607c30636dc33606c3ca321c199ec264",
+        "format": ".png",
+        "pixels": [
+          390,
+          3131
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_mobile.png",
+        "bytes": 196524,
+        "sha256": "23b568195ad40f66519a91e9cc4034240c75ce9de81975a233abc01ae6e9fdb1",
+        "format": ".png",
+        "pixels": [
+          390,
+          4299
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_range.png",
+        "bytes": 273424,
+        "sha256": "925eeacafff524f860f3d03755e2e67aef0a1f866d405a26be5fe9e0ff4407ac",
+        "format": ".png",
+        "pixels": [
+          1440,
+          3187
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/dark/cross_department_range_mobile.png",
+        "bytes": 203233,
+        "sha256": "26f7d612eab34c33f56eeda957f1d7ba4fd985d5fe58d0c57291787eb4e50540",
+        "format": ".png",
+        "pixels": [
+          390,
+          4807
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/focused_tests.xml",
+        "bytes": 7330,
+        "sha256": "03aebd64165929cb201d1c270712db878eaac0a2c3aa0e3790fcd188c5678539",
+        "format": ".xml",
+        "test_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "52",
+            "time": "63.620",
+            "timestamp": "2026-11-04T13:44:09.866049+05:30",
+            "hostname": "JARVIS"
+          }
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/focused_tests_final.xml",
+        "bytes": 7331,
+        "sha256": "805b7c0bca54e8a48bfb72c6444b0dc2f141d0526e5b2d255a784158cbe49c55",
+        "format": ".xml",
+        "test_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "52",
+            "time": "115.219",
+            "timestamp": "2026-11-04T14:10:32.823799+05:30",
+            "hostname": "JARVIS"
+          }
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/leave_investigation.json",
+        "bytes": 1152,
+        "sha256": "ad7883a6d94687e5719be88ac6b99533f1747d4860230d8673dd30d7f0a4635b",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/browser_checks.json",
+        "bytes": 12987,
+        "sha256": "dee38308ef9937f2feaa428aafca656f65c04c04db37d021aa4815867f2f6c5d",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/comparison_chart_desktop.png",
+        "bytes": 21584,
+        "sha256": "d6f9c8e835644bad89a23a9b7c036c573bce087d9159677ebb75c3329cdb2e6e",
+        "format": ".png",
+        "pixels": [
+          980,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/comparison_chart_mobile.png",
+        "bytes": 19571,
+        "sha256": "3f61d701b251e1a1af093fa087745d43c2f2925b09ea472f6015317dd73be96c",
+        "format": ".png",
+        "pixels": [
+          358,
+          481
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_desktop.png",
+        "bytes": 277037,
+        "sha256": "c28d85d34b624aea39f66ec404245faf6ce61dae4d187e6fb80234f12599bba4",
+        "format": ".png",
+        "pixels": [
+          1440,
+          3427
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_engineering.png",
+        "bytes": 152817,
+        "sha256": "2d5630e5dc96f61840769d954e3827a9dc1b58b9110b5962b0dbc9e5c0988d9b",
+        "format": ".png",
+        "pixels": [
+          1440,
+          2396
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_engineering_mobile.png",
+        "bytes": 120669,
+        "sha256": "c7f6fa2c6141f51f26a74111d622b47ba029f62ad63707a3015a611d3b6dd9d9",
+        "format": ".png",
+        "pixels": [
+          390,
+          3131
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_mobile.png",
+        "bytes": 200043,
+        "sha256": "3546003d1330ed1259441366504df2b9604720f6125aa0ac4be1c76d9b85121e",
+        "format": ".png",
+        "pixels": [
+          390,
+          4548
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_range.png",
+        "bytes": 282038,
+        "sha256": "1a40068f94a971b219a1a1904a4729131d8c2fd283e340dc45e47e147858a432",
+        "format": ".png",
+        "pixels": [
+          1440,
+          3187
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/light/cross_department_range_mobile.png",
+        "bytes": 206710,
+        "sha256": "ccf4c595620abc9ab4508cf7bfc7cac843626686854f8e10d18040cadfdc33fe",
+        "format": ".png",
+        "pixels": [
+          390,
+          4878
+        ],
+        "metadata_keys": []
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/owner_verification.json",
+        "bytes": 455,
+        "sha256": "30b8c729df767b2d4212a24dd70cc389871da6bafd22ae5e2fa8f62cf8779a42",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/preservation.json",
+        "bytes": 1096,
+        "sha256": "447a379bbe90c838fffe5a4a1f5911012c10a9e9b2b60e713cce2ab051dc08c3",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/quality_review/regression_tests.xml",
+        "bytes": 177636,
+        "sha256": "3bed9c596beb1d05c34faa7e9ee5ab0452feb133b86e3c8d44867189abab205c",
+        "format": ".xml",
+        "test_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "1316",
+            "time": "2453.679",
+            "timestamp": "2026-11-04T14:13:03.207557+05:30",
+            "hostname": "JARVIS"
+          }
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/reconciliation.json",
+        "bytes": 33216,
+        "sha256": "fdb97ab592f784c3fe900133ea00b1508d1e14c674b7f8f035f76cb04a90b7b5",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 1
+      },
+      {
+        "path": "docs/evidence/pq13/regression_tests.xml",
+        "bytes": 176455,
+        "sha256": "cb79de00b5878e4bf8dbece9f0aa82b4003db2ee1ec48838989a1e7eeef5d8df",
+        "format": ".xml",
+        "test_suites": [
+          {
+            "name": "pytest",
+            "errors": "0",
+            "failures": "0",
+            "skipped": "0",
+            "tests": "1307",
+            "time": "2135.148",
+            "timestamp": "2026-11-04T09:10:39.041053+05:30",
+            "hostname": "JARVIS"
+          }
+        ],
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/test_results.json",
+        "bytes": 750,
+        "sha256": "ff57b3fbc41c56c5db9786a5b39928ccecc07ced4cf72d871df68ae79c3dae49",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      },
+      {
+        "path": "docs/evidence/pq13/verification.json",
+        "bytes": 2234,
+        "sha256": "d6ecbe14eddc3d7be6c62664bfe374c3ccb97376280fee0756c08271827ac22b",
+        "format": ".json",
+        "json_parsed": true,
+        "local_path_mentions": 0
+      }
+    ]
+  },
+  "tests": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 63,
+    "pq13": 52,
+    "attendance_privacy": 11,
+    "reported_seconds": 68.49,
+    "xml_seconds": 68.488,
+    "command": ".venv/Scripts/python.exe -u -m pytest tests/test_cross_department.py tests/test_attendance_privacy.py -q --junitxml=data/logs/pq13_independent_audit_20261104/tests.xml"
+  },
+  "historical_full_regression": {
+    "passed": 1316,
+    "reported_seconds": 2453.71,
+    "xml_seconds": 2453.679,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "source": "docs/evidence/pq13/quality_review/regression_tests.xml",
+    "rerun_in_this_audit": false,
+    "reason": "No application/SQL/test changes; original source hashes and historical certificate verified"
+  },
+  "historical_quality_manifest_content_checks": 31,
+  "git_line_ending_normalization": {
+    "crlf_working_file_hashes_with_lf_staged_content": [
+      "docs/evidence/pq13/quality_review/acceptance.json",
+      "docs/evidence/pq13/quality_review/dark/browser_checks.json",
+      "docs/evidence/pq13/quality_review/leave_investigation.json",
+      "docs/evidence/pq13/quality_review/light/browser_checks.json",
+      "docs/evidence/pq13/quality_review/owner_verification.json",
+      "docs/evidence/pq13/quality_review/preservation.json"
+    ],
+    "unexplained_differences": 0
+  },
+  "browser_verification": {
+    "passed": true,
+    "scenarios": 12,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "checks": {
+      "light": {
+        "passed": true,
+        "theme": "light",
+        "checks": {
+          "desktop": {
+            "kpis": [
+              "INR 55,519,621.87",
+              "INR 192,996.43",
+              "1 / 10",
+              "10"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1212.1457627118643,
+                1461.341,
+                1798.020588235294,
+                2127.1262068965516
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Human Resources",
+                "Finance & Accounts",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  21001404.24,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  6424889.62,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Sales",
+                  11159004.22,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  4176418.79,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Marketing",
+                  1381169.72,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  2068622.45,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  2920847.37,
+                  71516.6,
+                  "0.000%"
+                ],
+                [
+                  "Human Resources",
+                  1635278.81,
+                  29226.82,
+                  "0.000%"
+                ],
+                [
+                  "Finance & Accounts",
+                  2424967.77,
+                  30566.35,
+                  "0.000%"
+                ],
+                [
+                  "Operations & IT",
+                  2327018.88,
+                  61686.66,
+                  "0.000%"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                21001404.24,
+                6424889.62,
+                11159004.22,
+                4176418.79,
+                1381169.72,
+                2068622.45,
+                2920847.37,
+                1635278.81,
+                2424967.77,
+                2327018.88
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "download_rows": 10,
+          "rendered_monthly_grid_rows": 10,
+          "range": {
+            "kpis": [
+              "INR 454,911,413.80",
+              "INR 1,501,107.68",
+              "0 / 10",
+              "90"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1299.4319477911647,
+                1368.484149659864,
+                1492.2664670658683,
+                1695.8609243697479
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Finance & Accounts",
+                "Human Resources",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  182454254.11,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  55544937.04,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Sales",
+                  68989618.01,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  37303128.26,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Marketing",
+                  12476647.8,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  16699750.48,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  25663642.5,
+                  647117.11,
+                  "Protected / missing"
+                ],
+                [
+                  "Finance & Accounts",
+                  21577293.64,
+                  201167.17,
+                  "Protected / missing"
+                ],
+                [
+                  "Human Resources",
+                  14069468.13,
+                  249208.5,
+                  "Protected / missing"
+                ],
+                [
+                  "Operations & IT",
+                  20132673.83,
+                  403614.9,
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                182454254.11,
+                55544937.04,
+                68989618.01,
+                37303128.26,
+                12476647.8,
+                16699750.48,
+                25663642.5,
+                21577293.64,
+                14069468.13,
+                20132673.83
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "range_download_rows": 90,
+          "department": {
+            "kpis": [
+              "INR 21,001,404.24",
+              "INR 0.00",
+              "80.0",
+              "1"
+            ],
+            "chart": {
+              "x": [
+                21001404.24
+              ],
+              "y": [
+                "Engineering"
+              ],
+              "customdata": [
+                [
+                  "INR 0.00",
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+              "size": null,
+              "sizemode": null,
+              "type": "bar",
+              "barwidth": 0.3,
+              "height": 200
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "department_download_rows": 1,
+          "mobile": {
+            "kpis": [
+              "INR 55,519,621.87",
+              "INR 192,996.43",
+              "1 / 10",
+              "10"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1212.1457627118643,
+                1461.341,
+                1798.020588235294,
+                2127.1262068965516
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Human Resources",
+                "Finance & Accounts",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  21001404.24,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  6424889.62,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Sales",
+                  11159004.22,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  4176418.79,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Marketing",
+                  1381169.72,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  2068622.45,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  2920847.37,
+                  71516.6,
+                  "0.000%"
+                ],
+                [
+                  "Human Resources",
+                  1635278.81,
+                  29226.82,
+                  "0.000%"
+                ],
+                [
+                  "Finance & Accounts",
+                  2424967.77,
+                  30566.35,
+                  "0.000%"
+                ],
+                [
+                  "Operations & IT",
+                  2327018.88,
+                  61686.66,
+                  "0.000%"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                21001404.24,
+                6424889.62,
+                11159004.22,
+                4176418.79,
+                1381169.72,
+                2068622.45,
+                2920847.37,
+                1635278.81,
+                2424967.77,
+                2327018.88
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "mobile_download_rows": 10,
+          "mobile_range": {
+            "kpis": [
+              "INR 454,911,413.80",
+              "INR 1,501,107.68",
+              "0 / 10",
+              "90"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1299.4319477911647,
+                1368.484149659864,
+                1492.2664670658683,
+                1695.8609243697479
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Finance & Accounts",
+                "Human Resources",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  182454254.11,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  55544937.04,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Sales",
+                  68989618.01,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  37303128.26,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Marketing",
+                  12476647.8,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  16699750.48,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  25663642.5,
+                  647117.11,
+                  "Protected / missing"
+                ],
+                [
+                  "Finance & Accounts",
+                  21577293.64,
+                  201167.17,
+                  "Protected / missing"
+                ],
+                [
+                  "Human Resources",
+                  14069468.13,
+                  249208.5,
+                  "Protected / missing"
+                ],
+                [
+                  "Operations & IT",
+                  20132673.83,
+                  403614.9,
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                182454254.11,
+                55544937.04,
+                68989618.01,
+                37303128.26,
+                12476647.8,
+                16699750.48,
+                25663642.5,
+                21577293.64,
+                14069468.13,
+                20132673.83
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "mobile_department": {
+            "kpis": [
+              "INR 21,001,404.24",
+              "INR 0.00",
+              "80.0",
+              "1"
+            ],
+            "chart": {
+              "x": [
+                21001404.24
+              ],
+              "y": [
+                "Engineering"
+              ],
+              "customdata": [
+                [
+                  "INR 0.00",
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+              "size": null,
+              "sizemode": null,
+              "type": "bar",
+              "barwidth": 0.3,
+              "height": 200
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 8.62619117088061,
+            "background": "rgb(245, 246, 248)"
+          },
+          "mobile_department_download_rows": 1,
+          "proxy_authentication_withheld": true
+        },
+        "browser_errors": []
+      },
+      "dark": {
+        "passed": true,
+        "theme": "dark",
+        "checks": {
+          "desktop": {
+            "kpis": [
+              "INR 55,519,621.87",
+              "INR 192,996.43",
+              "1 / 10",
+              "10"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1212.1457627118643,
+                1461.341,
+                1798.020588235294,
+                2127.1262068965516
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Human Resources",
+                "Finance & Accounts",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  21001404.24,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  6424889.62,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Sales",
+                  11159004.22,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  4176418.79,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Marketing",
+                  1381169.72,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  2068622.45,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  2920847.37,
+                  71516.6,
+                  "0.000%"
+                ],
+                [
+                  "Human Resources",
+                  1635278.81,
+                  29226.82,
+                  "0.000%"
+                ],
+                [
+                  "Finance & Accounts",
+                  2424967.77,
+                  30566.35,
+                  "0.000%"
+                ],
+                [
+                  "Operations & IT",
+                  2327018.88,
+                  61686.66,
+                  "0.000%"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                21001404.24,
+                6424889.62,
+                11159004.22,
+                4176418.79,
+                1381169.72,
+                2068622.45,
+                2920847.37,
+                1635278.81,
+                2424967.77,
+                2327018.88
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "download_rows": 10,
+          "rendered_monthly_grid_rows": 10,
+          "range": {
+            "kpis": [
+              "INR 454,911,413.80",
+              "INR 1,501,107.68",
+              "0 / 10",
+              "90"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1299.4319477911647,
+                1368.484149659864,
+                1492.2664670658683,
+                1695.8609243697479
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Finance & Accounts",
+                "Human Resources",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  182454254.11,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  55544937.04,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Sales",
+                  68989618.01,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  37303128.26,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Marketing",
+                  12476647.8,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  16699750.48,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  25663642.5,
+                  647117.11,
+                  "Protected / missing"
+                ],
+                [
+                  "Finance & Accounts",
+                  21577293.64,
+                  201167.17,
+                  "Protected / missing"
+                ],
+                [
+                  "Human Resources",
+                  14069468.13,
+                  249208.5,
+                  "Protected / missing"
+                ],
+                [
+                  "Operations & IT",
+                  20132673.83,
+                  403614.9,
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                182454254.11,
+                55544937.04,
+                68989618.01,
+                37303128.26,
+                12476647.8,
+                16699750.48,
+                25663642.5,
+                21577293.64,
+                14069468.13,
+                20132673.83
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "range_download_rows": 90,
+          "department": {
+            "kpis": [
+              "INR 21,001,404.24",
+              "INR 0.00",
+              "80.0",
+              "1"
+            ],
+            "chart": {
+              "x": [
+                21001404.24
+              ],
+              "y": [
+                "Engineering"
+              ],
+              "customdata": [
+                [
+                  "INR 0.00",
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+              "size": null,
+              "sizemode": null,
+              "type": "bar",
+              "barwidth": 0.3,
+              "height": 200
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "department_download_rows": 1,
+          "mobile": {
+            "kpis": [
+              "INR 55,519,621.87",
+              "INR 192,996.43",
+              "1 / 10",
+              "10"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1212.1457627118643,
+                1461.341,
+                1798.020588235294,
+                2127.1262068965516
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Human Resources",
+                "Finance & Accounts",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  21001404.24,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  6424889.62,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Sales",
+                  11159004.22,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  4176418.79,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Marketing",
+                  1381169.72,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  2068622.45,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  2920847.37,
+                  71516.6,
+                  "0.000%"
+                ],
+                [
+                  "Human Resources",
+                  1635278.81,
+                  29226.82,
+                  "0.000%"
+                ],
+                [
+                  "Finance & Accounts",
+                  2424967.77,
+                  30566.35,
+                  "0.000%"
+                ],
+                [
+                  "Operations & IT",
+                  2327018.88,
+                  61686.66,
+                  "0.000%"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                21001404.24,
+                6424889.62,
+                11159004.22,
+                4176418.79,
+                1381169.72,
+                2068622.45,
+                2920847.37,
+                1635278.81,
+                2424967.77,
+                2327018.88
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "mobile_download_rows": 10,
+          "mobile_range": {
+            "kpis": [
+              "INR 454,911,413.80",
+              "INR 1,501,107.68",
+              "0 / 10",
+              "90"
+            ],
+            "chart": {
+              "x": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1299.4319477911647,
+                1368.484149659864,
+                1492.2664670658683,
+                1695.8609243697479
+              ],
+              "y": [
+                "Engineering",
+                "Data & AI",
+                "Sales",
+                "Product & Design",
+                "Marketing",
+                "Other departments",
+                "Customer Support",
+                "Finance & Accounts",
+                "Human Resources",
+                "Operations & IT"
+              ],
+              "customdata": [
+                [
+                  "Engineering",
+                  182454254.11,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Data & AI",
+                  55544937.04,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Sales",
+                  68989618.01,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Product & Design",
+                  37303128.26,
+                  0,
+                  "Protected / missing"
+                ],
+                [
+                  "Marketing",
+                  12476647.8,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Other departments",
+                  16699750.48,
+                  0,
+                  "0.000%"
+                ],
+                [
+                  "Customer Support",
+                  25663642.5,
+                  647117.11,
+                  "Protected / missing"
+                ],
+                [
+                  "Finance & Accounts",
+                  21577293.64,
+                  201167.17,
+                  "Protected / missing"
+                ],
+                [
+                  "Human Resources",
+                  14069468.13,
+                  249208.5,
+                  "Protected / missing"
+                ],
+                [
+                  "Operations & IT",
+                  20132673.83,
+                  403614.9,
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{customdata[0]}</b><br>Overtime / paid employee-month: INR %{x:,.2f}<br>Employer cost: INR %{customdata[1]:,.2f}<br>Overtime cost: INR %{customdata[2]:,.2f}<br>Attrition: %{customdata[3]}<extra></extra>",
+              "size": [
+                182454254.11,
+                55544937.04,
+                68989618.01,
+                37303128.26,
+                12476647.8,
+                16699750.48,
+                25663642.5,
+                21577293.64,
+                14069468.13,
+                20132673.83
+              ],
+              "sizemode": "area",
+              "type": "scatter",
+              "barwidth": null,
+              "height": 480
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "mobile_department": {
+            "kpis": [
+              "INR 21,001,404.24",
+              "INR 0.00",
+              "80.0",
+              "1"
+            ],
+            "chart": {
+              "x": [
+                21001404.24
+              ],
+              "y": [
+                "Engineering"
+              ],
+              "customdata": [
+                [
+                  "INR 0.00",
+                  "Protected / missing"
+                ]
+              ],
+              "hover": "<b>%{y}</b><br>Employer cost: INR %{x:,.2f}<br>Overtime / paid employee-month: %{customdata[0]}<br>Attrition: %{customdata[1]}<extra></extra>",
+              "size": null,
+              "sizemode": null,
+              "type": "bar",
+              "barwidth": 0.3,
+              "height": 200
+            },
+            "hover_verified": true,
+            "leave_table_verified": true,
+            "overflow": false,
+            "clipped_ticks": [],
+            "minimum_contrast": 11.77280883437673,
+            "background": "rgb(14, 17, 23)"
+          },
+          "mobile_department_download_rows": 1,
+          "proxy_authentication_withheld": true
+        },
+        "browser_errors": []
+      }
+    },
+    "screenshots_private": true,
+    "existing_screenshots_preserved": true,
+    "driver_provenance": {
+      "original": "scripts/capture_pq13.py",
+      "source_sha256": "152d15280397084102fd636758b46e00def84fd7d463a5c9fe05e3ba7c1058c1",
+      "path_replacements": {
+        "shots=(Path('docs/evidence/pq13/quality_review') if args.review else Path('docs/evidence/pq13'))/args.theme": "shots=Path('data/logs/pq13_independent_audit_20261104/browser/screenshots')/args.theme",
+        "out=(Path('data/logs/pq13_quality_review/browser') if args.review else Path('data/logs/pq13/browser'))/args.theme": "out=Path('data/logs/pq13_independent_audit_20261104/browser/downloads')/args.theme",
+        "Path('data/logs/pq13_quality_review/authorized.json' if args.review else 'data/logs/pq13/authorized.json')": "Path('data/logs/pq13_independent_audit_20261104/authorized.json')"
+      },
+      "assertions_changed": false
+    }
+  },
+  "findings": [
+    {
+      "id": "AUD-01",
+      "severity": "MINOR",
+      "status": "FIXED_UNSTAGED",
+      "file": "README.md",
+      "root_cause": "README retained pre-polish test status",
+      "correction": "Distinguish original and later verified runs"
+    },
+    {
+      "id": "AUD-02",
+      "severity": "MINOR",
+      "status": "FIXED_UNSTAGED",
+      "file": "docs/pq13_cross_department.md",
+      "root_cause": "Main report retained single-candidate highest-leave wording",
+      "correction": "Use factual observation matching current narrative"
+    },
+    {
+      "id": "AUD-03",
+      "severity": "INFORMATIONAL",
+      "status": "EXPLAINED",
+      "root_cause": "Optional task reference includes 20 validly quarantined Done tasks and start-month/one-decimal conventions",
+      "correction": "Document lineage without restoring invalid rows or extending dashboard"
+    },
+    {
+      "id": "AUD-04",
+      "severity": "INFORMATIONAL",
+      "status": "PRESERVED",
+      "root_cause": "Established privacy, missing leave-reference and global AI limitations"
+    },
+    {
+      "id": "AUD-05",
+      "severity": "INFORMATIONAL",
+      "status": "PRESERVED",
+      "root_cause": "Historical artifacts describe their original verification and Git states"
+    }
+  ],
+  "preservation": {
+    "passed": true,
+    "index_sha256_before": "3155f66588be945ba315cf3972e6c44307037fe14b89094c373340d5e7497f19",
+    "index_sha256_after": "3155f66588be945ba315cf3972e6c44307037fe14b89094c373340d5e7497f19",
+    "stage_entries_sha256": "3eead5abb83a1e2571cff1545cac0faee162c04514d33d2089177289af6251d7",
+    "staged_changed_paths": 66,
+    "head": "64fe5c478693a48eebeb1206e62fff23a0e4c542",
+    "branch": "task-13-cross-department-impact-view",
+    "old_working_files": 393,
+    "protected_private_files": 96,
+    "old_ignored_evidence_files": 88,
+    "old_disclosure_rows": 4982,
+    "all_original_staged_evidence_unchanged": true,
+    "reference_unchanged": true,
+    "temporary_servers_stopped": true
+  },
+  "owner_action": "Manually review and stage README.md, docs/pq13_cross_department.md and the two new audit receipts; the preserved index intentionally retains the previous documentation versions.",
+  "new_test_xml_sha256": "8c66f2a85dbe673799dcc4ebf5854bc172d6ee24c5324361960ed0acea8c3092"
+}

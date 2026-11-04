@@ -2,7 +2,7 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-12 (updated November 3, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, and receivables with scoped cash movement. This README describes the reported acceptance state; it is not evidence of a Git merge or production launch.
+**Project scope documented here: PQ-01 through PQ-13 (updated November 4, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables with scoped cash movement, and cross-department impact. This README describes the reported acceptance state; it is not evidence of a Git merge or production launch.
 
 ```text
 Original CSV / Excel (preserved)
@@ -19,6 +19,7 @@ Original CSV / Excel (preserved)
   -> PQ-10  Budget vs actual, KPI targets and privacy-aware scorecards
   -> PQ-11  Profit & loss, expense categories and vendor spending
   -> PQ-12  Receivables ageing, client payment behaviour and scoped cash movement
+  -> PQ-13  Governed department-month workforce, cost, overtime, leave and attrition comparison
 ```
 
 **Data and quality boundary:** The default **Cleaned Company Data** dashboards support internal review of validated, authorized aggregates; **Synthetic Demonstration** is separate. The project is **not production-certified**. Original source-quality history is retained (historical **BLOCK: 1 PASS / 13 FAIL**). An earlier corrected-reporting checkpoint was **BLOCK: 12 PASS / 1 FAIL / 1 NOT_EVALUATED**; its June finance discrepancy was subsequently corrected and payroll reconciled, while the **current AI-feed quality/freshness restriction remains**. See [remediation and limitations](docs/company_data_remediation.md), the dated historical notes below, and the individual task acceptance reports. Do not interpret a valid financial reconciliation as certification of the entire quality gate.
@@ -334,6 +335,51 @@ PQ-11 launch and verification, using the existing private owner workflow:
 
 Definitions, source audit, test counts, three findings, three hypotheses, preservation, beginner explanation and final checklist: [PQ-11 report](docs/pq11_profit_loss.md). Screenshots: [desktop](docs/evidence/pq11/profit_loss_desktop.png), [phone](docs/evidence/pq11/profit_loss_mobile.png), [dark](docs/evidence/pq11/dark/profit_loss_desktop.png). PQ-12–PQ-15 and the full Phase 3 report are not implemented by this task.
 
+### PQ-13 — Cross-department impact
+
+The **Cross-Department Impact** page combines headcount, validated payroll,
+attendance and approved leave through separately aggregated department-month
+feeds. Its private reusable SQL view retains **891 unique keys** (11 departments,
+81 headcount months); **198 keys** have payroll/attendance coverage for April
+2025–September 2026. Missing older financial/activity values remain unknown.
+The dashboard uses the existing ten authorized financial groups, including the
+fixed Other departments pool, and defaults to September 2026.
+
+Overtime cost is recorded payroll `overtime_pay`, already included in M09 employer
+cost. Leave follows the approved PQ-06 request-start convention and divides by
+ending headcount; cross-month requests are not presented as daily consumption.
+M04 attrition uses exits/opening headcount, while range comparisons use a
+denominator-weighted monthly rate. Existing authentication, payroll/attendance/
+leave masks, count inference protection and signed history remain enforced.
+
+The page has consistent month/group filters, one interactive bubble comparison
+with a labelled department-axis alternative for identical or protected attrition,
+monthly/comparison tables, numerical findings and an authorized aggregate export.
+September employer cost is **INR 55,519,621.87**, including **INR 192,996.43**
+overtime. All **16,667 independent checks** and **2,376 applicable PQ-13 reference
+comparisons** match. The key has no leave fields; that comparison is explicitly
+unavailable. Final regression, browser and preservation outcomes are recorded in
+the [18-part report and acceptance matrix](docs/pq13_cross_department.md) and
+[task evidence](docs/evidence/pq13/). This is scoped historical internal review;
+the existing global AI-feed quality BLOCK and production-access limitations remain.
+
+Initial implementation verification: **45 focused tests passed**, **1,307 full-regression tests
+passed before the final chart presentation fixes**, **66 additional source SQL
+checks passed**, and corrected Chrome checks passed at **1440px / 390px** in
+both light and dark themes with no browser errors. The final focused tests and
+both browser runs followed the visual fixes; the complete regression was not
+repeated at that checkpoint. The subsequent quality review passed **52 focused
+tests** and **1,316 full-regression tests against the final application code**,
+plus **12 desktop/mobile browser scenarios** across light and dark themes.
+The final independent audit additionally passed **63 PQ-13/privacy tests**,
+reproduced all **2,376 required reference comparisons**, and explained why the
+optional task fields reflect original CSV records that include 20 validly
+quarantined tasks. No application formulas or privacy rules changed in the audit.
+See the report for exact chronology, screenshots and
+preservation of 329 existing tracked files, 90 private artifacts and all prior
+signed disclosure rows. Changes remain uncommitted on
+`task-13-cross-department-impact-view`.
+
 ## Verification
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
@@ -398,6 +444,7 @@ See linked per-task documentation for calculation methods, permissions, scope, r
 - [PQ-10 methodology](docs/pq10_budget_vs_actual.md), [final acceptance](docs/pq10_final_acceptance.md), [36-row privacy/source audit](docs/evidence/pq10/acceptance/noncomparable_36.csv) and [verification summary](docs/evidence/pq10/verification.json).
 - [PQ-11 profit/loss methodology, acceptance and learning report](docs/pq11_profit_loss.md), [financial tie-out](docs/evidence/pq11/financial_tie_out.csv) and [independent verification](docs/evidence/pq11/verification.json).
 - [PQ-12 receivables and cash-flow methodology, acceptance and learning report](docs/pq12_receivables_cash_flow.md), [independent financial checks](docs/evidence/pq12/verification.json) and [exact comparisons](docs/evidence/pq12/financial_checks.csv).
+- [PQ-13 cross-department impact, formulas and acceptance](docs/pq13_cross_department.md), [reference reconciliation](docs/evidence/pq13/reconciliation.json) and [authorized department comparison](docs/evidence/pq13/department_comparison.csv).
 
 ## Phase 1 acceptance corrections — October 24, 2026
 The [requirement matrix](docs/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026) documents the supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and Deliver requirements. At that checkpoint, Core completion was **2/2, 2/2, 2/2, 1/2, 2/2**; each task's Level-up was implemented and tested. PQ-04's remaining core requirement was blocked by source limitations: all 28 views executed, but only 26 produced numeric **current company-feed** outputs. M27 had no accepted current prediction batch, and M28's 60 eligible forecasts had no matching actual headcounts. **PQ-07 subsequently added an explicitly historical, independently validated M27 group-level view without changing the current-feed status.**
@@ -419,4 +466,4 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
 - **Git publication is manual:** the supplied PQ-10 acceptance report described changes as uncommitted on `pq-10-budget-vs-actual`. Subsequent commit/push/PR/merge status was not independently verified while preparing this README. Do not present a PR or release as completed until Git confirms it.
-- **Next:** review the local PQ-12 changes and evidence on the current branch (`main`); Git publication remains the user's manual responsibility. Obtain the missing Finance headline reference before treating PQ-11 as fully reconciled. PQ-13 and later tasks require separate authorization.
+- **Next:** review PQ-13 changes and evidence on `task-13-cross-department-impact-view`; Git publication remains the user's manual responsibility. Obtain the missing Finance headline reference before treating PQ-11 as fully reconciled. PQ-14 and later tasks require separate authorization.

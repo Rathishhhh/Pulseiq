@@ -1,0 +1,23 @@
+{
+  "focused": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 45,
+    "seconds": 63.671,
+    "command": ".venv\\Scripts\\python.exe -u -m pytest tests/test_cross_department.py -q --junitxml=docs/evidence/pq13/focused_tests.xml",
+    "exit_code": 0
+  },
+  "full_regression": {
+    "tests": 1307,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 1307,
+    "seconds": 2135.148,
+    "command": ".venv\\Scripts\\python.exe -u -m pytest -q --junitxml=docs/evidence/pq13/regression_tests.xml",
+    "exit_code": 0,
+    "scope_note": "Completed before final chart padding/theme/fallback changes. Final focused suite and both corrected browser runs completed afterward; no full rerun afterward."
+  }
+}

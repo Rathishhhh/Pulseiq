@@ -1,0 +1,32 @@
+{
+  "classification": {
+    "A": "Established PQ-06 quantitative and complementary suppression applies",
+    "B": "No new unnecessarily restrictive PQ-13 privacy rule identified",
+    "C": "Range intensity additionally depends on every authorized ending-headcount month"
+  },
+  "september": {
+    "intensity_groups_available": 1,
+    "total_groups": 10,
+    "engineering_approved_days": "80",
+    "other_group_totals": "Privacy withheld under existing category/month partitions"
+  },
+  "january_september": {
+    "intensity_groups_available": 0,
+    "total_groups": 10,
+    "engineering_approved_days": "1211",
+    "engineering_ending_headcount_unavailable_months": [
+      "2026-04",
+      "2026-07"
+    ]
+  },
+  "source_coverage_gap": false,
+  "protected_values_reconstructed": false,
+  "privacy_rules_changed": false,
+  "context": "Already authorized approved day totals shown separately; no per-head denominator substitution",
+  "rules": [
+    "src/attendance_privacy.py:scalar_witnesses",
+    "src/attendance_privacy.py:leave_partition",
+    "src/attendance_privacy.py:authorize_product.mask",
+    "src/cross_department_metrics.py:summarize"
+  ]
+}

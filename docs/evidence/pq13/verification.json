@@ -1,0 +1,90 @@
+{
+  "phase": "INDEPENDENT_BEFORE_REFERENCE",
+  "reference_accessed": false,
+  "generation": "51514b7be4f046cb9bfafb422fb7a99b",
+  "checks": 16667,
+  "matches": 16667,
+  "mismatches": 0,
+  "departments": 11,
+  "months": 81,
+  "definitions_sha256": "e87610b0ede629376eb1858732dd46c0f8983cdfce22e2b08396318939e04960",
+  "checks_sha256": "4a4f0e4c851355ef8f7cd6b4eac2ca6016c3e4b351f32a170702b0d51ec8e556",
+  "output_sha256": "aabb5727adde41c51d4a3ab7ca5d3ce1d219757fb20c0688525eaed39767cb99",
+  "output_rows": 891,
+  "join_audit": [
+    {
+      "source": "headcount",
+      "spine_rows": 891,
+      "matched": 891,
+      "unmatched": 0
+    },
+    {
+      "source": "payroll",
+      "spine_rows": 891,
+      "matched": 198,
+      "unmatched": 693
+    },
+    {
+      "source": "attendance",
+      "spine_rows": 891,
+      "matched": 198,
+      "unmatched": 693
+    },
+    {
+      "source": "leave",
+      "spine_rows": 891,
+      "matched": 188,
+      "unmatched": 703
+    }
+  ],
+  "coverage": [
+    {
+      "has_headcount": true,
+      "has_payroll": false,
+      "has_attendance": false,
+      "has_leave_requests": false,
+      "rows": 693
+    },
+    {
+      "has_headcount": true,
+      "has_payroll": true,
+      "has_attendance": true,
+      "has_leave_requests": false,
+      "rows": 10
+    },
+    {
+      "has_headcount": true,
+      "has_payroll": true,
+      "has_attendance": true,
+      "has_leave_requests": true,
+      "rows": 188
+    }
+  ],
+  "source_invariants": {
+    "dim_employee_duplicate": 0,
+    "dim_department_duplicate": 0,
+    "dim_date_duplicate": 0,
+    "fact_headcount_monthly_duplicate": 0,
+    "fact_payroll_duplicate": 0,
+    "fact_attendance_monthly_duplicate": 0,
+    "fact_leave_duplicate": 0,
+    "fact_payroll_history": 0,
+    "fact_payroll_calendar": 0,
+    "fact_attendance_monthly_history": 0,
+    "fact_attendance_monthly_calendar": 0,
+    "leave_history": 0,
+    "headcount_calendar": 0,
+    "headcount_balance": 0,
+    "headcount_grain": 0,
+    "payroll_grain": 0,
+    "attendance_grain": 0,
+    "leave_grain": 0,
+    "spine_grain": 0,
+    "department_month_grain": 0,
+    "orphan_department": 0,
+    "M01_alignment": 0,
+    "M02_alignment": 0,
+    "M03_alignment": 0,
+    "M04_alignment": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "changed_files": [
+    "docs/pq13_cross_department.md",
+    "pages/10_Cross_department.py",
+    "scripts/capture_pq13.py",
+    "src/cross_department_charts.py",
+    "src/cross_department_metrics.py",
+    "tests/test_cross_department.py"
+  ],
+  "old_files": 367,
+  "private_files": 96,
+  "old_disclosure_rows": 4982,
+  "rows": 891,
+  "numerical_columns": 35,
+  "authorized_products_checked": 12,
+  "all_existing_numerical_values_and_masks_unchanged": true,
+  "old_pq13_evidence_unchanged": true,
+  "final_test_source_hashes": {
+    "pages/10_Cross_department.py": "dc728fdae36176b7792f5fb54cec80fe71b87f64d81264160ea4f6526b7ba5a0",
+    "src/cross_department_charts.py": "c4ddbba7ae7b21bdb7dbe5dcd154509e775674f0f1bc72cd9ce96608b7d8b880",
+    "src/cross_department_metrics.py": "571f0848f257f077edcc77f3f26ba88b70874d778a1f67931ab1d23565d564a1",
+    "tests/test_cross_department.py": "4b64297c798598d773c901c66df0b8adfe9155760275fb00f6ed1a3cf98abe46",
+    "scripts/capture_pq13.py": "152d15280397084102fd636758b46e00def84fd7d463a5c9fe05e3ba7c1058c1"
+  },
+  "staged_files": 0
+}

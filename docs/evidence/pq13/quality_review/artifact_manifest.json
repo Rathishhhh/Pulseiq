@@ -1,0 +1,37 @@
+{
+  "files": {
+    "docs/evidence/pq13/quality_review/acceptance.json": "a26d41939ec975e08882077a0a6df28be14470e5bb44042ee6baf06815b2a1c8",
+    "docs/evidence/pq13/quality_review/dark/browser_checks.json": "c0a6bb98a55e0ac769223aa457c3f4194da2644213450e9c1c98ad215386d269",
+    "docs/evidence/pq13/quality_review/dark/comparison_chart_desktop.png": "6051a843bdccb89406fc44d6c10a05080ddb999abc5b2056af1cdabd6983dc6d",
+    "docs/evidence/pq13/quality_review/dark/comparison_chart_mobile.png": "18d99c887788e4722ef400a81b39550e064b16bfbdd2988357ac8a38471f1df5",
+    "docs/evidence/pq13/quality_review/dark/cross_department_desktop.png": "209fba439076a3ac89abc0da8ffdf419589ce34e4661dba21acad325a4c8b355",
+    "docs/evidence/pq13/quality_review/dark/cross_department_engineering.png": "50b55c804cee3b768f3b257f2ad3af25ebd363a4c97cc150d3244c65e608fadf",
+    "docs/evidence/pq13/quality_review/dark/cross_department_engineering_mobile.png": "e22a866a3517348829006caaf1cc981e607c30636dc33606c3ca321c199ec264",
+    "docs/evidence/pq13/quality_review/dark/cross_department_mobile.png": "23b568195ad40f66519a91e9cc4034240c75ce9de81975a233abc01ae6e9fdb1",
+    "docs/evidence/pq13/quality_review/dark/cross_department_range.png": "925eeacafff524f860f3d03755e2e67aef0a1f866d405a26be5fe9e0ff4407ac",
+    "docs/evidence/pq13/quality_review/dark/cross_department_range_mobile.png": "26f7d612eab34c33f56eeda957f1d7ba4fd985d5fe58d0c57291787eb4e50540",
+    "docs/evidence/pq13/quality_review/focused_tests.xml": "03aebd64165929cb201d1c270712db878eaac0a2c3aa0e3790fcd188c5678539",
+    "docs/evidence/pq13/quality_review/focused_tests_final.xml": "805b7c0bca54e8a48bfb72c6444b0dc2f141d0526e5b2d255a784158cbe49c55",
+    "docs/evidence/pq13/quality_review/leave_investigation.json": "a71fc94a32bd5b285ce93e606cbae777c96e04c4e244bb6500a73247f274d649",
+    "docs/evidence/pq13/quality_review/light/browser_checks.json": "5ec787462e81e3221bce465d3a58fb4402a8acc24b39633c6faa130c3ab680ec",
+    "docs/evidence/pq13/quality_review/light/comparison_chart_desktop.png": "d6f9c8e835644bad89a23a9b7c036c573bce087d9159677ebb75c3329cdb2e6e",
+    "docs/evidence/pq13/quality_review/light/comparison_chart_mobile.png": "3f61d701b251e1a1af093fa087745d43c2f2925b09ea472f6015317dd73be96c",
+    "docs/evidence/pq13/quality_review/light/cross_department_desktop.png": "c28d85d34b624aea39f66ec404245faf6ce61dae4d187e6fb80234f12599bba4",
+    "docs/evidence/pq13/quality_review/light/cross_department_engineering.png": "2d5630e5dc96f61840769d954e3827a9dc1b58b9110b5962b0dbc9e5c0988d9b",
+    "docs/evidence/pq13/quality_review/light/cross_department_engineering_mobile.png": "c7f6fa2c6141f51f26a74111d622b47ba029f62ad63707a3015a611d3b6dd9d9",
+    "docs/evidence/pq13/quality_review/light/cross_department_mobile.png": "3546003d1330ed1259441366504df2b9604720f6125aa0ac4be1c76d9b85121e",
+    "docs/evidence/pq13/quality_review/light/cross_department_range.png": "1a40068f94a971b219a1a1904a4729131d8c2fd283e340dc45e47e147858a432",
+    "docs/evidence/pq13/quality_review/light/cross_department_range_mobile.png": "ccf4c595620abc9ab4508cf7bfc7cac843626686854f8e10d18040cadfdc33fe",
+    "docs/evidence/pq13/quality_review/owner_verification.json": "cb68a8d1dd3491a4f382efd79f2d7f15ba43c0ec8c69c9395352de265292f74f",
+    "docs/evidence/pq13/quality_review/preservation.json": "6996b7c91b63070b98aa7f4738311715f2799b7ba942b862f3ab0136bdd17d39",
+    "docs/evidence/pq13/quality_review/regression_tests.xml": "3bed9c596beb1d05c34faa7e9ee5ab0452feb133b86e3c8d44867189abab205c"
+  },
+  "review_file_hashes": {
+    "docs/pq13_cross_department.md": "eabf9dffdfd0522ec87c63705b1ed303e697e963540ad409f8e5b50796835915",
+    "pages/10_Cross_department.py": "dc728fdae36176b7792f5fb54cec80fe71b87f64d81264160ea4f6526b7ba5a0",
+    "scripts/capture_pq13.py": "152d15280397084102fd636758b46e00def84fd7d463a5c9fe05e3ba7c1058c1",
+    "src/cross_department_charts.py": "c4ddbba7ae7b21bdb7dbe5dcd154509e775674f0f1bc72cd9ce96608b7d8b880",
+    "src/cross_department_metrics.py": "571f0848f257f077edcc77f3f26ba88b70874d778a1f67931ab1d23565d564a1",
+    "tests/test_cross_department.py": "4b64297c798598d773c901c66df0b8adfe9155760275fb00f6ed1a3cf98abe46"
+  }
+}
