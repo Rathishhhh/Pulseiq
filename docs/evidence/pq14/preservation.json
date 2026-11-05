@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "changed_existing_files": [
+    "README.md",
+    "app.py"
+  ],
+  "branch": "task-14-ai-signals-dashboard",
+  "tracked_files_checked": 395,
+  "protected_private_files": 96,
+  "historical_privacy_rows_preserved": 4982,
+  "git_writes_performed": false
+}

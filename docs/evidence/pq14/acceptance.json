@@ -1,0 +1,113 @@
+{
+  "status": "IMPLEMENTED_AND_VERIFIED_WITH_SOURCE_LIMITATIONS",
+  "implementation_verified": true,
+  "complete_business_data_acceptance": false,
+  "production_certified": false,
+  "blocker": "No supplied forecast month overlaps known actuals; no measured forecast errors or accuracy can be asserted. Current AI feed remains restricted.",
+  "historical_exposure_inr": "31421239.07",
+  "historical_flags": 405,
+  "unpriced_attendance_flags": 221,
+  "observed_cutoff": "2026-09",
+  "forecast_range": [
+    "2026-10",
+    "2027-03"
+  ],
+  "paired_actual_periods": 0,
+  "focused_tests": {
+    "tests": 46,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "full_regression_tests": {
+    "tests": 1362,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "independent_comparisons": 436,
+  "independent_mismatches": 0,
+  "browser": {
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "viewports": [
+      1440,
+      390
+    ],
+    "application_files_equal": 167,
+    "isolated_signed_database_and_ledger": true,
+    "minimum_text_contrast": {
+      "light": {
+        "desktop": 7.630187888034947,
+        "mobile": 7.630187888034947
+      },
+      "dark": {
+        "desktop": 10.992383937588109,
+        "mobile": 10.992383937588109
+      }
+    },
+    "runtime_errors": 0,
+    "overflow": false,
+    "clipped_tick_labels": false,
+    "real_hover": true,
+    "csv_download": true,
+    "filters": true,
+    "cold_server_starts": true,
+    "forecast_axis_range_verified_all_viewports": [
+      397.8,
+      460.2
+    ]
+  },
+  "preservation": {
+    "status": "PASS",
+    "changed_existing_files": [
+      "README.md",
+      "app.py"
+    ],
+    "branch": "task-14-ai-signals-dashboard",
+    "tracked_files_checked": 395,
+    "protected_private_files": 96,
+    "historical_privacy_rows_preserved": 4982,
+    "git_writes_performed": false
+  },
+  "temporary_servers_stopped": true,
+  "git_diff_check": "PASS",
+  "git_writes_performed": false,
+  "official_requirement_checks": {
+    "P01": "VERIFIED",
+    "P02": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P03": "VERIFIED",
+    "P04": "VERIFIED",
+    "P05": "VERIFIED",
+    "P06": "VERIFIED",
+    "P07": "VERIFIED",
+    "P08": "VERIFIED",
+    "P09": "VERIFIED",
+    "P10": "VERIFIED",
+    "P11": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P12": "VERIFIED",
+    "P13": "VERIFIED",
+    "P14": "VERIFIED",
+    "P15": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P16": "VERIFIED",
+    "P17": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P18": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P19": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P20": "VERIFIED",
+    "P21": "VERIFIED",
+    "P22": "VERIFIED",
+    "P23": "VERIFIED",
+    "P24": "VERIFIED",
+    "P25": "VERIFIED",
+    "P26": "VERIFIED",
+    "P27": "IMPLEMENTATION_VERIFIED_WITH_DOCUMENTED_SOURCE_LIMITATION",
+    "P28": "VERIFIED",
+    "P29": "VERIFIED",
+    "P30": "VERIFIED",
+    "P31": "VERIFIED"
+  },
+  "report": "docs/pq14_ai_signals.md",
+  "final_verification_note": "Full regression passed; final presentation adjustments were covered by subsequent focused tests and fresh real-browser captures."
+}
