@@ -15,6 +15,7 @@ page=st.navigation([
     st.Page('pages/8_Profit_and_loss.py',title='Profit & Loss and Expenses'),
     st.Page('pages/9_Receivables_and_cash_flow.py',title='Receivables & Cash Flow'),
     st.Page('pages/10_Cross_department.py',title='Cross-Department Impact'),
+    st.Page('pages/11_AI_signals.py',title='AI Signals'),
     st.Page('pages/2_Data_and_definitions.py',title='Data & definitions'),
 ])
 page.run()

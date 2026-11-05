@@ -1,0 +1,7 @@
+Period,Status,Metric,Unit,Forecast,Actual,Signed error,Absolute error,APE %,Lower 80,Upper 80,Interval,Scope,Model,Training cutoff
+2026-10-01,AWAITING_ACTUAL,headcount_end,people,426.30,,,,,417.50,435.10,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09
+2026-11-01,AWAITING_ACTUAL,headcount_end,people,429.70,,,,,419.90,439.50,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09
+2026-12-01,AWAITING_ACTUAL,headcount_end,people,431.40,,,,,420.70,442.20,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09
+2027-01-01,AWAITING_ACTUAL,headcount_end,people,436.00,,,,,424.40,447.60,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09
+2027-02-01,AWAITING_ACTUAL,headcount_end,people,439.70,,,,,427.30,452.10,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09
+2027-03-01,AWAITING_ACTUAL,headcount_end,people,439.80,,,,,426.60,453.00,SUPPLIED_80_RANGE,Whole company,trend-seasonal-baseline-0.1,2026-09

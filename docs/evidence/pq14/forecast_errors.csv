@@ -1,0 +1,7 @@
+month,metric,unit,forecast,actual,signed_error,absolute_error,ape,lower,upper,interval_status,status
+2026-10-01,headcount_end,people,426.30,,,,,417.50,435.10,SUPPLIED_80_RANGE,AWAITING_ACTUAL
+2026-11-01,headcount_end,people,429.70,,,,,419.90,439.50,SUPPLIED_80_RANGE,AWAITING_ACTUAL
+2026-12-01,headcount_end,people,431.40,,,,,420.70,442.20,SUPPLIED_80_RANGE,AWAITING_ACTUAL
+2027-01-01,headcount_end,people,436.00,,,,,424.40,447.60,SUPPLIED_80_RANGE,AWAITING_ACTUAL
+2027-02-01,headcount_end,people,439.70,,,,,427.30,452.10,SUPPLIED_80_RANGE,AWAITING_ACTUAL
+2027-03-01,headcount_end,people,439.80,,,,,426.60,453.00,SUPPLIED_80_RANGE,AWAITING_ACTUAL

@@ -2,7 +2,7 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-13 (updated November 4, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables with scoped cash movement, and cross-department impact. This README describes the reported acceptance state; it is not evidence of a Git merge or production launch.
+**Project scope documented here: PQ-01 through PQ-14 (updated November 5, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables with scoped cash movement, cross-department impact, and historical AI signals. This README describes the reported acceptance state; it is not evidence of a Git merge or production launch.
 
 ```text
 Original CSV / Excel (preserved)
@@ -20,6 +20,7 @@ Original CSV / Excel (preserved)
   -> PQ-11  Profit & loss, expense categories and vendor spending
   -> PQ-12  Receivables ageing, client payment behaviour and scoped cash movement
   -> PQ-13  Governed department-month workforce, cost, overtime, leave and attrition comparison
+  -> PQ-14  Historical anomaly exposure, supplied forecast ranges and honest error availability
 ```
 
 **Data and quality boundary:** The default **Cleaned Company Data** dashboards support internal review of validated, authorized aggregates; **Synthetic Demonstration** is separate. The project is **not production-certified**. Original source-quality history is retained (historical **BLOCK: 1 PASS / 13 FAIL**). An earlier corrected-reporting checkpoint was **BLOCK: 12 PASS / 1 FAIL / 1 NOT_EVALUATED**; its June finance discrepancy was subsequently corrected and payroll reconciled, while the **current AI-feed quality/freshness restriction remains**. See [remediation and limitations](docs/company_data_remediation.md), the dated historical notes below, and the individual task acceptance reports. Do not interpret a valid financial reconciliation as certification of the entire quality gate.
@@ -466,4 +467,20 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
 - **Git publication is manual:** the supplied PQ-10 acceptance report described changes as uncommitted on `pq-10-budget-vs-actual`. Subsequent commit/push/PR/merge status was not independently verified while preparing this README. Do not present a PR or release as completed until Git confirms it.
-- **Next:** review PQ-13 changes and evidence on `task-13-cross-department-impact-view`; Git publication remains the user's manual responsibility. Obtain the missing Finance headline reference before treating PQ-11 as fully reconciled. PQ-14 and later tasks require separate authorization.
+- **Next:** review PQ-14 changes and evidence on `task-14-ai-signals-dashboard`; Git publication remains the user's manual responsibility. Obtain genuine actuals for forecast months before claiming observed forecast accuracy, and the missing Finance headline reference before treating PQ-11 as fully reconciled. Later tasks require separate authorization.
+
+### PQ-14 — AI Signals
+
+The **AI Signals** page ranks retained historical anomalies by estimated INR
+exposure, protects small categories, compares authorized actual history with
+the supplied model outlook and displays the original **80% range**. Every AI
+chart visibly says **AI-generated, for human review**. Historical exposure is
+**INR 31,421,239.07** across 184 payroll flags; 221 attendance flags have no
+monetary estimate. These are estimated review leads, not confirmed losses.
+
+All 72 forecasts cover October 2026–March 2027; actuals end September 2026.
+The monthly error table and CSV therefore retain `AWAITING_ACTUAL` and blank
+errors. No observed MAE/MAPE, confidence claim or historical backcast is invented.
+Current AI-feed restrictions and global `BLOCK` remain. See the
+[source audit, formulas, verification and local demonstration](docs/pq14_ai_signals.md)
+and [PQ-14 evidence](docs/evidence/pq14/).

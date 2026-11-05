@@ -1,0 +1,3708 @@
+{
+  "status": "PASS",
+  "comparisons": 436,
+  "mismatches": 0,
+  "generation": "2b307ba9cb5645c6aeeb179c67ebfc83",
+  "source_rows": {
+    "anomalies": 405,
+    "forecasts": 72,
+    "raw_risk": 430
+  },
+  "source_schemas": {
+    "reporting_history.fact_anomaly": [
+      {
+        "name": "result_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "source_dataset",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "record_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "employee_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "period",
+        "type": "DATE"
+      },
+      {
+        "name": "anomaly_score",
+        "type": "DECIMAL(38,3)"
+      },
+      {
+        "name": "flagged",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "reason_code",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "reason_text",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "money_at_risk",
+        "type": "DECIMAL(38,2)"
+      },
+      {
+        "name": "model_version",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "scored_at",
+        "type": "TIMESTAMP WITH TIME ZONE"
+      },
+      {
+        "name": "period_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "employee_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_wh_reference_status",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_wh_reference_issues",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_rem_source_record_number",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_rem_source_run",
+        "type": "VARCHAR"
+      }
+    ],
+    "reporting.fact_forecast": [
+      {
+        "name": "forecast_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "metric",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "department_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "forecast_month",
+        "type": "DATE"
+      },
+      {
+        "name": "forecast_value",
+        "type": "DECIMAL(38,2)"
+      },
+      {
+        "name": "lower_80",
+        "type": "DECIMAL(38,2)"
+      },
+      {
+        "name": "upper_80",
+        "type": "DECIMAL(38,2)"
+      },
+      {
+        "name": "method",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "trained_through",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "model_version",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "forecast_month_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_wh_reference_status",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_wh_reference_issues",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_rem_source_record_number",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_rem_source_run",
+        "type": "VARCHAR"
+      }
+    ],
+    "reporting.fact_headcount_monthly": [
+      {
+        "name": "date_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "month_start_date",
+        "type": "DATE"
+      },
+      {
+        "name": "department_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "headcount_start",
+        "type": "BIGINT"
+      },
+      {
+        "name": "hires",
+        "type": "BIGINT"
+      },
+      {
+        "name": "exits",
+        "type": "BIGINT"
+      },
+      {
+        "name": "voluntary_exits",
+        "type": "BIGINT"
+      },
+      {
+        "name": "transfers_in",
+        "type": "BIGINT"
+      },
+      {
+        "name": "transfers_out",
+        "type": "BIGINT"
+      },
+      {
+        "name": "headcount_end",
+        "type": "BIGINT"
+      },
+      {
+        "name": "attrition_rate_monthly_pct",
+        "type": "DECIMAL(38,2)"
+      },
+      {
+        "name": "_wh_reference_status",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_wh_reference_issues",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_rem_source_record_number",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_rem_source_run",
+        "type": "VARCHAR"
+      }
+    ],
+    "reporting.fact_attrition_risk": [
+      {
+        "name": "prediction_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "employee_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "as_of_date_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "department_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "as_of_date",
+        "type": "DATE"
+      },
+      {
+        "name": "risk_score_12m",
+        "type": "DECIMAL(38,0)"
+      },
+      {
+        "name": "risk_band",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "top_reason_1",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "top_reason_2",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "top_reason_3",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "model_version",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "model_note",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "employee_key",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_wh_reference_status",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_wh_reference_issues",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "_rem_source_record_number",
+        "type": "BIGINT"
+      },
+      {
+        "name": "_rem_source_run",
+        "type": "VARCHAR"
+      }
+    ]
+  },
+  "observed_cutoff": "2026-09-01",
+  "anomaly_groups": [
+    {
+      "type": "Statistical Outlier",
+      "flags": 145,
+      "exposure": "19432986.26"
+    },
+    {
+      "type": "Gross Above Norm",
+      "flags": 13,
+      "exposure": "9417924.27"
+    },
+    {
+      "type": "Other payroll flags (protected group)",
+      "flags": 5,
+      "exposure": "957183.47"
+    },
+    {
+      "type": "Negative Net Pay",
+      "flags": 8,
+      "exposure": "909114.81"
+    },
+    {
+      "type": "Zero Pay",
+      "flags": 5,
+      "exposure": "431262.75"
+    },
+    {
+      "type": "Overtime Above Cap",
+      "flags": 8,
+      "exposure": "272767.51"
+    },
+    {
+      "type": "No Attendance",
+      "flags": 50,
+      "exposure": null
+    },
+    {
+      "type": "Other attendance flags (protected group)",
+      "flags": 46,
+      "exposure": null
+    },
+    {
+      "type": "Pattern Shift",
+      "flags": 125,
+      "exposure": null
+    }
+  ],
+  "forecast_series": [
+    {
+      "metric": "attrition_rate_monthly_pct",
+      "scope": "ALL",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "ALL",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D01",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D02",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D03",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D04",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D05",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D06",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D07",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D08",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    },
+    {
+      "metric": "headcount_end",
+      "scope": "D09",
+      "forecast_months": 6,
+      "comparable_pairs": 0
+    }
+  ],
+  "exact_exposure": "31421239.07",
+  "paired_actual_periods": 0,
+  "limitation": "No eligible known-month forecast errors; three-period arithmetic tests use labelled test fixtures only.",
+  "checks": [
+    {
+      "check": "historical flagged count",
+      "status": "PASS",
+      "actual": 405,
+      "expected": 405
+    },
+    {
+      "check": "supplied payroll exposure",
+      "status": "PASS",
+      "actual": "31421239.07",
+      "expected": "31421239.07"
+    },
+    {
+      "check": "unpriced attendance flags",
+      "status": "PASS",
+      "actual": 221,
+      "expected": 221
+    },
+    {
+      "check": "Statistical Outlier count",
+      "status": "PASS",
+      "actual": 145,
+      "expected": 145
+    },
+    {
+      "check": "Statistical Outlier exposure",
+      "status": "PASS",
+      "actual": "19432986.26",
+      "expected": "19432986.26"
+    },
+    {
+      "check": "Gross Above Norm count",
+      "status": "PASS",
+      "actual": 13,
+      "expected": 13
+    },
+    {
+      "check": "Gross Above Norm exposure",
+      "status": "PASS",
+      "actual": "9417924.27",
+      "expected": "9417924.27"
+    },
+    {
+      "check": "Negative Net Pay count",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "check": "Negative Net Pay exposure",
+      "status": "PASS",
+      "actual": "909114.81",
+      "expected": "909114.81"
+    },
+    {
+      "check": "Zero Pay count",
+      "status": "PASS",
+      "actual": 5,
+      "expected": 5
+    },
+    {
+      "check": "Zero Pay exposure",
+      "status": "PASS",
+      "actual": "431262.75",
+      "expected": "431262.75"
+    },
+    {
+      "check": "Overtime Above Cap count",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8
+    },
+    {
+      "check": "Overtime Above Cap exposure",
+      "status": "PASS",
+      "actual": "272767.51",
+      "expected": "272767.51"
+    },
+    {
+      "check": "No Attendance count",
+      "status": "PASS",
+      "actual": 50,
+      "expected": 50
+    },
+    {
+      "check": "No Attendance exposure",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "check": "Pattern Shift count",
+      "status": "PASS",
+      "actual": 125,
+      "expected": 125
+    },
+    {
+      "check": "Pattern Shift exposure",
+      "status": "PASS",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "check": "numeric descending rank",
+      "status": "PASS",
+      "actual": [
+        "19432986.26",
+        "9417924.27",
+        "957183.47",
+        "909114.81",
+        "431262.75",
+        "272767.51"
+      ],
+      "expected": [
+        "19432986.26",
+        "9417924.27",
+        "957183.47",
+        "909114.81",
+        "431262.75",
+        "272767.51"
+      ]
+    },
+    {
+      "check": "observed data cutoff",
+      "status": "PASS",
+      "actual": "2026-09-01",
+      "expected": "2026-09-01"
+    },
+    {
+      "check": "latest authorized headcount",
+      "status": "PASS",
+      "actual": 441,
+      "expected": 441
+    },
+    {
+      "check": "direct SQL department forecasts",
+      "status": "PASS",
+      "actual": 60,
+      "expected": 60
+    },
+    {
+      "check": "direct SQL matched actual months",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "current anomaly feed remains empty",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "attrition_rate_monthly_pct ALL row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0067 forecast",
+      "status": "PASS",
+      "actual": "1.02",
+      "expected": "1.02"
+    },
+    {
+      "check": "FC-0067 lower",
+      "status": "PASS",
+      "actual": "0.27",
+      "expected": "0.27"
+    },
+    {
+      "check": "FC-0067 upper",
+      "status": "PASS",
+      "actual": "1.77",
+      "expected": "1.77"
+    },
+    {
+      "check": "FC-0067 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0067 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0067 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0068 forecast",
+      "status": "PASS",
+      "actual": "1.01",
+      "expected": "1.01"
+    },
+    {
+      "check": "FC-0068 lower",
+      "status": "PASS",
+      "actual": "0.26",
+      "expected": "0.26"
+    },
+    {
+      "check": "FC-0068 upper",
+      "status": "PASS",
+      "actual": "1.76",
+      "expected": "1.76"
+    },
+    {
+      "check": "FC-0068 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0068 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0068 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0069 forecast",
+      "status": "PASS",
+      "actual": "1.66",
+      "expected": "1.66"
+    },
+    {
+      "check": "FC-0069 lower",
+      "status": "PASS",
+      "actual": "0.91",
+      "expected": "0.91"
+    },
+    {
+      "check": "FC-0069 upper",
+      "status": "PASS",
+      "actual": "2.41",
+      "expected": "2.41"
+    },
+    {
+      "check": "FC-0069 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0069 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0069 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0070 forecast",
+      "status": "PASS",
+      "actual": "0.92",
+      "expected": "0.92"
+    },
+    {
+      "check": "FC-0070 lower",
+      "status": "PASS",
+      "actual": "0.17",
+      "expected": "0.17"
+    },
+    {
+      "check": "FC-0070 upper",
+      "status": "PASS",
+      "actual": "1.67",
+      "expected": "1.67"
+    },
+    {
+      "check": "FC-0070 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0070 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0070 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0071 forecast",
+      "status": "PASS",
+      "actual": "1.23",
+      "expected": "1.23"
+    },
+    {
+      "check": "FC-0071 lower",
+      "status": "PASS",
+      "actual": "0.48",
+      "expected": "0.48"
+    },
+    {
+      "check": "FC-0071 upper",
+      "status": "PASS",
+      "actual": "1.98",
+      "expected": "1.98"
+    },
+    {
+      "check": "FC-0071 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0071 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0071 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0072 forecast",
+      "status": "PASS",
+      "actual": "1.84",
+      "expected": "1.84"
+    },
+    {
+      "check": "FC-0072 lower",
+      "status": "PASS",
+      "actual": "1.09",
+      "expected": "1.09"
+    },
+    {
+      "check": "FC-0072 upper",
+      "status": "PASS",
+      "actual": "2.59",
+      "expected": "2.59"
+    },
+    {
+      "check": "FC-0072 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0072 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0072 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end ALL row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0001 forecast",
+      "status": "PASS",
+      "actual": "426.30",
+      "expected": "426.3"
+    },
+    {
+      "check": "FC-0001 lower",
+      "status": "PASS",
+      "actual": "417.50",
+      "expected": "417.5"
+    },
+    {
+      "check": "FC-0001 upper",
+      "status": "PASS",
+      "actual": "435.10",
+      "expected": "435.1"
+    },
+    {
+      "check": "FC-0001 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0001 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0001 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0002 forecast",
+      "status": "PASS",
+      "actual": "429.70",
+      "expected": "429.7"
+    },
+    {
+      "check": "FC-0002 lower",
+      "status": "PASS",
+      "actual": "419.90",
+      "expected": "419.9"
+    },
+    {
+      "check": "FC-0002 upper",
+      "status": "PASS",
+      "actual": "439.50",
+      "expected": "439.5"
+    },
+    {
+      "check": "FC-0002 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0002 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0002 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0003 forecast",
+      "status": "PASS",
+      "actual": "431.40",
+      "expected": "431.4"
+    },
+    {
+      "check": "FC-0003 lower",
+      "status": "PASS",
+      "actual": "420.70",
+      "expected": "420.7"
+    },
+    {
+      "check": "FC-0003 upper",
+      "status": "PASS",
+      "actual": "442.20",
+      "expected": "442.2"
+    },
+    {
+      "check": "FC-0003 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0003 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0003 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0004 forecast",
+      "status": "PASS",
+      "actual": "436.00",
+      "expected": "436.0"
+    },
+    {
+      "check": "FC-0004 lower",
+      "status": "PASS",
+      "actual": "424.40",
+      "expected": "424.4"
+    },
+    {
+      "check": "FC-0004 upper",
+      "status": "PASS",
+      "actual": "447.60",
+      "expected": "447.6"
+    },
+    {
+      "check": "FC-0004 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0004 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0004 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0005 forecast",
+      "status": "PASS",
+      "actual": "439.70",
+      "expected": "439.7"
+    },
+    {
+      "check": "FC-0005 lower",
+      "status": "PASS",
+      "actual": "427.30",
+      "expected": "427.3"
+    },
+    {
+      "check": "FC-0005 upper",
+      "status": "PASS",
+      "actual": "452.10",
+      "expected": "452.1"
+    },
+    {
+      "check": "FC-0005 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0005 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0005 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0006 forecast",
+      "status": "PASS",
+      "actual": "439.80",
+      "expected": "439.8"
+    },
+    {
+      "check": "FC-0006 lower",
+      "status": "PASS",
+      "actual": "426.60",
+      "expected": "426.6"
+    },
+    {
+      "check": "FC-0006 upper",
+      "status": "PASS",
+      "actual": "453.00",
+      "expected": "453.0"
+    },
+    {
+      "check": "FC-0006 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0006 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0006 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D01 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0007 forecast",
+      "status": "PASS",
+      "actual": "163.40",
+      "expected": "163.4"
+    },
+    {
+      "check": "FC-0007 lower",
+      "status": "PASS",
+      "actual": "158.80",
+      "expected": "158.8"
+    },
+    {
+      "check": "FC-0007 upper",
+      "status": "PASS",
+      "actual": "168.00",
+      "expected": "168.0"
+    },
+    {
+      "check": "FC-0007 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0007 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0007 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0008 forecast",
+      "status": "PASS",
+      "actual": "164.30",
+      "expected": "164.3"
+    },
+    {
+      "check": "FC-0008 lower",
+      "status": "PASS",
+      "actual": "159.20",
+      "expected": "159.2"
+    },
+    {
+      "check": "FC-0008 upper",
+      "status": "PASS",
+      "actual": "169.50",
+      "expected": "169.5"
+    },
+    {
+      "check": "FC-0008 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0008 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0008 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0009 forecast",
+      "status": "PASS",
+      "actual": "165.60",
+      "expected": "165.6"
+    },
+    {
+      "check": "FC-0009 lower",
+      "status": "PASS",
+      "actual": "159.90",
+      "expected": "159.9"
+    },
+    {
+      "check": "FC-0009 upper",
+      "status": "PASS",
+      "actual": "171.20",
+      "expected": "171.2"
+    },
+    {
+      "check": "FC-0009 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0009 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0009 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0010 forecast",
+      "status": "PASS",
+      "actual": "167.30",
+      "expected": "167.3"
+    },
+    {
+      "check": "FC-0010 lower",
+      "status": "PASS",
+      "actual": "161.20",
+      "expected": "161.2"
+    },
+    {
+      "check": "FC-0010 upper",
+      "status": "PASS",
+      "actual": "173.40",
+      "expected": "173.4"
+    },
+    {
+      "check": "FC-0010 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0010 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0010 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0011 forecast",
+      "status": "PASS",
+      "actual": "169.50",
+      "expected": "169.5"
+    },
+    {
+      "check": "FC-0011 lower",
+      "status": "PASS",
+      "actual": "163.00",
+      "expected": "163.0"
+    },
+    {
+      "check": "FC-0011 upper",
+      "status": "PASS",
+      "actual": "176.10",
+      "expected": "176.1"
+    },
+    {
+      "check": "FC-0011 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0011 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0011 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0012 forecast",
+      "status": "PASS",
+      "actual": "169.10",
+      "expected": "169.1"
+    },
+    {
+      "check": "FC-0012 lower",
+      "status": "PASS",
+      "actual": "162.20",
+      "expected": "162.2"
+    },
+    {
+      "check": "FC-0012 upper",
+      "status": "PASS",
+      "actual": "176.00",
+      "expected": "176.0"
+    },
+    {
+      "check": "FC-0012 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0012 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0012 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D02 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0013 forecast",
+      "status": "PASS",
+      "actual": "27.40",
+      "expected": "27.4"
+    },
+    {
+      "check": "FC-0013 lower",
+      "status": "PASS",
+      "actual": "25.90",
+      "expected": "25.9"
+    },
+    {
+      "check": "FC-0013 upper",
+      "status": "PASS",
+      "actual": "28.90",
+      "expected": "28.9"
+    },
+    {
+      "check": "FC-0013 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0013 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0013 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0014 forecast",
+      "status": "PASS",
+      "actual": "28.00",
+      "expected": "28.0"
+    },
+    {
+      "check": "FC-0014 lower",
+      "status": "PASS",
+      "actual": "26.30",
+      "expected": "26.3"
+    },
+    {
+      "check": "FC-0014 upper",
+      "status": "PASS",
+      "actual": "29.70",
+      "expected": "29.7"
+    },
+    {
+      "check": "FC-0014 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0014 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0014 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0015 forecast",
+      "status": "PASS",
+      "actual": "28.10",
+      "expected": "28.1"
+    },
+    {
+      "check": "FC-0015 lower",
+      "status": "PASS",
+      "actual": "26.30",
+      "expected": "26.3"
+    },
+    {
+      "check": "FC-0015 upper",
+      "status": "PASS",
+      "actual": "30.00",
+      "expected": "30.0"
+    },
+    {
+      "check": "FC-0015 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0015 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0015 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0016 forecast",
+      "status": "PASS",
+      "actual": "28.30",
+      "expected": "28.3"
+    },
+    {
+      "check": "FC-0016 lower",
+      "status": "PASS",
+      "actual": "26.30",
+      "expected": "26.3"
+    },
+    {
+      "check": "FC-0016 upper",
+      "status": "PASS",
+      "actual": "30.20",
+      "expected": "30.2"
+    },
+    {
+      "check": "FC-0016 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0016 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0016 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0017 forecast",
+      "status": "PASS",
+      "actual": "28.60",
+      "expected": "28.6"
+    },
+    {
+      "check": "FC-0017 lower",
+      "status": "PASS",
+      "actual": "26.40",
+      "expected": "26.4"
+    },
+    {
+      "check": "FC-0017 upper",
+      "status": "PASS",
+      "actual": "30.70",
+      "expected": "30.7"
+    },
+    {
+      "check": "FC-0017 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0017 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0017 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0018 forecast",
+      "status": "PASS",
+      "actual": "29.00",
+      "expected": "29.0"
+    },
+    {
+      "check": "FC-0018 lower",
+      "status": "PASS",
+      "actual": "26.80",
+      "expected": "26.8"
+    },
+    {
+      "check": "FC-0018 upper",
+      "status": "PASS",
+      "actual": "31.30",
+      "expected": "31.3"
+    },
+    {
+      "check": "FC-0018 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0018 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0018 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D03 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0019 forecast",
+      "status": "PASS",
+      "actual": "51.90",
+      "expected": "51.9"
+    },
+    {
+      "check": "FC-0019 lower",
+      "status": "PASS",
+      "actual": "48.30",
+      "expected": "48.3"
+    },
+    {
+      "check": "FC-0019 upper",
+      "status": "PASS",
+      "actual": "55.60",
+      "expected": "55.6"
+    },
+    {
+      "check": "FC-0019 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0019 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0019 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0020 forecast",
+      "status": "PASS",
+      "actual": "52.80",
+      "expected": "52.8"
+    },
+    {
+      "check": "FC-0020 lower",
+      "status": "PASS",
+      "actual": "48.60",
+      "expected": "48.6"
+    },
+    {
+      "check": "FC-0020 upper",
+      "status": "PASS",
+      "actual": "56.90",
+      "expected": "56.9"
+    },
+    {
+      "check": "FC-0020 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0020 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0020 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0021 forecast",
+      "status": "PASS",
+      "actual": "52.60",
+      "expected": "52.6"
+    },
+    {
+      "check": "FC-0021 lower",
+      "status": "PASS",
+      "actual": "48.10",
+      "expected": "48.1"
+    },
+    {
+      "check": "FC-0021 upper",
+      "status": "PASS",
+      "actual": "57.10",
+      "expected": "57.1"
+    },
+    {
+      "check": "FC-0021 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0021 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0021 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0022 forecast",
+      "status": "PASS",
+      "actual": "53.10",
+      "expected": "53.1"
+    },
+    {
+      "check": "FC-0022 lower",
+      "status": "PASS",
+      "actual": "48.20",
+      "expected": "48.2"
+    },
+    {
+      "check": "FC-0022 upper",
+      "status": "PASS",
+      "actual": "57.90",
+      "expected": "57.9"
+    },
+    {
+      "check": "FC-0022 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0022 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0022 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0023 forecast",
+      "status": "PASS",
+      "actual": "53.10",
+      "expected": "53.1"
+    },
+    {
+      "check": "FC-0023 lower",
+      "status": "PASS",
+      "actual": "47.90",
+      "expected": "47.9"
+    },
+    {
+      "check": "FC-0023 upper",
+      "status": "PASS",
+      "actual": "58.30",
+      "expected": "58.3"
+    },
+    {
+      "check": "FC-0023 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0023 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0023 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0024 forecast",
+      "status": "PASS",
+      "actual": "53.70",
+      "expected": "53.7"
+    },
+    {
+      "check": "FC-0024 lower",
+      "status": "PASS",
+      "actual": "48.20",
+      "expected": "48.2"
+    },
+    {
+      "check": "FC-0024 upper",
+      "status": "PASS",
+      "actual": "59.20",
+      "expected": "59.2"
+    },
+    {
+      "check": "FC-0024 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0024 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0024 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D04 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0025 forecast",
+      "status": "PASS",
+      "actual": "43.70",
+      "expected": "43.7"
+    },
+    {
+      "check": "FC-0025 lower",
+      "status": "PASS",
+      "actual": "39.70",
+      "expected": "39.7"
+    },
+    {
+      "check": "FC-0025 upper",
+      "status": "PASS",
+      "actual": "47.60",
+      "expected": "47.6"
+    },
+    {
+      "check": "FC-0025 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0025 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0025 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0026 forecast",
+      "status": "PASS",
+      "actual": "43.60",
+      "expected": "43.6"
+    },
+    {
+      "check": "FC-0026 lower",
+      "status": "PASS",
+      "actual": "39.20",
+      "expected": "39.2"
+    },
+    {
+      "check": "FC-0026 upper",
+      "status": "PASS",
+      "actual": "48.00",
+      "expected": "48.0"
+    },
+    {
+      "check": "FC-0026 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0026 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0026 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0027 forecast",
+      "status": "PASS",
+      "actual": "43.90",
+      "expected": "43.9"
+    },
+    {
+      "check": "FC-0027 lower",
+      "status": "PASS",
+      "actual": "39.00",
+      "expected": "39.0"
+    },
+    {
+      "check": "FC-0027 upper",
+      "status": "PASS",
+      "actual": "48.70",
+      "expected": "48.7"
+    },
+    {
+      "check": "FC-0027 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0027 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0027 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0028 forecast",
+      "status": "PASS",
+      "actual": "44.80",
+      "expected": "44.8"
+    },
+    {
+      "check": "FC-0028 lower",
+      "status": "PASS",
+      "actual": "39.60",
+      "expected": "39.6"
+    },
+    {
+      "check": "FC-0028 upper",
+      "status": "PASS",
+      "actual": "50.10",
+      "expected": "50.1"
+    },
+    {
+      "check": "FC-0028 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0028 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0028 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0029 forecast",
+      "status": "PASS",
+      "actual": "45.90",
+      "expected": "45.9"
+    },
+    {
+      "check": "FC-0029 lower",
+      "status": "PASS",
+      "actual": "40.30",
+      "expected": "40.3"
+    },
+    {
+      "check": "FC-0029 upper",
+      "status": "PASS",
+      "actual": "51.50",
+      "expected": "51.5"
+    },
+    {
+      "check": "FC-0029 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0029 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0029 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0030 forecast",
+      "status": "PASS",
+      "actual": "46.40",
+      "expected": "46.4"
+    },
+    {
+      "check": "FC-0030 lower",
+      "status": "PASS",
+      "actual": "40.40",
+      "expected": "40.4"
+    },
+    {
+      "check": "FC-0030 upper",
+      "status": "PASS",
+      "actual": "52.30",
+      "expected": "52.3"
+    },
+    {
+      "check": "FC-0030 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0030 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0030 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D05 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0031 forecast",
+      "status": "PASS",
+      "actual": "14.00",
+      "expected": "14.0"
+    },
+    {
+      "check": "FC-0031 lower",
+      "status": "PASS",
+      "actual": "12.70",
+      "expected": "12.7"
+    },
+    {
+      "check": "FC-0031 upper",
+      "status": "PASS",
+      "actual": "15.20",
+      "expected": "15.2"
+    },
+    {
+      "check": "FC-0031 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0031 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0031 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0032 forecast",
+      "status": "PASS",
+      "actual": "14.00",
+      "expected": "14.0"
+    },
+    {
+      "check": "FC-0032 lower",
+      "status": "PASS",
+      "actual": "12.60",
+      "expected": "12.6"
+    },
+    {
+      "check": "FC-0032 upper",
+      "status": "PASS",
+      "actual": "15.40",
+      "expected": "15.4"
+    },
+    {
+      "check": "FC-0032 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0032 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0032 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0033 forecast",
+      "status": "PASS",
+      "actual": "13.80",
+      "expected": "13.8"
+    },
+    {
+      "check": "FC-0033 lower",
+      "status": "PASS",
+      "actual": "12.20",
+      "expected": "12.2"
+    },
+    {
+      "check": "FC-0033 upper",
+      "status": "PASS",
+      "actual": "15.30",
+      "expected": "15.3"
+    },
+    {
+      "check": "FC-0033 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0033 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0033 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0034 forecast",
+      "status": "PASS",
+      "actual": "13.80",
+      "expected": "13.8"
+    },
+    {
+      "check": "FC-0034 lower",
+      "status": "PASS",
+      "actual": "12.20",
+      "expected": "12.2"
+    },
+    {
+      "check": "FC-0034 upper",
+      "status": "PASS",
+      "actual": "15.50",
+      "expected": "15.5"
+    },
+    {
+      "check": "FC-0034 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0034 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0034 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0035 forecast",
+      "status": "PASS",
+      "actual": "13.70",
+      "expected": "13.7"
+    },
+    {
+      "check": "FC-0035 lower",
+      "status": "PASS",
+      "actual": "12.00",
+      "expected": "12.0"
+    },
+    {
+      "check": "FC-0035 upper",
+      "status": "PASS",
+      "actual": "15.50",
+      "expected": "15.5"
+    },
+    {
+      "check": "FC-0035 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0035 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0035 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0036 forecast",
+      "status": "PASS",
+      "actual": "14.00",
+      "expected": "14.0"
+    },
+    {
+      "check": "FC-0036 lower",
+      "status": "PASS",
+      "actual": "12.10",
+      "expected": "12.1"
+    },
+    {
+      "check": "FC-0036 upper",
+      "status": "PASS",
+      "actual": "15.80",
+      "expected": "15.8"
+    },
+    {
+      "check": "FC-0036 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0036 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0036 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D06 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0037 forecast",
+      "status": "PASS",
+      "actual": "54.00",
+      "expected": "54.0"
+    },
+    {
+      "check": "FC-0037 lower",
+      "status": "PASS",
+      "actual": "50.10",
+      "expected": "50.1"
+    },
+    {
+      "check": "FC-0037 upper",
+      "status": "PASS",
+      "actual": "57.90",
+      "expected": "57.9"
+    },
+    {
+      "check": "FC-0037 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0037 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0037 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0038 forecast",
+      "status": "PASS",
+      "actual": "54.50",
+      "expected": "54.5"
+    },
+    {
+      "check": "FC-0038 lower",
+      "status": "PASS",
+      "actual": "50.10",
+      "expected": "50.1"
+    },
+    {
+      "check": "FC-0038 upper",
+      "status": "PASS",
+      "actual": "58.90",
+      "expected": "58.9"
+    },
+    {
+      "check": "FC-0038 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0038 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0038 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0039 forecast",
+      "status": "PASS",
+      "actual": "55.30",
+      "expected": "55.3"
+    },
+    {
+      "check": "FC-0039 lower",
+      "status": "PASS",
+      "actual": "50.50",
+      "expected": "50.5"
+    },
+    {
+      "check": "FC-0039 upper",
+      "status": "PASS",
+      "actual": "60.10",
+      "expected": "60.1"
+    },
+    {
+      "check": "FC-0039 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0039 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0039 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0040 forecast",
+      "status": "PASS",
+      "actual": "56.00",
+      "expected": "56.0"
+    },
+    {
+      "check": "FC-0040 lower",
+      "status": "PASS",
+      "actual": "50.80",
+      "expected": "50.8"
+    },
+    {
+      "check": "FC-0040 upper",
+      "status": "PASS",
+      "actual": "61.10",
+      "expected": "61.1"
+    },
+    {
+      "check": "FC-0040 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0040 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0040 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0041 forecast",
+      "status": "PASS",
+      "actual": "56.30",
+      "expected": "56.3"
+    },
+    {
+      "check": "FC-0041 lower",
+      "status": "PASS",
+      "actual": "50.70",
+      "expected": "50.7"
+    },
+    {
+      "check": "FC-0041 upper",
+      "status": "PASS",
+      "actual": "61.80",
+      "expected": "61.8"
+    },
+    {
+      "check": "FC-0041 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0041 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0041 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0042 forecast",
+      "status": "PASS",
+      "actual": "55.90",
+      "expected": "55.9"
+    },
+    {
+      "check": "FC-0042 lower",
+      "status": "PASS",
+      "actual": "50.00",
+      "expected": "50.0"
+    },
+    {
+      "check": "FC-0042 upper",
+      "status": "PASS",
+      "actual": "61.80",
+      "expected": "61.8"
+    },
+    {
+      "check": "FC-0042 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0042 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0042 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D07 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0043 forecast",
+      "status": "PASS",
+      "actual": "17.20",
+      "expected": "17.2"
+    },
+    {
+      "check": "FC-0043 lower",
+      "status": "PASS",
+      "actual": "15.30",
+      "expected": "15.3"
+    },
+    {
+      "check": "FC-0043 upper",
+      "status": "PASS",
+      "actual": "19.20",
+      "expected": "19.2"
+    },
+    {
+      "check": "FC-0043 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0043 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0043 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0044 forecast",
+      "status": "PASS",
+      "actual": "17.40",
+      "expected": "17.4"
+    },
+    {
+      "check": "FC-0044 lower",
+      "status": "PASS",
+      "actual": "15.20",
+      "expected": "15.2"
+    },
+    {
+      "check": "FC-0044 upper",
+      "status": "PASS",
+      "actual": "19.60",
+      "expected": "19.6"
+    },
+    {
+      "check": "FC-0044 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0044 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0044 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0045 forecast",
+      "status": "PASS",
+      "actual": "17.30",
+      "expected": "17.3"
+    },
+    {
+      "check": "FC-0045 lower",
+      "status": "PASS",
+      "actual": "14.90",
+      "expected": "14.9"
+    },
+    {
+      "check": "FC-0045 upper",
+      "status": "PASS",
+      "actual": "19.70",
+      "expected": "19.7"
+    },
+    {
+      "check": "FC-0045 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0045 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0045 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0046 forecast",
+      "status": "PASS",
+      "actual": "17.70",
+      "expected": "17.7"
+    },
+    {
+      "check": "FC-0046 lower",
+      "status": "PASS",
+      "actual": "15.10",
+      "expected": "15.1"
+    },
+    {
+      "check": "FC-0046 upper",
+      "status": "PASS",
+      "actual": "20.30",
+      "expected": "20.3"
+    },
+    {
+      "check": "FC-0046 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0046 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0046 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0047 forecast",
+      "status": "PASS",
+      "actual": "17.90",
+      "expected": "17.9"
+    },
+    {
+      "check": "FC-0047 lower",
+      "status": "PASS",
+      "actual": "15.10",
+      "expected": "15.1"
+    },
+    {
+      "check": "FC-0047 upper",
+      "status": "PASS",
+      "actual": "20.70",
+      "expected": "20.7"
+    },
+    {
+      "check": "FC-0047 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0047 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0047 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0048 forecast",
+      "status": "PASS",
+      "actual": "18.00",
+      "expected": "18.0"
+    },
+    {
+      "check": "FC-0048 lower",
+      "status": "PASS",
+      "actual": "15.00",
+      "expected": "15.0"
+    },
+    {
+      "check": "FC-0048 upper",
+      "status": "PASS",
+      "actual": "20.90",
+      "expected": "20.9"
+    },
+    {
+      "check": "FC-0048 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0048 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0048 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D08 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0049 forecast",
+      "status": "PASS",
+      "actual": "16.60",
+      "expected": "16.6"
+    },
+    {
+      "check": "FC-0049 lower",
+      "status": "PASS",
+      "actual": "14.90",
+      "expected": "14.9"
+    },
+    {
+      "check": "FC-0049 upper",
+      "status": "PASS",
+      "actual": "18.30",
+      "expected": "18.3"
+    },
+    {
+      "check": "FC-0049 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0049 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0049 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0050 forecast",
+      "status": "PASS",
+      "actual": "16.80",
+      "expected": "16.8"
+    },
+    {
+      "check": "FC-0050 lower",
+      "status": "PASS",
+      "actual": "14.90",
+      "expected": "14.9"
+    },
+    {
+      "check": "FC-0050 upper",
+      "status": "PASS",
+      "actual": "18.70",
+      "expected": "18.7"
+    },
+    {
+      "check": "FC-0050 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0050 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0050 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0051 forecast",
+      "status": "PASS",
+      "actual": "16.70",
+      "expected": "16.7"
+    },
+    {
+      "check": "FC-0051 lower",
+      "status": "PASS",
+      "actual": "14.60",
+      "expected": "14.6"
+    },
+    {
+      "check": "FC-0051 upper",
+      "status": "PASS",
+      "actual": "18.80",
+      "expected": "18.8"
+    },
+    {
+      "check": "FC-0051 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0051 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0051 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0052 forecast",
+      "status": "PASS",
+      "actual": "16.70",
+      "expected": "16.7"
+    },
+    {
+      "check": "FC-0052 lower",
+      "status": "PASS",
+      "actual": "14.40",
+      "expected": "14.4"
+    },
+    {
+      "check": "FC-0052 upper",
+      "status": "PASS",
+      "actual": "18.90",
+      "expected": "18.9"
+    },
+    {
+      "check": "FC-0052 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0052 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0052 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0053 forecast",
+      "status": "PASS",
+      "actual": "16.80",
+      "expected": "16.8"
+    },
+    {
+      "check": "FC-0053 lower",
+      "status": "PASS",
+      "actual": "14.40",
+      "expected": "14.4"
+    },
+    {
+      "check": "FC-0053 upper",
+      "status": "PASS",
+      "actual": "19.30",
+      "expected": "19.3"
+    },
+    {
+      "check": "FC-0053 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0053 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0053 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0054 forecast",
+      "status": "PASS",
+      "actual": "16.50",
+      "expected": "16.5"
+    },
+    {
+      "check": "FC-0054 lower",
+      "status": "PASS",
+      "actual": "14.00",
+      "expected": "14.0"
+    },
+    {
+      "check": "FC-0054 upper",
+      "status": "PASS",
+      "actual": "19.10",
+      "expected": "19.1"
+    },
+    {
+      "check": "FC-0054 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0054 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0054 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "headcount_end D09 row count",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "check": "FC-0055 forecast",
+      "status": "PASS",
+      "actual": "27.30",
+      "expected": "27.3"
+    },
+    {
+      "check": "FC-0055 lower",
+      "status": "PASS",
+      "actual": "24.40",
+      "expected": "24.4"
+    },
+    {
+      "check": "FC-0055 upper",
+      "status": "PASS",
+      "actual": "30.30",
+      "expected": "30.3"
+    },
+    {
+      "check": "FC-0055 date",
+      "status": "PASS",
+      "actual": "2026-10-01",
+      "expected": "2026-10-01"
+    },
+    {
+      "check": "FC-0055 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0055 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0056 forecast",
+      "status": "PASS",
+      "actual": "27.50",
+      "expected": "27.5"
+    },
+    {
+      "check": "FC-0056 lower",
+      "status": "PASS",
+      "actual": "24.20",
+      "expected": "24.2"
+    },
+    {
+      "check": "FC-0056 upper",
+      "status": "PASS",
+      "actual": "30.90",
+      "expected": "30.9"
+    },
+    {
+      "check": "FC-0056 date",
+      "status": "PASS",
+      "actual": "2026-11-01",
+      "expected": "2026-11-01"
+    },
+    {
+      "check": "FC-0056 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0056 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0057 forecast",
+      "status": "PASS",
+      "actual": "27.70",
+      "expected": "27.7"
+    },
+    {
+      "check": "FC-0057 lower",
+      "status": "PASS",
+      "actual": "24.00",
+      "expected": "24.0"
+    },
+    {
+      "check": "FC-0057 upper",
+      "status": "PASS",
+      "actual": "31.30",
+      "expected": "31.3"
+    },
+    {
+      "check": "FC-0057 date",
+      "status": "PASS",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01"
+    },
+    {
+      "check": "FC-0057 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0057 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0058 forecast",
+      "status": "PASS",
+      "actual": "27.80",
+      "expected": "27.8"
+    },
+    {
+      "check": "FC-0058 lower",
+      "status": "PASS",
+      "actual": "23.90",
+      "expected": "23.9"
+    },
+    {
+      "check": "FC-0058 upper",
+      "status": "PASS",
+      "actual": "31.80",
+      "expected": "31.8"
+    },
+    {
+      "check": "FC-0058 date",
+      "status": "PASS",
+      "actual": "2027-01-01",
+      "expected": "2027-01-01"
+    },
+    {
+      "check": "FC-0058 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0058 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0059 forecast",
+      "status": "PASS",
+      "actual": "27.30",
+      "expected": "27.3"
+    },
+    {
+      "check": "FC-0059 lower",
+      "status": "PASS",
+      "actual": "23.10",
+      "expected": "23.1"
+    },
+    {
+      "check": "FC-0059 upper",
+      "status": "PASS",
+      "actual": "31.60",
+      "expected": "31.6"
+    },
+    {
+      "check": "FC-0059 date",
+      "status": "PASS",
+      "actual": "2027-02-01",
+      "expected": "2027-02-01"
+    },
+    {
+      "check": "FC-0059 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0059 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "FC-0060 forecast",
+      "status": "PASS",
+      "actual": "26.80",
+      "expected": "26.8"
+    },
+    {
+      "check": "FC-0060 lower",
+      "status": "PASS",
+      "actual": "22.30",
+      "expected": "22.3"
+    },
+    {
+      "check": "FC-0060 upper",
+      "status": "PASS",
+      "actual": "31.30",
+      "expected": "31.3"
+    },
+    {
+      "check": "FC-0060 date",
+      "status": "PASS",
+      "actual": "2027-03-01",
+      "expected": "2027-03-01"
+    },
+    {
+      "check": "FC-0060 status",
+      "status": "PASS",
+      "actual": "AWAITING_ACTUAL",
+      "expected": "AWAITING_ACTUAL"
+    },
+    {
+      "check": "FC-0060 errors unavailable",
+      "status": "PASS",
+      "actual": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "check": "all supplied forecasts after observed cutoff",
+      "status": "PASS",
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "check": "current quality gate preserved",
+      "status": "PASS",
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "check": "independent date filter 2026-10-01",
+      "status": "PASS",
+      "actual": [
+        "2026-10-01",
+        "2026-11-01",
+        "2026-12-01"
+      ],
+      "expected": [
+        "2026-10-01",
+        "2026-11-01",
+        "2026-12-01"
+      ]
+    },
+    {
+      "check": "empty category filter 2026-10-01",
+      "status": "PASS",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "independent date filter 2027-01-01",
+      "status": "PASS",
+      "actual": [
+        "2027-01-01",
+        "2027-02-01",
+        "2027-03-01"
+      ],
+      "expected": [
+        "2027-01-01",
+        "2027-02-01",
+        "2027-03-01"
+      ]
+    },
+    {
+      "check": "empty category filter 2027-01-01",
+      "status": "PASS",
+      "actual": [],
+      "expected": []
+    }
+  ]
+}
