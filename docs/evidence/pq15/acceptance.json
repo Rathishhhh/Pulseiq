@@ -1,0 +1,363 @@
+{
+  "overall": "PARTIAL",
+  "implementation": "VERIFIED_FOR_OWNER_REVIEW",
+  "generated_at": "2026-11-06T06:10:33.807794+00:00",
+  "source_generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "global_quality_gate": "BLOCK",
+  "focused_tests": {
+    "tests": 44,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "seconds": 80.663,
+    "passed": 44
+  },
+  "regression_tests": {
+    "tests": 1406,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "seconds": 2223.165,
+    "passed": 1406
+  },
+  "test_counts_overlap": true,
+  "numerical_comparisons": 258,
+  "numerical_mismatches": 0,
+  "requirement_counts": {
+    "PASS": 47,
+    "PARTIAL": 3
+  },
+  "requirements": [
+    {
+      "id": "P01",
+      "status": "PASS",
+      "evidence": "Independent engineering, source audit, implementation and actual acceptance; A/N/T/B/P."
+    },
+    {
+      "id": "P02",
+      "status": "PASS",
+      "evidence": "Repository/navigation/source/service/style/test inspection before implementation; A and sections 5/9."
+    },
+    {
+      "id": "P03",
+      "status": "PASS",
+      "evidence": "Correct workspace and expected task-15 branch; clean initial worktree, read-only Git inspection; S."
+    },
+    {
+      "id": "P04",
+      "status": "PASS",
+      "evidence": "Official overview/playbook/dictionaries/targets read; explicit prior acceptance plan; A."
+    },
+    {
+      "id": "P05",
+      "status": "PASS",
+      "evidence": "Previous sources/pages/tests/history preserved; existing-page browser checks, R/S."
+    },
+    {
+      "id": "P06",
+      "status": "PASS",
+      "evidence": "No branch, stage, commit, push, pull, merge, reset, PR or publication action; S."
+    },
+    {
+      "id": "P07",
+      "status": "PASS",
+      "evidence": "All 28 official metric views audited for definitions, grain, units, coverage and privacy; eligibility JSON."
+    },
+    {
+      "id": "P08",
+      "status": "PASS",
+      "evidence": "All 180 target rows/fields/directions and missing policies investigated; section 6/N."
+    },
+    {
+      "id": "P09",
+      "status": "PASS",
+      "evidence": "Existing functional pages mapped and exercised; sections 12/15, B."
+    },
+    {
+      "id": "P10",
+      "status": "PASS",
+      "evidence": "Eligibility matrix includes all 28 candidates, sources/coverage, target fields/rules and destinations."
+    },
+    {
+      "id": "P11",
+      "status": "PASS",
+      "evidence": "Exactly eight official dictionary KPIs with balanced company coverage; T and section 3."
+    },
+    {
+      "id": "P12",
+      "status": "PASS",
+      "evidence": "Eight one-sentence business justifications; section 3 and source mappings."
+    },
+    {
+      "id": "P13",
+      "status": "PASS",
+      "evidence": "Five retained and three removed, with overlap/coverage/actionability tradeoffs; section 4."
+    },
+    {
+      "id": "P14",
+      "status": "PASS",
+      "evidence": "Headline actuals exclusively governed views/reusable component rollup; N/T, section 5."
+    },
+    {
+      "id": "P15",
+      "status": "PASS",
+      "evidence": "Validated `metrics.kpi_targets` is authoritative; no page SQL or invented company joins; N."
+    },
+    {
+      "id": "P16",
+      "status": "PASS",
+      "evidence": "Correct stocks, components, windows, exact money and native privacy grains; N/T."
+    },
+    {
+      "id": "P17",
+      "status": "PARTIAL",
+      "evidence": "Real directions/equality work. Official company targets and amber widths are absent; no fabricated traffic lights."
+    },
+    {
+      "id": "P18",
+      "status": "PASS",
+      "evidence": "Configuration absence demonstrated and visibly unscored; section 6, N/B."
+    },
+    {
+      "id": "P19",
+      "status": "PASS",
+      "evidence": "Exact prior calendar month per metric, pp/absolute changes, protected/zero cases; N/T/B."
+    },
+    {
+      "id": "P20",
+      "status": "PASS",
+      "evidence": "Every card shows actual, target or its proven absence, trend or restriction, and text status; B/P."
+    },
+    {
+      "id": "P21",
+      "status": "PASS",
+      "evidence": "Consistent INR cents, counts, percent and pp formatting with signed changes; T/B."
+    },
+    {
+      "id": "P22",
+      "status": "PASS",
+      "evidence": "Real 18-month selector/latest-source default, refreshed actuals/targets/statuses/trends; N/B."
+    },
+    {
+      "id": "P23",
+      "status": "PASS",
+      "evidence": "IDs, views, definitions, grains, source windows, target records/rules and destinations in expander; sections 5\u20136/12."
+    },
+    {
+      "id": "P24",
+      "status": "PASS",
+      "evidence": "All eight real detail actions function through Streamlit navigation; B."
+    },
+    {
+      "id": "P25",
+      "status": "PASS",
+      "evidence": "Supported month/window/sprint context and return verified; differing M05/M22/M21 detail semantics disclosed; B/section 12."
+    },
+    {
+      "id": "P26",
+      "status": "PASS",
+      "evidence": "Existing navigation and Workforce default preserved; pending state applied after old-widget cleanup; app/source/B."
+    },
+    {
+      "id": "P27",
+      "status": "PARTIAL",
+      "evidence": "Visual hierarchy and concise founder layout verified. Two-minute comprehension has no empirical user-study evidence."
+    },
+    {
+      "id": "P28",
+      "status": "PASS",
+      "evidence": "Desktop two-row/four-column cards with readable consistent units; genuine desktop evidence."
+    },
+    {
+      "id": "P29",
+      "status": "PASS",
+      "evidence": "Explicit light/dark configurations, PulseIQ typography/cards and measured contrast; B/section 10."
+    },
+    {
+      "id": "P30",
+      "status": "PASS",
+      "evidence": "Scoped A4 landscape print CSS hides chrome/controls and retains essential content; P."
+    },
+    {
+      "id": "P31",
+      "status": "PASS",
+      "evidence": "Actual Chromium output is one legible A4 page per theme, with margin/text checks and inspected renders; P."
+    },
+    {
+      "id": "P32",
+      "status": "PASS",
+      "evidence": "Status colors have meaningful text; neutral company states and readable grayscale proofs; B/P."
+    },
+    {
+      "id": "P33",
+      "status": "PASS",
+      "evidence": "Dynamic verified movement strip, unit-aware ranking and no causal claims; N/T/B."
+    },
+    {
+      "id": "P34",
+      "status": "PASS",
+      "evidence": "Default has eight observed actuals; earlier gaps investigated as signed disclosure/snapshot limitations; N/T/section 17."
+    },
+    {
+      "id": "P35",
+      "status": "PASS",
+      "evidence": "Desktop/mobile logical stacking with no report overflow or value/heading clipping; B."
+    },
+    {
+      "id": "P36",
+      "status": "PASS",
+      "evidence": "Existing minimum-population, authorization, quantitative and count-history rules reused; T/N/S."
+    },
+    {
+      "id": "P37",
+      "status": "PASS",
+      "evidence": "No forecasts populate actuals; source cutoff and fixed snapshot remain explicit; N/B."
+    },
+    {
+      "id": "P38",
+      "status": "PASS",
+      "evidence": "Missing constituents, invalid periods/targets, duplicates, zero denominators and delayed/freshness states handled; T and existing source validation."
+    },
+    {
+      "id": "P39",
+      "status": "PASS",
+      "evidence": "Existing DuckDB/Streamlit/services/dependencies reused; scoped modular code and no application dependency addition; section 9."
+    },
+    {
+      "id": "P40",
+      "status": "PASS",
+      "evidence": "44 focused policy/mapping/boundary/trend/format/source/security/navigation-contract cases; T."
+    },
+    {
+      "id": "P41",
+      "status": "PASS",
+      "evidence": "Full repository regression: 1,406 passed, zero failures/errors/skips; all existing UI pages also exercised; R/B."
+    },
+    {
+      "id": "P42",
+      "status": "PASS",
+      "evidence": "All eight September actuals plus targets/statuses/authorized prior values independently checked; 258 comparisons, zero mismatches; N."
+    },
+    {
+      "id": "P43",
+      "status": "PARTIAL",
+      "evidence": "Source-derived green/red/equality/missing/higher/lower cases verified; amber is fixture-only because the source has no band; N/T."
+    },
+    {
+      "id": "P44",
+      "status": "PASS",
+      "evidence": "Actual application exercised in both themes, desktop/mobile, three months and eight action/return pairs; B."
+    },
+    {
+      "id": "P45",
+      "status": "PASS",
+      "evidence": "Genuine screenshots, PDFs, grayscale renders, browser JSON and independent reader proof retained; B/P."
+    },
+    {
+      "id": "P46",
+      "status": "PASS",
+      "evidence": "README plus this report cover choices, tradeoffs, lineage, policies, navigation, printing and reproduction."
+    },
+    {
+      "id": "P47",
+      "status": "PASS",
+      "evidence": "Source/self-review, compile checks, focused verification and scoped diff check; T/R/S."
+    },
+    {
+      "id": "P48",
+      "status": "PASS",
+      "evidence": "This handoff has all eighteen requested sections."
+    },
+    {
+      "id": "P49",
+      "status": "PASS",
+      "evidence": "Every requirement has an evidence-backed verdict; policy/usability limits separated from tested results."
+    },
+    {
+      "id": "P50",
+      "status": "PASS",
+      "evidence": "Ordinary failures independently diagnosed/fixed; precise residual limits and commit/PR suggestions provided; no publication."
+    }
+  ],
+  "limitations": [
+    {
+      "status": "PARTIAL",
+      "reason": "No official company targets or amber thresholds"
+    },
+    {
+      "status": "NOT VERIFIED",
+      "reason": "Two-minute founder comprehension has no empirical user study"
+    },
+    {
+      "status": "SOURCE_LIMITATION",
+      "reason": "M21 historical snapshots absent; some historical workforce comparisons protected"
+    }
+  ],
+  "browser": {
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "viewports": [
+      1440,
+      390
+    ],
+    "months": [
+      "2026-09",
+      "2026-07",
+      "2025-04"
+    ],
+    "verified_kpi_links": 8,
+    "additional_pages": 4,
+    "browser_errors": 0,
+    "a4_pages_per_theme": 1
+  },
+  "preservation": {
+    "status": "PASS",
+    "branch": "task-15-executive-company-health-scorecard",
+    "changed_preexisting": [
+      "README.md",
+      "app.py"
+    ],
+    "tracked_files_checked": 426,
+    "old_private_files_preserved": 99,
+    "old_disclosure_rows_preserved": 5030,
+    "note": "PQ-10 current extension refreshed for new source generation; original bytes retained in ignored PQ-15 logs.",
+    "git_status": [
+      " M README.md",
+      " M app.py",
+      "?? assets/scorecard.css",
+      "?? docs/evidence/pq15/",
+      "?? docs/pq15_acceptance_plan.md",
+      "?? docs/pq15_executive_scorecard.md",
+      "?? pages/12_Executive_scorecard.py",
+      "?? scripts/capture_pq15.py",
+      "?? scripts/verify_pq15.py",
+      "?? src/scorecard_metrics.py",
+      "?? src/scorecard_reporting.py",
+      "?? src/scorecard_ui.py",
+      "?? tests/test_scorecard.py"
+    ]
+  },
+  "git": {
+    "branch": "task-15-executive-company-health-scorecard",
+    "staged_files": [],
+    "publication_operations_performed": false,
+    "status": [
+      "M README.md",
+      " M app.py",
+      "?? assets/scorecard.css",
+      "?? docs/evidence/pq15/",
+      "?? docs/pq15_acceptance_plan.md",
+      "?? docs/pq15_executive_scorecard.md",
+      "?? pages/12_Executive_scorecard.py",
+      "?? scripts/capture_pq15.py",
+      "?? scripts/verify_pq15.py",
+      "?? src/scorecard_metrics.py",
+      "?? src/scorecard_reporting.py",
+      "?? src/scorecard_ui.py",
+      "?? tests/test_scorecard.py"
+    ]
+  },
+  "temporary_servers_stopped": true
+}

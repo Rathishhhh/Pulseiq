@@ -1,0 +1,109 @@
+{
+  "runtime_fix": "PASS",
+  "generated_at": "2026-11-06T20:37:02.345316+00:00",
+  "diagnosis": {
+    "root_cause": "Long-lived worker cached a pre-summary_html src.scorecard_ui module; the file and caller are compatible on disk.",
+    "deleted": false,
+    "renamed": false,
+    "moved": false,
+    "interfaces": {
+      "card_html": "(card)",
+      "detail_context": "(card)",
+      "detail_state": "(card, sprints)",
+      "summary_html": "(product)"
+    },
+    "fresh_import": "PASS",
+    "source_module": "E:\\Fobes skill\\Data Analyst\\src\\scorecard_ui.py",
+    "existing_before": {
+      "port": 8535,
+      "url": "http://127.0.0.1:8535/Executive_scorecard",
+      "exceptions": [
+        "ImportError: cannot import name 'summary_html' from 'src.scorecard_ui' (E:\\Fobes skill\\Data Analyst\\src\\scorecard_ui.py)Traceback:File \"E:\\Fobes skill\\Data Analyst\\app.py\", line 27, in <module>\n    page.run()\n    ~~~~~~~~^^File \"E:\\Fobes skill\\Data Analyst\\pages\\12_Executive_scorecard.py\", line 10, in <module>\n    from src.scorecard_ui import card_html, detail_context, detail_state, summary_htmlCopyAsk GoogleAsk ChatGPT"
+      ],
+      "cards": 0
+    },
+    "existing_after": {
+      "port": 8535,
+      "pid": 11224,
+      "url": "http://127.0.0.1:8535/Executive_scorecard",
+      "exceptions": [],
+      "cards": 8,
+      "script_completed": true,
+      "month": "2026-09-01",
+      "explore_buttons": 8,
+      "department_summaries_correct": true,
+      "values_match": true,
+      "browser_errors": []
+    },
+    "same_server_process": true,
+    "restart_performed": false,
+    "negative_control": {
+      "expected_failure": true,
+      "message": "AssertionError: [\"cannot import name 'summary_html' from 'src.scorecard_ui' (E:\\\\Fobes skill\\\\Data Analyst\\\\src\\\\scorecard_ui.py)\"]"
+    },
+    "page_initialization_cases": 2,
+    "existing_server_pid": 11224,
+    "worker_started_at": "2026-11-06T17:18:22.989880+00:00",
+    "ui_source_modified_at": "2026-11-06T18:03:44.475087+00:00",
+    "source_newer_than_worker": true
+  },
+  "focused_tests": {
+    "tests": 66,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 160.076,
+    "passed": 66
+  },
+  "regression_tests": {
+    "tests": 1428,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 3413.243,
+    "passed": 1428
+  },
+  "page_initialization_tests": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 137.228,
+    "passed": 2
+  },
+  "test_counts_overlap": true,
+  "numerical_comparisons": 589,
+  "mismatches": 0,
+  "fresh_browser_themes": [
+    "light",
+    "dark"
+  ],
+  "navigation_links": 8,
+  "actual_a4_pdfs": 4,
+  "source_generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "source_evaluated_at": "2026-11-06T03:36:17.970436+00:00",
+  "original_pq15_acceptance": "PARTIAL: company goals/amber policy unavailable; empirical two-minute test not conducted",
+  "preservation": {
+    "status": "PASS",
+    "tracked_files_unchanged": 426,
+    "protected_private_files_unchanged": 102,
+    "prior_review_files_checked": 149,
+    "changed_existing_files": [
+      "pages/12_Executive_scorecard.py",
+      "tests/test_scorecard.py"
+    ],
+    "prior_public_evidence_unchanged": true,
+    "prior_disclosure_rows_preserved": 5407,
+    "card_fields_unchanged": 240,
+    "renderer_css_metrics_services_sources_unchanged": true,
+    "head_index_branch_unchanged": true,
+    "branch": "task-15-executive-company-health-scorecard",
+    "staged_files": [],
+    "publication_operations": false,
+    "temporary_verification_ports_closed": [
+      8565,
+      8566
+    ],
+    "existing_8535_server_recovered_without_restart": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "desktop": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 9.227476919799905,
+    "card_background": "rgb(23, 31, 46)"
+  },
+  "print": {
+    "pages": 1,
+    "width_pt": 841.9199829101562,
+    "height_pt": 594.9599609375,
+    "all_values_and_statuses_present": true
+  },
+  "july": {
+    "month": "2026-07-01",
+    "values": [
+      "421",
+      "Unavailable",
+      "94.10%",
+      "85.84%",
+      "INR 48,980,037.26",
+      "INR 9,388,603.74",
+      "13.41%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 9.227476919799905,
+    "card_background": "rgb(23, 31, 46)"
+  },
+  "earliest": {
+    "month": "2025-04-01",
+    "values": [
+      "Unavailable",
+      "Unavailable",
+      "94.58%",
+      "85.23%",
+      "INR 53,363,392.08",
+      "INR 6,314,062.92",
+      "8.88%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 9.227476919799905,
+    "card_background": "rgb(23, 31, 46)"
+  },
+  "mobile": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 9.227476919799905,
+    "card_background": "rgb(23, 31, 46)"
+  },
+  "browser_errors": []
+}

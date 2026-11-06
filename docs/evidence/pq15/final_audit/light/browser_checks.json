@@ -1,0 +1,127 @@
+{
+  "desktop": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)"
+  },
+  "print": {
+    "pages": 1,
+    "width_pt": 841.9199829101562,
+    "height_pt": 594.9599609375,
+    "all_values_and_statuses_present": true
+  },
+  "july": {
+    "month": "2026-07-01",
+    "values": [
+      "421",
+      "Unavailable",
+      "94.10%",
+      "85.84%",
+      "INR 48,980,037.26",
+      "INR 9,388,603.74",
+      "13.41%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)"
+  },
+  "earliest": {
+    "month": "2025-04-01",
+    "values": [
+      "Unavailable",
+      "Unavailable",
+      "94.58%",
+      "85.23%",
+      "INR 53,363,392.08",
+      "INR 6,314,062.92",
+      "8.88%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)"
+  },
+  "navigation": [
+    {
+      "metric": "M01",
+      "url": "http://127.0.0.1:8535/",
+      "heading": "Workforce & headcount",
+      "exception": false
+    },
+    {
+      "metric": "M05",
+      "url": "http://127.0.0.1:8535/Attrition",
+      "heading": "Attrition Analytics",
+      "exception": false
+    },
+    {
+      "metric": "M13",
+      "url": "http://127.0.0.1:8535/Attendance_and_leave",
+      "heading": "Attendance & leave trends",
+      "exception": false
+    },
+    {
+      "metric": "M22",
+      "url": "http://127.0.0.1:8535/Team_productivity",
+      "heading": "Team Productivity",
+      "exception": false
+    },
+    {
+      "metric": "M09",
+      "url": "http://127.0.0.1:8535/Payroll",
+      "heading": "Payroll Cost & Reconciliation",
+      "exception": false
+    },
+    {
+      "metric": "M17",
+      "url": "http://127.0.0.1:8535/Profit_and_loss",
+      "heading": "Profit & Loss and Expenses",
+      "exception": false
+    },
+    {
+      "metric": "M18",
+      "url": "http://127.0.0.1:8535/Profit_and_loss",
+      "heading": "Profit & Loss and Expenses",
+      "exception": false
+    },
+    {
+      "metric": "M21",
+      "url": "http://127.0.0.1:8535/Receivables_and_cash_flow",
+      "heading": "Receivables & Cash Flow",
+      "exception": false
+    }
+  ],
+  "mobile": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)"
+  },
+  "browser_errors": []
+}

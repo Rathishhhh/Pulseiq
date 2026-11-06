@@ -1,0 +1,4382 @@
+{
+  "status": "PASS",
+  "comparisons": 589,
+  "mismatches": 0,
+  "generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "months": [
+    "2026-09-01",
+    "2026-07-01",
+    "2025-04-01"
+  ],
+  "checks": [
+    {
+      "check": "2026-09-01/M01/actual",
+      "actual": "441.000000000000",
+      "expected": 441,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/previous",
+      "actual": "427.000000000000",
+      "expected": 427,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/delta",
+      "actual": "14.000000000000",
+      "expected": "14",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/actual",
+      "actual": "13.877054169203",
+      "expected": 13.877054169202678,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/actual",
+      "actual": "95.187136428493",
+      "expected": 95.18713642849303,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/previous",
+      "actual": "94.249916097998",
+      "expected": 94.24991609799754,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/delta",
+      "actual": "0.937220330495",
+      "expected": "0.93722033049549",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/actual",
+      "actual": "85.632911392405",
+      "expected": 85.63291139240506,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/previous",
+      "actual": "85.825747724317",
+      "expected": 85.8257477243173,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/delta",
+      "actual": "-0.192836331912",
+      "expected": "-0.19283633191224",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/actual",
+      "actual": "55519621.870000000000",
+      "expected": "55519621.87",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/previous",
+      "actual": "49395920.240000000000",
+      "expected": "49395920.24",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/delta",
+      "actual": "6123701.630000000000",
+      "expected": "6123701.63",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/actual",
+      "actual": "14985979.130000000000",
+      "expected": "14985979.13",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/previous",
+      "actual": "22126646.760000000000",
+      "expected": "22126646.76",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/delta",
+      "actual": "-7140667.630000000000",
+      "expected": "-7140667.63",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/actual",
+      "actual": "18.669883129309",
+      "expected": 18.669883129308992,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/previous",
+      "actual": "27.162791230969",
+      "expected": 27.16279123096905,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/delta",
+      "actual": "-8.492908101660",
+      "expected": "-8.492908101660058",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/actual",
+      "actual": "27110866.000000000000",
+      "expected": "27110866",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M13/governed actual",
+      "actual": "96.17843650101714617843650102",
+      "expected": 96.17843650101715,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M22/governed actual",
+      "actual": "86.92810457516339869281045752",
+      "expected": 86.9281045751634,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M13/governed actual",
+      "actual": "92.43176178660049627791563275",
+      "expected": 92.43176178660049,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M22/governed actual",
+      "actual": "81.62393162393162393162393162",
+      "expected": 81.62393162393163,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M13/governed actual",
+      "actual": "94.42883895131086142322097378",
+      "expected": 94.42883895131087,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M22/governed actual",
+      "actual": "90.25641025641025641025641026",
+      "expected": 90.25641025641026,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M13/governed actual",
+      "actual": "97.54440961337513061650992685",
+      "expected": 97.54440961337514,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M22/governed actual",
+      "actual": "84.23913043478260869565217391",
+      "expected": 84.23913043478261,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M13/governed actual",
+      "actual": "95.94594594594594594594594595",
+      "expected": 95.94594594594595,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M22/governed actual",
+      "actual": "82.27848101265822784810126582",
+      "expected": 82.27848101265823,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M13/governed actual",
+      "actual": "95.32967032967032967032967033",
+      "expected": 95.32967032967034,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M22/governed actual",
+      "actual": "88.11881188118811881188118812",
+      "expected": 88.11881188118812,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M13/governed actual",
+      "actual": "95.81339712918660287081339713",
+      "expected": 95.8133971291866,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M22/governed actual",
+      "actual": "84.05797101449275362318840580",
+      "expected": 84.05797101449275,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M13/governed actual",
+      "actual": "88.87323943661971830985915493",
+      "expected": 88.87323943661971,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M22/governed actual",
+      "actual": "81.35593220338983050847457627",
+      "expected": 81.35593220338983,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M13/governed actual",
+      "actual": "96.15384615384615384615384615",
+      "expected": 96.15384615384616,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M22/governed actual",
+      "actual": "82.97872340425531914893617021",
+      "expected": 82.97872340425532,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M13/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/month",
+      "actual": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "expected": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/achieved",
+      "actual": 8,
+      "expected": 8,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/missed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/not evaluated",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/department performance/complete missed list",
+      "actual": [],
+      "expected": [],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/month",
+      "actual": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "expected": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/achieved",
+      "actual": 7,
+      "expected": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/missed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/not evaluated",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "92.43176178660049627791563275",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "88.87323943661971830985915493",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "92.43176178660049627791563275",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "88.87323943661971830985915493",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/month",
+      "actual": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "expected": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/achieved",
+      "actual": 9,
+      "expected": 9,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/missed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/not evaluated",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/department performance/complete missed list",
+      "actual": [],
+      "expected": [],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/month",
+      "actual": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "expected": [
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01",
+        "2026-09-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Engineering/source budget",
+      "actual": "20787000.00",
+      "expected": "20787000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Engineering/governed actual",
+      "actual": "21001404.24",
+      "expected": "21001404.24",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Engineering/overspend signed",
+      "actual": "214404.24",
+      "expected": "214404.24",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Engineering/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Customer Support/source budget",
+      "actual": "3052000.00",
+      "expected": "3052000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Customer Support/governed actual",
+      "actual": "2920847.37",
+      "expected": "2920847.37",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Customer Support/overspend signed",
+      "actual": "-131152.63",
+      "expected": "-131152.63",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Customer Support/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Data & AI/source budget",
+      "actual": "6394000.00",
+      "expected": "6394000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Data & AI/governed actual",
+      "actual": "6424889.62",
+      "expected": "6424889.62",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Data & AI/overspend signed",
+      "actual": "30889.62",
+      "expected": "30889.62",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Data & AI/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Sales/source budget",
+      "actual": "11597000.00",
+      "expected": "11597000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Sales/governed actual",
+      "actual": "11159004.22",
+      "expected": "11159004.22",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Sales/overspend signed",
+      "actual": "-437995.78",
+      "expected": "-437995.78",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Sales/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Operations & IT/source budget",
+      "actual": "2473000.00",
+      "expected": "2473000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Operations & IT/governed actual",
+      "actual": "2327018.88",
+      "expected": "2327018.88",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Operations & IT/overspend signed",
+      "actual": "-145981.12",
+      "expected": "-145981.12",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Operations & IT/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Product & Design/source budget",
+      "actual": "4219000.00",
+      "expected": "4219000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Product & Design/governed actual",
+      "actual": "4176418.79",
+      "expected": "4176418.79",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Product & Design/overspend signed",
+      "actual": "-42581.21",
+      "expected": "-42581.21",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Product & Design/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Human Resources/source budget",
+      "actual": "1632000.00",
+      "expected": "1632000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Human Resources/governed actual",
+      "actual": "1635278.81",
+      "expected": "1635278.81",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Human Resources/overspend signed",
+      "actual": "3278.81",
+      "expected": "3278.81",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Human Resources/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Finance & Accounts/source budget",
+      "actual": "2429000.00",
+      "expected": "2429000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Finance & Accounts/governed actual",
+      "actual": "2424967.77",
+      "expected": "2424967.77",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Finance & Accounts/overspend signed",
+      "actual": "-4032.23",
+      "expected": "-4032.23",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Finance & Accounts/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Marketing/source budget",
+      "actual": "1416000.00",
+      "expected": "1416000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Marketing/governed actual",
+      "actual": "1381169.72",
+      "expected": "1381169.72",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Marketing/overspend signed",
+      "actual": "-34830.28",
+      "expected": "-34830.28",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Marketing/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Other departments/source budget",
+      "actual": "2162000.00",
+      "expected": "2162000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Other departments/governed actual",
+      "actual": "2068622.45",
+      "expected": "2068622.45",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Other departments/overspend signed",
+      "actual": "-93377.55",
+      "expected": "-93377.55",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/Other departments/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/achieved",
+      "actual": 7,
+      "expected": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/missed",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/not evaluated",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "21001404.24",
+          "target": "20787000.00",
+          "variance": "214404.24",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "6424889.62",
+          "target": "6394000.00",
+          "variance": "30889.62",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "1635278.81",
+          "target": "1632000.00",
+          "variance": "3278.81",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "21001404.24",
+          "target": "20787000.00",
+          "variance": "214404.24",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "6424889.62",
+          "target": "6394000.00",
+          "variance": "30889.62",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "1635278.81",
+          "target": "1632000.00",
+          "variance": "3278.81",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/payroll budget baseline",
+      "actual": "56161000.00",
+      "expected": "56161000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/payroll budget gap",
+      "actual": "-641378.13",
+      "expected": "-641378.13",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/actual",
+      "actual": "421.000000000000",
+      "expected": 421,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/previous",
+      "actual": "417.000000000000",
+      "expected": 417,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/delta",
+      "actual": "4.000000000000",
+      "expected": "4",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Exit count is privacy protected",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2026-07-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/actual",
+      "actual": "94.097799003322",
+      "expected": 94.09779900332227,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/previous",
+      "actual": "93.373028999890",
+      "expected": 93.37302899988974,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/delta",
+      "actual": "0.724770003432",
+      "expected": "0.72477000343253",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/actual",
+      "actual": "85.842408712364",
+      "expected": 85.84240871236386,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/previous",
+      "actual": "86.360655737705",
+      "expected": 86.36065573770492,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/delta",
+      "actual": "-0.518247025341",
+      "expected": "-0.51824702534106",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/actual",
+      "actual": "48980037.260000000000",
+      "expected": "48980037.26",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/previous",
+      "actual": "54664233.350000000000",
+      "expected": "54664233.35",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/delta",
+      "actual": "-5684196.090000000000",
+      "expected": "-5684196.09",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/actual",
+      "actual": "9388603.740000000000",
+      "expected": "9388603.74",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/previous",
+      "actual": "16958520.650000000000",
+      "expected": "16958520.65",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/delta",
+      "actual": "-7569916.910000000000",
+      "expected": "-7569916.91",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/actual",
+      "actual": "13.405779678442",
+      "expected": 13.405779678441899,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/previous",
+      "actual": "20.734932422188",
+      "expected": 20.73493242218831,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/delta",
+      "actual": "-7.329152743746",
+      "expected": "-7.329152743746411",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Only the 30 Sep 2026 snapshot is supplied; historical balances cannot be reconstructed.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2026-07-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M13/governed actual",
+      "actual": "94.73829963998892273608418721",
+      "expected": 94.73829963998892,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M22/governed actual",
+      "actual": "88.87096774193548387096774194",
+      "expected": 88.87096774193549,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M13/governed actual",
+      "actual": "93.43354430379746835443037975",
+      "expected": 93.43354430379746,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M22/governed actual",
+      "actual": "79.02439024390243902439024390",
+      "expected": 79.02439024390245,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M13/governed actual",
+      "actual": "95.16415261756876663708961846",
+      "expected": 95.16415261756876,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M22/governed actual",
+      "actual": "89.83957219251336898395721925",
+      "expected": 89.83957219251337,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M13/governed actual",
+      "actual": "96.76840215439856373429084381",
+      "expected": 96.76840215439856,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M22/governed actual",
+      "actual": "77.47252747252747252747252747",
+      "expected": 77.47252747252747,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M13/governed actual",
+      "actual": "94.07467532467532467532467532",
+      "expected": 94.07467532467533,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M22/governed actual",
+      "actual": "82.29166666666666666666666667",
+      "expected": 82.29166666666667,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M13/governed actual",
+      "actual": "95.52117263843648208469055375",
+      "expected": 95.52117263843648,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M22/governed actual",
+      "actual": "92.07920792079207920792079208",
+      "expected": 92.07920792079207,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M13/governed actual",
+      "actual": "88.97435897435897435897435897",
+      "expected": 88.97435897435898,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M22/governed actual",
+      "actual": "88.57142857142857142857142857",
+      "expected": 88.57142857142857,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M13/governed actual",
+      "actual": "80.86956521739130434782608696",
+      "expected": 80.8695652173913,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M22/governed actual",
+      "actual": "90.90909090909090909090909091",
+      "expected": 90.9090909090909,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M13/governed actual",
+      "actual": "91.97324414715719063545150502",
+      "expected": 91.97324414715719,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M22/governed actual",
+      "actual": "75.55555555555555555555555556",
+      "expected": 75.55555555555556,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M13/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/month",
+      "actual": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "expected": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/achieved",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/missed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/not evaluated",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/department performance/complete missed list",
+      "actual": [],
+      "expected": [],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/month",
+      "actual": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "expected": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/achieved",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/missed",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/not evaluated",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "93.43354430379746835443037975",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "88.97435897435897435897435897",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "80.86956521739130434782608696",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "91.97324414715719063545150502",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "93.43354430379746835443037975",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "88.97435897435897435897435897",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "80.86956521739130434782608696",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "91.97324414715719063545150502",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/month",
+      "actual": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "expected": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/achieved",
+      "actual": 6,
+      "expected": 6,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/missed",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/not evaluated",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "79.02439024390243902439024390",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "77.47252747252747252747252747",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "75.55555555555555555555555556",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "79.02439024390243902439024390",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "77.47252747252747252747252747",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "75.55555555555555555555555556",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/month",
+      "actual": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "expected": [
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01",
+        "2026-07-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Engineering/source budget",
+      "actual": "20789000.00",
+      "expected": "20789000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Engineering/governed actual",
+      "actual": "20291892.09",
+      "expected": "20291892.09",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Engineering/overspend signed",
+      "actual": "-497107.91",
+      "expected": "-497107.91",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Engineering/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Customer Support/source budget",
+      "actual": "2803000.00",
+      "expected": "2803000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Customer Support/governed actual",
+      "actual": "2824355.90",
+      "expected": "2824355.90",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Customer Support/overspend signed",
+      "actual": "21355.90",
+      "expected": "21355.90",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Customer Support/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Data & AI/source budget",
+      "actual": "6191000.00",
+      "expected": "6191000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Data & AI/governed actual",
+      "actual": "6189922.79",
+      "expected": "6189922.79",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Data & AI/overspend signed",
+      "actual": "-1077.21",
+      "expected": "-1077.21",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Data & AI/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Sales/source budget",
+      "actual": "6121000.00",
+      "expected": "6121000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Sales/governed actual",
+      "actual": "6253053.01",
+      "expected": "6253053.01",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Sales/overspend signed",
+      "actual": "132053.01",
+      "expected": "132053.01",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Sales/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Operations & IT/source budget",
+      "actual": "2189000.00",
+      "expected": "2189000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Operations & IT/governed actual",
+      "actual": "2263324.58",
+      "expected": "2263324.58",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Operations & IT/overspend signed",
+      "actual": "74324.58",
+      "expected": "74324.58",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Operations & IT/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Product & Design/source budget",
+      "actual": "4233000.00",
+      "expected": "4233000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Product & Design/governed actual",
+      "actual": "4235823.76",
+      "expected": "4235823.76",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Product & Design/overspend signed",
+      "actual": "2823.76",
+      "expected": "2823.76",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Product & Design/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Human Resources/source budget",
+      "actual": "1435000.00",
+      "expected": "1435000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Human Resources/governed actual",
+      "actual": "1414739.66",
+      "expected": "1414739.66",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Human Resources/overspend signed",
+      "actual": "-20260.34",
+      "expected": "-20260.34",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Human Resources/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Finance & Accounts/source budget",
+      "actual": "2288000.00",
+      "expected": "2288000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Finance & Accounts/governed actual",
+      "actual": "2274268.00",
+      "expected": "2274268.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Finance & Accounts/overspend signed",
+      "actual": "-13732.00",
+      "expected": "-13732.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Finance & Accounts/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Marketing/source budget",
+      "actual": "1355000.00",
+      "expected": "1355000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Marketing/governed actual",
+      "actual": "1380382.19",
+      "expected": "1380382.19",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Marketing/overspend signed",
+      "actual": "25382.19",
+      "expected": "25382.19",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Marketing/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Other departments/source budget",
+      "actual": "1969000.00",
+      "expected": "1969000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Other departments/governed actual",
+      "actual": "1852275.28",
+      "expected": "1852275.28",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Other departments/overspend signed",
+      "actual": "-116724.72",
+      "expected": "-116724.72",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/Other departments/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/achieved",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/missed",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/not evaluated",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "2824355.90",
+          "target": "2803000.00",
+          "variance": "21355.90",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "6253053.01",
+          "target": "6121000.00",
+          "variance": "132053.01",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "2263324.58",
+          "target": "2189000.00",
+          "variance": "74324.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "4235823.76",
+          "target": "4233000.00",
+          "variance": "2823.76",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "1380382.19",
+          "target": "1355000.00",
+          "variance": "25382.19",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "2824355.90",
+          "target": "2803000.00",
+          "variance": "21355.90",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "6253053.01",
+          "target": "6121000.00",
+          "variance": "132053.01",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "2263324.58",
+          "target": "2189000.00",
+          "variance": "74324.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "4235823.76",
+          "target": "4233000.00",
+          "variance": "2823.76",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "1380382.19",
+          "target": "1355000.00",
+          "variance": "25382.19",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/payroll budget baseline",
+      "actual": "49373000.00",
+      "expected": "49373000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/payroll budget gap",
+      "actual": "-392962.74",
+      "expected": "-392962.74",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Governed input unavailable or existing disclosure authorization withheld.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Exit count is privacy protected",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/actual",
+      "actual": "94.579500657030",
+      "expected": 94.57950065703022,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/actual",
+      "actual": "85.232067510549",
+      "expected": 85.23206751054852,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/actual",
+      "actual": "53363392.080000000000",
+      "expected": "53363392.08",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/actual",
+      "actual": "6314062.920000000000",
+      "expected": "6314062.92",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/actual",
+      "actual": "8.883624719136",
+      "expected": 8.883624719135902,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Only the 30 Sep 2026 snapshot is supplied; historical balances cannot be reconstructed.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M13/governed actual",
+      "actual": "95.08741258741258741258741259",
+      "expected": 95.08741258741259,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M22/governed actual",
+      "actual": "90.32258064516129032258064516",
+      "expected": 90.3225806451613,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M13/governed actual",
+      "actual": "95.20123839009287925696594427",
+      "expected": 95.20123839009288,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M22/governed actual",
+      "actual": "75.86206896551724137931034483",
+      "expected": 75.86206896551724,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M13/governed actual",
+      "actual": "93.10520939734422880490296221",
+      "expected": 93.10520939734423,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M22/governed actual",
+      "actual": "88.17204301075268817204301075",
+      "expected": 88.17204301075269,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M13/governed actual",
+      "actual": "93.52708058124174372523117569",
+      "expected": 93.52708058124175,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M22/governed actual",
+      "actual": "77.77777777777777777777777778",
+      "expected": 77.77777777777777,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M13/governed actual",
+      "actual": "95.500",
+      "expected": 95.5,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M22/governed actual",
+      "actual": "80.32786885245901639344262295",
+      "expected": 80.32786885245902,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M13/governed actual",
+      "actual": "95.97826086956521739130434783",
+      "expected": 95.97826086956522,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M22/governed actual",
+      "actual": "91.48936170212765957446808511",
+      "expected": 91.48936170212765,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M13/governed actual",
+      "actual": "90.89285714285714285714285714",
+      "expected": 90.89285714285714,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M22/governed actual",
+      "actual": "75.86206896551724137931034483",
+      "expected": 75.86206896551724,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M13/governed actual",
+      "actual": "95.80645161290322580645161290",
+      "expected": 95.80645161290323,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M22/governed actual",
+      "actual": "86.66666666666666666666666667",
+      "expected": 86.66666666666667,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M13/governed actual",
+      "actual": "91.16279069767441860465116279",
+      "expected": 91.16279069767442,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M22/governed actual",
+      "actual": "77.27272727272727272727272727",
+      "expected": 77.27272727272727,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M04/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M04/governed actual",
+      "actual": "0",
+      "expected": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M13/governed actual",
+      "actual": "96.875",
+      "expected": 96.875,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M04/source target",
+      "actual": "1.0000",
+      "expected": "1",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M04/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/month",
+      "actual": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "expected": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/achieved",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/missed",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/not evaluated",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/department performance/complete missed list",
+      "actual": [],
+      "expected": [],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/month",
+      "actual": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "expected": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/achieved",
+      "actual": 6,
+      "expected": 6,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/missed",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/not evaluated",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "93.10520939734422880490296221",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "93.52708058124174372523117569",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "90.89285714285714285714285714",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "91.16279069767441860465116279",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "93.10520939734422880490296221",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "93.52708058124174372523117569",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "90.89285714285714285714285714",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "91.16279069767441860465116279",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/month",
+      "actual": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "expected": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/achieved",
+      "actual": 5,
+      "expected": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/missed",
+      "actual": 4,
+      "expected": 4,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/not evaluated",
+      "actual": 1,
+      "expected": 1,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "77.77777777777777777777777778",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "77.27272727272727272727272727",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "77.77777777777777777777777778",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "77.27272727272727272727272727",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/unique populations",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/month",
+      "actual": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "expected": [
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01",
+        "2025-04-01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Engineering/source budget",
+      "actual": "23340000.00",
+      "expected": "23340000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Engineering/governed actual",
+      "actual": "21428108.75",
+      "expected": "21428108.75",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Engineering/overspend signed",
+      "actual": "-1911891.25",
+      "expected": "-1911891.25",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Engineering/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Customer Support/source budget",
+      "actual": "3191000.00",
+      "expected": "3191000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Customer Support/governed actual",
+      "actual": "3070909.23",
+      "expected": "3070909.23",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Customer Support/overspend signed",
+      "actual": "-120090.77",
+      "expected": "-120090.77",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Customer Support/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Data & AI/source budget",
+      "actual": "7562000.00",
+      "expected": "7562000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Data & AI/governed actual",
+      "actual": "7461816.00",
+      "expected": "7461816.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Data & AI/overspend signed",
+      "actual": "-100184.00",
+      "expected": "-100184.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Data & AI/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Sales/source budget",
+      "actual": "5481000.00",
+      "expected": "5481000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Sales/governed actual",
+      "actual": "5885879.82",
+      "expected": "5885879.82",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Sales/overspend signed",
+      "actual": "404879.82",
+      "expected": "404879.82",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Sales/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Operations & IT/source budget",
+      "actual": "2887000.00",
+      "expected": "2887000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Operations & IT/governed actual",
+      "actual": "2751496.90",
+      "expected": "2751496.90",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Operations & IT/overspend signed",
+      "actual": "-135503.10",
+      "expected": "-135503.10",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Operations & IT/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Product & Design/source budget",
+      "actual": "5285000.00",
+      "expected": "5285000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Product & Design/governed actual",
+      "actual": "4823692.67",
+      "expected": "4823692.67",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Product & Design/overspend signed",
+      "actual": "-461307.33",
+      "expected": "-461307.33",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Product & Design/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Human Resources/source budget",
+      "actual": "1655000.00",
+      "expected": "1655000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Human Resources/governed actual",
+      "actual": "1652543.06",
+      "expected": "1652543.06",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Human Resources/overspend signed",
+      "actual": "-2456.94",
+      "expected": "-2456.94",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Human Resources/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Finance & Accounts/source budget",
+      "actual": "2753000.00",
+      "expected": "2753000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Finance & Accounts/governed actual",
+      "actual": "2620991.39",
+      "expected": "2620991.39",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Finance & Accounts/overspend signed",
+      "actual": "-132008.61",
+      "expected": "-132008.61",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Finance & Accounts/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Marketing/source budget",
+      "actual": "1762000.00",
+      "expected": "1762000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Marketing/governed actual",
+      "actual": "1669788.68",
+      "expected": "1669788.68",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Marketing/overspend signed",
+      "actual": "-92211.32",
+      "expected": "-92211.32",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Marketing/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Other departments/source budget",
+      "actual": "1952000.00",
+      "expected": "1952000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Other departments/governed actual",
+      "actual": "1998165.58",
+      "expected": "1998165.58",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Other departments/overspend signed",
+      "actual": "46165.58",
+      "expected": "46165.58",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/Other departments/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/achieved",
+      "actual": 8,
+      "expected": 8,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/missed",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/not evaluated",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/department performance/complete missed list",
+      "actual": [
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "5885879.82",
+          "target": "5481000.00",
+          "variance": "404879.82",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2025-04-01",
+          "actual": "1998165.58",
+          "target": "1952000.00",
+          "variance": "46165.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "expected": [
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "5885879.82",
+          "target": "5481000.00",
+          "variance": "404879.82",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2025-04-01",
+          "actual": "1998165.58",
+          "target": "1952000.00",
+          "variance": "46165.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/payroll budget baseline",
+      "actual": "55868000.00",
+      "expected": "55868000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/payroll budget gap",
+      "actual": "-2504607.92",
+      "expected": "-2504607.92",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/1",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/0.9999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/1.0001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.5",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.4999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.5001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/3.0",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/2.9999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/3.0001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/94.00",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/94.0001",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/93.9999",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/80.0",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/80.0001",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/79.9999",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "No company targets or official amber band",
+    "M21 has one snapshot",
+    "Withheld comparisons remain null; raw expected protected values are omitted"
+  ]
+}

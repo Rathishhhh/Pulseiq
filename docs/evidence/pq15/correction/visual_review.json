@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-11-06T18:13:49.386128+00:00",
+  "method": "Expert visual inspection of actual PDF rasterizations plus live dashboard screenshots; no first-time human study",
+  "empirical_user_test": "NOT VERIFIED",
+  "inspected": [
+    "light/executive_a4.png",
+    "light/executive_a4_grayscale.png",
+    "light/executive_2026-07-01_a4.png",
+    "light/executive_2026-07-01_a4_grayscale.png",
+    "light/executive_2025-04-01_a4.png",
+    "dark/executive_a4.png",
+    "light/executive_desktop.png",
+    "light/executive_mobile.png",
+    "dark/executive_desktop.png",
+    "dark/executive_mobile.png"
+  ],
+  "findings": [
+    "Each verified PDF is one A4 landscape page with all eight cards in two rows/four columns.",
+    "Names, values, targets, trends, statuses, month, executive summary and scope are visibly present.",
+    "September attendance exceptions retain Finance & Accounts 88.87% / 94% and Customer Support 92.43% / 94%.",
+    "July longer lists show the largest shortfalls/overspends and explicit additional exception notices.",
+    "Full exceptions remain available in interactive lists; no overlapping or clipped print text observed.",
+    "8.25 pt primary print text is readable; grayscale uses achieved/missed/not-evaluated words rather than color alone.",
+    "Missing historical observations and protected comparisons remain honestly unavailable.",
+    "Desktop and mobile retain the design, readable values, department summaries and Explore buttons."
+  ],
+  "print_only_optimization": "Removed duplicate movement strip from print; every per-card trend and the decision summary remain. Reduced whitespace/padding; primary print font increased from 7.875 to 8.25 pt.",
+  "iteration_history": "Initial restored-detail print attempts spilled to two pages and were rejected. Spacing/duplicate content fixes produced one page. A relative-path verifier defect was corrected. Failed logs remain ignored; only final evidence is accepted."
+}

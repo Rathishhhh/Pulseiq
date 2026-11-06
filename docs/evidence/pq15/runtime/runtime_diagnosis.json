@@ -1,0 +1,46 @@
+{
+  "root_cause": "Long-lived worker cached a pre-summary_html src.scorecard_ui module; the file and caller are compatible on disk.",
+  "deleted": false,
+  "renamed": false,
+  "moved": false,
+  "interfaces": {
+    "card_html": "(card)",
+    "detail_context": "(card)",
+    "detail_state": "(card, sprints)",
+    "summary_html": "(product)"
+  },
+  "fresh_import": "PASS",
+  "source_module": "E:\\Fobes skill\\Data Analyst\\src\\scorecard_ui.py",
+  "existing_before": {
+    "port": 8535,
+    "url": "http://127.0.0.1:8535/Executive_scorecard",
+    "exceptions": [
+      "ImportError: cannot import name 'summary_html' from 'src.scorecard_ui' (E:\\Fobes skill\\Data Analyst\\src\\scorecard_ui.py)Traceback:File \"E:\\Fobes skill\\Data Analyst\\app.py\", line 27, in <module>\n    page.run()\n    ~~~~~~~~^^File \"E:\\Fobes skill\\Data Analyst\\pages\\12_Executive_scorecard.py\", line 10, in <module>\n    from src.scorecard_ui import card_html, detail_context, detail_state, summary_htmlCopyAsk GoogleAsk ChatGPT"
+    ],
+    "cards": 0
+  },
+  "existing_after": {
+    "port": 8535,
+    "pid": 11224,
+    "url": "http://127.0.0.1:8535/Executive_scorecard",
+    "exceptions": [],
+    "cards": 8,
+    "script_completed": true,
+    "month": "2026-09-01",
+    "explore_buttons": 8,
+    "department_summaries_correct": true,
+    "values_match": true,
+    "browser_errors": []
+  },
+  "same_server_process": true,
+  "restart_performed": false,
+  "negative_control": {
+    "expected_failure": true,
+    "message": "AssertionError: [\"cannot import name 'summary_html' from 'src.scorecard_ui' (E:\\\\Fobes skill\\\\Data Analyst\\\\src\\\\scorecard_ui.py)\"]"
+  },
+  "page_initialization_cases": 2,
+  "existing_server_pid": 11224,
+  "worker_started_at": "2026-11-06T17:18:22.989880+00:00",
+  "ui_source_modified_at": "2026-11-06T18:03:44.475087+00:00",
+  "source_newer_than_worker": true
+}

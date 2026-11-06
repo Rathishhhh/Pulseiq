@@ -1,0 +1,602 @@
+{
+  "desktop": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)",
+    "category_order": "VALUE_TARGET_TREND_STATUS",
+    "meaningful_statuses": 8,
+    "department_checks": {
+      "M05": {
+        "achieved": 8,
+        "missed": 0,
+        "not_evaluated": 2,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M13": {
+        "achieved": 7,
+        "missed": 2,
+        "not_evaluated": 1,
+        "misses": [
+          "Customer Support",
+          "Finance & Accounts"
+        ],
+        "complete_list_verified": true
+      },
+      "M22": {
+        "achieved": 9,
+        "missed": 0,
+        "not_evaluated": 1,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M09": {
+        "achieved": 7,
+        "missed": 3,
+        "not_evaluated": 0,
+        "misses": [
+          "Engineering",
+          "Data & AI",
+          "Human Resources"
+        ],
+        "complete_list_verified": true
+      }
+    }
+  },
+  "print": {
+    "status": "PASS",
+    "pages": 1,
+    "width_pt": 841.91998,
+    "height_pt": 594.95996,
+    "all_eight_ids_statuses_and_period": true,
+    "text_inside_printable_margins": true,
+    "status_font_min_pt": 8.25,
+    "readers": [
+      "pypdf",
+      "PyMuPDF"
+    ],
+    "grayscale_proof": "docs\\evidence\\pq15\\correction\\light\\executive_a4_grayscale.png",
+    "mandatory_card_information": true,
+    "exception_values_and_additional_notices": true,
+    "no_card_overlap_or_clipping": true,
+    "live_print_geometry": [
+      {
+        "metric": "M01",
+        "rect": {
+          "x": 8.546875,
+          "y": 162.203125,
+          "width": 236.140625,
+          "height": 152.109375,
+          "top": 162.203125,
+          "right": 244.6875,
+          "bottom": 314.3125,
+          "left": 8.546875
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "441\n\nMonth-end workforce \u00b7 includes Executive Office"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 No official policy"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25b2 +14 employees \u00b7 Context dependent\nMoM \u00b7 Previous: 427"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Workforce movement: +14 employees vs previous month; context dependent."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M05",
+        "rect": {
+          "x": 273.109375,
+          "y": 162.203125,
+          "width": 236.140625,
+          "height": 188.890625,
+          "top": 162.203125,
+          "right": 509.25,
+          "bottom": 351.09375,
+          "left": 273.109375
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "13.88%"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 M05: no annual policy; M04 monthly departments \u2264 1.00%"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 Unavailable\nMoM: exit count is privacy protected"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Department monthly attrition targets (M04)\n\n\u25cf 8 achieved | \u25cf 0 missed | \u25cb 2 not evaluated\n\nM04 monthly target \u2264 1.00%; not an M05 target. Privacy restrictions retained."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M13",
+        "rect": {
+          "x": 537.671875,
+          "y": 162.203125,
+          "width": 236.140625,
+          "height": 195.671875,
+          "top": 162.203125,
+          "right": 773.8125,
+          "bottom": 357.875,
+          "left": 537.671875
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "95.19%"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 Departments \u2265 94.00%"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25b2 +0.94 pp \u00b7 Improved\nMoM \u00b7 Previous: 94.25%"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Department target status\n\n\u25cf 7 achieved | \u25cf 2 missed | \u25cb 1 not evaluated\n\nFinance & Accounts \u2014 Actual 88.87% | Target 94.00%\n\nCustomer Support \u2014 Actual 92.43% | Target 94.00%"
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M22",
+        "rect": {
+          "x": 802.234375,
+          "y": 162.203125,
+          "width": 236.140625,
+          "height": 182.484375,
+          "top": 162.203125,
+          "right": 1038.375,
+          "bottom": 344.6875,
+          "left": 802.234375
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "85.63%\n\nSample feed \u00b7 whole sprints ending this month"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 Departments \u2265 80.00%"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25bc -0.19 pp \u00b7 Worsened\nMoM \u00b7 Previous: 85.83%"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Department target status\n\n\u25cf 9 achieved | \u25cf 0 missed | \u25cb 1 not evaluated\n\nAll evaluated departments achieved their targets."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M09",
+        "rect": {
+          "x": 8.546875,
+          "y": 378.734375,
+          "width": 236.140625,
+          "height": 278.40625,
+          "top": 378.734375,
+          "right": 244.6875,
+          "bottom": 657.140625,
+          "left": 8.546875
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "INR 55,519,621.87\n\nGross pay + employer PF and ESI"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 Payroll budget baseline INR 56,161,000.00"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25b2 +INR 6,123,701.63 \u00b7 Context dependent\nMoM \u00b7 Previous: INR 49,395,920.24"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Department budget performance\n\n\u25cf 7 within | \u25cf 3 over | \u25cb 0 not evaluated\n\nEngineering \u2014 Actual INR 21,001,404.24 | Budget INR 20,787,000.00 | Overspend INR 214,404.24\n\nData & AI \u2014 Actual INR 6,424,889.62 | Budget INR 6,394,000.00 | Overspend INR 30,889.62\n\n+1 additional exceptions; full list in dashboard.\n\nOther departments = D00 + D10; budget baseline."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M17",
+        "rect": {
+          "x": 273.109375,
+          "y": 378.734375,
+          "width": 236.140625,
+          "height": 152.109375,
+          "top": 378.734375,
+          "right": 509.25,
+          "bottom": 530.84375,
+          "left": 273.109375
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "INR 14,985,979.13\n\nIncludes interest income (4900)"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 No official policy"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25bc INR -7,140,667.63 \u00b7 Worsened\nMoM \u00b7 Previous: INR 22,126,646.76"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Profit decreased by INR 7,140,667.63 vs previous month."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M18",
+        "rect": {
+          "x": 537.671875,
+          "y": 378.734375,
+          "width": 236.140625,
+          "height": 152.109375,
+          "top": 378.734375,
+          "right": 773.8125,
+          "bottom": 530.84375,
+          "left": 537.671875
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "18.67%\n\nOfficial name \u00b7 net profit / revenue"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 No official policy"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 \u25bc -8.49 pp \u00b7 Worsened\nMoM \u00b7 Previous: 27.16%"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Margin decreased by 8.49 percentage points vs previous month."
+          }
+        ],
+        "clipped": []
+      },
+      {
+        "metric": "M21",
+        "rect": {
+          "x": 802.234375,
+          "y": 378.734375,
+          "width": 236.140625,
+          "height": 152.109375,
+          "top": 378.734375,
+          "right": 1038.375,
+          "bottom": 530.84375,
+          "left": 802.234375
+        },
+        "sections": [
+          {
+            "category": "value",
+            "visible": true,
+            "text": "INR 27,110,866.00\n\n30 Sep 2026 snapshot only \u00b7 unpaid past due"
+          },
+          {
+            "category": "target",
+            "visible": true,
+            "text": "Target \u00b7 No official policy"
+          },
+          {
+            "category": "trend",
+            "visible": true,
+            "text": "Trend \u00b7 Unavailable\nMoM: no historical receivables snapshots"
+          },
+          {
+            "category": "status",
+            "visible": true,
+            "text": "Status \u00b7 Overdue exposure: INR 27,110,866.00 unpaid past due at 30 Sep 2026."
+          }
+        ],
+        "clipped": []
+      }
+    ],
+    "format": "A4",
+    "orientation": "landscape",
+    "scale": 1,
+    "headers_and_footers": false
+  },
+  "july": {
+    "month": "2026-07-01",
+    "values": [
+      "421",
+      "Unavailable",
+      "94.10%",
+      "85.84%",
+      "INR 48,980,037.26",
+      "INR 9,388,603.74",
+      "13.41%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)",
+    "category_order": "VALUE_TARGET_TREND_STATUS",
+    "meaningful_statuses": 8,
+    "department_checks": {
+      "M05": {
+        "achieved": 5,
+        "missed": 0,
+        "not_evaluated": 5,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M13": {
+        "achieved": 5,
+        "missed": 4,
+        "not_evaluated": 1,
+        "misses": [
+          "Customer Support",
+          "Human Resources",
+          "Finance & Accounts",
+          "Marketing"
+        ],
+        "complete_list_verified": true
+      },
+      "M22": {
+        "achieved": 6,
+        "missed": 3,
+        "not_evaluated": 1,
+        "misses": [
+          "Customer Support",
+          "Sales",
+          "Marketing"
+        ],
+        "complete_list_verified": true
+      },
+      "M09": {
+        "achieved": 5,
+        "missed": 5,
+        "not_evaluated": 0,
+        "misses": [
+          "Customer Support",
+          "Sales",
+          "Operations & IT",
+          "Product & Design",
+          "Marketing"
+        ],
+        "complete_list_verified": true
+      }
+    }
+  },
+  "earliest": {
+    "month": "2025-04-01",
+    "values": [
+      "Unavailable",
+      "Unavailable",
+      "94.58%",
+      "85.23%",
+      "INR 53,363,392.08",
+      "INR 6,314,062.92",
+      "8.88%",
+      "Unavailable"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)",
+    "category_order": "VALUE_TARGET_TREND_STATUS",
+    "meaningful_statuses": 8,
+    "department_checks": {
+      "M05": {
+        "achieved": 5,
+        "missed": 0,
+        "not_evaluated": 5,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M13": {
+        "achieved": 6,
+        "missed": 4,
+        "not_evaluated": 0,
+        "misses": [
+          "Data & AI",
+          "Sales",
+          "Human Resources",
+          "Marketing"
+        ],
+        "complete_list_verified": true
+      },
+      "M22": {
+        "achieved": 5,
+        "missed": 4,
+        "not_evaluated": 1,
+        "misses": [
+          "Customer Support",
+          "Sales",
+          "Human Resources",
+          "Marketing"
+        ],
+        "complete_list_verified": true
+      },
+      "M09": {
+        "achieved": 8,
+        "missed": 2,
+        "not_evaluated": 0,
+        "misses": [
+          "Sales",
+          "Other departments"
+        ],
+        "complete_list_verified": true
+      }
+    }
+  },
+  "navigation": [
+    {
+      "metric": "M01",
+      "url": "http://127.0.0.1:8555/",
+      "heading": "Workforce & headcount",
+      "exception": false
+    },
+    {
+      "metric": "M05",
+      "url": "http://127.0.0.1:8555/Attrition",
+      "heading": "Attrition Analytics",
+      "exception": false
+    },
+    {
+      "metric": "M13",
+      "url": "http://127.0.0.1:8555/Attendance_and_leave",
+      "heading": "Attendance & leave trends",
+      "exception": false
+    },
+    {
+      "metric": "M22",
+      "url": "http://127.0.0.1:8555/Team_productivity",
+      "heading": "Team Productivity",
+      "exception": false
+    },
+    {
+      "metric": "M09",
+      "url": "http://127.0.0.1:8555/Payroll",
+      "heading": "Payroll Cost & Reconciliation",
+      "exception": false
+    },
+    {
+      "metric": "M17",
+      "url": "http://127.0.0.1:8555/Profit_and_loss",
+      "heading": "Profit & Loss and Expenses",
+      "exception": false
+    },
+    {
+      "metric": "M18",
+      "url": "http://127.0.0.1:8555/Profit_and_loss",
+      "heading": "Profit & Loss and Expenses",
+      "exception": false
+    },
+    {
+      "metric": "M21",
+      "url": "http://127.0.0.1:8555/Receivables_and_cash_flow",
+      "heading": "Receivables & Cash Flow",
+      "exception": false
+    }
+  ],
+  "mobile": {
+    "month": "2026-09-01",
+    "values": [
+      "441",
+      "13.88%",
+      "95.19%",
+      "85.63%",
+      "INR 55,519,621.87",
+      "INR 14,985,979.13",
+      "18.67%",
+      "INR 27,110,866.00"
+    ],
+    "overflow": false,
+    "clipping": [],
+    "min_text_contrast": 6.581178229519074,
+    "card_background": "rgb(255, 255, 255)",
+    "category_order": "VALUE_TARGET_TREND_STATUS",
+    "meaningful_statuses": 8,
+    "department_checks": {
+      "M05": {
+        "achieved": 8,
+        "missed": 0,
+        "not_evaluated": 2,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M13": {
+        "achieved": 7,
+        "missed": 2,
+        "not_evaluated": 1,
+        "misses": [
+          "Customer Support",
+          "Finance & Accounts"
+        ],
+        "complete_list_verified": true
+      },
+      "M22": {
+        "achieved": 9,
+        "missed": 0,
+        "not_evaluated": 1,
+        "misses": [],
+        "complete_list_verified": true
+      },
+      "M09": {
+        "achieved": 7,
+        "missed": 3,
+        "not_evaluated": 0,
+        "misses": [
+          "Engineering",
+          "Data & AI",
+          "Human Resources"
+        ],
+        "complete_list_verified": true
+      }
+    }
+  },
+  "browser_errors": []
+}

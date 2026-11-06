@@ -1,0 +1,3646 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-11-06T09:47:50.228865+00:00",
+  "generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "original_csv": {
+    "path": "E:\\Fobes skill\\official working kit\\03_Data\\csv\\kpi_targets.csv",
+    "sha256": "9dbc8d191155e1455ed3569dad4f5f5f54eb226656d0115bdbd8197a6a80e15f",
+    "headers": [
+      "month",
+      "department_id",
+      "attendance_rate_target",
+      "overtime_share_target_pct",
+      "attrition_monthly_target_pct",
+      "task_completion_target_pct"
+    ],
+    "rows": 180,
+    "first_month": "2025-04-01",
+    "last_month": "2026-09-01",
+    "company_rows": 0,
+    "department_ids": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10"
+    ],
+    "fields": {
+      "attendance_rate_target": {
+        "values": [
+          "0.94"
+        ],
+        "configured": 180,
+        "null_records": []
+      },
+      "overtime_share_target_pct": {
+        "values": [
+          "0.5",
+          "3.0"
+        ],
+        "configured": 180,
+        "null_records": []
+      },
+      "attrition_monthly_target_pct": {
+        "values": [
+          "1"
+        ],
+        "configured": 180,
+        "null_records": []
+      },
+      "task_completion_target_pct": {
+        "values": [
+          "80.0"
+        ],
+        "configured": 162,
+        "null_records": [
+          {
+            "month": "2025-04-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-05-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-06-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-07-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-08-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-09-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-10-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-11-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2025-12-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-01-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-02-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-03-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-04-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-05-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-06-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-07-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-08-01",
+            "department_id": "D10"
+          },
+          {
+            "month": "2026-09-01",
+            "department_id": "D10"
+          }
+        ]
+      }
+    }
+  },
+  "workbook_inspections": [
+    {
+      "path": "E:\\Fobes skill\\official working kit\\03_Data\\PulseIQ_Dataset.xlsx",
+      "sha256": "49935362af5d65ca1a737946961fe4ea3b0708ee2677e7eb38a4eafa8cbb917e",
+      "sheets": [
+        "README",
+        "data_dictionary",
+        "metric_dictionary",
+        "data_contracts",
+        "dq_checks_catalog",
+        "dim_date",
+        "dim_employee",
+        "dim_department",
+        "dim_role",
+        "dim_location",
+        "dim_leave_type",
+        "dim_account",
+        "dim_client",
+        "dim_vendor",
+        "dim_team",
+        "dim_sprint",
+        "fact_payroll",
+        "fact_attendance_monthly",
+        "fact_leave",
+        "fact_headcount_monthly",
+        "fact_ledger",
+        "fact_invoice",
+        "fact_invoice_payment",
+        "fact_expense",
+        "fact_task",
+        "fact_anomaly",
+        "fact_attrition_risk",
+        "fact_forecast",
+        "budget_payroll_dept_month",
+        "kpi_targets"
+      ],
+      "target_rows": 180,
+      "all_sheet_headers": {
+        "README": [
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None"
+        ],
+        "data_dictionary": [
+          "sheet",
+          "column",
+          "data_type",
+          "description",
+          "null_count",
+          "null_percent",
+          "distinct_values",
+          "example"
+        ],
+        "metric_dictionary": [
+          "metric_id",
+          "metric_name",
+          "business_definition",
+          "formula",
+          "source_table",
+          "grain",
+          "time_period",
+          "owner_team",
+          "unit",
+          "good_direction",
+          "caveat",
+          "minimum_group_size"
+        ],
+        "data_contracts": [
+          "feed",
+          "column_name",
+          "data_type",
+          "nullable",
+          "rule_or_allowed_values",
+          "description"
+        ],
+        "dq_checks_catalog": [
+          "check_id",
+          "check_name",
+          "description",
+          "logic_sql_or_rule",
+          "severity",
+          "tolerance",
+          "frequency",
+          "owner",
+          "fix_guidance"
+        ],
+        "dim_date": [
+          "date",
+          "date_key",
+          "year",
+          "quarter",
+          "month_number",
+          "month_name",
+          "year_month",
+          "week_of_year",
+          "day_of_week",
+          "is_weekend",
+          "is_holiday",
+          "is_working_day",
+          "financial_year",
+          "fiscal_quarter",
+          "fiscal_month_number",
+          "is_month_end",
+          "month_start_date",
+          "month_end_date"
+        ],
+        "dim_employee": [
+          "employee_key",
+          "employee_id",
+          "full_name",
+          "gender",
+          "date_of_birth",
+          "hire_date",
+          "exit_date",
+          "employment_status",
+          "employment_type",
+          "department_id",
+          "role_id",
+          "role_title",
+          "job_level",
+          "manager_id",
+          "work_location",
+          "work_mode",
+          "highest_education",
+          "valid_from",
+          "valid_to",
+          "is_current",
+          "change_reason"
+        ],
+        "dim_department": [
+          "department_id",
+          "department_name",
+          "cost_center",
+          "description",
+          "is_leadership"
+        ],
+        "dim_role": [
+          "role_id",
+          "department_id",
+          "role_title",
+          "level",
+          "grade",
+          "band_min_annual",
+          "band_mid_annual",
+          "band_max_annual",
+          "overtime_eligible",
+          "band_reference_year"
+        ],
+        "dim_location": [
+          "work_location",
+          "state",
+          "city_tier",
+          "tier_number"
+        ],
+        "dim_leave_type": [
+          "leave_type_code",
+          "leave_type_name",
+          "pay_type",
+          "annual_quota_days",
+          "prorated_for_joiners",
+          "carry_forward_allowed",
+          "max_carry_forward_days",
+          "policy_note"
+        ],
+        "dim_account": [
+          "account_code",
+          "account_name",
+          "account_type",
+          "normal_balance",
+          "parent_code",
+          "is_group",
+          "statement",
+          "is_active"
+        ],
+        "dim_client": [
+          "client_id",
+          "client_name",
+          "industry",
+          "city",
+          "state_or_region",
+          "country",
+          "client_type",
+          "gst_registration",
+          "payment_terms_days",
+          "payment_behaviour",
+          "primary_service_line",
+          "contact_email",
+          "onboarded_on",
+          "is_active"
+        ],
+        "dim_vendor": [
+          "vendor_id",
+          "vendor_name",
+          "primary_expense_account",
+          "payment_terms_days",
+          "city",
+          "gst_registration",
+          "is_active"
+        ],
+        "dim_team": [
+          "team_id",
+          "team_name",
+          "department_id",
+          "team_lead_employee_id",
+          "active_members",
+          "planning_cadence",
+          "board_tool"
+        ],
+        "dim_sprint": [
+          "sprint_id",
+          "sprint_name",
+          "start_date",
+          "end_date",
+          "working_days",
+          "financial_year"
+        ],
+        "fact_payroll": [
+          "payroll_item_id",
+          "run_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "period_end_date",
+          "department_id",
+          "role_id",
+          "payable_days",
+          "lop_days",
+          "overtime_hours_paid",
+          "variable_pay_type",
+          "monthly_fixed_gross",
+          "basic",
+          "hra",
+          "conveyance",
+          "medical",
+          "special_allowance",
+          "earned_fixed_pay",
+          "overtime_pay",
+          "variable_pay",
+          "gross_pay",
+          "pf_employee",
+          "esi_employee",
+          "professional_tax",
+          "tds",
+          "other_deductions",
+          "total_deductions",
+          "net_pay",
+          "pf_employer",
+          "esi_employer",
+          "employer_cost",
+          "headcount_flag"
+        ],
+        "fact_attendance_monthly": [
+          "attendance_fact_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "department_id",
+          "scheduled_days",
+          "present_days",
+          "wfh_days",
+          "half_days_unpaid",
+          "paid_leave_days",
+          "unpaid_absence_days",
+          "late_arrivals",
+          "avg_hours_worked",
+          "overtime_hours",
+          "attendance_rate",
+          "period_end_date"
+        ],
+        "fact_leave": [
+          "leave_request_id",
+          "employee_id",
+          "employee_key",
+          "leave_type_code",
+          "start_date_key",
+          "end_date_key",
+          "start_date",
+          "end_date",
+          "days",
+          "status",
+          "applied_on",
+          "decided_on",
+          "approver_id",
+          "reason"
+        ],
+        "fact_headcount_monthly": [
+          "date_key",
+          "month_start_date",
+          "department_id",
+          "headcount_start",
+          "hires",
+          "exits",
+          "voluntary_exits",
+          "transfers_in",
+          "transfers_out",
+          "headcount_end",
+          "attrition_rate_monthly_pct"
+        ],
+        "fact_ledger": [
+          "line_id",
+          "entry_id",
+          "date_key",
+          "entry_date",
+          "posting_period",
+          "financial_year",
+          "account_code",
+          "debit",
+          "credit",
+          "signed_amount_debit_positive",
+          "cost_center_department_id",
+          "source_type",
+          "source_id"
+        ],
+        "fact_invoice": [
+          "invoice_id",
+          "invoice_number",
+          "client_id",
+          "invoice_date_key",
+          "invoice_date",
+          "due_date",
+          "service_line_account",
+          "subtotal",
+          "gst_rate_percent",
+          "gst_amount",
+          "total_amount",
+          "amount_paid",
+          "balance_due",
+          "status",
+          "last_payment_date",
+          "days_to_pay",
+          "days_past_due_at_cutoff",
+          "ageing_bucket_at_cutoff",
+          "carried_in_from_prior_period",
+          "ledger_entry_id"
+        ],
+        "fact_invoice_payment": [
+          "payment_id",
+          "invoice_id",
+          "payment_date_key",
+          "payment_date",
+          "amount",
+          "payment_mode",
+          "reference_no",
+          "received_by",
+          "ledger_entry_id"
+        ],
+        "fact_expense": [
+          "expense_id",
+          "expense_date",
+          "expense_date_key",
+          "category_account",
+          "vendor_id",
+          "bill_reference",
+          "description",
+          "department_id",
+          "amount_excl_gst",
+          "gst_rate_percent",
+          "gst_amount",
+          "total_amount",
+          "due_date",
+          "paid_date",
+          "status",
+          "payment_mode",
+          "submitted_by",
+          "approved_by",
+          "ledger_entry_id",
+          "payment_ledger_entry_id"
+        ],
+        "fact_task": [
+          "task_id",
+          "team_id",
+          "sprint_id",
+          "assignee_employee_id",
+          "task_type",
+          "priority",
+          "story_points",
+          "created_date",
+          "started_date",
+          "due_date",
+          "completed_date",
+          "status",
+          "reopened_count",
+          "cycle_time_days",
+          "is_overdue_at_cutoff",
+          "completed_on_time"
+        ],
+        "fact_anomaly": [
+          "result_id",
+          "source_dataset",
+          "record_id",
+          "employee_id",
+          "period",
+          "anomaly_score",
+          "flagged",
+          "reason_code",
+          "reason_text",
+          "money_at_risk",
+          "model_version",
+          "scored_at",
+          "period_key"
+        ],
+        "fact_attrition_risk": [
+          "prediction_id",
+          "employee_id",
+          "as_of_date_key",
+          "department_id",
+          "as_of_date",
+          "risk_score_12m",
+          "risk_band",
+          "top_reason_1",
+          "top_reason_2",
+          "top_reason_3",
+          "model_version",
+          "model_note",
+          "employee_key"
+        ],
+        "fact_forecast": [
+          "forecast_id",
+          "metric",
+          "department_id",
+          "forecast_month",
+          "forecast_value",
+          "lower_80",
+          "upper_80",
+          "method",
+          "trained_through",
+          "model_version",
+          "forecast_month_key"
+        ],
+        "budget_payroll_dept_month": [
+          "department_id",
+          "month",
+          "budget_payroll_cost"
+        ],
+        "kpi_targets": [
+          "month",
+          "department_id",
+          "attendance_rate_target",
+          "overtime_share_target_pct",
+          "attrition_monthly_target_pct",
+          "task_completion_target_pct"
+        ]
+      },
+      "configuration_text_matches": {
+        "README": [
+          [
+            null,
+            "A ready-made star-schema warehouse extract for the Data team: calendar, employee (with history), department, role and other dimensions; payroll, attendance, leave, headcount, ledger, invoice, expense and task facts; AI feeds (anomalies, attrition risk, forecasts); governance sheets (metric dictionary, data contracts, quality checks); budgets and targets; and an answer key. The facts contain a small number of deliberately planted problems so that your data-quality checks have something to find.",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            "PQ-10",
+            "Budget vs Actual & KPI Targets",
+            null,
+            null,
+            "budget_payroll_dept_month, kpi_targets"
+          ],
+          [
+            null,
+            "PQ-15",
+            "Executive Company Health Scorecard",
+            null,
+            null,
+            "All facts, kpi_targets"
+          ],
+          [
+            null,
+            "dq_checks_catalog",
+            "Governance",
+            14,
+            9,
+            "14 data-quality checks with logic, severity, tolerance and owner"
+          ],
+          [
+            null,
+            "budget_payroll_dept_month",
+            "Targets",
+            198,
+            3,
+            "Payroll budget by department and month (for budget-vs-actual work)"
+          ],
+          [
+            null,
+            "kpi_targets",
+            "Targets",
+            180,
+            6,
+            "Targets by department and month"
+          ]
+        ],
+        "data_dictionary": [
+          [
+            "dq_checks_catalog",
+            "tolerance",
+            "text",
+            "Allowed difference.",
+            0,
+            0,
+            8,
+            "0.01 INR"
+          ],
+          [
+            "fact_anomaly",
+            "flagged",
+            "text",
+            "Y if above the model threshold.",
+            0,
+            0,
+            1,
+            "Y"
+          ],
+          [
+            "kpi_targets",
+            "month",
+            "date",
+            "Month (first day).",
+            0,
+            0,
+            18,
+            "2025-04-01"
+          ],
+          [
+            "kpi_targets",
+            "department_id",
+            "text",
+            "Department code (D00 Executive ... D10 Legal & Compliance).",
+            0,
+            0,
+            10,
+            "D01"
+          ],
+          [
+            "kpi_targets",
+            "attendance_rate_target",
+            "decimal",
+            "Target attendance rate.",
+            0,
+            0,
+            1,
+            "0.94"
+          ],
+          [
+            "kpi_targets",
+            "overtime_share_target_pct",
+            "decimal",
+            "Target overtime share of payroll cost (percent).",
+            0,
+            0,
+            2,
+            "0.5"
+          ],
+          [
+            "kpi_targets",
+            "attrition_monthly_target_pct",
+            "decimal",
+            "Target monthly attrition (percent).",
+            0,
+            0,
+            1,
+            "1.0"
+          ],
+          [
+            "kpi_targets",
+            "task_completion_target_pct",
+            "decimal",
+            "Target task completion rate (percent).",
+            18,
+            10,
+            1,
+            "80.0"
+          ]
+        ],
+        "metric_dictionary": [],
+        "data_contracts": [
+          [
+            "AI anomaly results (fact_anomaly)",
+            "flagged",
+            "char(1)",
+            "no",
+            "Y or N",
+            "Whether the threshold was crossed"
+          ]
+        ],
+        "dq_checks_catalog": [
+          [
+            "check_id",
+            "check_name",
+            "description",
+            "logic_sql_or_rule",
+            "severity",
+            "tolerance",
+            "frequency",
+            "owner",
+            "fix_guidance"
+          ]
+        ],
+        "kpi_targets": [
+          [
+            "month",
+            "department_id",
+            "attendance_rate_target",
+            "overtime_share_target_pct",
+            "attrition_monthly_target_pct",
+            "task_completion_target_pct"
+          ]
+        ]
+      }
+    },
+    {
+      "path": "E:\\Fobes skill\\Data Analyst\\03_Data\\PulseIQ_Dataset.xlsx",
+      "sha256": "49935362af5d65ca1a737946961fe4ea3b0708ee2677e7eb38a4eafa8cbb917e",
+      "sheets": [
+        "README",
+        "data_dictionary",
+        "metric_dictionary",
+        "data_contracts",
+        "dq_checks_catalog",
+        "dim_date",
+        "dim_employee",
+        "dim_department",
+        "dim_role",
+        "dim_location",
+        "dim_leave_type",
+        "dim_account",
+        "dim_client",
+        "dim_vendor",
+        "dim_team",
+        "dim_sprint",
+        "fact_payroll",
+        "fact_attendance_monthly",
+        "fact_leave",
+        "fact_headcount_monthly",
+        "fact_ledger",
+        "fact_invoice",
+        "fact_invoice_payment",
+        "fact_expense",
+        "fact_task",
+        "fact_anomaly",
+        "fact_attrition_risk",
+        "fact_forecast",
+        "budget_payroll_dept_month",
+        "kpi_targets"
+      ],
+      "target_rows": 180,
+      "all_sheet_headers": {
+        "README": [
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None"
+        ],
+        "data_dictionary": [
+          "sheet",
+          "column",
+          "data_type",
+          "description",
+          "null_count",
+          "null_percent",
+          "distinct_values",
+          "example"
+        ],
+        "metric_dictionary": [
+          "metric_id",
+          "metric_name",
+          "business_definition",
+          "formula",
+          "source_table",
+          "grain",
+          "time_period",
+          "owner_team",
+          "unit",
+          "good_direction",
+          "caveat",
+          "minimum_group_size"
+        ],
+        "data_contracts": [
+          "feed",
+          "column_name",
+          "data_type",
+          "nullable",
+          "rule_or_allowed_values",
+          "description"
+        ],
+        "dq_checks_catalog": [
+          "check_id",
+          "check_name",
+          "description",
+          "logic_sql_or_rule",
+          "severity",
+          "tolerance",
+          "frequency",
+          "owner",
+          "fix_guidance"
+        ],
+        "dim_date": [
+          "date",
+          "date_key",
+          "year",
+          "quarter",
+          "month_number",
+          "month_name",
+          "year_month",
+          "week_of_year",
+          "day_of_week",
+          "is_weekend",
+          "is_holiday",
+          "is_working_day",
+          "financial_year",
+          "fiscal_quarter",
+          "fiscal_month_number",
+          "is_month_end",
+          "month_start_date",
+          "month_end_date"
+        ],
+        "dim_employee": [
+          "employee_key",
+          "employee_id",
+          "full_name",
+          "gender",
+          "date_of_birth",
+          "hire_date",
+          "exit_date",
+          "employment_status",
+          "employment_type",
+          "department_id",
+          "role_id",
+          "role_title",
+          "job_level",
+          "manager_id",
+          "work_location",
+          "work_mode",
+          "highest_education",
+          "valid_from",
+          "valid_to",
+          "is_current",
+          "change_reason"
+        ],
+        "dim_department": [
+          "department_id",
+          "department_name",
+          "cost_center",
+          "description",
+          "is_leadership"
+        ],
+        "dim_role": [
+          "role_id",
+          "department_id",
+          "role_title",
+          "level",
+          "grade",
+          "band_min_annual",
+          "band_mid_annual",
+          "band_max_annual",
+          "overtime_eligible",
+          "band_reference_year"
+        ],
+        "dim_location": [
+          "work_location",
+          "state",
+          "city_tier",
+          "tier_number"
+        ],
+        "dim_leave_type": [
+          "leave_type_code",
+          "leave_type_name",
+          "pay_type",
+          "annual_quota_days",
+          "prorated_for_joiners",
+          "carry_forward_allowed",
+          "max_carry_forward_days",
+          "policy_note"
+        ],
+        "dim_account": [
+          "account_code",
+          "account_name",
+          "account_type",
+          "normal_balance",
+          "parent_code",
+          "is_group",
+          "statement",
+          "is_active"
+        ],
+        "dim_client": [
+          "client_id",
+          "client_name",
+          "industry",
+          "city",
+          "state_or_region",
+          "country",
+          "client_type",
+          "gst_registration",
+          "payment_terms_days",
+          "payment_behaviour",
+          "primary_service_line",
+          "contact_email",
+          "onboarded_on",
+          "is_active"
+        ],
+        "dim_vendor": [
+          "vendor_id",
+          "vendor_name",
+          "primary_expense_account",
+          "payment_terms_days",
+          "city",
+          "gst_registration",
+          "is_active"
+        ],
+        "dim_team": [
+          "team_id",
+          "team_name",
+          "department_id",
+          "team_lead_employee_id",
+          "active_members",
+          "planning_cadence",
+          "board_tool"
+        ],
+        "dim_sprint": [
+          "sprint_id",
+          "sprint_name",
+          "start_date",
+          "end_date",
+          "working_days",
+          "financial_year"
+        ],
+        "fact_payroll": [
+          "payroll_item_id",
+          "run_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "period_end_date",
+          "department_id",
+          "role_id",
+          "payable_days",
+          "lop_days",
+          "overtime_hours_paid",
+          "variable_pay_type",
+          "monthly_fixed_gross",
+          "basic",
+          "hra",
+          "conveyance",
+          "medical",
+          "special_allowance",
+          "earned_fixed_pay",
+          "overtime_pay",
+          "variable_pay",
+          "gross_pay",
+          "pf_employee",
+          "esi_employee",
+          "professional_tax",
+          "tds",
+          "other_deductions",
+          "total_deductions",
+          "net_pay",
+          "pf_employer",
+          "esi_employer",
+          "employer_cost",
+          "headcount_flag"
+        ],
+        "fact_attendance_monthly": [
+          "attendance_fact_id",
+          "employee_id",
+          "date_key",
+          "employee_key",
+          "department_id",
+          "scheduled_days",
+          "present_days",
+          "wfh_days",
+          "half_days_unpaid",
+          "paid_leave_days",
+          "unpaid_absence_days",
+          "late_arrivals",
+          "avg_hours_worked",
+          "overtime_hours",
+          "attendance_rate",
+          "period_end_date"
+        ],
+        "fact_leave": [
+          "leave_request_id",
+          "employee_id",
+          "employee_key",
+          "leave_type_code",
+          "start_date_key",
+          "end_date_key",
+          "start_date",
+          "end_date",
+          "days",
+          "status",
+          "applied_on",
+          "decided_on",
+          "approver_id",
+          "reason"
+        ],
+        "fact_headcount_monthly": [
+          "date_key",
+          "month_start_date",
+          "department_id",
+          "headcount_start",
+          "hires",
+          "exits",
+          "voluntary_exits",
+          "transfers_in",
+          "transfers_out",
+          "headcount_end",
+          "attrition_rate_monthly_pct"
+        ],
+        "fact_ledger": [
+          "line_id",
+          "entry_id",
+          "date_key",
+          "entry_date",
+          "posting_period",
+          "financial_year",
+          "account_code",
+          "debit",
+          "credit",
+          "signed_amount_debit_positive",
+          "cost_center_department_id",
+          "source_type",
+          "source_id"
+        ],
+        "fact_invoice": [
+          "invoice_id",
+          "invoice_number",
+          "client_id",
+          "invoice_date_key",
+          "invoice_date",
+          "due_date",
+          "service_line_account",
+          "subtotal",
+          "gst_rate_percent",
+          "gst_amount",
+          "total_amount",
+          "amount_paid",
+          "balance_due",
+          "status",
+          "last_payment_date",
+          "days_to_pay",
+          "days_past_due_at_cutoff",
+          "ageing_bucket_at_cutoff",
+          "carried_in_from_prior_period",
+          "ledger_entry_id"
+        ],
+        "fact_invoice_payment": [
+          "payment_id",
+          "invoice_id",
+          "payment_date_key",
+          "payment_date",
+          "amount",
+          "payment_mode",
+          "reference_no",
+          "received_by",
+          "ledger_entry_id"
+        ],
+        "fact_expense": [
+          "expense_id",
+          "expense_date",
+          "expense_date_key",
+          "category_account",
+          "vendor_id",
+          "bill_reference",
+          "description",
+          "department_id",
+          "amount_excl_gst",
+          "gst_rate_percent",
+          "gst_amount",
+          "total_amount",
+          "due_date",
+          "paid_date",
+          "status",
+          "payment_mode",
+          "submitted_by",
+          "approved_by",
+          "ledger_entry_id",
+          "payment_ledger_entry_id"
+        ],
+        "fact_task": [
+          "task_id",
+          "team_id",
+          "sprint_id",
+          "assignee_employee_id",
+          "task_type",
+          "priority",
+          "story_points",
+          "created_date",
+          "started_date",
+          "due_date",
+          "completed_date",
+          "status",
+          "reopened_count",
+          "cycle_time_days",
+          "is_overdue_at_cutoff",
+          "completed_on_time"
+        ],
+        "fact_anomaly": [
+          "result_id",
+          "source_dataset",
+          "record_id",
+          "employee_id",
+          "period",
+          "anomaly_score",
+          "flagged",
+          "reason_code",
+          "reason_text",
+          "money_at_risk",
+          "model_version",
+          "scored_at",
+          "period_key"
+        ],
+        "fact_attrition_risk": [
+          "prediction_id",
+          "employee_id",
+          "as_of_date_key",
+          "department_id",
+          "as_of_date",
+          "risk_score_12m",
+          "risk_band",
+          "top_reason_1",
+          "top_reason_2",
+          "top_reason_3",
+          "model_version",
+          "model_note",
+          "employee_key"
+        ],
+        "fact_forecast": [
+          "forecast_id",
+          "metric",
+          "department_id",
+          "forecast_month",
+          "forecast_value",
+          "lower_80",
+          "upper_80",
+          "method",
+          "trained_through",
+          "model_version",
+          "forecast_month_key"
+        ],
+        "budget_payroll_dept_month": [
+          "department_id",
+          "month",
+          "budget_payroll_cost"
+        ],
+        "kpi_targets": [
+          "month",
+          "department_id",
+          "attendance_rate_target",
+          "overtime_share_target_pct",
+          "attrition_monthly_target_pct",
+          "task_completion_target_pct"
+        ]
+      },
+      "configuration_text_matches": {
+        "README": [
+          [
+            null,
+            "A ready-made star-schema warehouse extract for the Data team: calendar, employee (with history), department, role and other dimensions; payroll, attendance, leave, headcount, ledger, invoice, expense and task facts; AI feeds (anomalies, attrition risk, forecasts); governance sheets (metric dictionary, data contracts, quality checks); budgets and targets; and an answer key. The facts contain a small number of deliberately planted problems so that your data-quality checks have something to find.",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            "PQ-10",
+            "Budget vs Actual & KPI Targets",
+            null,
+            null,
+            "budget_payroll_dept_month, kpi_targets"
+          ],
+          [
+            null,
+            "PQ-15",
+            "Executive Company Health Scorecard",
+            null,
+            null,
+            "All facts, kpi_targets"
+          ],
+          [
+            null,
+            "dq_checks_catalog",
+            "Governance",
+            14,
+            9,
+            "14 data-quality checks with logic, severity, tolerance and owner"
+          ],
+          [
+            null,
+            "budget_payroll_dept_month",
+            "Targets",
+            198,
+            3,
+            "Payroll budget by department and month (for budget-vs-actual work)"
+          ],
+          [
+            null,
+            "kpi_targets",
+            "Targets",
+            180,
+            6,
+            "Targets by department and month"
+          ]
+        ],
+        "data_dictionary": [
+          [
+            "dq_checks_catalog",
+            "tolerance",
+            "text",
+            "Allowed difference.",
+            0,
+            0,
+            8,
+            "0.01 INR"
+          ],
+          [
+            "fact_anomaly",
+            "flagged",
+            "text",
+            "Y if above the model threshold.",
+            0,
+            0,
+            1,
+            "Y"
+          ],
+          [
+            "kpi_targets",
+            "month",
+            "date",
+            "Month (first day).",
+            0,
+            0,
+            18,
+            "2025-04-01"
+          ],
+          [
+            "kpi_targets",
+            "department_id",
+            "text",
+            "Department code (D00 Executive ... D10 Legal & Compliance).",
+            0,
+            0,
+            10,
+            "D01"
+          ],
+          [
+            "kpi_targets",
+            "attendance_rate_target",
+            "decimal",
+            "Target attendance rate.",
+            0,
+            0,
+            1,
+            "0.94"
+          ],
+          [
+            "kpi_targets",
+            "overtime_share_target_pct",
+            "decimal",
+            "Target overtime share of payroll cost (percent).",
+            0,
+            0,
+            2,
+            "0.5"
+          ],
+          [
+            "kpi_targets",
+            "attrition_monthly_target_pct",
+            "decimal",
+            "Target monthly attrition (percent).",
+            0,
+            0,
+            1,
+            "1.0"
+          ],
+          [
+            "kpi_targets",
+            "task_completion_target_pct",
+            "decimal",
+            "Target task completion rate (percent).",
+            18,
+            10,
+            1,
+            "80.0"
+          ]
+        ],
+        "metric_dictionary": [],
+        "data_contracts": [
+          [
+            "AI anomaly results (fact_anomaly)",
+            "flagged",
+            "char(1)",
+            "no",
+            "Y or N",
+            "Whether the threshold was crossed"
+          ]
+        ],
+        "dq_checks_catalog": [
+          [
+            "check_id",
+            "check_name",
+            "description",
+            "logic_sql_or_rule",
+            "severity",
+            "tolerance",
+            "frequency",
+            "owner",
+            "fix_guidance"
+          ]
+        ],
+        "kpi_targets": [
+          [
+            "month",
+            "department_id",
+            "attendance_rate_target",
+            "overtime_share_target_pct",
+            "attrition_monthly_target_pct",
+            "task_completion_target_pct"
+          ]
+        ]
+      }
+    }
+  ],
+  "warehouse": {
+    "raw.kpi_targets": {
+      "rows": 180,
+      "schema": [
+        [
+          "month",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "department_id",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "attendance_rate_target",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "overtime_share_target_pct",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "attrition_monthly_target_pct",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "task_completion_target_pct",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_source_table",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_record_number",
+          "BIGINT",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_line_end",
+          "BIGINT",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_original_json",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_run_id",
+          "VARCHAR",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "_pq_processed_at",
+          "TIMESTAMP WITH TIME ZONE",
+          "YES",
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "dw.kpi_targets": {
+      "rows": 180,
+      "schema": [
+        [
+          "month",
+          "DATE",
+          "NO",
+          "PRI",
+          null,
+          null
+        ],
+        [
+          "department_id",
+          "VARCHAR",
+          "NO",
+          "PRI",
+          null,
+          null
+        ],
+        [
+          "attendance_rate_target",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "overtime_share_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "attrition_monthly_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "task_completion_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "metrics.kpi_targets": {
+      "rows": 180,
+      "schema": [
+        [
+          "month",
+          "DATE",
+          "NO",
+          "PRI",
+          null,
+          null
+        ],
+        [
+          "department_id",
+          "VARCHAR",
+          "NO",
+          "PRI",
+          null,
+          null
+        ],
+        [
+          "attendance_rate_target",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "overtime_share_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "attrition_monthly_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ],
+        [
+          "task_completion_target_pct",
+          "DECIMAL(8,4)",
+          "YES",
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "definitions": [
+    [
+      "M01",
+      "Headcount",
+      "Department x month",
+      "count",
+      "Context dependent",
+      "Active employees on the last day of the month (permanent and contract).",
+      "COUNT(DISTINCT employee_id) with hire_date <= month_end AND (exit_date IS NULL OR exit_date > month_end)"
+    ],
+    [
+      "M04",
+      "Attrition rate (monthly)",
+      "Department x month",
+      "percent",
+      "Lower is better",
+      "Share of people who left in the month.",
+      "Exits / headcount_start x 100"
+    ],
+    [
+      "M05",
+      "Attrition rate (rolling 12 months)",
+      "Department x month",
+      "percent",
+      "Lower is better",
+      "Leavers in the last 12 months divided by average headcount over the same months.",
+      "SUM(exits, 12m) / AVG(headcount_end, 12m) x 100"
+    ],
+    [
+      "M09",
+      "Payroll cost (employer cost)",
+      "Employee x month",
+      "INR",
+      "Lower is better when output is equal",
+      "Full cost of employees to the company: gross pay plus employer PF and ESI.",
+      "SUM(employer_cost)"
+    ],
+    [
+      "M11",
+      "Overtime share",
+      "Department x month",
+      "percent",
+      "Lower is better",
+      "How much of payroll cost is overtime pay.",
+      "SUM(overtime_pay) / SUM(employer_cost) x 100"
+    ],
+    [
+      "M13",
+      "Attendance rate",
+      "Department x month",
+      "ratio",
+      "Higher is better",
+      "Days present (half day counts 0.5) divided by scheduled working days.",
+      "(SUM(present_days) + 0.5 x SUM(half_days_unpaid)) / SUM(scheduled_days)"
+    ],
+    [
+      "M17",
+      "Net profit",
+      "Month",
+      "INR",
+      "Higher is better",
+      "Revenue minus all expenses (4xxx less 5xxx).",
+      "-SUM(signed_amount) for accounts 4xxx and 5xxx"
+    ],
+    [
+      "M18",
+      "Operating margin",
+      "Month",
+      "percent",
+      "Higher is better",
+      "Net profit as a share of revenue.",
+      "Net profit / Revenue x 100"
+    ],
+    [
+      "M21",
+      "Overdue receivables",
+      "Client x date",
+      "INR",
+      "Lower is better",
+      "Unpaid invoice balance past due date at the report date.",
+      "SUM(balance_due) where due_date < report date and status not DRAFT/CANCELLED"
+    ],
+    [
+      "M22",
+      "Task completion rate",
+      "Team x sprint",
+      "percent",
+      "Higher is better",
+      "Tasks done divided by tasks planned in the sprint (cancelled tasks excluded).",
+      "COUNT(status = Done) / COUNT(status != Cancelled)"
+    ]
+  ],
+  "company_departments": [
+    [
+      "D00",
+      "Executive Office"
+    ],
+    [
+      "D01",
+      "Engineering"
+    ],
+    [
+      "D02",
+      "Product & Design"
+    ],
+    [
+      "D03",
+      "Data & AI"
+    ],
+    [
+      "D04",
+      "Sales"
+    ],
+    [
+      "D05",
+      "Marketing"
+    ],
+    [
+      "D06",
+      "Customer Support"
+    ],
+    [
+      "D07",
+      "Human Resources"
+    ],
+    [
+      "D08",
+      "Finance & Accounts"
+    ],
+    [
+      "D09",
+      "Operations & IT"
+    ],
+    [
+      "D10",
+      "Legal & Compliance"
+    ]
+  ],
+  "attendance_coverage": [
+    [
+      "2025-04-01",
+      11,
+      1
+    ],
+    [
+      "2025-05-01",
+      11,
+      1
+    ],
+    [
+      "2025-06-01",
+      11,
+      1
+    ],
+    [
+      "2025-07-01",
+      11,
+      1
+    ],
+    [
+      "2025-08-01",
+      11,
+      1
+    ],
+    [
+      "2025-09-01",
+      11,
+      1
+    ],
+    [
+      "2025-10-01",
+      11,
+      1
+    ],
+    [
+      "2025-11-01",
+      11,
+      1
+    ],
+    [
+      "2025-12-01",
+      11,
+      1
+    ],
+    [
+      "2026-01-01",
+      11,
+      1
+    ],
+    [
+      "2026-02-01",
+      11,
+      1
+    ],
+    [
+      "2026-03-01",
+      11,
+      1
+    ],
+    [
+      "2026-04-01",
+      11,
+      1
+    ],
+    [
+      "2026-05-01",
+      11,
+      1
+    ],
+    [
+      "2026-06-01",
+      11,
+      1
+    ],
+    [
+      "2026-07-01",
+      11,
+      1
+    ],
+    [
+      "2026-08-01",
+      11,
+      1
+    ],
+    [
+      "2026-09-01",
+      11,
+      1
+    ]
+  ],
+  "task_coverage": [
+    {
+      "month": "2025-04-01",
+      "native_cells": 16,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-05-01",
+      "native_cells": 48,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-06-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-07-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-08-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-09-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-10-01",
+      "native_cells": 48,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-11-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2025-12-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-01-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-02-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-03-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-04-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-05-01",
+      "native_cells": 48,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-06-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-07-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-08-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    },
+    {
+      "month": "2026-09-01",
+      "native_cells": 32,
+      "departments": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "uncovered_departments": [],
+      "derived_sample_benchmark_pct": "80.0"
+    }
+  ],
+  "payroll_budget": {
+    "first_month": "2025-04-01",
+    "last_month": "2026-09-01",
+    "rows": 198,
+    "departments": 11
+  },
+  "official_text_inspections": [
+    {
+      "path": "E:\\Fobes skill\\official working kit\\01_Project_Overview.html",
+      "sha256": "04861f669c451a82241ab36776f48b6e5c08a993b8aa87afa92ae982b384d790",
+      "matches": [
+        "03_PulseIQ_Analytics_Star_Schema_Dataset.xlsx: dimensions (date, employee with history, department, role, client, vendor, team, sprint), facts (payroll, attendance, leave, headcount, ledger, invoices, expenses, 28,868 tasks), AI feeds, budgets and KPI targets.",
+        "Budget vs Actual & KPI Targets",
+        "Compare payroll to budget and track KPIs against monthly targets with variance and status.",
+        "budget_payroll_dept_month, kpi_targets \u00a0\u00b7",
+        "Build a one-page scorecard of the headline metrics with targets, trends and traffic-light status.",
+        "All facts, kpi_targets \u00a0\u00b7"
+      ]
+    },
+    {
+      "path": "E:\\Fobes skill\\official working kit\\02_Task_Playbook.html",
+      "sha256": "ad8b8c530328e8106cd1adfe1ecd6f261391d8716e8b2b2082ff922ff125e8c6",
+      "matches": [
+        "Budget vs Actual & KPI Targets",
+        "Compare payroll to budget and track KPIs against monthly targets with variance and status.",
+        "budget_payroll_dept_month, kpi_targets",
+        "Load budget_payroll_dept_month and kpi_targets",
+        "Add traffic-light status against kpi_targets",
+        "Traffic lights follow the KPI target rules",
+        "Build a one-page scorecard of the headline metrics with targets, trends and traffic-light status.",
+        "All facts, kpi_targets",
+        "Build a one-page scorecard with value, target, trend and status"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "Original CSV equals repository CSV byte-for-byte",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly 180 unique department-month records",
+      "status": "PASS"
+    },
+    {
+      "check": "Only D01-D10 have target records",
+      "status": "PASS"
+    },
+    {
+      "check": "E:\\Fobes skill\\official working kit\\03_Data\\PulseIQ_Dataset.xlsx: exact target headers",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "E:\\Fobes skill\\official working kit\\03_Data\\PulseIQ_Dataset.xlsx: exact workbook row count",
+      "status": "PASS"
+    },
+    {
+      "check": "E:\\Fobes skill\\Data Analyst\\03_Data\\PulseIQ_Dataset.xlsx: exact target headers",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-04-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-05-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-06-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-07-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-08-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-09-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-10-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-11-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2025-12-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-01-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-02-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-03-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-04-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-05-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-06-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-07-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-08-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D01: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D02: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D03: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D04: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D05: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D06: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D07: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D08: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D09: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "03_Data/2026-09-01/D10: workbook row agrees",
+      "status": "PASS"
+    },
+    {
+      "check": "E:\\Fobes skill\\Data Analyst\\03_Data\\PulseIQ_Dataset.xlsx: exact workbook row count",
+      "status": "PASS"
+    },
+    {
+      "check": "raw.kpi_targets: all keys, values and NULLs equal original CSV",
+      "status": "PASS"
+    },
+    {
+      "check": "dw.kpi_targets: all keys, values and NULLs equal original CSV",
+      "status": "PASS"
+    },
+    {
+      "check": "metrics.kpi_targets: all keys, values and NULLs equal original CSV",
+      "status": "PASS"
+    },
+    {
+      "check": "M22 every positive native task denominator has a source department target for all 18 months",
+      "status": "PASS"
+    },
+    {
+      "check": "M13 D00 contributes scheduled days but has no target in every month",
+      "status": "PASS"
+    },
+    {
+      "check": "No amber, company, weight, approval or threshold column in source target schema",
+      "status": "PASS"
+    }
+  ],
+  "comparison_count": 373,
+  "failures": 0,
+  "interpretation": "No explicit official company goal exists. M22 has complete source-target coverage of its supplied sample feed, so denominator-weighted aggregation yields a derived 80% feed benchmark. This is not an approved whole-company goal or an official amber policy."
+}

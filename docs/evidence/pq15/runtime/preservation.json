@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "tracked_files_unchanged": 426,
+  "protected_private_files_unchanged": 102,
+  "prior_review_files_checked": 149,
+  "changed_existing_files": [
+    "pages/12_Executive_scorecard.py",
+    "tests/test_scorecard.py"
+  ],
+  "prior_public_evidence_unchanged": true,
+  "prior_disclosure_rows_preserved": 5407,
+  "card_fields_unchanged": 240,
+  "renderer_css_metrics_services_sources_unchanged": true,
+  "head_index_branch_unchanged": true,
+  "branch": "task-15-executive-company-health-scorecard",
+  "staged_files": [],
+  "publication_operations": false,
+  "temporary_verification_ports_closed": [
+    8565,
+    8566
+  ],
+  "existing_8535_server_recovered_without_restart": true
+}

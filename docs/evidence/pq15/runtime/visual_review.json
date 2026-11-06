@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-11-06T19:34:22.947200+00:00",
+  "method": "Visual inspection of actual browser PDF page renders and browser screenshots",
+  "files": [
+    "light/executive_a4.png",
+    "dark/executive_a4.png",
+    "light/executive_2026-07-01_a4_grayscale.png",
+    "light/executive_2025-04-01_a4.png",
+    "light/executive_desktop.png",
+    "dark/executive_desktop.png",
+    "light/executive_mobile.png"
+  ],
+  "findings": {
+    "eight_cards": true,
+    "value_target_trend_status_visible": true,
+    "department_achievement_and_exceptions_visible": true,
+    "additional_exception_notices_present": true,
+    "reporting_month_summary_scope_visible": true,
+    "no_overlap_or_clipped_text": true,
+    "grayscale_status_readable": true,
+    "desktop_design_and_mobile_order_preserved": true
+  },
+  "empirical_first_time_two_minute_user_test": "NOT CONDUCTED"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "pages": [
+    {
+      "page": "Budget vs Actual & KPI Targets",
+      "url": "http://127.0.0.1:8565/Budget_vs_actual",
+      "charts": 4,
+      "exception": false
+    },
+    {
+      "page": "Cross-Department Impact",
+      "url": "http://127.0.0.1:8565/Cross_department",
+      "charts": 1,
+      "exception": false
+    },
+    {
+      "page": "AI Signals",
+      "url": "http://127.0.0.1:8565/AI_signals",
+      "charts": 2,
+      "exception": false
+    },
+    {
+      "page": "Data & definitions",
+      "url": "http://127.0.0.1:8565/Data_and_definitions",
+      "charts": 0,
+      "exception": false
+    }
+  ],
+  "browser_errors": []
+}
