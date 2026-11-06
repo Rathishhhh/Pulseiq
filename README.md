@@ -2,7 +2,7 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-14 (updated November 5, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables with scoped cash movement, cross-department impact, and historical AI signals. This README describes the reported acceptance state; it is not evidence of a Git merge or production launch.
+**Project scope documented here: PQ-01 through PQ-15 (updated November 7, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, and the eight-KPI executive company-health scorecard. This README describes reported implementation and acceptance evidence; it is not evidence of a Git merge or production launch.
 
 ```text
 Original CSV / Excel (preserved)
@@ -21,6 +21,7 @@ Original CSV / Excel (preserved)
   -> PQ-12  Receivables ageing, client payment behaviour and scoped cash movement
   -> PQ-13  Governed department-month workforce, cost, overtime, leave and attrition comparison
   -> PQ-14  Historical anomaly exposure, supplied forecast ranges and honest error availability
+  -> PQ-15  Eight governed executive KPIs, department target exceptions, links and A4 print
 ```
 
 **Data and quality boundary:** The default **Cleaned Company Data** dashboards support internal review of validated, authorized aggregates; **Synthetic Demonstration** is separate. The project is **not production-certified**. Original source-quality history is retained (historical **BLOCK: 1 PASS / 13 FAIL**). An earlier corrected-reporting checkpoint was **BLOCK: 12 PASS / 1 FAIL / 1 NOT_EVALUATED**; its June finance discrepancy was subsequently corrected and payroll reconciled, while the **current AI-feed quality/freshness restriction remains**. See [remediation and limitations](docs/company_data_remediation.md), the dated historical notes below, and the individual task acceptance reports. Do not interpret a valid financial reconciliation as certification of the entire quality gate.
@@ -35,7 +36,7 @@ py -3 -m venv .venv
 
 # Activate the environment and install the project dependencies.
 
-. .\.venv\Scripts\Activate.ps1
+. .\\.venv\Scripts\Activate.ps1
 
 python -m pip install --upgrade pip
 
@@ -86,7 +87,7 @@ cd "YOUR_CLONED_REPOSITORY_FOLDER"
 ```powershell
 py -3 -m venv .venv
 
-. .\.venv\Scripts\Activate.ps1
+. .\\.venv\Scripts\Activate.ps1
 
 python -m pip install --upgrade pip
 ```
@@ -182,6 +183,9 @@ python -m src.local_dashboard
 | **PQ-10** | Budget vs Actual & KPI Targets: original payroll budget against validated M09 employer cost, month/department variance, overspend rankings, four KPI families, privacy-aware scorecards, recommendations and a labelled hypothetical baseline. See [PQ-10 acceptance](docs/pq10_final_acceptance.md). |
 | **PQ-11** | Profit & Loss and Expenses: governed M16–M18, monthly P&L, category spending/change, top-10 vendors, three findings and hypotheses, independent source verification and desktop/mobile themes. **README financial headline tie-out is BLOCKED because the source workbook supplies no financial reference amounts.** See [PQ-11 methodology and acceptance](docs/pq11_profit_loss.md). |
 | **PQ-12** | Receivables & Cash Flow: fixed 30 September 2026 ageing, exact open statuses, M21 overdue reconciliation, verified settled-invoice payment speed, collections priorities and customer receipts versus identifiable company bank outflows. Client and cash-period controls have explicit scopes. See [methodology, verification and acceptance](docs/pq12_receivables_cash_flow.md). |
+| **PQ-13** | Cross-Department Impact: verified department-month comparisons of headcount, payroll, attendance, leave and attrition with privacy safeguards and reference reconciliation. See [PQ-13 report](docs/pq13_cross_department.md). |
+| **PQ-14** | AI Signals: historical anomaly exposure and supplied forecasts with visibly labelled uncertainty; future forecast accuracy remains `AWAITING_ACTUAL`. See [PQ-14 report](docs/pq14_ai_signals.md). |
+| **PQ-15** | Executive Company Health: eight governed KPIs with Value, Target/availability, Trend, department achievement or factual status, and Explore links; supporting department-target and payroll-budget exceptions; month selection and one-page A4 landscape printing. **47 PASS / 3 PARTIAL** reported; not production-certified. See [latest correction](docs/pq15_final_correction.md). |
 
 ### PQ-05 — Workforce dashboard
 **Default company scope:** January–September 2026, ending September 30, 2026. Verified reporting figures: **441 employees** at period end, **398** at opening, **80 hires**, **37 exits**, and **+43 employees (+10.8%)** growth. Results are calculated for the selected scope, not hardcoded.
@@ -242,11 +246,11 @@ All ten represented departments meet the M27 **minimum group size of 10**, but c
 
 **Three source-reconciled business findings:**
 
-1. **Engineering:** 21 of 57 exits (**36.8%**); weighted monthly attrition **1.1382%**, compared with **1.1676%** overall.
+1\. **Engineering:** 21 of 57 exits (**36.8%**); weighted monthly attrition **1.1382%**, compared with **1.1676%** overall.
 
-2. **October 2025:** 10 exits and **2.5381%** attrition, highest among the seven authorized nonzero monthly observations; restricted months cannot be ranked.
+2\. **October 2025:** 10 exits and **2.5381%** attrition, highest among the seven authorized nonzero monthly observations; restricted months cannot be ranked.
 
-3. **Tenure:** 39 of 57 exits (**68.4%**) were among employees with 1 to under 5 years of tenure. This is an exit distribution, **not** a tenure-specific attrition rate.
+3\. **Tenure:** 39 of 57 exits (**68.4%**) were among employees with 1 to under 5 years of tenure. This is an exit distribution, **not** a tenure-specific attrition rate.
 
 PQ-07's last reported checks passed **90/90 focused tests**, **1/1 presentation AppTest**, and **154 independent numerical comparisons without mismatch**. Desktop (1440px), mobile (390px), and local-owner browser checks reported seven functioning charts and no browser errors. At the time of PQ-07's own acceptance, the previous **1,041-test full regression** was **not rerun after that task's historical-risk correction**. A later **1,172-test full regression** was reported in the PQ-10 acceptance audit; those results belong to that later checkpoint.
 
@@ -308,8 +312,8 @@ The audit and screenshots support reported reporting completeness while retainin
 
 ```powershell
 # From the repository root, with dependencies already installed:
-.\.venv\Scripts\python.exe -m src.budget_warehouse
-.\.venv\Scripts\python.exe -m src.local_dashboard --port 8529 --reuse-credential
+.\\.venv\Scripts\python.exe -m src.budget_warehouse
+.\\.venv\Scripts\python.exe -m src.local_dashboard --port 8529 --reuse-credential
 ```
 
 Use an available port if `8529` is occupied, or open an already-running authorized dashboard instance. Do not expose the local-owner launcher publicly. Original inputs, prior signed generations and owner credentials are preserved by the reported additive budget-warehouse workflow.
@@ -334,7 +338,7 @@ PQ-11 launch and verification, using the existing private owner workflow:
 .venv\Scripts\python.exe -u scripts/capture_pq11.py
 ```
 
-Definitions, source audit, test counts, three findings, three hypotheses, preservation, beginner explanation and final checklist: [PQ-11 report](docs/pq11_profit_loss.md). Screenshots: [desktop](docs/evidence/pq11/profit_loss_desktop.png), [phone](docs/evidence/pq11/profit_loss_mobile.png), [dark](docs/evidence/pq11/dark/profit_loss_desktop.png). PQ-12–PQ-15 and the full Phase 3 report are not implemented by this task.
+Definitions, source audit, test counts, three findings, three hypotheses, preservation, beginner explanation and final checklist: [PQ-11 report](docs/pq11_profit_loss.md). Screenshots: [desktop](docs/evidence/pq11/profit_loss_desktop.png), [phone](docs/evidence/pq11/profit_loss_mobile.png), [dark](docs/evidence/pq11/dark/profit_loss_desktop.png). At the **PQ-11 checkpoint**, PQ-12–PQ-15 had not yet been implemented; those subsequent tasks are documented below.
 
 ### PQ-13 — Cross-department impact
 
@@ -383,15 +387,15 @@ signed disclosure rows. Changes remain uncommitted on
 
 ## Verification
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -q
+.\\.venv\Scripts\python.exe -m pytest -q
 
-.\.venv\Scripts\python.exe -m pip check
+.\\.venv\Scripts\python.exe -m pip check
 
 # Optional browser evidence, with local dashboard running:
 
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 
-.\.venv\Scripts\python.exe scripts/capture_company_dashboard.py
+.\\.venv\Scripts\python.exe scripts/capture_company_dashboard.py
 ```
 
 **Reported verification checkpoints (not all from the same code revision):**
@@ -408,6 +412,8 @@ signed disclosure rows. Changes remain uncommitted on
 - **PQ-10 final acceptance (October 30, 2026): 112 targeted tests passed, 1,172 full pytest tests passed, 5,055 independent comparisons with zero mismatches; 1440px desktop and 390px mobile browser passes, plus preservation and Git whitespace checks.** See [final acceptance report](docs/pq10_final_acceptance.md).
 - **PQ-11 (November 2, 2026): 1,214 full-suite tests passed; final 42 focused tests passed; 19,858 independent comparisons had zero mismatches; 7,340 salary-record privacy witnesses passed; light/dark desktop and phone browser checks passed.** Official financial headline reconciliation remains **BLOCKED** because the supplied workbook README has no financial reference amounts. See [PQ-11 acceptance and test chronology](docs/pq11_profit_loss.md).
 
+- **PQ-15 final correction (reported November 7, 2026):** 1,426 full-suite tests passed; 589 numerical comparisons matched; 373 source checks completed; eight Explore links and light/dark desktop/mobile scenarios were reported successful. September and longer-exception-list July were reported to fit on one A4 landscape sheet. **Overall acceptance: 47 PASS / 3 PARTIAL** for missing approved company targets, official amber thresholds and unmeasured two-minute usability. These are implementation-report claims, not an independent rerun by the README editor.
+
 See linked per-task documentation for calculation methods, permissions, scope, reproducible checks and screenshots. Test results do not constitute production certification or managerial approval.
 
 ## Project structure and documentation
@@ -422,6 +428,7 @@ See linked per-task documentation for calculation methods, permissions, scope, r
 | `pages/4_Attrition.py`, `src/attrition_metrics.py`, `src/attrition_reporting.py`, `src/attrition_charts.py` | PQ-07 attrition page, governed reporting logic and chart rendering. |
 | `budget_reporting.py`, `budget_privacy.py` | PQ-10 reporting and cross-metric disclosure protection modules (verify their precise location in the repository). |
 | `src/budget_warehouse.py` | PQ-10 additive budget warehouse preparation entry point. |
+| `pages/12_Executive_scorecard.py`, `src/scorecard_reporting.py`, `src/scorecard_metrics.py`, `src/scorecard_ui.py`, `assets/scorecard.css` | PQ-15 executive page, governed KPI assembly, formatting, target/status display and A4 print styling. |
 | `tests/`, `scripts/` | Regression suites, reconciliation and browser evidence utilities. |
 | `docs/`, `data/logs/` | Methodology, screenshots and local evidence. |
 
@@ -447,6 +454,10 @@ See linked per-task documentation for calculation methods, permissions, scope, r
 - [PQ-12 receivables and cash-flow methodology, acceptance and learning report](docs/pq12_receivables_cash_flow.md), [independent financial checks](docs/evidence/pq12/verification.json) and [exact comparisons](docs/evidence/pq12/financial_checks.csv).
 - [PQ-13 cross-department impact, formulas and acceptance](docs/pq13_cross_department.md), [reference reconciliation](docs/evidence/pq13/reconciliation.json) and [authorized department comparison](docs/evidence/pq13/department_comparison.csv).
 
+- [PQ-14 AI signals and evidence](docs/pq14_ai_signals.md), [PQ-14 evidence](docs/evidence/pq14/).
+
+- [PQ-15 latest correction report](docs/pq15_final_correction.md), [earlier enhancement](docs/pq15_executive_enhancement.md), [original eighteen-part scorecard handoff](docs/pq15_executive_scorecard.md), and [PQ-15 evidence](docs/evidence/pq15/).
+
 ## Phase 1 acceptance corrections — October 24, 2026
 The [requirement matrix](docs/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026) documents the supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and Deliver requirements. At that checkpoint, Core completion was **2/2, 2/2, 2/2, 1/2, 2/2**; each task's Level-up was implemented and tested. PQ-04's remaining core requirement was blocked by source limitations: all 28 views executed, but only 26 produced numeric **current company-feed** outputs. M27 had no accepted current prediction batch, and M28's 60 eligible forecasts had no matching actual headcounts. **PQ-07 subsequently added an explicitly historical, independently validated M27 group-level view without changing the current-feed status.**
 
@@ -455,10 +466,10 @@ M26's historical anomaly metric retains accepted prior scored events even after 
 The optional incremental pipeline atomically merges affected months while reusing unchanged validated records/decisions; reference changes, cross-month duplicates or cache tampering invalidate affected decisions. Mixed-date risk batches are **not** partitioned to manufacture current-feed acceptance; source/hash scans and lineage remain mandatory. Example using a separate database:
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.pipeline --database data/incremental_review.duckdb --evidence-dir data/logs/incremental_review --batch-date 2026-09-30 --incremental
+.\\.venv\Scripts\python.exe -m src.pipeline --database data/incremental_review\.duckdb --evidence-dir data/logs/incremental_review --batch-date 2026-09-30 --incremental
 ```
 
-The command returns exit code **1** for a genuine critical quality failure. ETL-only mode is `python -m src.etl --mode incremental`; full mode is default. Fiscal reporting tables `dw.dim_date_fiscal` and `reporting.dim_date_fiscal` use an April-start financial year/quarter. The Phase 1 acceptance run passed **57 focused tests** and **892 full-regression tests**, with subsequent fiscal compatibility checks (three tests; counts may overlap). Browser and evidence files are in `data/logs/phase1_acceptance_20261024/`.
+The command returns exit code **1** for a genuine critical quality failure. ETL-only mode is `python -m src.etl --mode incremental`; full mode is default. Fiscal reporting tables `dw\.dim_date_fiscal` and `reporting.dim_date_fiscal` use an April-start financial year/quarter. The Phase 1 acceptance run passed **57 focused tests** and **892 full-regression tests**, with subsequent fiscal compatibility checks (three tests; counts may overlap). Browser and evidence files are in `data/logs/phase1_acceptance_20261024/`.
 
 ## Limitations, status and next steps
 
@@ -467,7 +478,7 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
 - **Git publication is manual:** the supplied PQ-10 acceptance report described changes as uncommitted on `pq-10-budget-vs-actual`. Subsequent commit/push/PR/merge status was not independently verified while preparing this README. Do not present a PR or release as completed until Git confirms it.
-- **Next:** review PQ-14 changes and evidence on `task-14-ai-signals-dashboard`; Git publication remains the user's manual responsibility. Obtain genuine actuals for forecast months before claiming observed forecast accuracy, and the missing Finance headline reference before treating PQ-11 as fully reconciled. Later tasks require separate authorization.
+- **Next:** finish the PQ-15 live-app smoke check, review/stage only intended files on `task-15-executive-company-health-scorecard`, then commit/push/open a PR manually. Obtain genuine actuals for forecast months before claiming observed forecast accuracy, and the missing Finance headline reference before treating PQ-11 as fully reconciled. Later tasks require separate authorization.
 
 ### PQ-14 — AI Signals
 
@@ -484,3 +495,45 @@ errors. No observed MAE/MAPE, confidence claim or historical backcast is invente
 Current AI-feed restrictions and global `BLOCK` remain. See the
 [source audit, formulas, verification and local demonstration](docs/pq14_ai_signals.md)
 and [PQ-14 evidence](docs/evidence/pq14/).
+
+### PQ-15 — Executive Company Health Scorecard
+
+Select **Executive Company Health** in the private Streamlit navigation. The page provides an eight-card, decision-oriented executive summary for a selected reporting month. Every card retains a governed **Value → Target (or a truthful availability label) → Trend → Status/decision signal → Explore** structure, with links to the existing detailed dashboards. The same executive scorecard is intended to print on **one A4 landscape page**, not as four additional charts or a multipage report.
+
+**Eight September 2026 headline actuals** (from the documented scorecard evidence; not forecasts):
+
+| Governed metric | Company value | Context |
+| --- | ---: | --- |
+| M01 Headcount | 441 | Month-end company workforce; growth is context-dependent. |
+| M05 Rolling annual attrition | 13.88% | Trailing 12-month rate; M04 monthly department checks are a *separate* comparison. |
+| M13 Attendance | 95.19% | Company actual; official operational targets apply at department grain. |
+| M22 Task completion | 85.63% | Governed sample-task feed, not necessarily total company delivery. |
+| M09 Employer payroll cost | INR 55,519,621.87 | Employer cost, with a separately labelled department-budget analysis. |
+| M17 Net profit | INR 14,985,979.13 | Includes interest income per source definitions. |
+| M18 Operating margin | 18.67% | Official dictionary name; calculated as net profit ÷ revenue, not conventional EBIT margin. |
+| M21 Overdue receivables | INR 27,110,866.00 | Only the 30 September 2026 snapshot exists; no defensible MoM trend. |
+
+**Official department target and budget checks for September 2026** (as reported by the PQ-15 enhancement/correction; recalculate with the live selected-month data):
+
+| Supporting comparison | Achieved / within | Missed / over | Not evaluated |
+| --- | ---: | ---: | ---: |
+| M13 department attendance targets | 7 | 2 | 1 |
+| M22 department task-completion targets | 9 | 0 | 1 |
+| M04 **monthly** attrition targets (supporting M05 only) | 8 | 0 | 2 |
+| M09 department payroll **budgets** (not `kpi_targets`) | 7 | 3 | 0 |
+
+The interactive cards list missed/overspending departments with actual-versus-target or actual-versus-budget evidence and provide Explore links to the corresponding detail pages. The original source has **department targets for four operational metrics**, **no approved company-level goals**, and **no official company amber warning bands**. The interface therefore cannot honestly certify company-level green/amber/red compliance. Supporting department results are **not** company target statuses, and historical/suppressed values are never invented. The overall AI-feed quality `BLOCK` also remains; this is **authenticated internal review**, not a public production release.
+
+**Reported PQ-15 correction evidence:** 1,426 full-suite tests passed; 589 independent numerical matches; 373 source checks; eight working detail links; light/dark desktop/mobile verification; and single-page A4 landscape proofs for September and July. The latest reported requirement matrix remains **47 PASS / 3 PARTIAL** (company goals, official amber thresholds, and empirical two-minute usability). These results were provided in the task handoff; they were not rerun by the author of this README.
+
+**Important live-app check before committing:** In a subsequent manual browser session, the executive page raised `ImportError: cannot import name 'summary_html' from 'src.scorecard_ui'`. The supplied materials do **not** confirm that this runtime import issue was fixed and retested afterward. Verify that the current `pages/12_Executive_scorecard.py` imports match `src/scorecard_ui.py`, restart Streamlit, and reopen the real executive page before approving a commit. Passing tests or archived PDFs do not override a current runtime error.
+
+**Relevant documentation:** [latest correction](docs/pq15_final_correction.md) · [enhancement report](docs/pq15_executive_enhancement.md) · [source and company-target audit](docs/pq15_final_acceptance_audit.md) · [original 18-section handoff](docs/pq15_executive_scorecard.md) · [evidence](docs/evidence/pq15/).
+
+**Local run:** from the repository root, refresh private reporting verification only if required by its 24-hour freshness rule, then launch:
+
+```powershell
+.venv\Scripts\python.exe -m src.local_dashboard --port 8535 --reuse-credential
+```
+
+If port 8535 is already in use, first identify the existing process and stop only the old project instance, or select another free port, such as `--port 8536`. Never expose the local-owner launcher on a public interface. Review the rendered page and the A4 output before Git publication.

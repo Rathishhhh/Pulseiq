@@ -1,0 +1,1612 @@
+{
+  "status": "PASS",
+  "comparisons": 264,
+  "mismatches": 0,
+  "generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "months": [
+    "2026-09-01",
+    "2026-07-01",
+    "2025-04-01"
+  ],
+  "checks": [
+    {
+      "check": "2026-09-01/M01/actual",
+      "actual": "441.000000000000",
+      "expected": 441,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/previous",
+      "actual": "427.000000000000",
+      "expected": 427,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M01/delta",
+      "actual": "14.000000000000",
+      "expected": "14",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/actual",
+      "actual": "13.877054169203",
+      "expected": 13.877054169202678,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/actual",
+      "actual": "95.187136428493",
+      "expected": 95.18713642849303,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/previous",
+      "actual": "94.249916097998",
+      "expected": 94.24991609799754,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M13/delta",
+      "actual": "0.937220330495",
+      "expected": "0.93722033049549",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/actual",
+      "actual": "85.632911392405",
+      "expected": 85.63291139240506,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/previous",
+      "actual": "85.825747724317",
+      "expected": 85.8257477243173,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M22/delta",
+      "actual": "-0.192836331912",
+      "expected": "-0.19283633191224",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/actual",
+      "actual": "55519621.870000000000",
+      "expected": "55519621.87",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/previous",
+      "actual": "49395920.240000000000",
+      "expected": "49395920.24",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M09/delta",
+      "actual": "6123701.630000000000",
+      "expected": "6123701.63",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/actual",
+      "actual": "14985979.130000000000",
+      "expected": "14985979.13",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/previous",
+      "actual": "22126646.760000000000",
+      "expected": "22126646.76",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M17/delta",
+      "actual": "-7140667.630000000000",
+      "expected": "-7140667.63",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/actual",
+      "actual": "18.669883129309",
+      "expected": 18.669883129308992,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/previous",
+      "actual": "27.162791230969",
+      "expected": 27.16279123096905,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M18/delta",
+      "actual": "-8.492908101660",
+      "expected": "-8.492908101660058",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/actual",
+      "actual": "27110866.000000000000",
+      "expected": "27110866",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Customer Support/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Sales/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Human Resources/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Marketing/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M13/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/payroll budget baseline",
+      "actual": "56161000.00",
+      "expected": "56161000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-09-01/payroll budget gap",
+      "actual": "-641378.13",
+      "expected": "-641378.13",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/actual",
+      "actual": "421.000000000000",
+      "expected": 421,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/previous",
+      "actual": "417.000000000000",
+      "expected": 417,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M01/delta",
+      "actual": "4.000000000000",
+      "expected": "4",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Exit count is privacy protected",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2026-07-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/actual",
+      "actual": "94.097799003322",
+      "expected": 94.09779900332227,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/previous",
+      "actual": "93.373028999890",
+      "expected": 93.37302899988974,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M13/delta",
+      "actual": "0.724770003432",
+      "expected": "0.72477000343253",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/actual",
+      "actual": "85.842408712364",
+      "expected": 85.84240871236386,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/previous",
+      "actual": "86.360655737705",
+      "expected": 86.36065573770492,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M22/delta",
+      "actual": "-0.518247025341",
+      "expected": "-0.51824702534106",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/actual",
+      "actual": "48980037.260000000000",
+      "expected": "48980037.26",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/previous",
+      "actual": "54664233.350000000000",
+      "expected": "54664233.35",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M09/delta",
+      "actual": "-5684196.090000000000",
+      "expected": "-5684196.09",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/actual",
+      "actual": "9388603.740000000000",
+      "expected": "9388603.74",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/previous",
+      "actual": "16958520.650000000000",
+      "expected": "16958520.65",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M17/delta",
+      "actual": "-7569916.910000000000",
+      "expected": "-7569916.91",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/actual",
+      "actual": "13.405779678442",
+      "expected": 13.405779678441899,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/previous",
+      "actual": "20.734932422188",
+      "expected": 20.73493242218831,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M18/delta",
+      "actual": "-7.329152743746",
+      "expected": "-7.329152743746411",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Only the 30 Sep 2026 snapshot is supplied; historical balances cannot be reconstructed.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2026-07-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Customer Support/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Sales/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Human Resources/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Marketing/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M13/status",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/payroll budget baseline",
+      "actual": "49373000.00",
+      "expected": "49373000",
+      "status": "PASS"
+    },
+    {
+      "check": "2026-07-01/payroll budget gap",
+      "actual": "-392962.74",
+      "expected": "-392962.74",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Governed input unavailable or existing disclosure authorization withheld.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M01/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M01/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Exit count is privacy protected",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M05/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M05/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/actual",
+      "actual": "94.579500657030",
+      "expected": 94.57950065703022,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M13/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/actual",
+      "actual": "85.232067510549",
+      "expected": 85.23206751054852,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/derived sample benchmark",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/sample benchmark status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M22/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/actual",
+      "actual": "53363392.080000000000",
+      "expected": "53363392.08",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M09/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/actual",
+      "actual": "6314062.920000000000",
+      "expected": "6314062.92",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M17/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/actual",
+      "actual": "8.883624719136",
+      "expected": 8.883624719135902,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M18/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/actual",
+      "actual": null,
+      "expected": null,
+      "status": "PASS",
+      "reason": "Only the 30 Sep 2026 snapshot is supplied; historical balances cannot be reconstructed.",
+      "raw_expected_withheld": true
+    },
+    {
+      "check": "2025-04-01/M21/target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/company status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/M21/unavailable trend",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Engineering/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Customer Support/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Data & AI/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Sales/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Operations & IT/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Product & Design/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Human Resources/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Finance & Accounts/M22/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M13/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M22/source target",
+      "actual": "80.0000",
+      "expected": "80.0",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Marketing/M22/status",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M13/source target",
+      "actual": "94.0000",
+      "expected": "94.00",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M13/status",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M22/source target",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/Legal & Compliance/M22/status",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/payroll budget baseline",
+      "actual": "55868000.00",
+      "expected": "55868000",
+      "status": "PASS"
+    },
+    {
+      "check": "2025-04-01/payroll budget gap",
+      "actual": "-2504607.92",
+      "expected": "-2504607.92",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/1",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/0.9999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/1.0001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/source threshold 1/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M04/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.5",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.4999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/0.5001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 0.5/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/3.0",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/2.9999",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/3.0001",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/source threshold 3.0/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M11/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/94.00",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/94.0001",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/93.9999",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/source threshold 94.00/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M13/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/80.0",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/80.0001",
+      "actual": "GREEN",
+      "expected": "GREEN",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/79.9999",
+      "actual": "RED",
+      "expected": "RED",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/source threshold 80.0/None",
+      "actual": "NOT_EVALUATED",
+      "expected": "NOT_EVALUATED",
+      "status": "PASS"
+    },
+    {
+      "check": "M22/missing target",
+      "actual": "NO_TARGET",
+      "expected": "NO_TARGET",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "No company targets or official amber band",
+    "M21 has one snapshot",
+    "Withheld comparisons remain null; raw expected protected values are omitted"
+  ]
+}

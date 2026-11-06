@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "tracked_files_checked": 426,
+  "changed_tracked_since_investigation": [
+    "README.md"
+  ],
+  "private_artifacts_preserved": 102,
+  "prior_disclosure_rows_preserved": 5407,
+  "preimplementation_disclosure_rows_preserved": 5030,
+  "original_preimplementation_private_artifacts_preserved": 99,
+  "original_implementation_artifacts_checked": 38,
+  "original_card_fields_preserved": 216,
+  "intentional_changes_since_implementation": [
+    "README.md",
+    "pages/12_Executive_scorecard.py",
+    "src/scorecard_metrics.py",
+    "src/scorecard_reporting.py",
+    "src/scorecard_ui.py",
+    "scripts/verify_pq15.py",
+    "scripts/capture_pq15.py",
+    "tests/test_scorecard.py",
+    "docs/pq15_executive_scorecard.md"
+  ],
+  "original_public_evidence_unchanged": true,
+  "prior_dashboard_and_test_files_unchanged": true,
+  "temporary_servers_stopped": true,
+  "staged_files": [],
+  "branch": "task-15-executive-company-health-scorecard",
+  "publication_operations": false
+}

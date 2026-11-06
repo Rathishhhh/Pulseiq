@@ -1,0 +1,390 @@
+{
+  "overall": "PARTIAL",
+  "correction_implementation": "VERIFIED_FOR_OWNER_REVIEW",
+  "generated_at": "2026-11-06T19:04:11.345913+00:00",
+  "source_generation": "9c394431c90a4d0ca430a892b7269cbd",
+  "source_evaluated_at": "2026-11-06T03:36:17.970436+00:00",
+  "global_gate": "BLOCK",
+  "focused_tests": {
+    "tests": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 83.891,
+    "passed": 64
+  },
+  "regression_tests": {
+    "tests": 1426,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 2734.802,
+    "passed": 1426
+  },
+  "test_counts_overlap": true,
+  "numerical_comparisons": 589,
+  "mismatches": 0,
+  "source_checks": 373,
+  "actual_print_pdfs": 4,
+  "empirical_two_minute_usability": "NOT VERIFIED",
+  "official_company_targets": 0,
+  "official_amber_policy": false,
+  "original_requirements": [
+    {
+      "id": "P01",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Independent engineering, source audit, implementation and actual acceptance; A/N/T/B/P."
+    },
+    {
+      "id": "P02",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Repository/navigation/source/service/style/test inspection before implementation; A and sections 5/9."
+    },
+    {
+      "id": "P03",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Correct workspace and expected task-15 branch; clean initial worktree, read-only Git inspection; S."
+    },
+    {
+      "id": "P04",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Official overview/playbook/dictionaries/targets read; explicit prior acceptance plan; A."
+    },
+    {
+      "id": "P05",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Previous sources/pages/tests/history preserved; existing-page browser checks, R/S."
+    },
+    {
+      "id": "P06",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: No branch, stage, commit, push, pull, merge, reset, PR or publication action; S."
+    },
+    {
+      "id": "P07",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: All 28 official metric views audited for definitions, grain, units, coverage and privacy; eligibility JSON."
+    },
+    {
+      "id": "P08",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: 373 fresh source checks: original/repository CSV and workbooks, raw/dw/metrics equality; full denominator coverage audited."
+    },
+    {
+      "id": "P09",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Existing functional pages mapped and exercised; sections 12/15, B."
+    },
+    {
+      "id": "P10",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Eligibility matrix includes all 28 candidates, sources/coverage, target fields/rules and destinations."
+    },
+    {
+      "id": "P11",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Exactly eight official dictionary KPIs with balanced company coverage; T and section 3."
+    },
+    {
+      "id": "P12",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Eight one-sentence business justifications; section 3 and source mappings."
+    },
+    {
+      "id": "P13",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Five retained and three removed, with overlap/coverage/actionability tradeoffs; section 4."
+    },
+    {
+      "id": "P14",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Headline actuals exclusively governed views/reusable component rollup; N/T, section 5."
+    },
+    {
+      "id": "P15",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Validated source targets retained; covered sample-feed benchmark uses exact eligible-task population, never an approved company goal."
+    },
+    {
+      "id": "P16",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Correct stocks, components, windows, exact money and native privacy grains; N/T."
+    },
+    {
+      "id": "P17",
+      "status": "PARTIAL",
+      "evidence": "Official department comparisons and budgets are verified. Required official company goals/amber policy remain unavailable in supplied sources."
+    },
+    {
+      "id": "P18",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Exact absent fields/keys and uncovered D00 population documented; benchmark and official goal statuses remain distinct."
+    },
+    {
+      "id": "P19",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Exact prior calendar month per metric, pp/absolute changes, protected/zero cases; N/T/B."
+    },
+    {
+      "id": "P20",
+      "status": "PASS",
+      "evidence": "Eight cards show Value / Target / Trend / department Status or factual Status / Explore. No repeated company-status badge."
+    },
+    {
+      "id": "P21",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Consistent INR cents, counts, percent and pp formatting with signed changes; T/B."
+    },
+    {
+      "id": "P22",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Real 18-month selector/latest-source default, refreshed actuals/targets/statuses/trends; N/B."
+    },
+    {
+      "id": "P23",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: IDs, views, definitions, grains, source windows, target records/rules and destinations in expander; sections 5\u20136/12."
+    },
+    {
+      "id": "P24",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: All eight real detail actions function through Streamlit navigation; B."
+    },
+    {
+      "id": "P25",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Supported month/window/sprint context and return verified; differing M05/M22/M21 detail semantics disclosed; B/section 12."
+    },
+    {
+      "id": "P26",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Existing navigation and Workforce default preserved; pending state applied after old-widget cleanup; app/source/B."
+    },
+    {
+      "id": "P27",
+      "status": "PARTIAL",
+      "evidence": "Expert walkthrough and visible decision cues verified; actual first-time two-minute human test NOT VERIFIED."
+    },
+    {
+      "id": "P28",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Desktop two-row/four-column cards with readable consistent units; genuine desktop evidence."
+    },
+    {
+      "id": "P29",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Explicit light/dark configurations, PulseIQ typography/cards and measured contrast; B/section 10."
+    },
+    {
+      "id": "P30",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Scoped A4 landscape print CSS hides chrome/controls and retains essential content; P."
+    },
+    {
+      "id": "P31",
+      "status": "PASS",
+      "evidence": "Actual live Chromium A4 landscape print: September, longer-list July, earliest April and dark September each one page; visually inspected."
+    },
+    {
+      "id": "P32",
+      "status": "PASS",
+      "evidence": "Text labels distinguish achieved/missed/not evaluated and factual signals; grayscale renders inspected."
+    },
+    {
+      "id": "P33",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Dynamic verified movement strip, unit-aware ranking and no causal claims; N/T/B."
+    },
+    {
+      "id": "P34",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Default has eight observed actuals; earlier gaps investigated as signed disclosure/snapshot limitations; N/T/section 17."
+    },
+    {
+      "id": "P35",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Desktop/mobile logical stacking with no report overflow or value/heading clipping; B."
+    },
+    {
+      "id": "P36",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Existing minimum-population, authorization, quantitative and count-history rules reused; T/N/S."
+    },
+    {
+      "id": "P37",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: No forecasts populate actuals; source cutoff and fixed snapshot remain explicit; N/B."
+    },
+    {
+      "id": "P38",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Missing constituents, invalid periods/targets, duplicates, zero denominators and delayed/freshness states handled; T and existing source validation."
+    },
+    {
+      "id": "P39",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Existing DuckDB/Streamlit/services/dependencies reused; scoped modular code and no application dependency addition; section 9."
+    },
+    {
+      "id": "P40",
+      "status": "PASS",
+      "evidence": "64 focused tests, zero failures/errors/skips."
+    },
+    {
+      "id": "P41",
+      "status": "PASS",
+      "evidence": "1426 complete regression tests, zero failures/errors/skips."
+    },
+    {
+      "id": "P42",
+      "status": "PASS",
+      "evidence": "589 independent comparisons, zero mismatches; source audit 373 checks."
+    },
+    {
+      "id": "P43",
+      "status": "PARTIAL",
+      "evidence": "Official met/missed/equality/missing/higher/lower rules verified; no official amber configuration to test empirically."
+    },
+    {
+      "id": "P44",
+      "status": "PASS",
+      "evidence": "Fresh light/dark, desktop/mobile, three months and eight real Explore/return pairs."
+    },
+    {
+      "id": "P45",
+      "status": "PASS",
+      "evidence": "Current PDFs, rendered page screenshots, grayscale, DOM geometry and two-reader evidence saved separately from history."
+    },
+    {
+      "id": "P46",
+      "status": "PASS",
+      "evidence": "Current fifteen-section handoff plus existing documentation and README links updated."
+    },
+    {
+      "id": "P47",
+      "status": "PASS",
+      "evidence": "Current focused/full tests, independent oracle, source audit, browser, visual print and preservation checks passed."
+    },
+    {
+      "id": "P48",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: This handoff has all eighteen requested sections."
+    },
+    {
+      "id": "P49",
+      "status": "PASS",
+      "evidence": "Preserved evidence: All fifty original requirements reassessed, plus all fifteen requested enhancement verification checks."
+    },
+    {
+      "id": "P50",
+      "status": "PASS",
+      "evidence": "Preserved evidence: Preserved/rechecked evidence: Preserved implementation evidence: Ordinary failures independently diagnosed/fixed; precise residual limits and commit/PR suggestions provided; no publication."
+    }
+  ],
+  "requirement_counts": {
+    "PASS": 47,
+    "PARTIAL": 3
+  },
+  "correction_checks": [
+    {
+      "id": "C01",
+      "requirement": "Eight original cards/order and 4-by-2 desktop layout",
+      "status": "PASS"
+    },
+    {
+      "id": "C02",
+      "requirement": "Value / Target / Trend / meaningful Status / Explore on every card",
+      "status": "PASS"
+    },
+    {
+      "id": "C03",
+      "requirement": "Source-backed numerical department targets; variable policies use a range",
+      "status": "PASS"
+    },
+    {
+      "id": "C04",
+      "requirement": "Attendance counts and exact missed departments",
+      "status": "PASS"
+    },
+    {
+      "id": "C05",
+      "requirement": "Task counts, no-miss statement and sample-feed scope",
+      "status": "PASS"
+    },
+    {
+      "id": "C06",
+      "requirement": "M04 monthly counts/goals separate from M05 annual value",
+      "status": "PASS"
+    },
+    {
+      "id": "C07",
+      "requirement": "Payroll budget counts and ranked authorized overspends",
+      "status": "PASS"
+    },
+    {
+      "id": "C08",
+      "requirement": "Missed names, actuals, targets and budget variances",
+      "status": "PASS"
+    },
+    {
+      "id": "C09",
+      "requirement": "Higher/lower inclusive official comparison rules",
+      "status": "PASS"
+    },
+    {
+      "id": "C10",
+      "requirement": "Missing/protected populations remain unevaluated",
+      "status": "PASS"
+    },
+    {
+      "id": "C11",
+      "requirement": "No fabricated company targets, amber or factual traffic lights",
+      "status": "PASS"
+    },
+    {
+      "id": "C12",
+      "requirement": "Month changes refresh actuals, goals, trends, lists and summary",
+      "status": "PASS"
+    },
+    {
+      "id": "C13",
+      "requirement": "All eight real Explore links and return context",
+      "status": "PASS"
+    },
+    {
+      "id": "C14",
+      "requirement": "Desktop/mobile and explicit light/dark readability",
+      "status": "PASS"
+    },
+    {
+      "id": "C15",
+      "requirement": "Actual one-page A4 September output visually inspected",
+      "status": "PASS"
+    },
+    {
+      "id": "C16",
+      "requirement": "Longer-list July output one page with exception values and more notice",
+      "status": "PASS"
+    },
+    {
+      "id": "C17",
+      "requirement": "Grayscale readability; no overlap/clipping; controls hidden",
+      "status": "PASS"
+    },
+    {
+      "id": "C18",
+      "requirement": "Prior dashboards and full regression preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "C19",
+      "requirement": "Authentication, privacy, sources and lineage preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "C20",
+      "requirement": "Branch/HEAD/index unchanged; nothing staged or published",
+      "status": "PASS"
+    }
+  ]
+}

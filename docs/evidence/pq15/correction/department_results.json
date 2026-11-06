@@ -1,0 +1,1642 @@
+{
+  "2026-09-01": {
+    "M01": null,
+    "M05": {
+      "title": "Monthly attrition target checks (M04)",
+      "metric": "M04",
+      "kind": "target",
+      "scope": "Monthly exits / opening headcount; not an M05 target. Protected counts stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-09-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-09-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 8,
+      "missed": 0,
+      "not_evaluated": 2,
+      "misses": []
+    },
+    "M13": {
+      "title": "Department target performance",
+      "metric": "M13",
+      "kind": "target",
+      "scope": "Native department targets; D00 has no target. Protected actuals stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "96.17843650101714617843650102",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "92.43176178660049627791563275",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "94.42883895131086142322097378",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-09-01",
+          "actual": "97.54440961337513061650992685",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-09-01",
+          "actual": "95.94594594594594594594594595",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-09-01",
+          "actual": "95.32967032967032967032967033",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "95.81339712918660287081339713",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "88.87323943661971830985915493",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-09-01",
+          "actual": "96.15384615384615384615384615",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-09-01",
+          "actual": null,
+          "target": "94.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "COMPLEMENT_ATTENDANCE_COORDINATE_FIXED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 7,
+      "missed": 2,
+      "not_evaluated": 1,
+      "misses": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "92.43176178660049627791563275",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "88.87323943661971830985915493",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ]
+    },
+    "M22": {
+      "title": "Department target performance",
+      "metric": "M22",
+      "kind": "target",
+      "scope": "Supplied sample task feed only; D10 has no applicable target or task team.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "86.92810457516339869281045752",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "81.62393162393162393162393162",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "90.25641025641025641025641026",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-09-01",
+          "actual": "84.23913043478260869565217391",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-09-01",
+          "actual": "82.27848101265822784810126582",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-09-01",
+          "actual": "88.11881188118811881188118812",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "84.05797101449275362318840580",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "81.35593220338983050847457627",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-09-01",
+          "actual": "82.97872340425531914893617021",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-09-01",
+          "actual": null,
+          "target": null,
+          "status": "NO_TARGET",
+          "reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+          "target_reason": "SOURCE_TARGET_NOT_CONFIGURED"
+        }
+      ],
+      "achieved": 9,
+      "missed": 0,
+      "not_evaluated": 1,
+      "misses": []
+    },
+    "M09": {
+      "title": "Department budget performance",
+      "metric": "M09",
+      "kind": "budget",
+      "scope": "10 authorized reporting groups; Other departments pools D00 + D10. Budget baseline, not kpi_targets.",
+      "rows": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "21001404.24",
+          "target": "20787000.00",
+          "variance": "214404.24",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2026-09-01",
+          "actual": "2920847.37",
+          "target": "3052000.00",
+          "variance": "-131152.63",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "6424889.62",
+          "target": "6394000.00",
+          "variance": "30889.62",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2026-09-01",
+          "actual": "11159004.22",
+          "target": "11597000.00",
+          "variance": "-437995.78",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2026-09-01",
+          "actual": "2327018.88",
+          "target": "2473000.00",
+          "variance": "-145981.12",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2026-09-01",
+          "actual": "4176418.79",
+          "target": "4219000.00",
+          "variance": "-42581.21",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "1635278.81",
+          "target": "1632000.00",
+          "variance": "3278.81",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-7",
+          "label": "Finance & Accounts",
+          "month": "2026-09-01",
+          "actual": "2424967.77",
+          "target": "2429000.00",
+          "variance": "-4032.23",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2026-09-01",
+          "actual": "1381169.72",
+          "target": "1416000.00",
+          "variance": "-34830.28",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2026-09-01",
+          "actual": "2068622.45",
+          "target": "2162000.00",
+          "variance": "-93377.55",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        }
+      ],
+      "achieved": 7,
+      "missed": 3,
+      "not_evaluated": 0,
+      "misses": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2026-09-01",
+          "actual": "21001404.24",
+          "target": "20787000.00",
+          "variance": "214404.24",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2026-09-01",
+          "actual": "6424889.62",
+          "target": "6394000.00",
+          "variance": "30889.62",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2026-09-01",
+          "actual": "1635278.81",
+          "target": "1632000.00",
+          "variance": "3278.81",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ]
+    },
+    "M17": null,
+    "M18": null,
+    "M21": null
+  },
+  "2026-07-01": {
+    "M01": null,
+    "M05": {
+      "title": "Monthly attrition target checks (M04)",
+      "metric": "M04",
+      "kind": "target",
+      "scope": "Monthly exits / opening headcount; not an M05 target. Protected counts stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-07-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M04_POPULATION_BELOW_TEN",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 5,
+      "missed": 0,
+      "not_evaluated": 5,
+      "misses": []
+    },
+    "M13": {
+      "title": "Department target performance",
+      "metric": "M13",
+      "kind": "target",
+      "scope": "Native department targets; D00 has no target. Protected actuals stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-07-01",
+          "actual": "94.73829963998892273608418721",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "93.43354430379746835443037975",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-07-01",
+          "actual": "95.16415261756876663708961846",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "96.76840215439856373429084381",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "94.07467532467532467532467532",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "95.52117263843648208469055375",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "88.97435897435897435897435897",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "80.86956521739130434782608696",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "91.97324414715719063545150502",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": "94.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "COMPLEMENT_ATTENDANCE_COORDINATE_FIXED",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 5,
+      "missed": 4,
+      "not_evaluated": 1,
+      "misses": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "93.43354430379746835443037975",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "88.97435897435897435897435897",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "80.86956521739130434782608696",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "91.97324414715719063545150502",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ]
+    },
+    "M22": {
+      "title": "Department target performance",
+      "metric": "M22",
+      "kind": "target",
+      "scope": "Supplied sample task feed only; D10 has no applicable target or task team.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2026-07-01",
+          "actual": "88.87096774193548387096774194",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "79.02439024390243902439024390",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2026-07-01",
+          "actual": "89.83957219251336898395721925",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "77.47252747252747252747252747",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "82.29166666666666666666666667",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "92.07920792079207920792079208",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "88.57142857142857142857142857",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "90.90909090909090909090909091",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "75.55555555555555555555555556",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2026-07-01",
+          "actual": null,
+          "target": null,
+          "status": "NO_TARGET",
+          "reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+          "target_reason": "SOURCE_TARGET_NOT_CONFIGURED"
+        }
+      ],
+      "achieved": 6,
+      "missed": 3,
+      "not_evaluated": 1,
+      "misses": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "79.02439024390243902439024390",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "77.47252747252747252747252747",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "75.55555555555555555555555556",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ]
+    },
+    "M09": {
+      "title": "Department budget performance",
+      "metric": "M09",
+      "kind": "budget",
+      "scope": "10 authorized reporting groups; Other departments pools D00 + D10. Budget baseline, not kpi_targets.",
+      "rows": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2026-07-01",
+          "actual": "20291892.09",
+          "target": "20789000.00",
+          "variance": "-497107.91",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "2824355.90",
+          "target": "2803000.00",
+          "variance": "21355.90",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2026-07-01",
+          "actual": "6189922.79",
+          "target": "6191000.00",
+          "variance": "-1077.21",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "6253053.01",
+          "target": "6121000.00",
+          "variance": "132053.01",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "2263324.58",
+          "target": "2189000.00",
+          "variance": "74324.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "4235823.76",
+          "target": "4233000.00",
+          "variance": "2823.76",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2026-07-01",
+          "actual": "1414739.66",
+          "target": "1435000.00",
+          "variance": "-20260.34",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-7",
+          "label": "Finance & Accounts",
+          "month": "2026-07-01",
+          "actual": "2274268.00",
+          "target": "2288000.00",
+          "variance": "-13732.00",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "1380382.19",
+          "target": "1355000.00",
+          "variance": "25382.19",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2026-07-01",
+          "actual": "1852275.28",
+          "target": "1969000.00",
+          "variance": "-116724.72",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        }
+      ],
+      "achieved": 5,
+      "missed": 5,
+      "not_evaluated": 0,
+      "misses": [
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2026-07-01",
+          "actual": "2824355.90",
+          "target": "2803000.00",
+          "variance": "21355.90",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2026-07-01",
+          "actual": "6253053.01",
+          "target": "6121000.00",
+          "variance": "132053.01",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2026-07-01",
+          "actual": "2263324.58",
+          "target": "2189000.00",
+          "variance": "74324.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2026-07-01",
+          "actual": "4235823.76",
+          "target": "4233000.00",
+          "variance": "2823.76",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2026-07-01",
+          "actual": "1380382.19",
+          "target": "1355000.00",
+          "variance": "25382.19",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ]
+    },
+    "M17": null,
+    "M18": null,
+    "M21": null
+  },
+  "2025-04-01": {
+    "M01": null,
+    "M05": {
+      "title": "Monthly attrition target checks (M04)",
+      "metric": "M04",
+      "kind": "target",
+      "scope": "Monthly exits / opening headcount; not an M05 target. Protected counts stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2025-04-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2025-04-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M03_COUNT_RECONSTRUCTION",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "0",
+          "target": "1.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": "1.0000",
+          "status": "NOT_EVALUATED",
+          "reason": "M04_POPULATION_BELOW_TEN",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 5,
+      "missed": 0,
+      "not_evaluated": 5,
+      "misses": []
+    },
+    "M13": {
+      "title": "Department target performance",
+      "metric": "M13",
+      "kind": "target",
+      "scope": "Native department targets; D00 has no target. Protected actuals stay unevaluated.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2025-04-01",
+          "actual": "95.08741258741258741258741259",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "95.20123839009287925696594427",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "93.10520939734422880490296221",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "93.52708058124174372523117569",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2025-04-01",
+          "actual": "95.500",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2025-04-01",
+          "actual": "95.97826086956521739130434783",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "90.89285714285714285714285714",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2025-04-01",
+          "actual": "95.80645161290322580645161290",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "91.16279069767441860465116279",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2025-04-01",
+          "actual": "96.875",
+          "target": "94.0000",
+          "status": "GREEN",
+          "reason": "JOINT_INTEGER_ATTENDANCE_WITNESSES",
+          "target_reason": "CONFIGURED"
+        }
+      ],
+      "achieved": 6,
+      "missed": 4,
+      "not_evaluated": 0,
+      "misses": [
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "93.10520939734422880490296221",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "93.52708058124174372523117569",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "90.89285714285714285714285714",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "91.16279069767441860465116279",
+          "target": "94.0000",
+          "status": "RED",
+          "reason": "AVAILABLE",
+          "target_reason": "CONFIGURED"
+        }
+      ]
+    },
+    "M22": {
+      "title": "Department target performance",
+      "metric": "M22",
+      "kind": "target",
+      "scope": "Supplied sample task feed only; D10 has no applicable target or task team.",
+      "rows": [
+        {
+          "id": "D01",
+          "label": "Engineering",
+          "month": "2025-04-01",
+          "actual": "90.32258064516129032258064516",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D03",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "88.17204301075268817204301075",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "77.77777777777777777777777778",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D09",
+          "label": "Operations & IT",
+          "month": "2025-04-01",
+          "actual": "80.32786885245901639344262295",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D02",
+          "label": "Product & Design",
+          "month": "2025-04-01",
+          "actual": "91.48936170212765957446808511",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D08",
+          "label": "Finance & Accounts",
+          "month": "2025-04-01",
+          "actual": "86.66666666666666666666666667",
+          "target": "80.0000",
+          "status": "GREEN",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "77.27272727272727272727272727",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D10",
+          "label": "Legal & Compliance",
+          "month": "2025-04-01",
+          "actual": null,
+          "target": null,
+          "status": "NO_TARGET",
+          "reason": "NO_APPLICABLE_TEAM_OR_SPRINT",
+          "target_reason": "SOURCE_TARGET_NOT_CONFIGURED"
+        }
+      ],
+      "achieved": 5,
+      "missed": 4,
+      "not_evaluated": 1,
+      "misses": [
+        {
+          "id": "D06",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D04",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "77.77777777777777777777777778",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D07",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "75.86206896551724137931034483",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        },
+        {
+          "id": "D05",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "77.27272727272727272727272727",
+          "target": "80.0000",
+          "status": "RED",
+          "reason": "AVAILABLE_SAMPLE_FEED",
+          "target_reason": "CONFIGURED"
+        }
+      ]
+    },
+    "M09": {
+      "title": "Department budget performance",
+      "metric": "M09",
+      "kind": "budget",
+      "scope": "10 authorized reporting groups; Other departments pools D00 + D10. Budget baseline, not kpi_targets.",
+      "rows": [
+        {
+          "id": "group-0",
+          "label": "Engineering",
+          "month": "2025-04-01",
+          "actual": "21428108.75",
+          "target": "23340000.00",
+          "variance": "-1911891.25",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-1",
+          "label": "Customer Support",
+          "month": "2025-04-01",
+          "actual": "3070909.23",
+          "target": "3191000.00",
+          "variance": "-120090.77",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-2",
+          "label": "Data & AI",
+          "month": "2025-04-01",
+          "actual": "7461816.00",
+          "target": "7562000.00",
+          "variance": "-100184.00",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "5885879.82",
+          "target": "5481000.00",
+          "variance": "404879.82",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-4",
+          "label": "Operations & IT",
+          "month": "2025-04-01",
+          "actual": "2751496.90",
+          "target": "2887000.00",
+          "variance": "-135503.10",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-5",
+          "label": "Product & Design",
+          "month": "2025-04-01",
+          "actual": "4823692.67",
+          "target": "5285000.00",
+          "variance": "-461307.33",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-6",
+          "label": "Human Resources",
+          "month": "2025-04-01",
+          "actual": "1652543.06",
+          "target": "1655000.00",
+          "variance": "-2456.94",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-7",
+          "label": "Finance & Accounts",
+          "month": "2025-04-01",
+          "actual": "2620991.39",
+          "target": "2753000.00",
+          "variance": "-132008.61",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-8",
+          "label": "Marketing",
+          "month": "2025-04-01",
+          "actual": "1669788.68",
+          "target": "1762000.00",
+          "variance": "-92211.32",
+          "reason": "UNDERSPEND",
+          "status": "GREEN"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2025-04-01",
+          "actual": "1998165.58",
+          "target": "1952000.00",
+          "variance": "46165.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ],
+      "achieved": 8,
+      "missed": 2,
+      "not_evaluated": 0,
+      "misses": [
+        {
+          "id": "group-3",
+          "label": "Sales",
+          "month": "2025-04-01",
+          "actual": "5885879.82",
+          "target": "5481000.00",
+          "variance": "404879.82",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        },
+        {
+          "id": "group-9",
+          "label": "Other departments",
+          "month": "2025-04-01",
+          "actual": "1998165.58",
+          "target": "1952000.00",
+          "variance": "46165.58",
+          "reason": "OVERSPEND",
+          "status": "RED"
+        }
+      ]
+    },
+    "M17": null,
+    "M18": null,
+    "M21": null
+  }
+}

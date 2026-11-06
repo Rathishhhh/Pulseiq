@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "branch": "task-15-executive-company-health-scorecard",
+  "changed_preexisting": [
+    "README.md",
+    "app.py"
+  ],
+  "tracked_files_checked": 426,
+  "old_private_files_preserved": 99,
+  "old_disclosure_rows_preserved": 5030,
+  "note": "PQ-10 current extension refreshed for new source generation; original bytes retained in ignored PQ-15 logs.",
+  "git_status": [
+    " M README.md",
+    " M app.py",
+    "?? assets/scorecard.css",
+    "?? docs/evidence/pq15/",
+    "?? docs/pq15_acceptance_plan.md",
+    "?? docs/pq15_executive_scorecard.md",
+    "?? pages/12_Executive_scorecard.py",
+    "?? scripts/capture_pq15.py",
+    "?? scripts/verify_pq15.py",
+    "?? src/scorecard_metrics.py",
+    "?? src/scorecard_reporting.py",
+    "?? src/scorecard_ui.py",
+    "?? tests/test_scorecard.py"
+  ]
+}

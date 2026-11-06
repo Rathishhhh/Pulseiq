@@ -1,0 +1,62 @@
+{
+  "light": {
+    "executive_2025-04-01_a4.pdf": {
+      "status": "PASS",
+      "pages": 1,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "all_eight_ids_statuses_and_period": true,
+      "text_inside_printable_margins": true,
+      "status_font_min_pt": 8.25,
+      "readers": [
+        "pypdf",
+        "PyMuPDF"
+      ],
+      "grayscale_proof": "docs\\evidence\\pq15\\correction\\light\\executive_2025-04-01_a4_grayscale.png"
+    },
+    "executive_2026-07-01_a4.pdf": {
+      "status": "PASS",
+      "pages": 1,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "all_eight_ids_statuses_and_period": true,
+      "text_inside_printable_margins": true,
+      "status_font_min_pt": 8.25,
+      "readers": [
+        "pypdf",
+        "PyMuPDF"
+      ],
+      "grayscale_proof": "docs\\evidence\\pq15\\correction\\light\\executive_2026-07-01_a4_grayscale.png"
+    },
+    "executive_a4.pdf": {
+      "status": "PASS",
+      "pages": 1,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "all_eight_ids_statuses_and_period": true,
+      "text_inside_printable_margins": true,
+      "status_font_min_pt": 8.25,
+      "readers": [
+        "pypdf",
+        "PyMuPDF"
+      ],
+      "grayscale_proof": "docs\\evidence\\pq15\\correction\\light\\executive_a4_grayscale.png"
+    }
+  },
+  "dark": {
+    "executive_a4.pdf": {
+      "status": "PASS",
+      "pages": 1,
+      "width_pt": 841.91998,
+      "height_pt": 594.95996,
+      "all_eight_ids_statuses_and_period": true,
+      "text_inside_printable_margins": true,
+      "status_font_min_pt": 8.25,
+      "readers": [
+        "pypdf",
+        "PyMuPDF"
+      ],
+      "grayscale_proof": "docs\\evidence\\pq15\\correction\\dark\\executive_a4_grayscale.png"
+    }
+  }
+}
