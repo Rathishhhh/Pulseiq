@@ -80,7 +80,7 @@ The displayed department-period denominators sum to **480**, while the company d
 | `scripts/verify_pq09.py` | Independently check monthly and selected-period numerators, denominators and ratios |
 | `scripts/capture_pq09.py` | Assert ten rates at desktop/phone widths, metric-basis labels and the monthly M10 values table |
 | `README.md` | Change only the PQ-09 description to reflect the official grain and narrowed added safeguard |
-| `docs/pq09_payroll_cost.md` | Correct policy provenance, document seven financial counterexamples and current acceptance |
+| `phase-2/docs/task-documentation/pq09_payroll_cost.md` | Correct policy provenance, document seven financial counterexamples and current acceptance |
 | `docs/evidence/pq09/m10_policy/payroll_desktop.png` | New actual 1440px dashboard screenshot |
 | `docs/evidence/pq09/m10_policy/payroll_mobile.png` | New actual 390px dashboard screenshot |
 | `docs/evidence/pq09/m10_policy/payroll_department_month.png` | New filtered view with monthly M10 and exact values |
@@ -250,9 +250,9 @@ Initial pre-unlock tests: **23 passed**, exit 0. A subsequent run overlapped the
 
 Actual Edge/Playwright acceptance passed on the final source at **1440px desktop** and **390px mobile**: four verified KPI cards; three charts with checked trace values, exact hover text and labels; department/month and empty filters; exactly three findings; exact reference status; accessible supporting tables; stacked mobile KPI cards; no clipped KPI values, numerical-label collisions or horizontal page overflow; **zero browser console errors or JavaScript exceptions**. Earlier dashboards also rendered successfully: workforce **6 charts**, attendance **8**, attrition **7** and productivity **6**. No screenshots from earlier tasks were overwritten.
 
-- [Desktop overview](evidence/pq09/payroll_desktop.png)
-- [Mobile overview](evidence/pq09/payroll_mobile.png)
-- [Customer Support, April 2025, with exact values and explicit restrictions](evidence/pq09/payroll_department_month.png)
+- [Desktop overview](../../../docs/evidence/pq09/payroll_desktop.png)
+- [Mobile overview](../../../docs/evidence/pq09/payroll_mobile.png)
+- [Customer Support, April 2025, with exact values and explicit restrictions](../../../docs/evidence/pq09/payroll_department_month.png)
 
 The browser checks use the real application navigation, including the mobile sidebar. Forced direct subpage reloads in this installed Streamlit version first probe nonexistent page-prefixed health/config URLs, producing nonfatal 404 console diagnostics before falling back to the root. That framework behavior was diagnosed rather than filtered out; the normal launcher/navigation workflow passes with error capture enabled. Mobile label collisions discovered during acceptance were corrected by labelling first/peak/latest trend observations while retaining all exact values in hover text and tables. A wholly restricted cost-per-employee panel hides its empty numeric axes.
 
@@ -307,7 +307,7 @@ Recommended source-only staging scope, after manual review:
 | `tests/test_payroll.py` | New: 30 calculation, privacy, source, authentication, launcher and UI tests |
 | `scripts/verify_pq09.py` | New: reproducible independent CSV/SQL/governed/reference verification |
 | `scripts/capture_pq09.py` | New: actual browser/filter/mobile/previous-page acceptance and screenshots |
-| `docs/pq09_payroll_cost.md` | New: methodology, financial evidence, coverage and limitations |
+| `phase-2/docs/task-documentation/pq09_payroll_cost.md` | New: methodology, financial evidence, coverage and limitations |
 | `docs/evidence/pq09/payroll_desktop.png` | New: actual 1440px dashboard |
 | `docs/evidence/pq09/payroll_mobile.png` | New: actual 390px dashboard |
 | `docs/evidence/pq09/payroll_department_month.png` | New: scoped exact-value and restriction evidence |
@@ -328,7 +328,7 @@ The earlier staging list describes the original PQ-09 implementation. This corre
 | `tests/test_payroll.py` | Add controlled history, pooling, complement, replay, reconciliation and rendering regression coverage; update four-chart acceptance |
 | `scripts/verify_pq09.py` | Independently reconcile role history and money; reuse the existing signed reference without reopening or rewriting the answer key |
 | `scripts/capture_pq09.py` | Check four charts, role values/tables, filters, phone layout and legend/bar overlap |
-| `docs/pq09_payroll_cost.md` | Record individual root causes, implementation, changed availability, evidence and limits |
+| `phase-2/docs/task-documentation/pq09_payroll_cost.md` | Record individual root causes, implementation, changed availability, evidence and limits |
 | `docs/evidence/pq09/corrections/payroll_desktop.png` | New actual 1440px dashboard capture |
 | `docs/evidence/pq09/corrections/payroll_mobile.png` | New actual 390px dashboard capture |
 | `docs/evidence/pq09/corrections/payroll_department_month.png` | New filtered dashboard and exact role/department table capture |

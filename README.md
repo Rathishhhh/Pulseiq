@@ -2,7 +2,81 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-15 (updated November 7, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, and the eight-KPI executive company-health scorecard. This README describes reported implementation and acceptance evidence; it is not evidence of a Git merge or production launch.
+**Project scope documented here: PQ-01 through PQ-15 (documentation reorganized November 11, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, and the eight-KPI executive company-health scorecard. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
+
+## Phase navigation
+
+| Phase | Tasks | Focus | Documentation |
+| --- | --- | --- | --- |
+| Phase 1 | PQ-01–PQ-05 | Data Foundations & Workforce Analytics | [Technical review guide](phase-1/README.md) |
+| Phase 2 | PQ-06–PQ-10 | People, Productivity & Cost Analytics | [Technical review guide](phase-2/README.md) |
+| Phase 3 | PQ-11–PQ-15 | Finance, Intelligence & Executive Analytics | [Technical review guide](phase-3/README.md) |
+| Phase 4 | PQ-16–PQ-20 | Go-Live and Final Submission | Upcoming; not implemented |
+
+Each phase guide maps its five official tasks to source, SQL, tests, decisions, limitations and evidence for the Aura Workforce Technical Review Team. Phase directories contain documentation and supporting evidence. Shared operational code remains at the repository root and the complete platform runs as **one integrated Streamlit application**. [The restructuring report](docs/repository-restructuring/REPORT.md) records safe moves, deliberately retained paths, preservation checks and actual validation for this change.
+
+## Purpose and business problems
+
+PulseIQ brings workforce, delivery and finance exports into a traceable internal analytics workflow. It was developed to answer management questions that otherwise require joining separate spreadsheets: how staffing changes, where attendance and delivery signals need investigation, how payroll compares with budget, what drives profitability and receivables, and which historical AI signals merit human review.
+
+Its engineering purpose is equally important: retain source evidence, apply consistent metric definitions, expose genuine data-quality limitations and prevent disclosure of individual employment or salary information through aggregates. The fictional dataset supports technical demonstration and evaluation; the repository does not establish measured commercial savings, causal business improvements or a live production service.
+
+## Integrated architecture and data flow
+
+```mermaid
+flowchart TD
+    Sources[Preserved CSV and Excel exports in 03_Data] --> ETL[Contracts, validation, quarantine and audit]
+    ETL --> Warehouse[DuckDB star schema and employee history]
+    Warehouse --> Quality[14 persistent source quality checks]
+    Quality --> Remediation[Source-evidenced private reporting generation]
+    Remediation --> Revalidation[Reporting quality checks and signed integrity receipts]
+    Revalidation --> Metrics[28 governed SQL metrics and dashboard queries]
+    Metrics --> Services[Authenticated fixed reporting services]
+    Services --> Privacy[Minimum groups, complementary and retained-history checks]
+    Privacy --> App[Integrated Streamlit and Plotly pages]
+    App --> Executive[Executive scorecard and A4 output]
+    ETL --> Evidence[Reconciliation, tests and verification evidence]
+    Metrics --> Evidence
+    App --> Evidence
+```
+
+[ETL](src/etl.py) retains raw, staging, quarantine and audit records; [warehouse construction](src/warehouse.py) supplies facts/dimensions without multiplying source grains. The [existing warehouse ER diagram](docs/pq02_star_schema.md) describes keys, employee SCD history and explained exceptions. [Quality evaluation](src/dq.py) persists original decisions. [Reporting remediation](src/reporting_remediation.py) creates a separate immutable generation with documented source-backed corrections, then [integrity sealing](src/reporting_integrity.py) and [reporting validation](src/reporting_quality.py) establish the private review boundary.
+
+[CompanyService and DisclosureLedger](src/company_reporting.py) authenticate fixed aggregate products; page-specific reporting adapters enforce applicable quality, freshness and disclosure rules. Streamlit pages consume those authorized products through metric/chart modules. Synthetic demonstration remains separate from Cleaned Company Data. The localhost launcher is the supported local review route; there is no claimed hosted deployment URL.
+
+## Technologies
+
+| Technology | Role | Repository reference |
+| --- | --- | --- |
+| Python 3.12+ | ETL, analytical services, verification and local launcher | [Runtime dependencies](requirements.txt) |
+| DuckDB and SQL | Warehouse, quality history, governed metrics and signed reporting stores | [Schema](src/warehouse_schema.py), [SQL](sql/) |
+| pandas and openpyxl | Tabular CSV/Excel handling and official workbook inspection | [Contracts](src/contracts.py), [ETL](src/etl.py) |
+| Streamlit and Plotly | Integrated interactive dashboards and responsive charts | [Application](app.py), [pages](pages/), [assets](assets/) |
+| SciPy | Solver-backed count/inference disclosure safeguards | [Privacy implementation](src/workforce_privacy.py) |
+| pytest and Streamlit AppTest | Calculation, adversarial-input, service and page-initialization checks | [Tests](tests/), [pytest configuration](pytest.ini) |
+| Playwright | Optional real-browser captures and interaction/export/print verification | [Development dependencies](requirements-dev.txt), [capture tools](scripts/) |
+
+Exact package pins are maintained in the requirements files. No external database server, cloud API key or personal owner credential is required for the documented local installation.
+
+## Metric governance, privacy and data quality
+
+The [official dictionary](03_Data/csv/metric_dictionary.csv) defines each metric's formula, grain, unit, population and minimum group size. [Catalog validation](src/metric_catalog.py) checks the workbook/CSV contract; [SQL views](sql/metrics/) implement M01–M28. Independent Python/Decimal verifiers and controlled tests check source arithmetic, joins and reconciliation. Rates use their governed components; unavailable inputs, zero denominators and unsupported periods are handled explicitly. [The Phase 1 governance guide](phase-1/README.md#pq-04-governed-metric-layer) links the audit and manual calculation evidence.
+
+The [14 original quality checks](sql/dq/) retain run/result/violation history. Original source failures and later corrected-reporting outcomes remain separate, with field-level correction evidence and source hashes. A correctly executed check can still produce `FAIL`, `NOT_EVALUATED` or a gate `BLOCK`. [The remediation record](docs/company_data_remediation.md) explains why later payroll reconciliation does not clear current-AI restrictions.
+
+Authenticated reporting exposes fixed aggregate products. Metric-specific minima, complementary suppression, retained repeated-query equations and salary/quantitative block proofs protect small or inferable groups. Signed generation manifests, source/code fingerprints, ledger integrity and the 24-hour reporting-verification window fail closed when validation is stale or changed. Restricted values are not reconstructed from other displayed totals. Synthetic demonstrations, historical predictions and current accepted feeds are labelled separately. Production SSO and centralized organizational roles are outside the implemented local review boundary.
+
+## Screenshots and review evidence
+
+| Review area | Versioned entry point | Interpretation |
+| --- | --- | --- |
+| Foundation, workforce and disclosure | [Phase 1 evidence map](phase-1/README.md), [workforce screenshot](phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png) | Includes original foundation receipts and manual metric checks. |
+| People, delivery, payroll and plans | [Phase 2 evidence map](phase-2/README.md), [budget acceptance](docs/evidence/pq10/acceptance/validation.json) | Read later corrections/policy alignment before older screenshots. |
+| Finance, department and AI review | [Phase 3 evidence map](phase-3/README.md), [AI acceptance](docs/evidence/pq14/acceptance.json) | Source limitations and unmatched forecast actuals remain visible. |
+| Latest documented executive runtime/print | [Runtime acceptance](docs/evidence/pq15/runtime/acceptance.json), [A4 PDF](docs/evidence/pq15/runtime/light/executive_a4.pdf) | Historical task receipts, separate from this documentation change. |
+| Repository restructuring | [Current report](docs/repository-restructuring/REPORT.md) | Actual link, preservation, regression and initialization results for this layout. |
+
+Most generated `data/logs/` output is ignored and local-only. Each phase guide distinguishes versioned artifacts from local reproduction paths; an external clone does not include the owner's private reporting databases, credentials or complete historical logs. Existing screenshots are references to captured runs, not evidence that current data freshness or production approval has been established.
 
 ```text
 Original CSV / Excel (preserved)
@@ -27,6 +101,7 @@ Original CSV / Excel (preserved)
 **Data and quality boundary:** The default **Cleaned Company Data** dashboards support internal review of validated, authorized aggregates; **Synthetic Demonstration** is separate. The project is **not production-certified**. Original source-quality history is retained (historical **BLOCK: 1 PASS / 13 FAIL**). An earlier corrected-reporting checkpoint was **BLOCK: 12 PASS / 1 FAIL / 1 NOT_EVALUATED**; its June finance discrepancy was subsequently corrected and payroll reconciled, while the **current AI-feed quality/freshness restriction remains**. See [remediation and limitations](docs/company_data_remediation.md), the dated historical notes below, and the individual task acceptance reports. Do not interpret a valid financial reconciliation as certification of the entire quality gate.
 
 ## Run locally
+
 Use Python **3.12 or newer** (the pinned privacy solver requires it). Project verification has used Python **3.13.5**. In PowerShell, from the repository root:
 
 ```powershell
@@ -36,16 +111,18 @@ py -3 -m venv .venv
 
 # Activate the environment and install the project dependencies.
 
-. .\\.venv\Scripts\Activate.ps1
+. .\.venv\Scripts\Activate.ps1
 
 python -m pip install --upgrade pip
 
 python -m pip install -r requirements.txt
 
-# Build the private reporting database and local owner credential.
-python -m src.reporting_remediation
+# Build private reporting data with the documented source-evidenced corrections.
+
+python -m src.reporting_remediation --pq06-corrections
 
 # Prepare the additive PQ-10 budget warehouse.
+
 python -m src.budget_warehouse
 
 # Start the localhost-only dashboard.
@@ -59,14 +136,44 @@ Open <http://127.0.0.1:8501>. Direct interpreter commands do not require PowerSh
 python -m src.local_dashboard --port 8511
 ```
 
-The remediation command builds a new private reporting database with ingestion, warehouse construction, original data-quality evaluation, source-evidenced corrections, reporting checks and reconciliation. It does **not** rewrite supplied sources or the original historical database. Refresh when verification becomes more than 24 hours old.
+The remediation command builds a new private reporting database with ingestion, warehouse construction, original data-quality evaluation, source-evidenced corrections, reporting checks and reconciliation. `--pq06-corrections` enables the documented paired-posting, attendance and leave corrections needed by the later analytical pages; the original unflagged entry point remains available for its earlier reporting scope. It does **not** rewrite supplied sources or the original historical database. Refresh when verification becomes more than 24 hours old.
+
+Activation is optional. If the Windows `py`/`python` aliases or PowerShell activation are unavailable, use an installed Python 3.12+ executable to create the environment, then call its interpreter directly:
+
+```powershell
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m src.reporting_remediation --pq06-corrections
+.venv\Scripts\python.exe -m src.budget_warehouse
+.venv\Scripts\python.exe -m src.local_dashboard
+```
+
+Configuration is local: [.streamlit/config.toml](.streamlit/config.toml) provides theme and localhost defaults; generated credentials, reporting generations and retained disclosure histories live under ignored `data/remediation/`. Keep these private and preserve existing history. Install [requirements-dev.txt](requirements-dev.txt) only when real-browser verification is needed. Use the repository root as the working directory so all source and evidence paths resolve.
+
+## ETL and warehouse review
+
+For ordinary dashboard use, the remediation command above runs ingestion and warehouse preparation in a new reporting generation. Reviewers who want to inspect the original foundation separately can select a **new disposable database path**, without overwriting the original warehouse:
+
+```powershell
+# Choose unused database/evidence names for each new audit.
+
+.venv\Scripts\python.exe -m src.etl --database data/foundation_review.duckdb --log-dir data/logs/foundation_review/etl
+.venv\Scripts\python.exe -m src.warehouse --database data/foundation_review.duckdb --evidence-dir data/logs/foundation_review/warehouse
+
+# Alternative coordinated ETL + warehouse + original quality gate:
+
+.venv\Scripts\python.exe -m src.pipeline --database data/coordinated_review.duckdb --evidence-dir data/logs/coordinated_review --batch-date 2026-09-30
+```
+
+The batch date declares the supplied historical prediction cohort; it does not make it current on the review date. The coordinated pipeline returns exit code **1** for a genuine quality `BLOCK`, and preserves the results. A nonzero quality-gate result must be distinguished from a Python execution failure. For analytical inspection, use DuckDB on an explicitly selected database and review the [warehouse schema](docs/pq02_star_schema.md); an original `dw` database does not grant permission to bypass authenticated dashboard release services. [The Phase 1 guide](phase-1/README.md) links standalone verifiers and repeatability tests.
 
 **Local access and privacy:** The local-owner launcher binds to `127.0.0.1`, rotates its private credential, and only permits automatic owner access from the local machine. Do **not** publish or reverse-proxy this launcher. External deployments require explicit authentication; production SSO and organizational approvals are **not implemented**. Private databases, credentials and retained disclosure histories live under ignored locations such as `data/remediation/`. Do not delete disclosure history to change suppression. Existing minimum-group-size and inference-disclosure rules apply to authorized aggregates; this README does not claim an unverified CEO/HR/manager role-permission matrix.
 
 ## External Reviewer — Local Installation and Access
+
 This repository is designed for a private GitHub review workflow, not a hosted public deployment. An authorized reviewer can install and run the project on their own computer without using the project owner's passwords, `.env` file, or previously generated local databases.
 
 ### Prerequisites
+
 - Windows 10 or 11 with PowerShell
 
 - Python 3.12 or newer (3.13.5 is the verified environment)
@@ -76,30 +183,36 @@ This repository is designed for a private GitHub review workflow, not a hosted p
 - A local clone of the private repository
 
 ### 1) Clone the repository
+
 ```powershell
 # Paste the HTTPS clone URL copied from GitHub's Code menu.
-git clone "PASTE_PRIVATE_REPOSITORY_URL_HERE"
+
+git clone "https://github.com/Rathishhhh/Pulseiq.git"
 # Enter the folder created by git clone.
-cd "YOUR_CLONED_REPOSITORY_FOLDER"
+
+cd Pulseiq
 ```
 
 ### 2) Create and activate a virtual environment
+
 ```powershell
 py -3 -m venv .venv
 
-. .\\.venv\Scripts\Activate.ps1
+. .\.venv\Scripts\Activate.ps1
 
 python -m pip install --upgrade pip
 ```
 
 ### 3) Install dependencies
+
 ```powershell
 python -m pip install -r requirements.txt
 ```
 
 ### 4) Initialize the local reporting database and credentials
+
 ```powershell
-python -m src.reporting_remediation
+python -m src.reporting_remediation --pq06-corrections
 ```
 
 This creates the private reporting database under `data/remediation/`, validates the source data, executes the existing data-quality checks, rebuilds the reporting warehouse, and generates the local-owner credential used by the localhost-only launcher. Then prepare PQ-10's additive budget tables before starting the dashboard:
@@ -111,6 +224,7 @@ python -m src.budget_warehouse
 The repository remains private; no credentials are committed.
 
 ### 5) Launch PulseIQ locally
+
 ```powershell
 python -m src.local_dashboard
 ```
@@ -122,6 +236,7 @@ python -m src.local_dashboard --port 8511
 ```
 
 ### 6) How local authentication works
+
 - The launcher binds only to `127.0.0.1`.
 
 - It creates a fresh local credential under `data/remediation/owner_token.txt` during `python -m src.reporting_remediation`.
@@ -133,13 +248,15 @@ python -m src.local_dashboard --port 8511
 - GitHub repository access is separate from local app access. A clone is not a centrally managed service login.
 
 ### 7) Refresh the reporting verification after 24 hours
+
 ```powershell
-python -m src.reporting_remediation
+python -m src.reporting_remediation --pq06-corrections
 ```
 
 This regenerates the private reporting data and reauthorizes the local reporting view. The refresh preserves the original data-quality gate and disclosure-history protections.
 
 ### 8) Restart or stop the app
+
 ```powershell
 # Stop the running Streamlit process in the terminal window with Ctrl+C.
 
@@ -149,6 +266,7 @@ python -m src.local_dashboard
 ```
 
 ### Troubleshooting
+
 - `python -m src.reporting_remediation` fails because data files are missing: make sure you cloned the full repository and that `03_Data/` and `data/` are present.
 
 - The browser says the app is unavailable: rerun `python -m src.reporting_remediation` and then start `python -m src.local_dashboard` again.
@@ -160,6 +278,7 @@ python -m src.local_dashboard
 - The project is not production-certified: historical source-quality issues and current AI-feed limitations remain documented. The formerly unresolved June finance discrepancy was corrected and reconciled in the later reporting generation.
 
 ### Known limitations
+
 - The repository remains private and is not intended for public deployment.
 
 - External authentication, SSO, and hosted reviewer access are not implemented.
@@ -169,6 +288,7 @@ python -m src.local_dashboard
 - The reporting layer requires a fresh local remediation/regeneration after the 24-hour verification window expires.
 
 ## What is implemented
+
 | Task | Result |
 | --- | --- |
 | **PQ-01** | 29 feeds ingested; official contracts and opt-in dictionary types checked. **62,770 incoming = 62,320 accepted + 450 quarantined**. Warnings lacking an official contract remain explicit. |
@@ -178,16 +298,17 @@ python -m src.local_dashboard
 | **PQ-05** | Interactive workforce dashboard with five CEO questions, KPIs, headcount trend, department/location/work-mode charts, filters, numerical findings, responsive layout and a supplementary hiring-to-exit ratio. |
 | **PQ-06** | Attendance and leave dashboard with KPI cards and eight visualizations; meaningful authorized company/department-month results, documented restrictions, desktop/mobile verification and privacy checks. |
 | **PQ-07** | Attrition dashboard with monthly/department exits and rates, historical tenure at exit, voluntary/other exit split, exactly three numerical findings, and a separate **“Predicted, not certain”** section with authorized **September 30, 2026 historical group-level** predicted-risk results. |
-| **PQ-08** | Team Productivity page: governed velocity, cycle time and on-time delivery; blocked, reopened and overdue work; team/sprint filters, three numerical findings and fair-comparison context across 16 teams and 38 sprints. See [definitions, two-team verification and desktop/mobile evidence](docs/pq08_team_productivity.md). |
-| **PQ-09** | Payroll Cost & Reconciliation: M07–M09 totals, M10 employer cost per employee, trends and department/role comparisons; official payroll reference reconciliation and salary-level privacy controls. See [PQ-09 report](docs/pq09_payroll_cost.md). |
-| **PQ-10** | Budget vs Actual & KPI Targets: original payroll budget against validated M09 employer cost, month/department variance, overspend rankings, four KPI families, privacy-aware scorecards, recommendations and a labelled hypothetical baseline. See [PQ-10 acceptance](docs/pq10_final_acceptance.md). |
-| **PQ-11** | Profit & Loss and Expenses: governed M16–M18, monthly P&L, category spending/change, top-10 vendors, three findings and hypotheses, independent source verification and desktop/mobile themes. **README financial headline tie-out is BLOCKED because the source workbook supplies no financial reference amounts.** See [PQ-11 methodology and acceptance](docs/pq11_profit_loss.md). |
-| **PQ-12** | Receivables & Cash Flow: fixed 30 September 2026 ageing, exact open statuses, M21 overdue reconciliation, verified settled-invoice payment speed, collections priorities and customer receipts versus identifiable company bank outflows. Client and cash-period controls have explicit scopes. See [methodology, verification and acceptance](docs/pq12_receivables_cash_flow.md). |
+| **PQ-08** | Team Productivity page: governed velocity, cycle time and on-time delivery; blocked, reopened and overdue work; team/sprint filters, three numerical findings and fair-comparison context across 16 teams and 38 sprints. See [definitions, two-team verification and desktop/mobile evidence](phase-2/docs/task-documentation/pq08_team_productivity.md). |
+| **PQ-09** | Payroll Cost & Reconciliation: M07–M09 totals, M10 employer cost per employee, trends and department/role comparisons; official payroll reference reconciliation and salary-level privacy controls. See [PQ-09 report](phase-2/docs/task-documentation/pq09_payroll_cost.md). |
+| **PQ-10** | Budget vs Actual & KPI Targets: original payroll budget against validated M09 employer cost, month/department variance, overspend rankings, four KPI families, privacy-aware scorecards, recommendations and a labelled hypothetical baseline. See [PQ-10 acceptance](phase-2/docs/task-documentation/pq10_final_acceptance.md). |
+| **PQ-11** | Profit & Loss and Expenses: governed M16–M18, monthly P&L, category spending/change, top-10 vendors, three findings and hypotheses, independent source verification and desktop/mobile themes. **README financial headline tie-out is BLOCKED because the source workbook supplies no financial reference amounts.** See [PQ-11 methodology and acceptance](phase-3/docs/task-documentation/pq11_profit_loss.md). |
+| **PQ-12** | Receivables & Cash Flow: fixed 30 September 2026 ageing, exact open statuses, M21 overdue reconciliation, verified settled-invoice payment speed, collections priorities and customer receipts versus identifiable company bank outflows. Client and cash-period controls have explicit scopes. See [methodology, verification and acceptance](phase-3/docs/task-documentation/pq12_receivables_cash_flow.md). |
 | **PQ-13** | Cross-Department Impact: verified department-month comparisons of headcount, payroll, attendance, leave and attrition with privacy safeguards and reference reconciliation. See [PQ-13 report](docs/pq13_cross_department.md). |
-| **PQ-14** | AI Signals: historical anomaly exposure and supplied forecasts with visibly labelled uncertainty; future forecast accuracy remains `AWAITING_ACTUAL`. See [PQ-14 report](docs/pq14_ai_signals.md). |
+| **PQ-14** | AI Signals: historical anomaly exposure and supplied forecasts with visibly labelled uncertainty; future forecast accuracy remains `AWAITING_ACTUAL`. See [PQ-14 report](phase-3/docs/task-documentation/pq14_ai_signals.md). |
 | **PQ-15** | Executive Company Health: eight governed KPIs with Value, Target/availability, Trend, department achievement or factual status, and Explore links; supporting department-target and payroll-budget exceptions; month selection and one-page A4 landscape printing. **47 PASS / 3 PARTIAL** reported; not production-certified. See [latest correction](docs/pq15_final_correction.md). |
 
 ### PQ-05 — Workforce dashboard
+
 **Default company scope:** January–September 2026, ending September 30, 2026. Verified reporting figures: **441 employees** at period end, **398** at opening, **80 hires**, **37 exits**, and **+43 employees (+10.8%)** growth. Results are calculated for the selected scope, not hardcoded.
 
 | CEO question | Default company answer |
@@ -198,16 +319,18 @@ python -m src.local_dashboard
 | Location mix | Tier 1 **404**, Tier 2 **26**, Tier 3 **11**. |
 | Work mode | Hybrid **199**, Onsite **145**, Remote **97**. |
 
-Date and department filters govern the selected scopes. Unsupported small or inferable counts are not estimated. See [PQ-05 methodology and screenshots](docs/pq05_workforce_dashboard.md).
+Date and department filters govern the selected scopes. Unsupported small or inferable counts are not estimated. See [PQ-05 methodology and screenshots](phase-1/docs/task-documentation/pq05_workforce_dashboard.md).
 
 ### Phase 1 mini challenge — Hiring-to-Exit Ratio
+
 The supplementary **Hiring-to-Exit Ratio** is **M02 hires ÷ M03 exits** for the same selected months, departments and governed population. It is a **custom metric**, not a modification of the 28 official views, and is implemented in [`sql/custom/hiring_to_exit_ratio.sql`](sql/custom/hiring_to_exit_ratio.sql) as `reporting_custom.hiring_to_exit_ratio`.
 
 Aggregate scopes use **sum of hires ÷ sum of exits** (not the average of monthly ratios). If exits are zero, the result is **Not defined**. Both input counts must pass privacy restrictions, including complementary and retained disclosure checks. For January–September 2026, all departments: **80 ÷ 37 = 2.162162…**, displayed as **2.16 hires per exit**. This is a verified calculation, not an assertion of project-owner sign-off.
 
-Evidence: [KPI](docs/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png) · [Full dashboard](docs/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png).
+Evidence: [KPI](phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png) · [Full dashboard](phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png).
 
 ### PQ-06 — Attendance and leave analytics
+
 The attendance/leave dashboard separates observed attendance, lateness, overtime and approved leave metrics, using governed inputs and existing disclosure protection. The previously verified **January–September 2026** company-level scope showed:
 
 - **93.9104% attendance rate**.
@@ -221,6 +344,7 @@ Where broader sensitive rates were not authorized, the dashboard supplied explic
 PQ-06 was reviewed with focused tests, independent SQL reconciliation, and desktop/mobile browser checks before being merged. The finance issue described in that historical checkpoint was later corrected for PQ-09; the current AI-feed restriction persists.
 
 ### PQ-07 — Attrition analytics
+
 **Default verified actual-attrition scope:** October 2025–September 2026, all departments (distinct from PQ-05's January–September default).
 
 | Actual attrition indicator | Verified result |
@@ -254,11 +378,11 @@ All ten represented departments meet the M27 **minimum group size of 10**, but c
 
 PQ-07's last reported checks passed **90/90 focused tests**, **1/1 presentation AppTest**, and **154 independent numerical comparisons without mismatch**. Desktop (1440px), mobile (390px), and local-owner browser checks reported seven functioning charts and no browser errors. At the time of PQ-07's own acceptance, the previous **1,041-test full regression** was **not rerun after that task's historical-risk correction**. A later **1,172-test full regression** was reported in the PQ-10 acceptance audit; those results belong to that later checkpoint.
 
-Evidence: [PQ-07 methodology and verification](docs/pq07_attrition.md) · [Desktop dashboard](docs/screenshots/pq07_historical_20261027/attrition_desktop.png) · [Mobile dashboard](docs/screenshots/pq07_historical_20261027/attrition_mobile.png).
+Evidence: [PQ-07 methodology and verification](phase-2/docs/task-documentation/pq07_attrition.md) · [Desktop dashboard](phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png) · [Mobile dashboard](phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png).
 
 ### PQ-08 — Team productivity analytics
 
-The Team Productivity page uses governed definitions for velocity, cycle time and on-time delivery, with blocked, reopened and overdue work across **16 teams and 38 sprints**. Team/sprint selectors, three numeric findings and fair-comparison context support management review; the reported acceptance includes independent two-team verification and desktop/mobile evidence. See [PQ-08 methodology and evidence](docs/pq08_team_productivity.md). A supplied sample task feed must not be represented as a live, current team system.
+The Team Productivity page uses governed definitions for velocity, cycle time and on-time delivery, with blocked, reopened and overdue work across **16 teams and 38 sprints**. Team/sprint selectors, three numeric findings and fair-comparison context support management review; the reported acceptance includes independent two-team verification and desktop/mobile evidence. See [PQ-08 methodology and evidence](phase-2/docs/task-documentation/pq08_team_productivity.md). A supplied sample task feed must not be represented as a live, current team system.
 
 ### PQ-09 — Payroll cost and reconciliation
 
@@ -266,7 +390,7 @@ The authenticated **Cleaned Company Data** payroll page uses governed **M07–M0
 
 For **January–September 2026**, validated employer cost is **INR 454,911,413.80**. All **54** monthly monetary comparisons match the authorized PQ-09 reference, whose scope does not include department reference totals. Department totals are independently source-verified. All **18 payroll months** reconcile to the ledger in the corrected reporting generation, including the source-backed June correction. Older documentation describing an unresolved June difference is historical, not the current PQ-09/PQ-10 reconciliation result.
 
-Privacy safeguards preserve the official five-employee minimum where applicable, additional individual-payroll protections, fixed monetary blocks, complementary role pools, authentication and retained signed disclosure history. No individual salary route or production certification is claimed. See [PQ-09 definitions, reconciliation and acceptance](docs/pq09_payroll_cost.md).
+Privacy safeguards preserve the official five-employee minimum where applicable, additional individual-payroll protections, fixed monetary blocks, complementary role pools, authentication and retained signed disclosure history. No individual salary route or production certification is claimed. See [PQ-09 definitions, reconciliation and acceptance](phase-2/docs/task-documentation/pq09_payroll_cost.md).
 
 ### PQ-10 — Budget vs actual and KPI targets
 
@@ -306,14 +430,15 @@ Across **360** department-month-KPI observations, the final classifications are 
 
 **Reported final PQ-10 acceptance:** **112 targeted/privacy tests passed**; **1,172 complete pytest tests passed** (0 failed, errored or skipped); **5,055 independent comparisons** produced **zero mismatches**; browser testing passed at **1440px desktop** and **390px mobile** with no browser errors; screenshot visual inspection and `git diff --check` passed. A separate manual desktop screenshot review also found all major dashboard sections populated and readable. These are reported verification results, not a claim of independent code execution by the README editor.
 
-The audit and screenshots support reported reporting completeness while retaining genuine limitations: privacy-protected results, missing task targets/appropriate feed, no approved budget revision history, and an **unrelated AI-feed quality BLOCK**. Evidence and details: [final acceptance report](docs/pq10_final_acceptance.md), [36-row case audit](docs/evidence/pq10/acceptance/noncomparable_36.csv), [task methodology](docs/pq10_budget_vs_actual.md) and [verification evidence](docs/evidence/pq10/verification.json). Signed verification artifacts were refreshed while earlier generations were preserved.
+The audit and screenshots support reported reporting completeness while retaining genuine limitations: privacy-protected results, missing task targets/appropriate feed, no approved budget revision history, and an **unrelated AI-feed quality BLOCK**. Evidence and details: [final acceptance report](phase-2/docs/task-documentation/pq10_final_acceptance.md), [36-row case audit](docs/evidence/pq10/acceptance/noncomparable_36.csv), [task methodology](phase-2/docs/task-documentation/pq10_budget_vs_actual.md) and [verification evidence](docs/evidence/pq10/verification.json). Signed verification artifacts were refreshed while earlier generations were preserved.
 
 **PQ-10 local preparation:**
 
 ```powershell
 # From the repository root, with dependencies already installed:
-.\\.venv\Scripts\python.exe -m src.budget_warehouse
-.\\.venv\Scripts\python.exe -m src.local_dashboard --port 8529 --reuse-credential
+
+.\.venv\Scripts\python.exe -m src.budget_warehouse
+.\.venv\Scripts\python.exe -m src.local_dashboard --port 8529 --reuse-credential
 ```
 
 Use an available port if `8529` is occupied, or open an already-running authorized dashboard instance. Do not expose the local-owner launcher publicly. Original inputs, prior signed generations and owner credentials are preserved by the reported additive budget-warehouse workflow.
@@ -330,15 +455,17 @@ PQ-11 launch and verification, using the existing private owner workflow:
 
 ```powershell
 # Only refresh when evidence is stale; preserve existing generations/history.
+
 .venv\Scripts\python.exe -m src.reporting_remediation --pq06-corrections
 .venv\Scripts\python.exe -m src.budget_warehouse
 .venv\Scripts\python.exe -m src.local_dashboard --port 8531 --reuse-credential
 # In another terminal:
+
 .venv\Scripts\python.exe scripts/verify_pq11.py
 .venv\Scripts\python.exe -u scripts/capture_pq11.py
 ```
 
-Definitions, source audit, test counts, three findings, three hypotheses, preservation, beginner explanation and final checklist: [PQ-11 report](docs/pq11_profit_loss.md). Screenshots: [desktop](docs/evidence/pq11/profit_loss_desktop.png), [phone](docs/evidence/pq11/profit_loss_mobile.png), [dark](docs/evidence/pq11/dark/profit_loss_desktop.png). At the **PQ-11 checkpoint**, PQ-12–PQ-15 had not yet been implemented; those subsequent tasks are documented below.
+Definitions, source audit, test counts, three findings, three hypotheses, preservation, beginner explanation and final checklist: [PQ-11 report](phase-3/docs/task-documentation/pq11_profit_loss.md). Screenshots: [desktop](docs/evidence/pq11/profit_loss_desktop.png), [phone](docs/evidence/pq11/profit_loss_mobile.png), [dark](docs/evidence/pq11/dark/profit_loss_desktop.png). At the **PQ-11 checkpoint**, PQ-12–PQ-15 had not yet been implemented; those subsequent tasks are documented below.
 
 ### PQ-13 — Cross-department impact
 
@@ -382,20 +509,23 @@ optional task fields reflect original CSV records that include 20 validly
 quarantined tasks. No application formulas or privacy rules changed in the audit.
 See the report for exact chronology, screenshots and
 preservation of 329 existing tracked files, 90 private artifacts and all prior
-signed disclosure rows. Changes remain uncommitted on
-`task-13-cross-department-impact-view`.
+signed disclosure rows. The original handoff recorded uncommitted work on
+`task-13-cross-department-impact-view`; that describes its historical checkpoint, not the current restructuring branch.
 
 ## Verification
-```powershell
-.\\.venv\Scripts\python.exe -m pytest -q
 
-.\\.venv\Scripts\python.exe -m pip check
+**Current restructuring verification — November 11, 2026:** the full suite executed **1,428 tests: 1,323 passed, 1 failed, 104 errors, 0 skipped**. Every unsuccessful case reports `STALE_REPORTING_VERIFICATION` against the retained signed company state; its 24-hour gate was not bypassed. All 12 real application pages initialized without exceptions in unauthenticated states. Authenticated business rendering remains withheld until authorized reporting preparation is fresh. See the [current verification report](docs/repository-restructuring/REPORT.md) for links, preservation, exact test nodes and readiness; the passing task checkpoints below are historical.
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+
+.\.venv\Scripts\python.exe -m pip check
 
 # Optional browser evidence, with local dashboard running:
 
-.\\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 
-.\\.venv\Scripts\python.exe scripts/capture_company_dashboard.py
+.\.venv\Scripts\python.exe scripts/capture_company_dashboard.py
 ```
 
 **Reported verification checkpoints (not all from the same code revision):**
@@ -407,16 +537,17 @@ signed disclosure rows. Changes remain uncommitted on
 - PQ-06: final reported **1,020 tests passed** with 2,191 independent SQL comparisons, plus browser/privacy verification.
 
 - PQ-07 initial implementation: **1,041-test full regression passed** with 141 initial SQL checks; final targeted historical-prediction correction: **90 focused tests, one presentation test, and 154 numerical comparisons passed**; no full regression was rerun at that PQ-07 checkpoint.
-- PQ-08: team productivity verification and visual evidence described in the [PQ-08 methodology](docs/pq08_team_productivity.md); a full-suite count was not provided in this README source.
+- PQ-08: team productivity verification and visual evidence described in the [PQ-08 methodology](phase-2/docs/task-documentation/pq08_team_productivity.md); a full-suite count was not provided in this README source.
 - PQ-09: **54** official monthly monetary comparisons matched; the full corrected reporting generation reconciled **18 payroll months**.
-- **PQ-10 final acceptance (October 30, 2026): 112 targeted tests passed, 1,172 full pytest tests passed, 5,055 independent comparisons with zero mismatches; 1440px desktop and 390px mobile browser passes, plus preservation and Git whitespace checks.** See [final acceptance report](docs/pq10_final_acceptance.md).
-- **PQ-11 (November 2, 2026): 1,214 full-suite tests passed; final 42 focused tests passed; 19,858 independent comparisons had zero mismatches; 7,340 salary-record privacy witnesses passed; light/dark desktop and phone browser checks passed.** Official financial headline reconciliation remains **BLOCKED** because the supplied workbook README has no financial reference amounts. See [PQ-11 acceptance and test chronology](docs/pq11_profit_loss.md).
+- **PQ-10 final acceptance (October 30, 2026): 112 targeted tests passed, 1,172 full pytest tests passed, 5,055 independent comparisons with zero mismatches; 1440px desktop and 390px mobile browser passes, plus preservation and Git whitespace checks.** See [final acceptance report](phase-2/docs/task-documentation/pq10_final_acceptance.md).
+- **PQ-11 (November 2, 2026): 1,214 full-suite tests passed; final 42 focused tests passed; 19,858 independent comparisons had zero mismatches; 7,340 salary-record privacy witnesses passed; light/dark desktop and phone browser checks passed.** Official financial headline reconciliation remains **BLOCKED** because the supplied workbook README has no financial reference amounts. See [PQ-11 acceptance and test chronology](phase-3/docs/task-documentation/pq11_profit_loss.md).
 
 - **PQ-15 final correction (reported November 7, 2026):** 1,426 full-suite tests passed; 589 numerical comparisons matched; 373 source checks completed; eight Explore links and light/dark desktop/mobile scenarios were reported successful. September and longer-exception-list July were reported to fit on one A4 landscape sheet. **Overall acceptance: 47 PASS / 3 PARTIAL** for missing approved company targets, official amber thresholds and unmeasured two-minute usability. These are implementation-report claims, not an independent rerun by the README editor.
 
 See linked per-task documentation for calculation methods, permissions, scope, reproducible checks and screenshots. Test results do not constitute production certification or managerial approval.
 
 ## Project structure and documentation
+
 | Path | Purpose |
 | --- | --- |
 | `03_Data/` | Preserved source CSV/Excel exports and official dictionaries/contracts. |
@@ -426,50 +557,54 @@ See linked per-task documentation for calculation methods, permissions, scope, r
 | `src/company_reporting.py`, `src/workforce_privacy.py` | Authorized aggregate reporting and inference-disclosure protection. |
 | `app.py`, `pages/`, `assets/`, `src/company_dashboard.py` | Streamlit/Plotly application, navigation and shared styling. |
 | `pages/4_Attrition.py`, `src/attrition_metrics.py`, `src/attrition_reporting.py`, `src/attrition_charts.py` | PQ-07 attrition page, governed reporting logic and chart rendering. |
-| `budget_reporting.py`, `budget_privacy.py` | PQ-10 reporting and cross-metric disclosure protection modules (verify their precise location in the repository). |
+| `src/budget_reporting.py`, `src/budget_privacy.py` | PQ-10 reporting and cross-metric disclosure protection modules. |
 | `src/budget_warehouse.py` | PQ-10 additive budget warehouse preparation entry point. |
 | `pages/12_Executive_scorecard.py`, `src/scorecard_reporting.py`, `src/scorecard_metrics.py`, `src/scorecard_ui.py`, `assets/scorecard.css` | PQ-15 executive page, governed KPI assembly, formatting, target/status display and A4 print styling. |
 | `tests/`, `scripts/` | Regression suites, reconciliation and browser evidence utilities. |
-| `docs/`, `data/logs/` | Methodology, screenshots and local evidence. |
+| `phase-1/`, `phase-2/`, `phase-3/` | Standalone task review guides and safely relocated narratives/evidence; no application copies. |
+| `docs/` | Shared remediation, runtime-dependent task narratives, retained evidence bundles and restructuring verification. |
+| `data/`, `data/logs/` | Original/local generated databases, retained private reporting history and verification output; most generated content is ignored. Selected foundation receipts are versioned. |
+| `.streamlit/`, `requirements.txt`, `requirements-dev.txt`, `pytest.ini` | Runtime presentation/network defaults, pinned runtime/browser dependencies and test discovery settings. |
 
-- [PQ-01 evidence](data/logs/pq01_verification.json) and [contract notes](docs/data_contract_notes.md).
+- [PQ-01 evidence](data/logs/pq01_verification.json) and [contract notes](phase-1/docs/task-documentation/data_contract_notes.md).
 
 - [PQ-02 star schema](docs/pq02_star_schema.md).
 
-- [PQ-03 data-quality checks](docs/pq03_data_quality.md).
+- [PQ-03 data-quality checks](phase-1/docs/task-documentation/pq03_data_quality.md).
 
 - [Company-data remediation and limitations](docs/company_data_remediation.md).
 
-- [PQ-04 governed metrics](docs/pq04_governed_metrics.md), [metric audit](docs/pq04_metric_audit.csv), [manual checks](docs/pq04_manual_verification.md) and [metric availability issues](docs/PQ04_Metric_Data_Availability_Issues.md).
+- [PQ-04 governed metrics](phase-1/docs/task-documentation/pq04_governed_metrics.md), [metric audit](phase-1/docs/reports/pq04_metric_audit.csv), [manual checks](phase-1/docs/task-documentation/pq04_manual_verification.md) and [metric availability issues](phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md).
 
-- [PQ-05 workforce dashboard](docs/pq05_workforce_dashboard.md).
+- [PQ-05 workforce dashboard](phase-1/docs/task-documentation/pq05_workforce_dashboard.md).
 
-- PQ-06 attendance/leave dashboard and evidence: see the existing task-specific files in the repository.
+- [PQ-06 attendance/leave decisions and acceptance](phase-2/docs/task-documentation/pq06_attendance_leave.md), with [implementation and evidence guidance](phase-2/README.md#pq-06-attendance--leave-trends).
 
-- [PQ-07 attrition dashboard and verification](docs/pq07_attrition.md).
-- [PQ-08 team productivity methodology and evidence](docs/pq08_team_productivity.md).
-- [PQ-09 payroll reconciliation](docs/pq09_payroll_cost.md).
-- [PQ-10 methodology](docs/pq10_budget_vs_actual.md), [final acceptance](docs/pq10_final_acceptance.md), [36-row privacy/source audit](docs/evidence/pq10/acceptance/noncomparable_36.csv) and [verification summary](docs/evidence/pq10/verification.json).
-- [PQ-11 profit/loss methodology, acceptance and learning report](docs/pq11_profit_loss.md), [financial tie-out](docs/evidence/pq11/financial_tie_out.csv) and [independent verification](docs/evidence/pq11/verification.json).
-- [PQ-12 receivables and cash-flow methodology, acceptance and learning report](docs/pq12_receivables_cash_flow.md), [independent financial checks](docs/evidence/pq12/verification.json) and [exact comparisons](docs/evidence/pq12/financial_checks.csv).
+- [PQ-07 attrition dashboard and verification](phase-2/docs/task-documentation/pq07_attrition.md).
+- [PQ-08 team productivity methodology and evidence](phase-2/docs/task-documentation/pq08_team_productivity.md).
+- [PQ-09 payroll reconciliation](phase-2/docs/task-documentation/pq09_payroll_cost.md).
+- [PQ-10 methodology](phase-2/docs/task-documentation/pq10_budget_vs_actual.md), [final acceptance](phase-2/docs/task-documentation/pq10_final_acceptance.md), [36-row privacy/source audit](docs/evidence/pq10/acceptance/noncomparable_36.csv) and [verification summary](docs/evidence/pq10/verification.json).
+- [PQ-11 profit/loss methodology, acceptance and learning report](phase-3/docs/task-documentation/pq11_profit_loss.md), [financial tie-out](docs/evidence/pq11/financial_tie_out.csv) and [independent verification](docs/evidence/pq11/verification.json).
+- [PQ-12 receivables and cash-flow methodology, acceptance and learning report](phase-3/docs/task-documentation/pq12_receivables_cash_flow.md), [independent financial checks](docs/evidence/pq12/verification.json) and [exact comparisons](docs/evidence/pq12/financial_checks.csv).
 - [PQ-13 cross-department impact, formulas and acceptance](docs/pq13_cross_department.md), [reference reconciliation](docs/evidence/pq13/reconciliation.json) and [authorized department comparison](docs/evidence/pq13/department_comparison.csv).
 
-- [PQ-14 AI signals and evidence](docs/pq14_ai_signals.md), [PQ-14 evidence](docs/evidence/pq14/).
+- [PQ-14 AI signals and evidence](phase-3/docs/task-documentation/pq14_ai_signals.md), [PQ-14 evidence](docs/evidence/pq14/).
 
 - [PQ-15 latest correction report](docs/pq15_final_correction.md), [earlier enhancement](docs/pq15_executive_enhancement.md), [original eighteen-part scorecard handoff](docs/pq15_executive_scorecard.md), and [PQ-15 evidence](docs/evidence/pq15/).
 
 ## Phase 1 acceptance corrections — October 24, 2026
-The [requirement matrix](docs/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026) documents the supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and Deliver requirements. At that checkpoint, Core completion was **2/2, 2/2, 2/2, 1/2, 2/2**; each task's Level-up was implemented and tested. PQ-04's remaining core requirement was blocked by source limitations: all 28 views executed, but only 26 produced numeric **current company-feed** outputs. M27 had no accepted current prediction batch, and M28's 60 eligible forecasts had no matching actual headcounts. **PQ-07 subsequently added an explicitly historical, independently validated M27 group-level view without changing the current-feed status.**
+
+The [requirement matrix](phase-1/docs/task-documentation/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026) documents the supplied PQ-01–PQ-05 Goal, Use, Step, Core, Level-up, Watch and Deliver requirements. At that checkpoint, Core completion was **2/2, 2/2, 2/2, 1/2, 2/2**; each task's Level-up was implemented and tested. PQ-04's remaining core requirement was blocked by source limitations: all 28 views executed, but only 26 produced numeric **current company-feed** outputs. M27 had no accepted current prediction batch, and M28's 60 eligible forecasts had no matching actual headcounts. **PQ-07 subsequently added an explicitly historical, independently validated M27 group-level view without changing the current-feed status.**
 
 M26's historical anomaly metric retains accepted prior scored events even after expiration from the current feed; its SQL/formula was not altered. At that checkpoint, 36 historical/provisional groups calculated. **DQ-C11 remains NOT_EVALUATED**. At that **October 24 checkpoint**, the corrected reporting gate was **BLOCK**, including an **INR 18,450 June financial discrepancy**. The discrepancy was subsequently corrected with source evidence and all 18 payroll months reconciled in the PQ-09/PQ-10 reporting generation; the current AI-feed quality gate remains separately blocked. M20/M21 were valid for the supported September snapshot; unsupported company outputs remained explicitly unavailable.
 
 The optional incremental pipeline atomically merges affected months while reusing unchanged validated records/decisions; reference changes, cross-month duplicates or cache tampering invalidate affected decisions. Mixed-date risk batches are **not** partitioned to manufacture current-feed acceptance; source/hash scans and lineage remain mandatory. Example using a separate database:
 
 ```powershell
-.\\.venv\Scripts\python.exe -m src.pipeline --database data/incremental_review\.duckdb --evidence-dir data/logs/incremental_review --batch-date 2026-09-30 --incremental
+.\.venv\Scripts\python.exe -m src.pipeline --database data/incremental_review.duckdb --evidence-dir data/logs/incremental_review --batch-date 2026-09-30 --incremental
 ```
 
-The command returns exit code **1** for a genuine critical quality failure. ETL-only mode is `python -m src.etl --mode incremental`; full mode is default. Fiscal reporting tables `dw\.dim_date_fiscal` and `reporting.dim_date_fiscal` use an April-start financial year/quarter. The Phase 1 acceptance run passed **57 focused tests** and **892 full-regression tests**, with subsequent fiscal compatibility checks (three tests; counts may overlap). Browser and evidence files are in `data/logs/phase1_acceptance_20261024/`.
+The command returns exit code **1** for a genuine critical quality failure. ETL-only mode is `python -m src.etl --mode incremental`; full mode is default. Fiscal reporting tables `dw.dim_date_fiscal` and `reporting.dim_date_fiscal` use an April-start financial year/quarter. The Phase 1 acceptance run passed **57 focused tests** and **892 full-regression tests**, with subsequent fiscal compatibility checks (three tests; counts may overlap). Browser and evidence files are in `data/logs/phase1_acceptance_20261024/`.
 
 ## Limitations, status and next steps
 
@@ -477,8 +612,9 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 - **Quality boundaries remain distinct:** historical source-quality `BLOCK` results are preserved. The former **INR 18,450 June finance discrepancy** was resolved in the source-evidenced corrected reporting generation and is no longer an open PQ-09/PQ-10 monetary reconciliation difference. The unrelated current AI-feed freshness/evaluation quality `BLOCK` remains; the labelled historical September 30 risk snapshot is not a substitute for a current validated prediction feed.
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
-- **Git publication is manual:** the supplied PQ-10 acceptance report described changes as uncommitted on `pq-10-budget-vs-actual`. Subsequent commit/push/PR/merge status was not independently verified while preparing this README. Do not present a PR or release as completed until Git confirms it.
-- **Next:** finish the PQ-15 live-app smoke check, review/stage only intended files on `task-15-executive-company-health-scorecard`, then commit/push/open a PR manually. Obtain genuine actuals for forecast months before claiming observed forecast accuracy, and the missing Finance headline reference before treating PQ-11 as fully reconciled. Later tasks require separate authorization.
+- **Git publication is manual:** dated task reports retain historical branch/staging notes. This documentation task began on `chore/phase-wise-repository-structure`; it performs no commits, pushes, merges or branch operations. Consult the restructuring report for the final inspected state.
+- **Present development status:** PQ-01?PQ-15 implementations are present. The later PQ-15 runtime correction is documented and verified in its own archived receipts; original company-target/policy/usability requirements remain PARTIAL. Current restructuring checks are reported separately. Obtain matching forecast actuals and the missing Finance headline references before asserting those unavailable outcomes.
+- **Phase 4 plan:** PQ-16?PQ-20 is designated **Go-Live and Final Submission** in the restructuring brief. It is not implemented; detailed task requirements have not yet been supplied. It will be added to this same repository when available. There is no Phase 4 directory, deployment or new functionality in this change.
 
 ### PQ-14 — AI Signals
 
@@ -493,7 +629,7 @@ All 72 forecasts cover October 2026–March 2027; actuals end September 2026.
 The monthly error table and CSV therefore retain `AWAITING_ACTUAL` and blank
 errors. No observed MAE/MAPE, confidence claim or historical backcast is invented.
 Current AI-feed restrictions and global `BLOCK` remain. See the
-[source audit, formulas, verification and local demonstration](docs/pq14_ai_signals.md)
+[source audit, formulas, verification and local demonstration](phase-3/docs/task-documentation/pq14_ai_signals.md)
 and [PQ-14 evidence](docs/evidence/pq14/).
 
 ### PQ-15 — Executive Company Health Scorecard
@@ -526,7 +662,7 @@ The interactive cards list missed/overspending departments with actual-versus-ta
 
 **Reported PQ-15 correction evidence:** 1,426 full-suite tests passed; 589 independent numerical matches; 373 source checks; eight working detail links; light/dark desktop/mobile verification; and single-page A4 landscape proofs for September and July. The latest reported requirement matrix remains **47 PASS / 3 PARTIAL** (company goals, official amber thresholds, and empirical two-minute usability). These results were provided in the task handoff; they were not rerun by the author of this README.
 
-**Important live-app check before committing:** In a subsequent manual browser session, the executive page raised `ImportError: cannot import name 'summary_html' from 'src.scorecard_ui'`. The supplied materials do **not** confirm that this runtime import issue was fixed and retested afterward. Verify that the current `pages/12_Executive_scorecard.py` imports match `src/scorecard_ui.py`, restart Streamlit, and reopen the real executive page before approving a commit. Passing tests or archived PDFs do not override a current runtime error.
+**Latest documented runtime status:** The later [runtime correction report](docs/pq15_runtime_import_fix.md) and [acceptance receipt](docs/evidence/pq15/runtime/acceptance.json) supersede the earlier unresolved `summary_html` import warning. A long-lived worker cached an older UI module; the scoped reload guard and two real-page initialization tests address that lifecycle case. The archived receipt reports **1,428 full-suite passes**, **66 focused passes**, eight cards in the previously failing server and light/dark browser/A4 checks. Those are historical task results, not a fresh browser run for this documentation change. Original company-goal, amber-policy and empirical-usability requirements remain PARTIAL.
 
 **Relevant documentation:** [latest correction](docs/pq15_final_correction.md) · [enhancement report](docs/pq15_executive_enhancement.md) · [source and company-target audit](docs/pq15_final_acceptance_audit.md) · [original 18-section handoff](docs/pq15_executive_scorecard.md) · [evidence](docs/evidence/pq15/).
 

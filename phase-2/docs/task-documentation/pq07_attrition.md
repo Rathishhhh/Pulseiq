@@ -180,9 +180,9 @@ history rather than incorrectly requiring an identical ledger after new approval
 
 Private generated evidence is under `data/logs/pq07/` and `data/logs/pq07_history/`; diagnostics and interrupted
 development runs remain separate from final acceptance. Curated, credential-masked
-baseline screenshots are preserved under `docs/screenshots/pq07_attrition_20261027/`;
+baseline screenshots are preserved under `phase-2/docs/evidence/screenshots/pq07_attrition_20261027/`;
 updated historical-dashboard screenshots are under
-`docs/screenshots/pq07_historical_20261027/`.
+`phase-2/docs/evidence/screenshots/pq07_historical_20261027/`.
 Authenticated browser acceptance passed at **1440 px desktop and 390 px mobile**:
 all six actual charts and the historical risk chart, three numerical findings, invalid-token rejection, empty
 department selection, Engineering/date filtering, stacked cards and zero page
@@ -236,11 +236,11 @@ New:
 - `tests/test_attrition.py`
 - `scripts/verify_pq07.py`
 - `scripts/capture_pq07.py`
-- `docs/pq07_attrition.md`
-- `docs/screenshots/pq07_attrition_20261027/attrition_desktop.png`
-- `docs/screenshots/pq07_attrition_20261027/attrition_mobile.png`
-- `docs/screenshots/pq07_historical_20261027/attrition_desktop.png`
-- `docs/screenshots/pq07_historical_20261027/attrition_mobile.png`
+- `phase-2/docs/task-documentation/pq07_attrition.md`
+- `phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_desktop.png`
+- `phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_mobile.png`
+- `phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png`
+- `phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png`
 
 The two scripts are repeatable verification deliverables; the baseline and
 updated screenshots are required aggregate-only task evidence. Generated databases, ledger files,

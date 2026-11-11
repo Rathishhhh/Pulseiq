@@ -178,7 +178,7 @@ An initial regression attempt was stopped after 37 seconds because the independe
 | `scripts/capture_pq10.py` | Installed-Chrome desktop/mobile acceptance, exact traces, tables, filter and recommendation checks |
 | `.gitignore` | Keeps the host-bound runtime `data/pq10.json` receipt out of Git |
 | `README.md` | Scoped PQ-10 summary, local preparation command and report/evidence links |
-| `docs/pq10_budget_vs_actual.md` | This report |
+| `phase-2/docs/task-documentation/pq10_budget_vs_actual.md` | This report |
 | `docs/evidence/pq10/verification.json` | Aggregate numerical, test, browser, source/privilege review and preservation evidence |
 | `docs/evidence/pq10/budget_desktop.png` | Full 1440px dashboard |
 | `docs/evidence/pq10/budget_mobile.png` | Full 390px dashboard |
@@ -234,4 +234,4 @@ Preservation passed: all **217 baseline files** remain present. Among those base
 | Preservation and change scope | PASS — baseline, signatures, credentials and prior tasks preserved; files/hashes in machine evidence |
 | Git/manual review boundary | PASS — required branch; no staging, commit, push, merge, rebase, reset or branch switch |
 
-**Acceptance assessment:** complete for authenticated internal demonstration and manual code review on `pq-10-budget-vs-actual`. The source limitations above remain explicit; no production certification, approved budget revision, freeze event or full-project completion is claimed. See [machine-readable verification](evidence/pq10/verification.json), [desktop](evidence/pq10/budget_desktop.png), [mobile](evidence/pq10/budget_mobile.png), [ranking](evidence/pq10/department_ranking.png), [matrix](evidence/pq10/kpi_status_matrix.png), and [exact values](evidence/pq10/financial_verification_table.png).
+**Acceptance assessment:** complete for authenticated internal demonstration and manual code review on `pq-10-budget-vs-actual`. The source limitations above remain explicit; no production certification, approved budget revision, freeze event or full-project completion is claimed. See [machine-readable verification](../../../docs/evidence/pq10/verification.json), [desktop](../../../docs/evidence/pq10/budget_desktop.png), [mobile](../../../docs/evidence/pq10/budget_mobile.png), [ranking](../../../docs/evidence/pq10/department_ranking.png), [matrix](../../../docs/evidence/pq10/kpi_status_matrix.png), and [exact values](../../../docs/evidence/pq10/financial_verification_table.png).

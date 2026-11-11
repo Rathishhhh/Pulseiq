@@ -16,7 +16,7 @@ It adds no dependency, forecasting model or alternative dashboard framework.
 The original warehouse, raw CSV/workbook, quarantine, original DQ history and
 historical reporting generations are preserved. Sources were inspected before
 implementation; actual schema/type evidence is in
-[verification.json](evidence/pq14/verification.json). Representative records
+[verification.json](../../../docs/evidence/pq14/verification.json). Representative records
 were inspected without publishing employee identifiers or model reasons.
 
 | Feed | Grain and source-supported fields | Actual coverage |
@@ -102,7 +102,7 @@ into Plotly figures. The page supplies controls, explanations and download.
 | `scripts/verify_pq14.py` | Independent CSV/Decimal and direct SQL reconciliation; preservation verification. |
 | `scripts/capture_pq14.py` | Real Chrome numerical, interaction, export, theme and responsive acceptance. |
 | `docs/evidence/pq14/` | Numerical receipts, test results, browser checks, screenshots and error CSV. |
-| `docs/pq14_ai_signals.md`, `README.md` | Definitions, operation, limitations and task handoff. |
+| `phase-3/docs/task-documentation/pq14_ai_signals.md`, `README.md` | Definitions, operation, limitations and task handoff. |
 
 No persistent warehouse transformation was necessary. Read-only queries use
 the existing reporting layer; calculations live in the metrics module. The
@@ -185,7 +185,7 @@ blocks release. No WAPE, score or performance baseline is manufactured.
 
 ## 5. Independent numerical evidence
 
-[verification.json](evidence/pq14/verification.json) records **436 comparisons,
+[verification.json](../../../docs/evidence/pq14/verification.json) records **436 comparisons,
 zero mismatches**, independently computed from original CSV/Decimal values and
 direct SQL. No answer key or validation vault was used. Examples:
 
@@ -226,7 +226,7 @@ The complete regression suite passed **1,362 tests in 2,179.91 seconds**.
 Final presentation adjustments made during that run were followed by the
 final **46-test focused pass** and fresh browser captures of the resulting code.
 Exact results are in the acceptance receipt and XML files in
-[the evidence directory](evidence/pq14/).
+[the evidence directory](../../../docs/evidence/pq14/).
 
 Real Chrome checks passed at **1440px desktop and 390px mobile in both explicit
 light and dark themes**. They verify exact bar/forecast values, real hover, CSV

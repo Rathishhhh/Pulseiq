@@ -1,0 +1,5617 @@
+{
+  "scope": "Root README, all phase Markdown, and all remaining root docs Markdown; files, directories, images, references, HTML destinations and Markdown heading fragments",
+  "documents_checked": 32,
+  "internal_links_checked": 801,
+  "valid": 801,
+  "broken": 0,
+  "external_links_excluded": 3,
+  "links": [
+    {
+      "document": "README.md",
+      "line": 11,
+      "target": "phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 12,
+      "target": "phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 13,
+      "target": "phase-3/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 16,
+      "target": "docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/dq.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/reporting_remediation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/reporting_integrity.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 43,
+      "target": "src/reporting_quality.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 45,
+      "target": "src/company_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 51,
+      "target": "requirements.txt",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 52,
+      "target": "src/warehouse_schema.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 52,
+      "target": "sql/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 53,
+      "target": "src/contracts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 53,
+      "target": "src/etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 54,
+      "target": "app.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 54,
+      "target": "pages/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 54,
+      "target": "assets/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 55,
+      "target": "src/workforce_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 56,
+      "target": "tests/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 56,
+      "target": "pytest.ini",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 57,
+      "target": "requirements-dev.txt",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 57,
+      "target": "scripts/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 63,
+      "target": "03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 63,
+      "target": "src/metric_catalog.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 63,
+      "target": "sql/metrics/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 63,
+      "target": "phase-1/README.md#pq-04-governed-metric-layer",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 65,
+      "target": "sql/dq/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 65,
+      "target": "docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 73,
+      "target": "phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 73,
+      "target": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 74,
+      "target": "phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 74,
+      "target": "docs/evidence/pq10/acceptance/validation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 75,
+      "target": "phase-3/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 75,
+      "target": "docs/evidence/pq14/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 76,
+      "target": "docs/evidence/pq15/runtime/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 76,
+      "target": "docs/evidence/pq15/runtime/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 77,
+      "target": "docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 101,
+      "target": "docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 150,
+      "target": ".streamlit/config.toml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 150,
+      "target": "requirements-dev.txt",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 167,
+      "target": "docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 167,
+      "target": "phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 301,
+      "target": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 302,
+      "target": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 303,
+      "target": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 304,
+      "target": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 305,
+      "target": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 306,
+      "target": "docs/pq13_cross_department.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 307,
+      "target": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 308,
+      "target": "docs/pq15_final_correction.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 322,
+      "target": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 326,
+      "target": "sql/custom/hiring_to_exit_ratio.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 330,
+      "target": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 330,
+      "target": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 381,
+      "target": "phase-2/docs/task-documentation/pq07_attrition.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 381,
+      "target": "phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 381,
+      "target": "phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 385,
+      "target": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 393,
+      "target": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 433,
+      "target": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 433,
+      "target": "docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 433,
+      "target": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 433,
+      "target": "docs/evidence/pq10/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 452,
+      "target": "docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 468,
+      "target": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 468,
+      "target": "docs/evidence/pq11/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 468,
+      "target": "docs/evidence/pq11/profit_loss_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 468,
+      "target": "docs/evidence/pq11/dark/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 494,
+      "target": "docs/pq13_cross_department.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 495,
+      "target": "docs/evidence/pq13/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 517,
+      "target": "docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 540,
+      "target": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 542,
+      "target": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 543,
+      "target": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 569,
+      "target": "data/logs/pq01_verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 569,
+      "target": "phase-1/docs/task-documentation/data_contract_notes.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 571,
+      "target": "docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 573,
+      "target": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 575,
+      "target": "docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 577,
+      "target": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 577,
+      "target": "phase-1/docs/reports/pq04_metric_audit.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 577,
+      "target": "phase-1/docs/task-documentation/pq04_manual_verification.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 577,
+      "target": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 579,
+      "target": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 581,
+      "target": "phase-2/docs/task-documentation/pq06_attendance_leave.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 581,
+      "target": "phase-2/README.md#pq-06-attendance--leave-trends",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 583,
+      "target": "phase-2/docs/task-documentation/pq07_attrition.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 584,
+      "target": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 585,
+      "target": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 586,
+      "target": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 586,
+      "target": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 586,
+      "target": "docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 586,
+      "target": "docs/evidence/pq10/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 587,
+      "target": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 587,
+      "target": "docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 587,
+      "target": "docs/evidence/pq11/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 588,
+      "target": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 588,
+      "target": "docs/evidence/pq12/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 588,
+      "target": "docs/evidence/pq12/financial_checks.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 589,
+      "target": "docs/pq13_cross_department.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 589,
+      "target": "docs/evidence/pq13/reconciliation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 589,
+      "target": "docs/evidence/pq13/department_comparison.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 591,
+      "target": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 591,
+      "target": "docs/evidence/pq14/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 593,
+      "target": "docs/pq15_final_correction.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 593,
+      "target": "docs/pq15_executive_enhancement.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 593,
+      "target": "docs/pq15_executive_scorecard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 593,
+      "target": "docs/evidence/pq15/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 597,
+      "target": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 632,
+      "target": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 633,
+      "target": "docs/evidence/pq14/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 665,
+      "target": "docs/pq15_runtime_import_fix.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 665,
+      "target": "docs/evidence/pq15/runtime/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 667,
+      "target": "docs/pq15_final_correction.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 667,
+      "target": "docs/pq15_executive_enhancement.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 667,
+      "target": "docs/pq15_final_acceptance_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 667,
+      "target": "docs/pq15_executive_scorecard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "README.md",
+      "line": 667,
+      "target": "docs/evidence/pq15/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 168,
+      "target": "../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 169,
+      "target": "../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 275,
+      "target": "../phase-1/docs/task-documentation/pq05_workforce_dashboard.md#verification",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 365,
+      "target": "../phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 379,
+      "target": "../phase-1/docs/task-documentation/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 383,
+      "target": "../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/company_data_remediation.md",
+      "line": 384,
+      "target": "../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 662,
+      "target": "evidence/pq13/quality_review/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 663,
+      "target": "evidence/pq13/quality_review/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 681,
+      "target": "evidence/pq13/quality_review/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 683,
+      "target": "evidence/pq13/quality_review/artifact_manifest.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 725,
+      "target": "evidence/pq13/independent_audit/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq13_cross_department.md",
+      "line": 727,
+      "target": "evidence/pq13/independent_audit/tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 185,
+      "target": "evidence/pq15/enhancement/target_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 206,
+      "target": "evidence/pq15/enhancement/department_results.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 218,
+      "target": "evidence/pq15/enhancement/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 237,
+      "target": "evidence/pq15/enhancement/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 238,
+      "target": "evidence/pq15/enhancement/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 239,
+      "target": "evidence/pq15/enhancement/light/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 240,
+      "target": "evidence/pq15/enhancement/light/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 259,
+      "target": "evidence/pq15/enhancement/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 260,
+      "target": "evidence/pq15/enhancement/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 267,
+      "target": "evidence/pq15/enhancement/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 268,
+      "target": "evidence/pq15/enhancement/targeted_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 269,
+      "target": "evidence/pq15/enhancement/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 270,
+      "target": "evidence/pq15/enhancement/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 271,
+      "target": "evidence/pq15/enhancement/target_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 301,
+      "target": "evidence/pq15/enhancement/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 305,
+      "target": "evidence/pq15/enhancement/light/existing_pages.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 319,
+      "target": "pq15_final_acceptance_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 429,
+      "target": "evidence/pq15/enhancement/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_enhancement.md",
+      "line": 430,
+      "target": "evidence/pq15/enhancement/artifact_manifest.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 5,
+      "target": "pq15_final_correction.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 12,
+      "target": "pq15_executive_enhancement.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 15,
+      "target": "pq15_final_acceptance_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 35,
+      "target": "../phase-3/docs/task-documentation/pq15_acceptance_plan.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 36,
+      "target": "evidence/pq15/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 37,
+      "target": "evidence/pq15/metric_eligibility.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 38,
+      "target": "evidence/pq15/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 132,
+      "target": "evidence/pq15/metric_eligibility.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 213,
+      "target": "evidence/pq15/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 251,
+      "target": "evidence/pq15/light/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 252,
+      "target": "evidence/pq15/light/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 253,
+      "target": "evidence/pq15/dark/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 254,
+      "target": "evidence/pq15/dark/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 273,
+      "target": "evidence/pq15/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 274,
+      "target": "evidence/pq15/dark/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 275,
+      "target": "evidence/pq15/light/executive_a4.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 276,
+      "target": "evidence/pq15/light/executive_a4_grayscale.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 277,
+      "target": "evidence/pq15/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 303,
+      "target": "evidence/pq15/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 304,
+      "target": "evidence/pq15/light/existing_pages.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 347,
+      "target": "evidence/pq15/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 462,
+      "target": "evidence/pq15/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 474,
+      "target": "evidence/pq15/artifact_manifest.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 477,
+      "target": "../phase-3/docs/task-documentation/pq15_acceptance_plan.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 478,
+      "target": "evidence/pq15/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 479,
+      "target": "evidence/pq15/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 480,
+      "target": "evidence/pq15/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 481,
+      "target": "evidence/pq15/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 482,
+      "target": "evidence/pq15/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 483,
+      "target": "evidence/pq15/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_executive_scorecard.md",
+      "line": 484,
+      "target": "evidence/pq15/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 35,
+      "target": "evidence/pq15/final_audit/target_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 43,
+      "target": "../03_Data/csv/kpi_targets.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 67,
+      "target": "../03_Data/csv/data_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 70,
+      "target": "../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 72,
+      "target": "../03_Data/csv/dim_team.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 81,
+      "target": "../sql/metrics/M04.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 82,
+      "target": "../sql/metrics/M05.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 83,
+      "target": "../sql/metrics/M13.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 84,
+      "target": "../sql/metrics/M22.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 105,
+      "target": "../src/budget_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 249,
+      "target": "evidence/pq15/final_audit/target_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 250,
+      "target": "evidence/pq15/final_audit/targeted_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 251,
+      "target": "evidence/pq15/final_audit/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 252,
+      "target": "evidence/pq15/final_audit/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 253,
+      "target": "evidence/pq15/final_audit/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 253,
+      "target": "evidence/pq15/final_audit/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 254,
+      "target": "evidence/pq15/final_audit/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 254,
+      "target": "evidence/pq15/final_audit/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 255,
+      "target": "evidence/pq15/final_audit/light/existing_pages.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 256,
+      "target": "evidence/pq15/final_audit/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 257,
+      "target": "evidence/pq15/final_audit/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 296,
+      "target": "pq15_executive_scorecard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 352,
+      "target": "evidence/pq15/final_audit/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_acceptance_audit.md",
+      "line": 354,
+      "target": "evidence/pq15/final_audit/artifact_manifest.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 89,
+      "target": "evidence/pq15/correction/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 89,
+      "target": "evidence/pq15/correction/target_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 97,
+      "target": "evidence/pq15/correction/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 97,
+      "target": "evidence/pq15/correction/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 101,
+      "target": "evidence/pq15/correction/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 101,
+      "target": "evidence/pq15/correction/light/existing_pages.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 105,
+      "target": "evidence/pq15/correction/light/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 105,
+      "target": "evidence/pq15/correction/light/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 105,
+      "target": "evidence/pq15/correction/dark/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 105,
+      "target": "evidence/pq15/correction/dark/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 111,
+      "target": "evidence/pq15/correction/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 111,
+      "target": "evidence/pq15/correction/light/executive_a4.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 111,
+      "target": "evidence/pq15/correction/light/executive_a4_grayscale.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 111,
+      "target": "evidence/pq15/correction/light/executive_2026-07-01_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 111,
+      "target": "evidence/pq15/correction/light/executive_2026-07-01_a4.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 113,
+      "target": "evidence/pq15/correction/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 113,
+      "target": "evidence/pq15/correction/visual_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 117,
+      "target": "evidence/pq15/correction/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_final_correction.md",
+      "line": 125,
+      "target": "evidence/pq15/correction/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 7,
+      "target": "evidence/pq15/runtime/runtime_diagnosis.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 7,
+      "target": "evidence/pq15/runtime/existing_server_before.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 7,
+      "target": "evidence/pq15/runtime/existing_server_after.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 26,
+      "target": "evidence/pq15/runtime/page_initialization_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 37,
+      "target": "evidence/pq15/runtime/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 37,
+      "target": "evidence/pq15/runtime/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 37,
+      "target": "evidence/pq15/runtime/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 43,
+      "target": "evidence/pq15/runtime/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 43,
+      "target": "evidence/pq15/runtime/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 43,
+      "target": "evidence/pq15/runtime/light/existing_pages.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 43,
+      "target": "evidence/pq15/runtime/light/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 43,
+      "target": "evidence/pq15/runtime/light/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/light/executive_a4.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/light/executive_2026-07-01_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/light/executive_2026-07-01_a4.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 51,
+      "target": "evidence/pq15/runtime/visual_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/pq15_runtime_import_fix.md",
+      "line": 55,
+      "target": "evidence/pq15/runtime/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 51,
+      "target": "../../phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 51,
+      "target": "../../phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 51,
+      "target": "../../phase-3/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 51,
+      "target": "../../README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 55,
+      "target": "migration-manifest.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 56,
+      "target": "link-verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 57,
+      "target": "preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 58,
+      "target": "test-summary.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 59,
+      "target": "full-regression.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 67,
+      "target": "../../phase-1/docs/task-documentation/data_contract_notes.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 68,
+      "target": "../../phase-1/docs/task-documentation/pq03_data_quality.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 69,
+      "target": "../../phase-1/docs/task-documentation/pq03_rule_decisions.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 70,
+      "target": "../../phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 71,
+      "target": "../../phase-1/docs/task-documentation/pq04_m20_targeted_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 72,
+      "target": "../../phase-1/docs/task-documentation/pq04_manual_verification.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 73,
+      "target": "../../phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 74,
+      "target": "../../phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 75,
+      "target": "../../phase-2/docs/task-documentation/pq06_attendance_leave.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 76,
+      "target": "../../phase-2/docs/task-documentation/pq07_attrition.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 77,
+      "target": "../../phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 78,
+      "target": "../../phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 79,
+      "target": "../../phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 80,
+      "target": "../../phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 81,
+      "target": "../../phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 82,
+      "target": "../../phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 83,
+      "target": "../../phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 84,
+      "target": "../../phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 85,
+      "target": "../../phase-3/docs/task-documentation/pq15_acceptance_plan.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 91,
+      "target": "../../phase-1/docs/evidence/pq01_count_summary.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 92,
+      "target": "../../phase-1/docs/evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 93,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 94,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 95,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 96,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 97,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 98,
+      "target": "../../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 99,
+      "target": "../../phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 100,
+      "target": "../../phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 101,
+      "target": "../../phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 102,
+      "target": "../../phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 103,
+      "target": "../../phase-1/docs/reports/pq04_metric_audit.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 111,
+      "target": "../../phase-1/README.md#pq-02-star-schema-warehouse",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 112,
+      "target": "../../phase-3/README.md#pq-13-cross-department-impact-view",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 113,
+      "target": "../../phase-3/README.md#pq-15-executive-company-health-scorecard",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 118,
+      "target": "../company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 119,
+      "target": "../../phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 120,
+      "target": "../../phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 121,
+      "target": "../../phase-3/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 161,
+      "target": "test-summary.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "docs/repository-restructuring/REPORT.md",
+      "line": 161,
+      "target": "full-regression.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 29,
+      "target": "../../../docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 62,
+      "target": "../../../sql/dq/DQ-C01.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 63,
+      "target": "../../../sql/dq/DQ-C02.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 64,
+      "target": "../../../sql/dq/DQ-C03.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 65,
+      "target": "../../../sql/dq/DQ-C04.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 66,
+      "target": "../../../sql/dq/DQ-C05.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 67,
+      "target": "../../../sql/dq/DQ-C06.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 68,
+      "target": "../../../sql/dq/DQ-C07.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 69,
+      "target": "../../../sql/dq/DQ-C08.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 70,
+      "target": "../../../sql/dq/DQ-C09.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 71,
+      "target": "../../../sql/dq/DQ-C10.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 72,
+      "target": "../../../sql/dq/DQ-C11.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 73,
+      "target": "../../../sql/dq/DQ-C12.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 74,
+      "target": "../../../sql/dq/DQ-C13.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 75,
+      "target": "../../../sql/dq/DQ-C14.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "line": 79,
+      "target": "pq03_rule_decisions.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 3,
+      "target": "pq04_m20_targeted_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 8,
+      "target": "pq04_manual_verification.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 9,
+      "target": "../evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 1162,
+      "target": "../reports/pq04_metric_audit.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 1163,
+      "target": "pq04_manual_verification.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "line": 1164,
+      "target": "../evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq04_manual_verification.md",
+      "line": 7,
+      "target": "../evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "line": 39,
+      "target": "../../../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "line": 40,
+      "target": "../../../03_Data/csv/data_contracts.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "line": 41,
+      "target": "../../../03_Data/csv/dq_checks_catalog.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "line": 393,
+      "target": "pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 6,
+      "target": "../../../docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 6,
+      "target": "pq03_data_quality.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 149,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 150,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 224,
+      "target": "../../../docs/company_data_remediation.md#final-quality-correction-24-october-2026",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 235,
+      "target": "../../../sql/custom/hiring_to_exit_ratio.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 291,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 292,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 293,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 294,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 295,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 438,
+      "target": "PQ04_Metric_Data_Availability_Issues.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 472,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 473,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 474,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 475,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "line": 476,
+      "target": "../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 3,
+      "target": "../README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 3,
+      "target": "../phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 3,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 7,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "../src/etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "../src/contracts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "../src/validation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "docs/task-documentation/data_contract_notes.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "../data/logs/pq01_verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 13,
+      "target": "docs/evidence/pq01_count_summary.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 14,
+      "target": "../src/warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 14,
+      "target": "../src/warehouse_schema.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 14,
+      "target": "../docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 14,
+      "target": "../data/logs/pq02/reconciliation_summary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 14,
+      "target": "../data/logs/pq02/orphan_check_summary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 15,
+      "target": "../src/dq.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 15,
+      "target": "../sql/dq/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 15,
+      "target": "docs/task-documentation/pq03_data_quality.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 15,
+      "target": "docs/task-documentation/pq03_rule_decisions.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 15,
+      "target": "docs/task-documentation/pq03_data_quality.md#verification-and-remaining-limits",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "../src/metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "../sql/metrics/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "../src/metric_governance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "docs/task-documentation/pq04_governed_metrics.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "docs/reports/pq04_metric_audit.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 16,
+      "target": "docs/evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "../pages/1_Workforce.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "../src/workforce_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "../sql/dashboard/workforce.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "docs/task-documentation/pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 17,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 30,
+      "target": "../docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 30,
+      "target": "docs/task-documentation/pq04_governed_metrics.md#scope-and-architecture",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 30,
+      "target": "../docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 36,
+      "target": "../src/contracts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 36,
+      "target": "../src/validation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 36,
+      "target": "../src/dictionary_validation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 36,
+      "target": "../src/database.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 36,
+      "target": "../src/etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 38,
+      "target": "../03_Data/csv/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 38,
+      "target": "../03_Data/PulseIQ_Dataset.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 38,
+      "target": "../03_Data/csv/data_contracts.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 38,
+      "target": "../03_Data/csv/data_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 38,
+      "target": "../src/incremental_etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../tests/test_etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../tests/test_validation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../tests/test_repeatability.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../tests/test_incremental_etl.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../src/verify.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../data/logs/row_count_summary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "../data/logs/pq01_verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 40,
+      "target": "docs/evidence/pq01_count_summary.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 42,
+      "target": "docs/task-documentation/data_contract_notes.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 48,
+      "target": "../src/warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 48,
+      "target": "../src/warehouse_schema.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 48,
+      "target": "../src/verify_warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 48,
+      "target": "../docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 52,
+      "target": "../tests/test_warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 52,
+      "target": "../data/logs/pq02/reconciliation_summary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 52,
+      "target": "../data/logs/pq02/orphan_check_summary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../src/dq.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../src/dq_catalog.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../src/dq_storage.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../src/dq_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../sql/dq/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 60,
+      "target": "../src/pipeline.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 62,
+      "target": "../03_Data/csv/dq_checks_catalog.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 62,
+      "target": "../src/reporting_remediation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 62,
+      "target": "../src/reporting_quality.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 64,
+      "target": "../tests/test_dq_checks.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 64,
+      "target": "../tests/test_dq_execution.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 64,
+      "target": "../src/verify_dq.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 64,
+      "target": "docs/task-documentation/pq03_data_quality.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../sql/metrics/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metric_catalog.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metric_inputs.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metric_finance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metric_productivity.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/metric_governance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 72,
+      "target": "../src/company_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 74,
+      "target": "../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 74,
+      "target": "../src/workforce_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metrics_b2.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metrics_b3.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metrics_b4.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metrics_b5.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../tests/test_metric_calculations_individual.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../src/verify_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../src/verify_metric_governance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "../src/verify_metric_availability.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "docs/reports/pq04_metric_audit.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "docs/task-documentation/pq04_manual_verification.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 76,
+      "target": "docs/evidence/pq04_b6_manual_checks.xlsx",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 78,
+      "target": "docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 78,
+      "target": "docs/task-documentation/pq04_m20_targeted_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 78,
+      "target": "../pages/2_Data_and_definitions.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../pages/1_Workforce.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../src/workforce_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../src/workforce_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../src/workforce_runtime.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../src/company_dashboard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../sql/dashboard/workforce.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../app.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../assets/workforce.css",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 84,
+      "target": "../src/workforce_demo.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 86,
+      "target": "../sql/custom/hiring_to_exit_ratio.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/task-documentation/pq05_workforce_dashboard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 88,
+      "target": "docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../tests/test_workforce_dashboard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../tests/test_workforce_app.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../tests/test_custom_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../tests/test_reporting_remediation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../scripts/capture_pq05.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 90,
+      "target": "../scripts/capture_company_dashboard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 94,
+      "target": "../README.md#run-locally",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 103,
+      "target": "../README.md#etl-and-warehouse-review",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-1/README.md",
+      "line": 107,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "line": 144,
+      "target": "../../../docs/evidence/pq08/team_productivity_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "line": 145,
+      "target": "../../../docs/evidence/pq08/team_productivity_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "line": 253,
+      "target": "../../../docs/evidence/pq09/payroll_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "line": 254,
+      "target": "../../../docs/evidence/pq09/payroll_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "line": 255,
+      "target": "../../../docs/evidence/pq09/payroll_department_month.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 3,
+      "target": "pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/budget_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/budget_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/department_ranking.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/kpi_status_matrix.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "line": 237,
+      "target": "../../../docs/evidence/pq10/financial_verification_table.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 11,
+      "target": "../../../docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 60,
+      "target": "../../../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 60,
+      "target": "../../../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 61,
+      "target": "../../../03_Data/csv/dq_checks_catalog.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 207,
+      "target": "../../../docs/evidence/pq10/acceptance/audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 207,
+      "target": "../../../docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 207,
+      "target": "../../../docs/evidence/pq10/acceptance/budget_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 207,
+      "target": "../../../docs/evidence/pq10/acceptance/budget_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "line": 207,
+      "target": "../../../docs/evidence/pq10/acceptance/kpi_status_matrix.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 3,
+      "target": "../README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 3,
+      "target": "../phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 3,
+      "target": "../phase-3/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 3,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 7,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 13,
+      "target": "../pages/3_Attendance_and_leave.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 13,
+      "target": "../src/attendance_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 13,
+      "target": "../src/attendance_calendar.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 13,
+      "target": "docs/task-documentation/pq06_attendance_leave.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 13,
+      "target": "docs/task-documentation/pq06_attendance_leave.md#final-dashboard-correction-audit-26-october-2026",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "../pages/4_Attrition.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "../src/attrition_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "../src/attrition_snapshot.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "docs/task-documentation/pq07_attrition.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 14,
+      "target": "docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 15,
+      "target": "../pages/5_Team_productivity.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 15,
+      "target": "../src/productivity_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 15,
+      "target": "docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 15,
+      "target": "../docs/evidence/pq08/team_productivity_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 15,
+      "target": "../docs/evidence/pq08/team_productivity_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 16,
+      "target": "../pages/6_Payroll.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 16,
+      "target": "../src/payroll_reconciliation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 16,
+      "target": "docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 16,
+      "target": "../docs/evidence/pq09/m10_policy/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 16,
+      "target": "../docs/evidence/pq09/m10_policy/payroll_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "../pages/7_Budget_vs_actual.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "../src/budget_warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "docs/task-documentation/pq10_budget_vs_actual.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "../docs/evidence/pq10/acceptance/validation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 17,
+      "target": "../docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 30,
+      "target": "../03_Data/csv/metric_dictionary.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 30,
+      "target": "../03_Data/csv/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 30,
+      "target": "../phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 30,
+      "target": "../docs/company_data_remediation.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_calendar.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../pages/3_Attendance_and_leave.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/attendance_demo.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 36,
+      "target": "../src/reporting_corrections.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 38,
+      "target": "../sql/metrics/M13.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 38,
+      "target": "../sql/metrics/M14.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 40,
+      "target": "docs/task-documentation/pq06_attendance_leave.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../tests/test_attendance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../tests/test_attendance_app.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../tests/test_attendance_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../tests/test_attendance_final.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../tests/test_pq06_corrections.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../scripts/verify_pq06.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../scripts/verify_pq06_final.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 42,
+      "target": "../scripts/capture_pq06_final.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 44,
+      "target": "../src/prediction_research.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 44,
+      "target": "../tests/test_prediction_research.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 50,
+      "target": "../pages/4_Attrition.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 50,
+      "target": "../src/attrition_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 50,
+      "target": "../src/attrition_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 50,
+      "target": "../src/attrition_snapshot.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 50,
+      "target": "../src/attrition_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 52,
+      "target": "../sql/metrics/M03.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 52,
+      "target": "../sql/metrics/M04.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 52,
+      "target": "../sql/metrics/M27.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "../tests/test_attrition.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "../scripts/verify_pq07.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "../scripts/capture_pq07.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "docs/task-documentation/pq07_attrition.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "docs/evidence/screenshots/pq07_attrition_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 56,
+      "target": "docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 64,
+      "target": "../src/productivity_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 64,
+      "target": "../src/productivity_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 64,
+      "target": "../src/productivity_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 64,
+      "target": "../pages/5_Team_productivity.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 66,
+      "target": "../sql/metrics/M22.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 66,
+      "target": "../sql/metrics/M23.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 66,
+      "target": "../sql/metrics/M24.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 66,
+      "target": "../sql/metrics/M25.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "../tests/test_productivity.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "../scripts/verify_pq08.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "../scripts/capture_pq08.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "docs/task-documentation/pq08_team_productivity.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq08/team_productivity_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq08/team_productivity_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 78,
+      "target": "../src/payroll_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 78,
+      "target": "../src/payroll_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 78,
+      "target": "../src/payroll_reconciliation.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 78,
+      "target": "../src/payroll_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 78,
+      "target": "../pages/6_Payroll.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 80,
+      "target": "../sql/metrics/M07.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 80,
+      "target": "../sql/metrics/M08.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 80,
+      "target": "../sql/metrics/M09.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 80,
+      "target": "../sql/metrics/M10.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../tests/test_payroll.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../scripts/verify_pq09.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../scripts/capture_pq09.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/m10_policy/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "docs/task-documentation/pq09_payroll_cost.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/m10_policy/payroll_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/m10_policy/payroll_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/m10_policy/payroll_department_month.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/m10_policy/payroll_roles_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq09/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../src/budget_warehouse.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../src/budget_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../src/budget_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../src/budget_privacy.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../src/budget_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 92,
+      "target": "../pages/7_Budget_vs_actual.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 94,
+      "target": "../03_Data/csv/budget_payroll_dept_month.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 94,
+      "target": "../03_Data/csv/kpi_targets.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 96,
+      "target": "docs/task-documentation/pq10_final_acceptance.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../tests/test_budget.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../scripts/verify_pq10.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../scripts/audit_pq10_acceptance.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../scripts/capture_pq10.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq10/acceptance/validation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq10/acceptance/noncomparable_36.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq10/acceptance/budget_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq10/acceptance/budget_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq10/acceptance/kpi_status_matrix.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 104,
+      "target": "../README.md#run-locally",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 112,
+      "target": "../requirements-dev.txt",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 112,
+      "target": "../README.md#verification",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-2/README.md",
+      "line": 112,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+      "line": 99,
+      "target": "../../../docs/evidence/pq11/financial_source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+      "line": 99,
+      "target": "../../../docs/evidence/pq11/financial_source_comparison.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+      "line": 99,
+      "target": "../../../docs/evidence/pq11/financial_source_audit_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/source_audit.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/browser_dark_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/test_results.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq11/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 36,
+      "target": "../../../docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 74,
+      "target": "pq11_financial_source_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 84,
+      "target": "../../../docs/evidence/pq11/privacy_extension.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 124,
+      "target": "../../../docs/evidence/pq11/reference_source_check.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 133,
+      "target": "../../../docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/profit_loss_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/profit_loss_all_months.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/dark/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/dark/profit_loss_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "line": 204,
+      "target": "../../../docs/evidence/pq11/dark/profit_loss_all_months.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq12/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq12/test_results.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq12/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq12/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 13,
+      "target": "../../../docs/evidence/pq12/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 179,
+      "target": "../../../docs/evidence/pq12/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 183,
+      "target": "../../../docs/evidence/pq12/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 189,
+      "target": "../../../docs/evidence/pq12/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 189,
+      "target": "../../../docs/evidence/pq12/financial_checks.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/dark/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/light/receivables_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/light/receivables_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/light/receivables_client.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/dark/receivables_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/dark/receivables_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 197,
+      "target": "../../../docs/evidence/pq12/dark/receivables_client.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "line": 213,
+      "target": "../../../docs/evidence/pq12/preservation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "line": 19,
+      "target": "../../../docs/evidence/pq14/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "line": 188,
+      "target": "../../../docs/evidence/pq14/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "line": 229,
+      "target": "../../../docs/evidence/pq14/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 3,
+      "target": "../README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 3,
+      "target": "../phase-1/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 3,
+      "target": "../phase-2/README.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 3,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 7,
+      "target": "../docs/pq15_runtime_import_fix.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 7,
+      "target": "../docs/evidence/pq15/runtime/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "../pages/8_Profit_and_loss.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "../sql/dashboard/profit_loss.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "../src/profit_loss_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "docs/task-documentation/pq11_profit_loss.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "docs/task-documentation/pq11_financial_source_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "../docs/evidence/pq11/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 13,
+      "target": "../docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "../pages/9_Receivables_and_cash_flow.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "../sql/dashboard/receivables.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "../src/receivables_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "docs/task-documentation/pq12_receivables_cash_flow.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "../docs/evidence/pq12/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 14,
+      "target": "../docs/evidence/pq12/financial_checks.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../pages/10_Cross_department.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../sql/dashboard/cross_department.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../src/cross_department_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../docs/pq13_cross_department.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../docs/evidence/pq13/reconciliation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 15,
+      "target": "../docs/evidence/pq13/quality_review/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "../pages/11_AI_signals.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "../src/ai_signals_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "../src/ai_signals_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "docs/task-documentation/pq14_ai_signals.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "../docs/evidence/pq14/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 16,
+      "target": "../docs/evidence/pq14/forecast_errors.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../pages/12_Executive_scorecard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../src/scorecard_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../src/scorecard_ui.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../docs/pq15_executive_scorecard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../docs/pq15_runtime_import_fix.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../docs/evidence/pq15/runtime/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 17,
+      "target": "../docs/evidence/pq15/runtime/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 30,
+      "target": "../docs/pq02_star_schema.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 30,
+      "target": "../phase-1/docs/task-documentation/pq04_governed_metrics.md#scope-and-architecture",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 36,
+      "target": "../sql/dashboard/profit_loss.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 36,
+      "target": "../src/profit_loss_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 36,
+      "target": "../src/profit_loss_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 36,
+      "target": "../src/profit_loss_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 36,
+      "target": "../pages/8_Profit_and_loss.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 38,
+      "target": "../sql/metrics/M16.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 38,
+      "target": "../sql/metrics/M17.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 38,
+      "target": "../sql/metrics/M18.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 40,
+      "target": "docs/task-documentation/pq11_financial_source_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../tests/test_profit_loss.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../scripts/verify_pq11.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../scripts/audit_pq11_financial_source.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../scripts/capture_pq11.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/financial_source_comparison.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/test_results.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/profit_loss_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/dark/profit_loss_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 42,
+      "target": "../docs/evidence/pq11/final_corrections/",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 44,
+      "target": "../docs/evidence/pq11/financial_tie_out.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 50,
+      "target": "../sql/dashboard/receivables.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 50,
+      "target": "../src/receivables_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 50,
+      "target": "../src/receivables_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 50,
+      "target": "../src/receivables_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 50,
+      "target": "../pages/9_Receivables_and_cash_flow.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 52,
+      "target": "../sql/metrics/M21.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 52,
+      "target": "../sql/metrics/M20.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../tests/test_receivables.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../scripts/verify_pq12.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../scripts/capture_pq12.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/financial_checks.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/test_results.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/light/receivables_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/light/receivables_client.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/light/receivables_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/dark/receivables_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 56,
+      "target": "../docs/evidence/pq12/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../sql/dashboard/cross_department.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../src/cross_department_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../src/cross_department_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../src/cross_department_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../pages/10_Cross_department.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 64,
+      "target": "../docs/pq13_cross_department.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../tests/test_cross_department.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../scripts/verify_pq13.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../scripts/reconcile_pq13.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../scripts/capture_pq13.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/reconciliation.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/department_comparison.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/independent_audit/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/quality_review/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/quality_review/light/cross_department_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/quality_review/light/cross_department_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/quality_review/dark/cross_department_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 70,
+      "target": "../docs/evidence/pq13/quality_review/light/comparison_chart_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../src/ai_signals_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../src/ai_signals_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../src/ai_signals_charts.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../pages/11_AI_signals.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../sql/metrics/M26.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../sql/metrics/M27.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 78,
+      "target": "../sql/metrics/M28.sql",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../tests/test_ai_signals.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../scripts/verify_pq14.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../scripts/capture_pq14.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/forecast_errors.csv",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/focused_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/light/ai_signals_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/light/ai_signals_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/dark/ai_signals_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 84,
+      "target": "../docs/evidence/pq14/light/forecast_error_table.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../src/scorecard_metrics.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../src/scorecard_reporting.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../src/scorecard_ui.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../assets/scorecard.css",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../pages/12_Executive_scorecard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../app.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../docs/pq15_executive_scorecard.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../docs/pq15_final_acceptance_audit.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../docs/pq15_executive_enhancement.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../docs/pq15_final_correction.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 92,
+      "target": "../docs/pq15_runtime_import_fix.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../tests/test_scorecard.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../scripts/verify_pq15.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../scripts/audit_pq15_targets.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../scripts/capture_pq15.py",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq15/runtime/acceptance.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq15/runtime/page_initialization_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq15/runtime/regression_tests.xml",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 98,
+      "target": "../docs/evidence/pq15/runtime/verification.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/light/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/light/executive_mobile.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/dark/executive_desktop.png",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/light/executive_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/light/executive_2026-07-01_a4.pdf",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/print_review.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "../docs/evidence/pq15/runtime/light/browser_checks.json",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 100,
+      "target": "docs/task-documentation/pq15_acceptance_plan.md",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 106,
+      "target": "../README.md#run-locally",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 114,
+      "target": "../requirements-dev.txt",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "document": "phase-3/README.md",
+      "line": 114,
+      "target": "../docs/repository-restructuring/REPORT.md",
+      "valid": true,
+      "reason": null
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "moves": [
+    {
+      "old": "docs/data_contract_notes.md",
+      "new": "phase-1/docs/task-documentation/data_contract_notes.md",
+      "original_sha256": "5687ed7762642301571b235a2f8b5b9c9701ea2b6a72800bb6f3612a39a73830",
+      "after_move_sha256": "5687ed7762642301571b235a2f8b5b9c9701ea2b6a72800bb6f3612a39a73830",
+      "final_sha256": "5687ed7762642301571b235a2f8b5b9c9701ea2b6a72800bb6f3612a39a73830",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/pq03_data_quality.md",
+      "new": "phase-1/docs/task-documentation/pq03_data_quality.md",
+      "original_sha256": "75a604e144986252da6093de5f70cb1cf493818d1bdc123433b1c1be319a371a",
+      "after_move_sha256": "75a604e144986252da6093de5f70cb1cf493818d1bdc123433b1c1be319a371a",
+      "final_sha256": "17504d7fdf074a68f79c4903a833488ecdc14637e08320d1b099faa3e61b4f27",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq03_rule_decisions.md",
+      "new": "phase-1/docs/task-documentation/pq03_rule_decisions.md",
+      "original_sha256": "5dafb9974a1b0096742af790c79999113e96612c0fc4b1c84544cc6e1f6d35b9",
+      "after_move_sha256": "5dafb9974a1b0096742af790c79999113e96612c0fc4b1c84544cc6e1f6d35b9",
+      "final_sha256": "5dafb9974a1b0096742af790c79999113e96612c0fc4b1c84544cc6e1f6d35b9",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/pq04_governed_metrics.md",
+      "new": "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+      "original_sha256": "eb53189d731dcc50d95775c2fd478905fd772b9857aa09a1d63e124560adb60a",
+      "after_move_sha256": "eb53189d731dcc50d95775c2fd478905fd772b9857aa09a1d63e124560adb60a",
+      "final_sha256": "87015c2bd89e8f12f4dc42394cee27999938ffdb4ebf552901bbdd980f855007",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq04_m20_targeted_audit.md",
+      "new": "phase-1/docs/task-documentation/pq04_m20_targeted_audit.md",
+      "original_sha256": "07abb6ba70974f427af6cd0a312de7d974f19fb27daadfa06099ec3236e853fe",
+      "after_move_sha256": "07abb6ba70974f427af6cd0a312de7d974f19fb27daadfa06099ec3236e853fe",
+      "final_sha256": "175ea68be3425ee3ccbb61e8e1600e4f5c38f1a0cc67d6d8c764d726b887a92f",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq04_manual_verification.md",
+      "new": "phase-1/docs/task-documentation/pq04_manual_verification.md",
+      "original_sha256": "2f962405c8eb036c8a2cc254c20b42efcf1b1ed43d501f18248850c9139723b5",
+      "after_move_sha256": "2f962405c8eb036c8a2cc254c20b42efcf1b1ed43d501f18248850c9139723b5",
+      "final_sha256": "43ab404877f2207d6bb385ea0ee1cf11e818f4d19d3f25264dfd1998ee919f3a",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/PQ04_Metric_Data_Availability_Issues.md",
+      "new": "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+      "original_sha256": "b42f9c11313f6cb9403dbbc503e7e658b4217d5e9c981ed46f38c4db5899a60f",
+      "after_move_sha256": "b42f9c11313f6cb9403dbbc503e7e658b4217d5e9c981ed46f38c4db5899a60f",
+      "final_sha256": "1ff059f6a1da97ad896d8753199c7bd96124f4c19f6d639758dee72bb4463c45",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq05_workforce_dashboard.md",
+      "new": "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+      "original_sha256": "998389a958f80cb5d6c2400439562f570b8bbeae536b8d4320a6348b13fd97a0",
+      "after_move_sha256": "998389a958f80cb5d6c2400439562f570b8bbeae536b8d4320a6348b13fd97a0",
+      "final_sha256": "082cb2dffae4fc113d7822b51fb929010492301ba66769fa1ef9a39a27b5a942",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq06_attendance_leave.md",
+      "new": "phase-2/docs/task-documentation/pq06_attendance_leave.md",
+      "original_sha256": "da128c0a6c72e153fcecf4849e3cc14d3c742a49e90f60ca364589456ff4ceeb",
+      "after_move_sha256": "da128c0a6c72e153fcecf4849e3cc14d3c742a49e90f60ca364589456ff4ceeb",
+      "final_sha256": "9ba2f915fe2d5fd0f973352e533421a2ceedd8d8d8baed12de921d3d8e12a0dc",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq07_attrition.md",
+      "new": "phase-2/docs/task-documentation/pq07_attrition.md",
+      "original_sha256": "d900b6cd54292d143dc7d492d87d5faf00d6c07fc993fb3a436593dee00d4374",
+      "after_move_sha256": "d900b6cd54292d143dc7d492d87d5faf00d6c07fc993fb3a436593dee00d4374",
+      "final_sha256": "4b9fdc76feba6185569e7b5e329c50ca4b085247042a9265718667624fe1fce2",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq08_team_productivity.md",
+      "new": "phase-2/docs/task-documentation/pq08_team_productivity.md",
+      "original_sha256": "5c10cffa1d2884b78b8cdd1b6a99c9460f68db5826cc08c48bf81cd4e382ea4d",
+      "after_move_sha256": "5c10cffa1d2884b78b8cdd1b6a99c9460f68db5826cc08c48bf81cd4e382ea4d",
+      "final_sha256": "e7c8be275b23c1c482655b48bd4c4c2124d78f16a55baa240ff7f83ebc84043e",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq09_payroll_cost.md",
+      "new": "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+      "original_sha256": "d54a9ed571b8ace79478b475e9b199de736b32278989c336e1e4d747c861a64a",
+      "after_move_sha256": "d54a9ed571b8ace79478b475e9b199de736b32278989c336e1e4d747c861a64a",
+      "final_sha256": "dfcd5a2dbeb4eb99380ce1f260fc7f201ef434c98171d2857ce22968effaa2a7",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq10_budget_vs_actual.md",
+      "new": "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+      "original_sha256": "eb02a0230aa1133344fd38c3c2fe759be9a41389be8a7efe6bac875d78fc4acd",
+      "after_move_sha256": "eb02a0230aa1133344fd38c3c2fe759be9a41389be8a7efe6bac875d78fc4acd",
+      "final_sha256": "5bee12a8828a726ec1821e17e22c19a5235d31c2cb2d7133c117795d8f889aa3",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq10_final_acceptance.md",
+      "new": "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+      "original_sha256": "689164e2c2ddf51891634d6bae769fad292a7334056223d37f97060636dd0ab0",
+      "after_move_sha256": "689164e2c2ddf51891634d6bae769fad292a7334056223d37f97060636dd0ab0",
+      "final_sha256": "193e3c5ba70ea2f2a33639a9f51bc146e75ac06593a64ec20eab3853c5051ab2",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq11_financial_source_audit.md",
+      "new": "phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+      "original_sha256": "01f4e03f37a908e57571fc9bd4687b1590cab6438e187b162effdfc2801a3a9c",
+      "after_move_sha256": "01f4e03f37a908e57571fc9bd4687b1590cab6438e187b162effdfc2801a3a9c",
+      "final_sha256": "89ec7be21628207746746718b006c25783b50a5c1f4d51db73987dad8f7f3355",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq11_profit_loss.md",
+      "new": "phase-3/docs/task-documentation/pq11_profit_loss.md",
+      "original_sha256": "738c98b9848c06330736539f779db56b63ddd707c68dcdc7d4d01fa248f7a5d7",
+      "after_move_sha256": "738c98b9848c06330736539f779db56b63ddd707c68dcdc7d4d01fa248f7a5d7",
+      "final_sha256": "61d1c9adad876cc02b45158ff7a2c9742f391f8a5b016e2e95581e5af2ebe6bf",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq12_receivables_cash_flow.md",
+      "new": "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+      "original_sha256": "9490a54be0d01b7d161d78ef4b90104f70530ab3882155c7ffe5b60df5fd265f",
+      "after_move_sha256": "9490a54be0d01b7d161d78ef4b90104f70530ab3882155c7ffe5b60df5fd265f",
+      "final_sha256": "f0720c595117c73cf24b23788ed2716ae1b0eb4ae337ef4465f8f670449310b5",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq14_ai_signals.md",
+      "new": "phase-3/docs/task-documentation/pq14_ai_signals.md",
+      "original_sha256": "78790407faa010b3ff7730fa6eb895e18ccb511a7785462e6df2acfeb0ad12fe",
+      "after_move_sha256": "78790407faa010b3ff7730fa6eb895e18ccb511a7785462e6df2acfeb0ad12fe",
+      "final_sha256": "8fc16ebc340ca2c9a9149e76005714182c43034ed1261d6bf54e6a79e590a178",
+      "documentation_links_rebased": true,
+      "byte_identical_at_final_location": false
+    },
+    {
+      "old": "docs/pq15_acceptance_plan.md",
+      "new": "phase-3/docs/task-documentation/pq15_acceptance_plan.md",
+      "original_sha256": "627c2dda4a2cb6f5d0b03658ca442505ef0b92a6c6e64339a90b78fe2c14c909",
+      "after_move_sha256": "627c2dda4a2cb6f5d0b03658ca442505ef0b92a6c6e64339a90b78fe2c14c909",
+      "final_sha256": "627c2dda4a2cb6f5d0b03658ca442505ef0b92a6c6e64339a90b78fe2c14c909",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/evidence/pq01_count_summary.png",
+      "new": "phase-1/docs/evidence/pq01_count_summary.png",
+      "original_sha256": "734fc56ee824770818dcd4993e12b8cbe8cdd5ca3b2ec6b6bc185b80cd976712",
+      "after_move_sha256": "734fc56ee824770818dcd4993e12b8cbe8cdd5ca3b2ec6b6bc185b80cd976712",
+      "final_sha256": "734fc56ee824770818dcd4993e12b8cbe8cdd5ca3b2ec6b6bc185b80cd976712",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/evidence/pq04_b6_manual_checks.xlsx",
+      "new": "phase-1/docs/evidence/pq04_b6_manual_checks.xlsx",
+      "original_sha256": "a2184b96c7d9f1929c9c99ba65e52a60ebe2ddd4ece5f0c513957e64c4489d15",
+      "after_move_sha256": "a2184b96c7d9f1929c9c99ba65e52a60ebe2ddd4ece5f0c513957e64c4489d15",
+      "final_sha256": "a2184b96c7d9f1929c9c99ba65e52a60ebe2ddd4ece5f0c513957e64c4489d15",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json",
+      "original_sha256": "eda9ea874cd9c1257de0ac2b03805bb11949fe07d805f1c116c6b06698761414",
+      "after_move_sha256": "eda9ea874cd9c1257de0ac2b03805bb11949fe07d805f1c116c6b06698761414",
+      "final_sha256": "eda9ea874cd9c1257de0ac2b03805bb11949fe07d805f1c116c6b06698761414",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png",
+      "original_sha256": "55b66f22166649bf0410f5890e5e6fb94773b92a7b371d72cea73b4db76c1896",
+      "after_move_sha256": "55b66f22166649bf0410f5890e5e6fb94773b92a7b371d72cea73b4db76c1896",
+      "final_sha256": "55b66f22166649bf0410f5890e5e6fb94773b92a7b371d72cea73b4db76c1896",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png",
+      "original_sha256": "d9ab452bdf66077ea34920a3061f05e0dbc79c2f1e973e618ad8d78218cfe1e9",
+      "after_move_sha256": "d9ab452bdf66077ea34920a3061f05e0dbc79c2f1e973e618ad8d78218cfe1e9",
+      "final_sha256": "d9ab452bdf66077ea34920a3061f05e0dbc79c2f1e973e618ad8d78218cfe1e9",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png",
+      "original_sha256": "e1399133ac650a85f9fbbb4fb1cf62beb0edb4cf6335f55c565ab5c28ace0f8e",
+      "after_move_sha256": "e1399133ac650a85f9fbbb4fb1cf62beb0edb4cf6335f55c565ab5c28ace0f8e",
+      "final_sha256": "e1399133ac650a85f9fbbb4fb1cf62beb0edb4cf6335f55c565ab5c28ace0f8e",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png",
+      "original_sha256": "6d043f9ebacb4f967ad4f961ab3afc44a577c6a5c37829006556740a1125a9a6",
+      "after_move_sha256": "6d043f9ebacb4f967ad4f961ab3afc44a577c6a5c37829006556740a1125a9a6",
+      "final_sha256": "6d043f9ebacb4f967ad4f961ab3afc44a577c6a5c37829006556740a1125a9a6",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "new": "phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png",
+      "original_sha256": "1454866c5e731c5743d688993ca69d476e89a7b7a71f254c577854591464dca2",
+      "after_move_sha256": "1454866c5e731c5743d688993ca69d476e89a7b7a71f254c577854591464dca2",
+      "final_sha256": "1454866c5e731c5743d688993ca69d476e89a7b7a71f254c577854591464dca2",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq07_attrition_20261027/attrition_desktop.png",
+      "new": "phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_desktop.png",
+      "original_sha256": "8bbff0ed1721a8ac6dcb6330194877226646fb416fa79d15c4150d3fc9e77977",
+      "after_move_sha256": "8bbff0ed1721a8ac6dcb6330194877226646fb416fa79d15c4150d3fc9e77977",
+      "final_sha256": "8bbff0ed1721a8ac6dcb6330194877226646fb416fa79d15c4150d3fc9e77977",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq07_attrition_20261027/attrition_mobile.png",
+      "new": "phase-2/docs/evidence/screenshots/pq07_attrition_20261027/attrition_mobile.png",
+      "original_sha256": "19f37f1c0611954d1d00172f88a0fd22efff6b0f50cf6e0274525a166e684b88",
+      "after_move_sha256": "19f37f1c0611954d1d00172f88a0fd22efff6b0f50cf6e0274525a166e684b88",
+      "final_sha256": "19f37f1c0611954d1d00172f88a0fd22efff6b0f50cf6e0274525a166e684b88",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "new": "phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_desktop.png",
+      "original_sha256": "2c588dc1827f8084f3746cae3c554bce2fb2bc3140d25ae56a9a8a73da7bb80c",
+      "after_move_sha256": "2c588dc1827f8084f3746cae3c554bce2fb2bc3140d25ae56a9a8a73da7bb80c",
+      "final_sha256": "2c588dc1827f8084f3746cae3c554bce2fb2bc3140d25ae56a9a8a73da7bb80c",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "new": "phase-2/docs/evidence/screenshots/pq07_historical_20261027/attrition_mobile.png",
+      "original_sha256": "9d94d386be1ab67a2124bde0998e7b89c3c85d1533cbb1446af0904a960ba513",
+      "after_move_sha256": "9d94d386be1ab67a2124bde0998e7b89c3c85d1533cbb1446af0904a960ba513",
+      "final_sha256": "9d94d386be1ab67a2124bde0998e7b89c3c85d1533cbb1446af0904a960ba513",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    },
+    {
+      "old": "docs/pq04_metric_audit.csv",
+      "new": "phase-1/docs/reports/pq04_metric_audit.csv",
+      "original_sha256": "f467043815dd8366536dff6e2a41181df5a2500a5f30c0d21f9dd0fdad466cd2",
+      "after_move_sha256": "f467043815dd8366536dff6e2a41181df5a2500a5f30c0d21f9dd0fdad466cd2",
+      "final_sha256": "f467043815dd8366536dff6e2a41181df5a2500a5f30c0d21f9dd0fdad466cd2",
+      "documentation_links_rebased": false,
+      "byte_identical_at_final_location": true
+    }
+  ],
+  "documentation_link_changes": [
+    "docs/company_data_remediation.md",
+    "docs/pq15_executive_scorecard.md",
+    "phase-1/docs/task-documentation/pq03_data_quality.md",
+    "phase-1/docs/task-documentation/pq04_governed_metrics.md",
+    "phase-1/docs/task-documentation/pq04_m20_targeted_audit.md",
+    "phase-1/docs/task-documentation/pq04_manual_verification.md",
+    "phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md",
+    "phase-1/docs/task-documentation/pq05_workforce_dashboard.md",
+    "phase-2/docs/task-documentation/pq06_attendance_leave.md",
+    "phase-2/docs/task-documentation/pq07_attrition.md",
+    "phase-2/docs/task-documentation/pq08_team_productivity.md",
+    "phase-2/docs/task-documentation/pq09_payroll_cost.md",
+    "phase-2/docs/task-documentation/pq10_budget_vs_actual.md",
+    "phase-2/docs/task-documentation/pq10_final_acceptance.md",
+    "phase-3/docs/task-documentation/pq11_financial_source_audit.md",
+    "phase-3/docs/task-documentation/pq11_profit_loss.md",
+    "phase-3/docs/task-documentation/pq12_receivables_cash_flow.md",
+    "phase-3/docs/task-documentation/pq14_ai_signals.md",
+    "README.md"
+  ],
+  "preserved_documents": [
+    {
+      "path": "docs/company_data_remediation.md",
+      "operational_refs": []
+    },
+    {
+      "path": "docs/pq02_star_schema.md",
+      "operational_refs": [
+        "src/verify_warehouse.py"
+      ]
+    },
+    {
+      "path": "docs/pq13_cross_department.md",
+      "operational_refs": [
+        "pages/10_Cross_department.py"
+      ]
+    },
+    {
+      "path": "docs/pq15_executive_enhancement.md",
+      "operational_refs": [
+        "scripts/finish_pq15_enhancement.py"
+      ]
+    },
+    {
+      "path": "docs/pq15_executive_scorecard.md",
+      "operational_refs": [
+        "scripts/finish_pq15_audit.py",
+        "scripts/finish_pq15_correction.py",
+        "scripts/finish_pq15_enhancement.py"
+      ]
+    },
+    {
+      "path": "docs/pq15_final_acceptance_audit.md",
+      "operational_refs": [
+        "scripts/finish_pq15_audit.py",
+        "scripts/finish_pq15_enhancement.py"
+      ]
+    },
+    {
+      "path": "docs/pq15_final_correction.md",
+      "operational_refs": [
+        "scripts/finish_pq15_correction.py"
+      ]
+    },
+    {
+      "path": "docs/pq15_runtime_import_fix.md",
+      "operational_refs": [
+        "scripts/finish_pq15_runtime.py"
+      ]
+    }
+  ]
+}

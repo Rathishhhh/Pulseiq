@@ -8,7 +8,7 @@ All 36 original observations belonged to **Other departments (D00 Executive Offi
 
 The corrected scorecard uses D10 targets only with D10 actuals. The former pooled observations remain available separately as actual-only reporting (27 numeric actuals; nine inapplicable task cells), excluded from target coverage counts. Financial filters still select the same ten groups; selecting Other departments includes D10 target comparisons.
 
-The following table enumerates every original row. The department for each row is the original D00+D10 pool; the final target population is D10. Source attendance targets are fractions; the other targets are percentages. **D00 target: absent for every row.** Exact source targets, available original actuals, classifications, final status and controlling requirements are also in [the 36-row CSV](evidence/pq10/acceptance/noncomparable_36.csv).
+The following table enumerates every original row. The department for each row is the original D00+D10 pool; the final target population is D10. Source attendance targets are fractions; the other targets are percentages. **D00 target: absent for every row.** Exact source targets, available original actuals, classifications, final status and controlling requirements are also in [the 36-row CSV](../../../docs/evidence/pq10/acceptance/noncomparable_36.csv).
 
 | Month | KPI | D10 source target | Original authorized pooled actual | Final D10 actual | Classification / decision |
 |---|---|---:|---:|---:|---|
@@ -57,8 +57,8 @@ Reviewed the current official working kit (`E:/Fobes skill/official working kit/
 
 **Explicit official requirements:**
 
-- [M03](../03_Data/csv/metric_dictionary.csv): exits occurring in the month, department × month, minimum group size **5**. [M04](../03_Data/csv/metric_dictionary.csv): `Exits / headcount_start × 100`, department × month, minimum **10**; notes that small departments are noisy. M04’s reporting population is opening headcount, not the number of exits.
-- [DQ-C14](../03_Data/csv/dq_checks_catalog.csv): manager aggregates cover the metric-dictionary minimum; its rule is `HAVING COUNT(DISTINCT employee_id) >= min_group_size`, with suppression or combination of groups.
+- [M03](../../../03_Data/csv/metric_dictionary.csv): exits occurring in the month, department × month, minimum group size **5**. [M04](../../../03_Data/csv/metric_dictionary.csv): `Exits / headcount_start × 100`, department × month, minimum **10**; notes that small departments are noisy. M04’s reporting population is opening headcount, not the number of exits.
+- [DQ-C14](../../../03_Data/csv/dq_checks_catalog.csv): manager aggregates cover the metric-dictionary minimum; its rule is `HAVING COUNT(DISTINCT employee_id) >= min_group_size`, with suppression or combination of groups.
 - PQ-04: respect metric grain and minimum size; do not redefine metrics in dashboards. PQ-07: show groups rather than individuals and apply the minimum. PQ-09: aggregate salary reporting. PQ-17/live guide and PQ-18: hide small groups; protect individual pay. PQ-02 requires historical employee-key attribution.
 - PQ-10 requires correct source-target comparisons and documented traffic-light rules. It does **not** prescribe the five-exit M04 rule, historical subtraction solver, amber widths or a shared financial/KPI partition. No other PQ-01–PQ-20 instruction explicitly specifies those algorithms.
 
@@ -194,7 +194,7 @@ Preserved generation: `a5a25f0a96f94dd28ae39cce9463cb45`. Fresh generation: `bfb
 
 Baseline: **237 files**. Existing baseline files changed by this audit: `src\budget_reporting.py`, `pages\7_Budget_vs_actual.py`, `tests\test_budget.py`, `docs\pq10_budget_vs_actual.md`, `data\pq10.duckdb`, `data\pq10.json`, `data\remediation\latest.json`. Source workbook/CSVs, original signed database, credentials, Git index and prior-task modules/tests remain preserved. Existing ledger rows remain immutable; signed native attendance refinements are appended.
 
-Audit changes: `src/budget_reporting.py`, new `src/budget_privacy.py`, `pages/7_Budget_vs_actual.py`, `tests/test_budget.py`, `scripts/verify_pq10.py`, `scripts/capture_pq10.py`, new `scripts/audit_pq10_acceptance.py`, `docs/pq10_budget_vs_actual.md`, this audit report and `docs/evidence/pq10/acceptance/` evidence. Pre-existing uncommitted `.gitignore`, `README.md`, `app.py` and other initial PQ-10 files are preserved. No Git writes or branch changes.
+Audit changes: `src/budget_reporting.py`, new `src/budget_privacy.py`, `pages/7_Budget_vs_actual.py`, `tests/test_budget.py`, `scripts/verify_pq10.py`, `scripts/capture_pq10.py`, new `scripts/audit_pq10_acceptance.py`, `phase-2/docs/task-documentation/pq10_budget_vs_actual.md`, this audit report and `docs/evidence/pq10/acceptance/` evidence. Pre-existing uncommitted `.gitignore`, `README.md`, `app.py` and other initial PQ-10 files are preserved. No Git writes or branch changes.
 
 ## Genuine remaining limitations
 
@@ -204,4 +204,4 @@ Audit changes: `src/budget_reporting.py`, new `src/budget_privacy.py`, `pages/7_
 - Source budgets contain no approved freeze/revision history; the existing hypothetical scenario remains clearly separate. Task feed coverage is a sample.
 - The unrelated AI feed retains the global quality BLOCK / NOT_EVALUATED boundary. This is authenticated internal acceptance, not production certification.
 
-Evidence: [audit JSON](evidence/pq10/acceptance/audit.json), [36-row breakdown](evidence/pq10/acceptance/noncomparable_36.csv), [desktop](evidence/pq10/acceptance/budget_desktop.png), [mobile](evidence/pq10/acceptance/budget_mobile.png), [status matrix](evidence/pq10/acceptance/kpi_status_matrix.png).
+Evidence: [audit JSON](../../../docs/evidence/pq10/acceptance/audit.json), [36-row breakdown](../../../docs/evidence/pq10/acceptance/noncomparable_36.csv), [desktop](../../../docs/evidence/pq10/acceptance/budget_desktop.png), [mobile](../../../docs/evidence/pq10/acceptance/budget_mobile.png), [status matrix](../../../docs/evidence/pq10/acceptance/kpi_status_matrix.png).

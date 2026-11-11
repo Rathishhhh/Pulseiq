@@ -165,8 +165,8 @@ must not be presented as screenshots of the final dashboard. At that stage,
 browser checks covered authentication, invalid tokens, filters, protected
 values and mobile layout.
 
-For the current submission, use the [24 October final dashboard screenshot](screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
-and [current browser checks](screenshots/pq05_phase1_acceptance_20261024/browser_checks.json).
+For the current submission, use the [24 October final dashboard screenshot](../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
+and [current browser checks](../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json).
 These are later evidence, not replacements for the earlier run's audit records.
 
 ## Previous remediation verification and files (historical)
@@ -272,7 +272,7 @@ an unresolved source financial discrepancy; C04 was an empty-table dependency
 classification defect and now runs/passes; C11 lacks accepted current AI inputs;
 C14 is correctly enforced candidate suppression, not an exposed small group.
 No official SQL rule, dictionary minimum or historical quality result changed.
-See [PQ-05 verification](pq05_workforce_dashboard.md#verification) for the final
+See [PQ-05 verification](../phase-1/docs/task-documentation/pq05_workforce_dashboard.md#verification) for the final
 executed test counts, screenshots, file inventory and remaining acceptance limits.
 Current evidence is separate at `data/logs/pq05/final_20261023/`.
 
@@ -362,7 +362,7 @@ unavailable because its 60 eligible future department-headcount forecasts have
 no matching observed actuals in the supplied snapshot. These conditions are
 not masked with fabricated zero values or synthetic company results.
 Other partial-period, provisional and financial limitations are detailed in
-[PQ-04 Metric Data Availability Issues](PQ04_Metric_Data_Availability_Issues.md).
+[PQ-04 Metric Data Availability Issues](../phase-1/docs/task-documentation/PQ04_Metric_Data_Availability_Issues.md).
 The unresolved **INR 18,450** June payroll/ledger difference still prevents
 certification of affected Finance outputs.
 
@@ -376,11 +376,11 @@ production certification or evidence that missing source values exist.
 The executed audit and logs remain locally under
 `data/logs/phase1_acceptance_20261024/` (Git-ignored).
 
-See the [Phase 1 requirement-by-requirement acceptance matrix](pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026)
+See the [Phase 1 requirement-by-requirement acceptance matrix](../phase-1/docs/task-documentation/pq05_workforce_dashboard.md#phase-1-acceptance-audit--24-october-2026)
 for Core and Level-up status. The final dashboard and its five CEO questions,
 date/department filters, mobile layout and supplementary
 **Hiring-to-Exit Ratio = 80 / 37 = 2.16 hires per exit** remain verified.
-[Final desktop screenshot](screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
-and [mini-challenge KPI screenshot](screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png)
+[Final desktop screenshot](../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
+and [mini-challenge KPI screenshot](../phase-1/docs/evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png)
 are the submission-facing evidence. The older screenshots remain archived for
 historical reference only.

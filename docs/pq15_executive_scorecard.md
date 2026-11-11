@@ -32,7 +32,7 @@ benchmark derived from complete department target coverage.
 The current global AI quality `BLOCK` and internal-review boundary remain.
 This task does not certify or publish a production release.
 
-Acceptance plan: [pre-implementation criteria](pq15_acceptance_plan.md).
+Acceptance plan: [pre-implementation criteria](../phase-3/docs/task-documentation/pq15_acceptance_plan.md).
 Machine evidence: [independent verification](evidence/pq15/verification.json),
 [all-metric eligibility audit](evidence/pq15/metric_eligibility.json), and
 [focused tests](evidence/pq15/focused_tests.xml).
@@ -421,7 +421,7 @@ and `dark/`. Diagnostic logs and full authorized products stay ignored under
 | `tests/test_scorecard.py` | Focused source-policy and integration tests |
 | `scripts/verify_pq15.py` | Independent numerical oracle, all-metric audit and preservation checks |
 | `scripts/capture_pq15.py` | Actual browser interaction, navigation, contrast and PDF proof |
-| `docs/pq15_acceptance_plan.md` | Acceptance criteria established before implementation |
+| `phase-3/docs/task-documentation/pq15_acceptance_plan.md` | Acceptance criteria established before implementation |
 | `docs/pq15_executive_scorecard.md` | This eighteen-section handoff |
 | `docs/evidence/pq15/` | Genuine numerical, test, UI, print and preservation evidence |
 | `README.md` | Scoped entry and reproduction link |
@@ -474,7 +474,7 @@ Review-file hashes and local verification package versions are recorded in the
 [artifact manifest](evidence/pq15/artifact_manifest.json); this is an integrity
 receipt, not business certification.
 
-Evidence keys: **A** = [acceptance plan](pq15_acceptance_plan.md) and source audit
+Evidence keys: **A** = [acceptance plan](../phase-3/docs/task-documentation/pq15_acceptance_plan.md) and source audit
 in sections 5–6; **N** = [258 numerical checks](evidence/pq15/verification.json);
 **T** = [44 focused tests](evidence/pq15/focused_tests.xml);
 **B** = [light browser](evidence/pq15/light/browser_checks.json) and

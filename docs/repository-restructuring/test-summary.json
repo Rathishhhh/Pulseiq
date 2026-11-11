@@ -1,0 +1,774 @@
+{
+  "state": "FINISHED",
+  "python_version": "3.13.5",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=docs/repository-restructuring/full-regression.xml",
+  "dependency_check": {
+    "command": ".venv\\Scripts\\python.exe -m pip check",
+    "exit_code": 0,
+    "result": "No broken requirements found."
+  },
+  "cli_parser_checks": {
+    "exit_code": 0,
+    "modules": [
+      "src.etl",
+      "src.warehouse",
+      "src.pipeline",
+      "src.reporting_remediation",
+      "src.budget_warehouse",
+      "src.local_dashboard"
+    ]
+  },
+  "clean_external_install_executed": false,
+  "owner_reporting_regeneration_executed": false,
+  "application_initialization": {
+    "method": "Streamlit AppTest real app navigation; unauthenticated safe states",
+    "pages_initialized": 12,
+    "pages": [
+      {
+        "page": "pages/1_Workforce.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/12_Executive_scorecard.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/3_Attendance_and_leave.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/4_Attrition.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/5_Team_productivity.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/6_Payroll.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/7_Budget_vs_actual.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/8_Profit_and_loss.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/9_Receivables_and_cash_flow.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/10_Cross_department.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/11_AI_signals.py",
+        "exceptions": [],
+        "status": "PASS"
+      },
+      {
+        "page": "pages/2_Data_and_definitions.py",
+        "exceptions": [],
+        "status": "PASS"
+      }
+    ],
+    "exceptions": 0,
+    "no_server_launched": true,
+    "no_owner_credential_rotated": true,
+    "authenticated_business_render_verified": false,
+    "read_only_owner_gate_probe": {
+      "status": "WITHHELD",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "aggregate_query_executed": false
+    },
+    "interpreter_exit_code": 0
+  },
+  "readme_checks": {
+    "phase-1\\README.md": {
+      "exists": true,
+      "task_count": 5,
+      "official_titles_match": true,
+      "implementation_and_evidence_links_present": true
+    },
+    "phase-2\\README.md": {
+      "exists": true,
+      "task_count": 5,
+      "official_titles_match": true,
+      "implementation_and_evidence_links_present": true
+    },
+    "phase-3\\README.md": {
+      "exists": true,
+      "task_count": 5,
+      "official_titles_match": true,
+      "implementation_and_evidence_links_present": true
+    },
+    "README.md": {
+      "exists": true,
+      "links_to_all_completed_phases": true
+    }
+  },
+  "hygiene": {
+    "public_changed_or_created_files_checked": 42,
+    "credential_value_matches": [],
+    "unwanted_environment_cache_database_key_files": [],
+    "files_larger_than_5mb": [],
+    "original_private_authentication_file_values_compared_without_disclosure": true
+  },
+  "pytest_exit_code": 1,
+  "counts": {
+    "total": 1428,
+    "failed": 1,
+    "errors": 104,
+    "skipped": 0,
+    "passed": 1323,
+    "seconds": 2177.586
+  },
+  "unsuccessful_cases": [
+    {
+      "node": "tests.test_ai_signals::test_real_default_uses_historical_anomalies_and_future_forecasts",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_filters_and_empty_categories",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs0]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs1]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs2]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs3]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs4]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_service_rejects_unapproved_filters[kwargs5]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_authentication_required",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_ai_signals::test_actual_streamlit_page",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_actual_governed_components_and_historical_tenure",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_filters_authentication_and_partial_category_blocks",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_new_history_remains_signed_and_compatible_with_pq06",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_real_streamlit_page_filters_and_exact_prediction_label",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_historical_m27_and_fixed_remainder_filters",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_historical_snapshot_rejects_invalid_contract_source_history_and_lineage[UPDATE raw.fact_attrition_risk SET risk_score_12m='2' WHERE prediction_id=(SELECT min(prediction_id) FROM reporting_history.fact_attrition_risk)-CONTRACT_INVALID]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_historical_snapshot_rejects_invalid_contract_source_history_and_lineage[UPDATE reporting_history.fact_attrition_risk SET risk_band='High' WHERE prediction_id=(SELECT min(prediction_id) FROM reporting_history.fact_attrition_risk WHERE risk_band='Low')-SOURCE_CHANGED]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_historical_snapshot_rejects_invalid_contract_source_history_and_lineage[UPDATE reporting.dim_employee SET department_id='INVALID' WHERE employee_id=(SELECT min(employee_id) FROM reporting_history.fact_attrition_risk)-REFERENCE_INVALID]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_historical_snapshot_rejects_invalid_contract_source_history_and_lineage[UPDATE remediation.risk_cohort_review SET decision='REJECTED' WHERE prediction_id=(SELECT min(prediction_id) FROM reporting_history.fact_attrition_risk)-LINEAGE_INVALID]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_attrition::test_pooled_rate_stays_restricted_and_zero_is_distinct",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_native_warehouse_and_repeatable_load",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_exact_company_reconciliation_and_all_ten_groups",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_independent_source_department_months_and_ranking",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_complete_kpi_targets_units_pool_and_sample_mapping",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_native_targets_are_separate_from_financial_pool_and_keep_actuals",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_service_auth_filter_and_code_integrity",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_single_month_one_group_and_multi_group_filters",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_budget::test_no_individual_payload_chart_and_findings",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_cross_department::test_authorized_output_and_chart_have_no_individuals",
+      "kind": "failure",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "src.metric_governance.Denied: STALE_REPORTING_VERIFICATION"
+    },
+    {
+      "node": "tests.test_payroll::test_authenticated_governed_default_and_historical_joins",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw0]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw1]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw2]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw3]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw4]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_invalid_filters_fail_closed[kw5]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_authentication_cannot_be_skipped",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_dependency_failure_fails_closed",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_unrecognized_signed_quantitative_history_fails_closed",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_reference_for_department_is_not_fabricated_and_invalid_signature_is_rejected",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_page_renders_four_cards_four_charts_and_three_findings",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_charts_and_findings_contain_only_safe_aggregates",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_default_ten_m10_groups_and_monthly_native_components",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_payroll::test_role_company_population_totals_and_filters",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw0]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw1]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw2]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw3]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw4]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_authorized_scope_rejects_unrecognized_or_partial_filters[kw5]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_caller_and_host_authority_are_required",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_source_scoped_checks_fail_closed",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_real_charts_findings_scope_and_no_individual_fields",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_repeated_authenticated_filters_preserve_signed_history",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_productivity::test_real_page_authentication_filters_and_three_findings",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_all_months_bridge_and_bill_population",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_month_scope_and_pnl[month0]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_month_scope_and_pnl[month1]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_month_scope_and_pnl[month2]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_month_scope_and_pnl[month3]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_real_month_scope_and_pnl[month4]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_authentication_and_bad_filters",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_aggregate_only_payload_and_interactive_charts",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_profit_loss::test_actual_page_selector_and_navigation",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_real_totals_and_m21",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_client_filters_all_relevant_outputs_and_no_allocated_net",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_month_controls_do_not_restate_snapshot_or_behaviour",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_bad_auth_filters_and_changed_code",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_financial_quality_failure_withholds_payload",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_payload_no_contacts_or_payroll_identifiers_and_interactive_figures",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_no_settlements_no_overdue_empty_states",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_payments_within_terms_are_not_called_delayed",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_receivables::test_actual_app_navigation_and_selectors",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_authentication_before_catalog_or_business_values",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_exact_selected_month_all_cards_and_source_limitations",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_real_company_values_independently_match_governed_views",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_source_target_records_statuses_and_no_company_policy",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_task_benchmark_is_derived_and_never_a_company_goal",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_invalid_or_forecast_month_rejected[bad_month0]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_invalid_or_forecast_month_rejected[bad_month1]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_invalid_or_forecast_month_rejected[2026-09-01]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_earliest_month_uses_each_metrics_own_history_without_fabricated_snapshot",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M01]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M05]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M13]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M22]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M09]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M17]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M18]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_detail_context_and_safe_escaped_rendering[M21]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_authorized_department_summary_is_complete_and_separate[M05-M04-target]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_authorized_department_summary_is_complete_and_separate[M13-M13-target]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_authorized_department_summary_is_complete_and_separate[M22-M22-target]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_authorized_department_summary_is_complete_and_separate[M09-M09-budget]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_missed_lists_are_authorized_escaped_and_not_success_lists",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_decision_signals_never_imply_target_compliance",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_print_exceptions_keep_values_and_additional_notice",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_governed_rollup_propagates_missing_components_and_grain",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_movement_strip_uses_verified_values_and_no_causes",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_real_executive_page_imports_and_initializes[False]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_real_executive_page_imports_and_initializes[True]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_incomplete_constituents_never_become_partial_company_actual[M01-SELECT * FROM official.reporting_metrics.m01 WHERE department_id<>'D01']",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_incomplete_constituents_never_become_partial_company_actual[M13-SELECT * REPLACE(CASE WHEN department_id='D01' THEN NULL ELSE numerator END AS numerator) FROM official.reporting_metrics.m13]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_incomplete_constituents_never_become_partial_company_actual[M22-SELECT * REPLACE(CASE WHEN team_id='T01' THEN NULL ELSE numerator END AS numerator) FROM official.reporting_metrics.m22]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    },
+    {
+      "node": "tests.test_scorecard::test_incomplete_constituents_never_become_partial_company_actual[M09-SELECT * REPLACE(NULL::DECIMAL(38,2) AS value) FROM official.reporting_metrics.m09]",
+      "kind": "error",
+      "reason": "STALE_REPORTING_VERIFICATION",
+      "message": "failed on setup with \"src.metric_governance.Denied: STALE_REPORTING_VERIFICATION\""
+    }
+  ],
+  "reason_counts": {
+    "STALE_REPORTING_VERIFICATION": 105
+  }
+}
