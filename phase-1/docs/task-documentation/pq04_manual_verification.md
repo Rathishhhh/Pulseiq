@@ -4,7 +4,7 @@
 
 All displayed input records are explicitly synthetic fixtures. They are not official source data, business approvals or production outputs. The real official quality gate remains **BLOCK (1 PASS / 13 FAIL)**. Automated reconciliation and the SQL results below do not count as a human calculator check.
 
-The completed [Excel workbook](evidence/pq04_b6_manual_checks.xlsx), Owner_Checks, records all five owner results, SQL comparisons, explanations, reviewer RATHISH and completion date 2026-10-23. The recorded results are 5, 5, 0.5, 1000 and 62.5 for M01, M04, M13, M16 and M22 respectively. This completes these five synthetic arithmetic checks; source-quality and publication restrictions still apply.
+The completed [Excel workbook](../evidence/pq04_b6_manual_checks.xlsx), Owner_Checks, records all five owner results, SQL comparisons, explanations, reviewer RATHISH and completion date 2026-10-23. The recorded results are 5, 5, 0.5, 1000 and 62.5 for M01, M04, M13, M16 and M22 respectively. This completes these five synthetic arithmetic checks; source-quality and publication restrictions still apply.
 
 All queries below are privileged audit queries against named synthetic disposable databases. They must not be connected directly to a dashboard. Paths are relative to the repository root. Retained evidence: `data/logs/pq04/b6_20261023/manual_cases.json`.
 

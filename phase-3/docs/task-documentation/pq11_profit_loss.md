@@ -10,7 +10,7 @@ The authenticated Streamlit page implements monthly service revenue, ledger expe
 
 ## B. Requirement-by-requirement acceptance
 
-Evidence abbreviations: **N** = [independent financial verification](evidence/pq11/verification.json); **S** = [source audit](evidence/pq11/source_audit.json); **B** = [browser checks](evidence/pq11/browser_checks.json), [dark checks](evidence/pq11/browser_dark_checks.json); **T** = [test results](evidence/pq11/test_results.json); **P** = [preservation](evidence/pq11/preservation.json). Final checklist: **34 PASS / 0 FAIL / 5 BLOCKED**, with all five blocked items concerning missing financial headline references.
+Evidence abbreviations: **N** = [independent financial verification](../../../docs/evidence/pq11/verification.json); **S** = [source audit](../../../docs/evidence/pq11/source_audit.json); **B** = [browser checks](../../../docs/evidence/pq11/browser_checks.json), [dark checks](../../../docs/evidence/pq11/browser_dark_checks.json); **T** = [test results](../../../docs/evidence/pq11/test_results.json); **P** = [preservation](../../../docs/evidence/pq11/preservation.json). Final checklist: **34 PASS / 0 FAIL / 5 BLOCKED**, with all five blocked items concerning missing financial headline references.
 
 | Acceptance item | Status | Evidence |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Evidence abbreviations: **N** = [independent financial verification](evidence/pq
 | Expense headline tie-out completed | BLOCKED | Missing financial reference |
 | Profit headline tie-out completed | BLOCKED | Missing financial reference |
 | Differences investigated | PASS | S, N; missing evidence distinguished from numerical mismatch |
-| Reconciliation evidence produced | PASS | [76-row financial tie-out](evidence/pq11/financial_tie_out.csv) |
+| Reconciliation evidence produced | PASS | [76-row financial tie-out](../../../docs/evidence/pq11/financial_tie_out.csv) |
 | Streamlit page integrated | PASS | app.py navigation; T, B |
 | Financial KPI cards working | PASS | Four exact selected-scope KPIs; T, B |
 | Monthly financial chart working | PASS | Three traces; full-history scope labelled; B |
@@ -81,7 +81,7 @@ The SQL extensions are `pq11_account_month`, `pq11_financial_month`, `pq11_expen
 
 `CompanyProfitLossService` requires the existing host `CompanyService`, a valid caller, fresh signed artifacts and signed disclosure history. It requires financial/source checks C01, C02, C03, C04, C08, C12, C13 and C14 to PASS. Missing source/identity/period/amount or official-metric disagreement fails closed. The source is accessed through parameterized month predicates. The payload contains only company financial aggregates, vendor/category names and counts; no employee identifiers, submitter/approver identities, individual payroll or credentials are returned.
 
-Existing M16–M18 have no employee minimum in the metric dictionary. Vendor identities are legitimate fictional vendor names. Workforce/privacy rules remain unchanged. Category-level company payroll totals do not add an employee, department or role drill-down. A [read-only salary privacy extension audit](evidence/pq11/privacy_extension.json) checks the existing approved role/month blocks: a paired cent transfer in fixed/gross/net/employer pay keeps all prior payroll aggregates, employee counts and every new company-month ledger category/P&L value fixed. Other account components are unchanged. Where a financial pool spans source departments, separately released native overtime rates remain fixed at zero. This extends the existing protected gross/net/employer-pay witness; it does not invent a positive-recipient minimum for legitimate company ledger categories.
+Existing M16–M18 have no employee minimum in the metric dictionary. Vendor identities are legitimate fictional vendor names. Workforce/privacy rules remain unchanged. Category-level company payroll totals do not add an employee, department or role drill-down. A [read-only salary privacy extension audit](../../../docs/evidence/pq11/privacy_extension.json) checks the existing approved role/month blocks: a paired cent transfer in fixed/gross/net/employer pay keeps all prior payroll aggregates, employee counts and every new company-month ledger category/P&L value fixed. Other account components are unchanged. Where a financial pool spans source departments, separately released native overtime rates remain fixed at zero. This extends the existing protected gross/net/employer-pay witness; it does not invent a positive-recipient minimum for legitimate company ledger categories.
 
 ## E. Financial definitions
 
@@ -121,7 +121,7 @@ Each month's P&L components and every category/vendor amount, share and ranking 
 
 ## G. README reconciliation
 
-The authoritative source is **03_Data/PulseIQ_Dataset.xlsx → README**, not the repository README. Its headline section is at rows 15–27: row 21 gives 6,784 journal lines and row 22 gives 743 invoices/501 bills; it supplies no financial headline. The workspace workbook is byte-identical to the supplied official working-kit workbook; see [reference source check](evidence/pq11/reference_source_check.json). Inspection accessed README only for references and did not open locked validation materials.
+The authoritative source is **03_Data/PulseIQ_Dataset.xlsx → README**, not the repository README. Its headline section is at rows 15–27: row 21 gives 6,784 journal lines and row 22 gives 743 invoices/501 bills; it supplies no financial headline. The workspace workbook is byte-identical to the supplied official working-kit workbook; see [reference source check](../../../docs/evidence/pq11/reference_source_check.json). Inspection accessed README only for references and did not open locked validation materials.
 
 | Metric, all 18 months | Independently calculated | README reference | Absolute difference | Status |
 | --- | ---: | --- | --- | --- |
@@ -130,7 +130,7 @@ The authoritative source is **03_Data/PulseIQ_Dataset.xlsx → README**, not the
 | Expenses | INR 1,036,246,464.42 | Not supplied | Not evaluable | BLOCKED |
 | Net profit | INR 224,683,587.58 | Not supplied | Not evaluable | BLOCKED |
 
-The [complete 76-row tie-out](evidence/pq11/financial_tie_out.csv) contains these four measures for 18 individual months and the combined period. Reference/difference fields are blank, with explicit BLOCKED reasons and INR 0.01 potential tolerance. Source-ledger, category, vendor and official-metric reconciliation PASS are separate controls; none is substituted for the unavailable README comparison. Finance must supply authoritative amounts, dates, currency and definitions before this core acceptance item can pass.
+The [complete 76-row tie-out](../../../docs/evidence/pq11/financial_tie_out.csv) contains these four measures for 18 individual months and the combined period. Reference/difference fields are blank, with explicit BLOCKED reasons and INR 0.01 potential tolerance. Source-ledger, category, vendor and official-metric reconciliation PASS are separate controls; none is substituted for the unavailable README comparison. Finance must supply authoritative amounts, dates, currency and definitions before this core acceptance item can pass.
 
 ## H. Expense and vendor verification
 
@@ -201,7 +201,7 @@ Actual authenticated Chrome tests passed at **1440px desktop** and **390px mobil
 
 Dark verification uses a second localhost launcher at 8532 with `STREAMLIT_THEME_BASE=dark`, background `#0e1117`, secondary background `#262730`, text `#fafafa`; no repository theme configuration was changed. The harness verifies computed light/dark page backgrounds. Use `--url http://127.0.0.1:8532 --theme dark --output data/logs/pq11/browser_dark --screenshots docs/evidence/pq11/dark`.
 
-Screenshots: [desktop](evidence/pq11/profit_loss_desktop.png), [mobile](evidence/pq11/profit_loss_mobile.png), [all months](evidence/pq11/profit_loss_all_months.png), [dark desktop](evidence/pq11/dark/profit_loss_desktop.png), [dark mobile](evidence/pq11/dark/profit_loss_mobile.png), [dark all months](evidence/pq11/dark/profit_loss_all_months.png). Final screenshot visual review is recorded with acceptance evidence.
+Screenshots: [desktop](../../../docs/evidence/pq11/profit_loss_desktop.png), [mobile](../../../docs/evidence/pq11/profit_loss_mobile.png), [all months](../../../docs/evidence/pq11/profit_loss_all_months.png), [dark desktop](../../../docs/evidence/pq11/dark/profit_loss_desktop.png), [dark mobile](../../../docs/evidence/pq11/dark/profit_loss_mobile.png), [dark all months](../../../docs/evidence/pq11/dark/profit_loss_all_months.png). Final screenshot visual review is recorded with acceptance evidence.
 
 ## N. Previous-task preservation
 

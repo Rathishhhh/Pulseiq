@@ -36,9 +36,9 @@ AI feed are not hidden by successful metric calculations.
 ## Authority and method
 
 The acceptance authority is the supplied PQ-01-PQ-05 playbook, the workbook README
-and join map, [metric_dictionary.csv](../03_Data/csv/metric_dictionary.csv),
-[data_contracts.csv](../03_Data/csv/data_contracts.csv),
-[dq_checks_catalog.csv](../03_Data/csv/dq_checks_catalog.csv), and the existing
+and join map, [metric_dictionary.csv](../../../03_Data/csv/metric_dictionary.csv),
+[data_contracts.csv](../../../03_Data/csv/data_contracts.csv),
+[dq_checks_catalog.csv](../../../03_Data/csv/dq_checks_catalog.csv), and the existing
 official `sql/metrics/M01.sql` through `M28.sql` implementations. Dictionary text
 is checked against the corresponding workbook sheet. No official definition,
 grain, threshold or SQL formula was changed to obtain a value.

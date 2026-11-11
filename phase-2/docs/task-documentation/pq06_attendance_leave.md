@@ -654,7 +654,7 @@ Ten existing PQ-06/project files were updated:
 - `pages/3_Attendance_and_leave.py`
 - `scripts/verify_pq06.py`
 - `scripts/capture_pq06.py`
-- `docs/pq06_attendance_leave.md`
+- `phase-2/docs/task-documentation/pq06_attendance_leave.md`
 
 Generated changes comprise the new reporting generation, active pointer, appended
 quantitative ledger state/current receipt, isolated verification builds, generated

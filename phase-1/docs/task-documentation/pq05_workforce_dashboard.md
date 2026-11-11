@@ -3,7 +3,7 @@
 The default **Cleaned Company Data** dashboard answers five CEO questions using
 actual remediated company data. It is labelled **Internal Review**, not
 production-certified. Technical quality results and exception history belong in
-[company-data remediation](company_data_remediation.md) and [PQ-03](pq03_data_quality.md),
+[company-data remediation](../../../docs/company_data_remediation.md) and [PQ-03](pq03_data_quality.md),
 not in executive chart titles or warning banners. Synthetic Demonstration remains
 a separate, explicitly generated verification option.
 
@@ -146,8 +146,8 @@ Completed logs/JUnit XML/exit codes: `regression.*`, `targeted_final.*`,
 The original desktop, mobile, date-filter, department-filter and browser-check
 artifacts from this historical run are available in the local **Fobes 2** archive.
 For the publicly included *latest* dashboard evidence, see the
-[Phase 1 acceptance desktop screenshot](screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
-and [current browser checks](screenshots/pq05_phase1_acceptance_20261024/browser_checks.json).
+[Phase 1 acceptance desktop screenshot](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png)
+and [current browser checks](../evidence/screenshots/pq05_phase1_acceptance_20261024/browser_checks.json).
 The 24 October acceptance screenshots do not represent captures taken during
 this 23 October verification run.
 
@@ -169,8 +169,8 @@ its signature check and the new integer-witness count-inference audit.
 Modified existing files (17):
 
 - `README.md`, `requirements.txt`, `assets/workforce.css`.
-- `docs/company_data_remediation.md`, `docs/pq03_data_quality.md`,
-  `docs/pq05_workforce_dashboard.md`.
+- `docs/company_data_remediation.md`, `phase-1/docs/task-documentation/pq03_data_quality.md`,
+  `phase-1/docs/task-documentation/pq05_workforce_dashboard.md`.
 - `pages/1_Workforce.py`, `pages/2_Data_and_definitions.py`.
 - `src/company_dashboard.py`, `src/company_reporting.py`,
   `src/reporting_integrity.py`, `src/reporting_quality.py`,
@@ -221,7 +221,7 @@ June's INR 18,450 financial discrepancy remains unresolved and fresh eligible
 AI feeds remain unavailable. Certification remains blocked. The independent
 current-data audit again matches 28 metrics / 38,342 comparisons and confirms
 the five CEO questions; all 11 original planted issues remain detectable.
-See [correction details](company_data_remediation.md#final-quality-correction-24-october-2026)
+See [correction details](../../../docs/company_data_remediation.md#final-quality-correction-24-october-2026)
 and `data/logs/final_quality_20261024/` for current execution evidence.
 The current focused regression passed **240 tests**, zero failures/errors/skips,
 exit **0** (827.25 seconds), including dashboard AppTest and privacy regressions.
@@ -232,7 +232,7 @@ The preceding full-repository result remains the historical 23 October run.
 **Business question:** How many employees were hired for every employee who left?
 **Formula:** total hires (M02) / total exits (M03). The custom view
 `reporting_custom.hiring_to_exit_ratio` is defined in
-[`sql/custom/hiring_to_exit_ratio.sql`](../sql/custom/hiring_to_exit_ratio.sql)
+[`sql/custom/hiring_to_exit_ratio.sql`](../../../sql/custom/hiring_to_exit_ratio.sql)
 and installed by `src/custom_metrics.py` during reporting-metric deployment.
 It has no official metric ID and adds nothing to the 28-row official catalog.
 
@@ -288,11 +288,11 @@ access is restricted to privileged verification, as for the other metric views.
 
 The original mini-challenge screenshots are preserved in the local **Fobes 2**
 archive. The newer final-acceptance set provides GitHub-accessible screenshots
-of the completed [Hiring-to-Exit Ratio KPI](screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png),
-[full desktop dashboard](screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png),
-[date filter](screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png),
-[department filter](screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png)
-and [390px mobile layout](screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png).
+of the completed [Hiring-to-Exit Ratio KPI](../evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png),
+[full desktop dashboard](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png),
+[date filter](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png),
+[department filter](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png)
+and [390px mobile layout](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png).
 These final-acceptance images are not represented as captures from the earlier
 mini-challenge test run. The original execution logs remain available locally
 under `data/logs/mini_challenge_20261024/`.
@@ -469,11 +469,11 @@ No interrupted or superseded run is counted as a passing completed check.
 
 The verified local preview for this audit is `http://127.0.0.1:8512`.
 
-[Current KPI](screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png),
-[desktop](screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png),
-[department](screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png),
-[date](screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png),
-[390px mobile](screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png).
+[Current KPI](../evidence/screenshots/pq05_phase1_acceptance_20261024/hiring_to_exit_ratio.png),
+[desktop](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_desktop.png),
+[department](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_department_filtered.png),
+[date](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_date_filtered.png),
+[390px mobile](../evidence/screenshots/pq05_phase1_acceptance_20261024/workforce_mobile.png).
 
 Historical daily activity, owner approval and narrated demos are not invented.
 Git submission and any owner presentation/acceptance remain manual. No commit,

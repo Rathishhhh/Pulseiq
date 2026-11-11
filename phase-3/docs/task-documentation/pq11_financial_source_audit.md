@@ -96,7 +96,7 @@ The targeted run includes all **42 PQ-11 tests** and three existing correction c
 .venv\Scripts\python.exe -m pytest tests/test_profit_loss.py tests/test_pq06_corrections.py::test_paired_posting_matches_independent_payroll_accounts_all_months tests/test_pq06_corrections.py::test_noncorroborated_variance_is_not_repaired tests/test_pq06_corrections.py::test_reporting_c01_passes_without_changing_original_quality -q --junitxml=data/logs/pq11_financial_audit/targeted.xml
 ```
 
-Evidence: [machine-readable audit](evidence/pq11/financial_source_audit.json), [95-row monthly/source comparison](evidence/pq11/financial_source_comparison.csv), [45-test JUnit](evidence/pq11/financial_source_audit_tests.xml).
+Evidence: [machine-readable audit](../../../docs/evidence/pq11/financial_source_audit.json), [95-row monthly/source comparison](../../../docs/evidence/pq11/financial_source_comparison.csv), [45-test JUnit](../../../docs/evidence/pq11/financial_source_audit_tests.xml).
 
 ## Human Git review readiness
 

@@ -147,8 +147,8 @@ two-location correction diff are retained in the audit evidence.
 | `tests/test_metrics_b4.py` | Expect all 28 implementations; official M20 availability remains UNAVAILABLE. |
 | `tests/test_metrics_b5.py` | Keep catalog-tampering rejection meaningful, add authorized synthetic M20 to supported cases, retain financial-scope rejection and test unsupported dates for both receivables metrics. |
 | `tests/governance_fixtures.py` | Add a real synthetic AR/revenue/GST invoice journal while preserving established aggregate finance expectations and the previously corrected invoice status. |
-| `README.md`, `docs/pq04_governed_metrics.md` | Describe corrected current behavior and distinguish historical partial labels/results. |
-| `docs/pq04_m20_targeted_audit.md` | This new report. |
+| `README.md`, `phase-1/docs/task-documentation/pq04_governed_metrics.md` | Describe corrected current behavior and distinguish historical partial labels/results. |
+| `phase-1/docs/task-documentation/pq04_m20_targeted_audit.md` | This new report. |
 
 New ignored evidence is under `data/logs/pq04/m20_targeted_20261023/`:
 authority/source inspection scripts and JSON, entry hashes, sequential test

@@ -6,7 +6,7 @@ M20 labels in historical handoff passages are superseded by this targeted correc
 the original implementation reports, audit CSV and evidence remain unchanged.
 All five owner checks are **VERIFIED**, completed on **2026-10-23 using synthetic
 verification data**, as recorded in the [manual verification record](pq04_manual_verification.md)
-and completed [workbook](evidence/pq04_b6_manual_checks.xlsx). M20 implementation
+and completed [workbook](../evidence/pq04_b6_manual_checks.xlsx). M20 implementation
 is completed; its official data result remains unavailable. The official gate
 remains **BLOCK (1 PASS / 13 FAIL)** and all documented limitations remain.
 Dated audit reports and JSON retain their captured manual-pending state; these
@@ -1159,9 +1159,9 @@ left unchanged; authored/changed text and `git diff --check` pass.
 
 B6 reviewed all 28 metric definitions, privacy/security controls and
 preservation, retaining explicit source and publication limitations.
-The [full SQL audit CSV](pq04_metric_audit.csv) records every mapping
+The [full SQL audit CSV](../reports/pq04_metric_audit.csv) records every mapping
 and definition hash. The [five manual worksheets](pq04_manual_verification.md)
-and [Excel workbook](evidence/pq04_b6_manual_checks.xlsx) use synthetic inputs.
+and [Excel workbook](../evidence/pq04_b6_manual_checks.xlsx) use synthetic inputs.
 Owner answers/reviewers/dates were blank at B6 recovery. The owner subsequently
 completed all five checks on **2026-10-23**, now marked **VERIFIED**. Recovery
 added missing Excel reference metadata in place and retained its original copy;

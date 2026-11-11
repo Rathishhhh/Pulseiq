@@ -26,7 +26,7 @@ All relationships and primary keys are independently verified as well.
 Quality applies to the calculation's actual dependencies. The authenticated
 internal workforce product can use its independently validated reporting scope;
 it does not claim a full-gate approval or production certification. See
-[company-data remediation](company_data_remediation.md) for the eleven treatments,
+[company-data remediation](../../../docs/company_data_remediation.md) for the eleven treatments,
 counts, downstream availability and current verification evidence.
 
 ```text
@@ -59,20 +59,20 @@ writer; this implementation does not install a scheduler or background service.
 
 | Check | Official definition | Severity | Tolerance | Frequency | Owner |
 |---|---|---|---|---|---|
-| [DQ-C01 - Payroll equals ledger](../sql/dq/DQ-C01.sql) | Monthly payroll employer cost must equal ledger salary-related expense (5001-5005). | Critical | 0.01 INR | Every load | Finance Analytics |
-| [DQ-C02 - Ledger balanced](../sql/dq/DQ-C02.sql) | Total debits equal total credits per journal entry. | Critical | 0.005 | Every load | Finance Analytics |
-| [DQ-C03 - Unique payroll rows](../sql/dq/DQ-C03.sql) | One payroll row per employee per run. | Critical | 0 | Every load | Payroll Analytics |
-| [DQ-C04 - No orphan employees](../sql/dq/DQ-C04.sql) | Every fact employee_id exists in dim_employee. | Critical | 0 | Every load | Data Engineering |
-| [DQ-C05 - No attendance after exit](../sql/dq/DQ-C05.sql) | Attendance month must not be after the employee exit month. | Warning | 0 | Every load | HR Analytics |
-| [DQ-C06 - Unpaid leave deducted](../sql/dq/DQ-C06.sql) | Employees with unpaid absence days in attendance must show lop_days in payroll for the month. | Warning | 0.5 days | Every load | Payroll Analytics |
-| [DQ-C07 - Invoice arithmetic](../sql/dq/DQ-C07.sql) | Invoice paid must not exceed total; balance must not be negative. | Warning | 0.01 | Daily | Finance Analytics |
-| [DQ-C08 - Expense arithmetic](../sql/dq/DQ-C08.sql) | Total must equal amount plus GST. | Warning | 0.01 | Daily | Finance Analytics |
-| [DQ-C09 - Task dates sensible](../sql/dq/DQ-C09.sql) | Completed date not before started date; Done tasks have a completed date. | Warning | 0 | Daily | Engineering Ops |
-| [DQ-C10 - Leave dates sensible](../sql/dq/DQ-C10.sql) | Leave end date not before start date. | Warning | 0 | Daily | HR Analytics |
-| [DQ-C11 - AI feeds are fresh](../sql/dq/DQ-C11.sql) | Prediction as-of dates within 7 days of the batch date; scored_at within 24 hours of load. | Warning | 7 days | Every load | AI/ML |
-| [DQ-C12 - Dimension history does not overlap](../sql/dq/DQ-C12.sql) | Employee versions must not overlap in time. | Critical | 0 | Every load | Data Engineering |
-| [DQ-C13 - Pipeline freshness](../sql/dq/DQ-C13.sql) | Latest successful load within 24 hours. | Critical | 24 hours | Hourly | Data Engineering |
-| [DQ-C14 - Minimum group size](../sql/dq/DQ-C14.sql) | Aggregates shown to managers must cover at least the minimum group size in the metric dictionary. | Critical | n/a | On every query | Security / Analytics |
+| [DQ-C01 - Payroll equals ledger](../../../sql/dq/DQ-C01.sql) | Monthly payroll employer cost must equal ledger salary-related expense (5001-5005). | Critical | 0.01 INR | Every load | Finance Analytics |
+| [DQ-C02 - Ledger balanced](../../../sql/dq/DQ-C02.sql) | Total debits equal total credits per journal entry. | Critical | 0.005 | Every load | Finance Analytics |
+| [DQ-C03 - Unique payroll rows](../../../sql/dq/DQ-C03.sql) | One payroll row per employee per run. | Critical | 0 | Every load | Payroll Analytics |
+| [DQ-C04 - No orphan employees](../../../sql/dq/DQ-C04.sql) | Every fact employee_id exists in dim_employee. | Critical | 0 | Every load | Data Engineering |
+| [DQ-C05 - No attendance after exit](../../../sql/dq/DQ-C05.sql) | Attendance month must not be after the employee exit month. | Warning | 0 | Every load | HR Analytics |
+| [DQ-C06 - Unpaid leave deducted](../../../sql/dq/DQ-C06.sql) | Employees with unpaid absence days in attendance must show lop_days in payroll for the month. | Warning | 0.5 days | Every load | Payroll Analytics |
+| [DQ-C07 - Invoice arithmetic](../../../sql/dq/DQ-C07.sql) | Invoice paid must not exceed total; balance must not be negative. | Warning | 0.01 | Daily | Finance Analytics |
+| [DQ-C08 - Expense arithmetic](../../../sql/dq/DQ-C08.sql) | Total must equal amount plus GST. | Warning | 0.01 | Daily | Finance Analytics |
+| [DQ-C09 - Task dates sensible](../../../sql/dq/DQ-C09.sql) | Completed date not before started date; Done tasks have a completed date. | Warning | 0 | Daily | Engineering Ops |
+| [DQ-C10 - Leave dates sensible](../../../sql/dq/DQ-C10.sql) | Leave end date not before start date. | Warning | 0 | Daily | HR Analytics |
+| [DQ-C11 - AI feeds are fresh](../../../sql/dq/DQ-C11.sql) | Prediction as-of dates within 7 days of the batch date; scored_at within 24 hours of load. | Warning | 7 days | Every load | AI/ML |
+| [DQ-C12 - Dimension history does not overlap](../../../sql/dq/DQ-C12.sql) | Employee versions must not overlap in time. | Critical | 0 | Every load | Data Engineering |
+| [DQ-C13 - Pipeline freshness](../../../sql/dq/DQ-C13.sql) | Latest successful load within 24 hours. | Critical | 24 hours | Hourly | Data Engineering |
+| [DQ-C14 - Minimum group size](../../../sql/dq/DQ-C14.sql) | Aggregates shown to managers must cover at least the minimum group size in the metric dictionary. | Critical | n/a | On every query | Security / Analytics |
 
 Each corresponding `sql/dq/DQ-Cxx.sql` is a single violation SELECT. Metadata is
 loaded from the official workbook and checked against its CSV export. The

@@ -141,8 +141,8 @@ Local machine evidence is under ignored `data/logs/pq08/`: `focused.xml`, `regre
 
 ## Screenshot evidence
 
-- [Desktop, 1440 pixels](evidence/pq08/team_productivity_desktop.png)
-- [Mobile, 390 pixels](evidence/pq08/team_productivity_mobile.png)
+- [Desktop, 1440 pixels](../../../docs/evidence/pq08/team_productivity_desktop.png)
+- [Mobile, 390 pixels](../../../docs/evidence/pq08/team_productivity_mobile.png)
 
 ## Boundaries
 
@@ -164,7 +164,7 @@ New files:
 - `tests/test_productivity.py`
 - `scripts/verify_pq08.py`
 - `scripts/capture_pq08.py`
-- `docs/pq08_team_productivity.md`
+- `phase-2/docs/task-documentation/pq08_team_productivity.md`
 - `docs/evidence/pq08/team_productivity_desktop.png`
 - `docs/evidence/pq08/team_productivity_mobile.png`
 
