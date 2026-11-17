@@ -25,3 +25,10 @@ data/logs/*
 # Preserve selected PQ-01 verification evidence
 !data/logs/row_count_summary.csv
 !data/logs/pq01_verification.json
+
+backups/
+.vscode/
+data/public_dashboard_candidate/
+data/pq10_candidate.json
+data/public_workforce.json
+data/public_workforce.parquet

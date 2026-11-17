@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "data_cutoff": "2026-09-30",
+  "refreshed_at_utc": "2026-11-17T15:27:04.361058+00:00",
+  "reporting_verified_at_utc": "2026-11-17T11:13:13.709094+00:00",
+  "overall_quality_gate": "BLOCK",
+  "public_export_gate": "ALLOW",
+  "accepted_quality_exceptions": [
+    {
+      "check_id": "DQ-C11",
+      "status": "NOT_EVALUATED",
+      "reason": "DQ-C11 is NOT_EVALUATED because the attrition-risk feed failed validation; 430 rows were quarantined because as_of_date differs within the batch. Forecast error is unavailable until actuals exist. Person-level risk and unvalidated feeds are excluded."
+    }
+  ],
+  "certification": "NOT_CERTIFIED",
+  "minimum_group_size": 5,
+  "latest_month": "2026-09-01",
+  "parquet_sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
+  "ai_quality_gate": "BLOCK",
+  "forecast_error_status": "AWAITING_ACTUAL",
+  "attrition_risk_status": "NOT_PUBLISHED_FEED_FAILED_VALIDATION",
+  "public_page_tables": {
+    "workforce": {
+      "file": "public_workforce.parquet",
+      "row_count": 102,
+      "sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
+      "schema_version": 1
+    },
+    "breakdowns": {
+      "file": "public_breakdowns.parquet",
+      "row_count": 22,
+      "sha256": "a57bc7adf8595de378c53005944ab4871b1a3a1adc7b9716926751ef5cdc364a",
+      "schema_version": 1
+    },
+    "definitions": {
+      "file": "public_definitions.parquet",
+      "row_count": 4,
+      "sha256": "e75ba9c8e002a991eff2bb32d5d45c47a73ef30e4f3a16a698778cc12247636d",
+      "schema_version": 1
+    },
+    "attendance": {
+      "file": "public_attendance.parquet",
+      "row_count": 1052,
+      "sha256": "209455219d77a4c555f433ee40ee1adaf9cd83645594d67ee3c677c2192a3c2a",
+      "schema_version": 1
+    },
+    "attrition": {
+      "file": "public_attrition.parquet",
+      "row_count": 23,
+      "sha256": "dfcdbec1a7f4790cee1f028e4aba298e97eb439ac24df06f59c9ba0628951e0c",
+      "schema_version": 1
+    },
+    "productivity": {
+      "file": "public_productivity.parquet",
+      "row_count": 4976,
+      "sha256": "d770dff204befc75228922cc2525929a34389f57f9f93613119e5f6a84bea1a4",
+      "schema_version": 1
+    },
+    "payroll": {
+      "file": "public_payroll.parquet",
+      "row_count": 1083,
+      "sha256": "98e07580717190a7b8ec79f46f3b08ad691ceaa0224260c182cbe2fac4926e72",
+      "schema_version": 1
+    },
+    "budget": {
+      "file": "public_budget.parquet",
+      "row_count": 2038,
+      "sha256": "e278cfe02c7fd28a3c277ca0f65b8b1072be9d4a256983d6390b5cde0bcece77",
+      "schema_version": 1
+    },
+    "profit_loss": {
+      "file": "public_profit_loss.parquet",
+      "row_count": 72,
+      "sha256": "a8fe82655b9b7399fd89966aa095e04aba20b463b8fc364b821e9d3b9de117ca",
+      "schema_version": 1
+    },
+    "receivables": {
+      "file": "public_receivables.parquet",
+      "row_count": 36,
+      "sha256": "2f4f3ba73c29dc9e2bec2033bdaeef1202ad2685c8e0139e8857cb39b87f776e",
+      "schema_version": 1
+    },
+    "cross_department": {
+      "file": "public_cross_department.parquet",
+      "row_count": 1457,
+      "sha256": "7f1a9bbe04750e96553c140e9522872711cc68c7b3a9da38e294844a5f9d420a",
+      "schema_version": 1
+    },
+    "ai_signals": {
+      "file": "public_ai_signals.parquet",
+      "row_count": 52,
+      "sha256": "6efc8bd65eacffebccb2beecbca5bb54283a26c83cc78e778cd5355b38d7becd",
+      "schema_version": 1
+    },
+    "scorecard": {
+      "file": "public_scorecard.parquet",
+      "row_count": 1063,
+      "sha256": "3a5e532843243e5e0705d90bdb2be010471a0b900d36b627126d3c478c60c7ec",
+      "schema_version": 1
+    }
+  }
+}

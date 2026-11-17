@@ -8,7 +8,7 @@ from decimal import Decimal
 import hashlib
 import json
 import duckdb
-from .company_reporting import CompanyService,DisclosureLedger,LOCK
+from .company_reporting import CompanyService,DisclosureLedger,LOCK,quality_checks_pass
 from .payroll_reporting import CompanyPayrollService
 from .attendance_reporting import CompanyAttendanceService
 from .reporting_integrity import check_ledger,anchor_ledger,sha
@@ -64,7 +64,7 @@ class CompanyCrossDepartmentService:
         self.validate_cache(caller)
         a=self.authority
         checks={r['check_id']:r['status'] for r in a.report['reporting_quality']['checks']}
-        if any(checks.get(k)!='PASS' for k in ('DQ-C01','DQ-C03','DQ-C04','DQ-C05','DQ-C06','DQ-C10','DQ-C12','DQ-C13','DQ-C14')):
+        if not quality_checks_pass(a,checks,('DQ-C01','DQ-C03','DQ-C04','DQ-C05','DQ-C06','DQ-C10','DQ-C12','DQ-C13','DQ-C14')):
             deny('PQ13_DEPENDENCY_QUALITY_BLOCKED')
         pay_service=CompanyPayrollService(a)
         meta=pay_service.query(caller,catalog_only=True)

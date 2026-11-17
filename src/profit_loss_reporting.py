@@ -6,7 +6,7 @@ import hashlib
 import duckdb
 from openpyxl import load_workbook
 
-from .company_reporting import CompanyService,LOCK
+from .company_reporting import CompanyService,LOCK,quality_checks_pass
 from .etl import ROOT
 from .metric_governance import deny,Denied
 from .reporting_integrity import check_ledger
@@ -56,7 +56,7 @@ class CompanyProfitLossService:
         self.authority._check(caller)
         if self._code!=code_hash():deny('PQ11_CODE_CHANGED')
         checks={r['check_id']:r['status'] for r in self.authority.report['reporting_quality']['checks']}
-        if any(checks.get(k)!='PASS' for k in ('DQ-C01','DQ-C02','DQ-C03','DQ-C04','DQ-C08','DQ-C12','DQ-C13','DQ-C14')):
+        if not quality_checks_pass(self.authority,checks,('DQ-C01','DQ-C02','DQ-C03','DQ-C04','DQ-C08','DQ-C12','DQ-C13','DQ-C14')):
             deny('PQ11_SCOPED_FINANCIAL_QUALITY_BLOCKED')
         try:
             with LOCK,duckdb.connect(str(self.authority.database),read_only=True) as con,duckdb.connect(str(self.authority.parent/'privacy_ledger.duckdb'),read_only=True) as ledger:

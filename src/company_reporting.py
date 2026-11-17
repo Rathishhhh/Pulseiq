@@ -24,6 +24,15 @@ LOCK=threading.RLock()
 MINIMUM=5
 
 
+def quality_checks_pass(authority,checks,required):
+    """Keep normal service gates strict; allow only an explicitly scoped public DQ-C01 exception."""
+    return all(
+        checks.get(check_id)=='PASS'
+        or authority.accepts_public_quality_exception(check_id,checks.get(check_id))
+        for check_id in required
+    )
+
+
 class DisclosureLedger:
     """Trusted host database, shared by ALL sessions/generations of this project."""
     def __init__(self,con,identities,minimum=MINIMUM):
@@ -77,7 +86,7 @@ class DisclosureLedger:
 
 
 class CompanyService:
-    def __init__(self,parent,generation,*,owner_token):
+    def __init__(self,parent,generation,*,owner_token,public_export_exceptions=()):
         self.parent=Path(parent).resolve()
         if not isinstance(generation,str) or len(generation)!=32 or any(c not in '0123456789abcdef' for c in generation):
             deny('INVALID_REPORTING_ARTIFACT')
@@ -87,12 +96,20 @@ class CompanyService:
         self.report=json.loads((self.generation/'report.json').read_text())
         if self.report['policy']!=POLICY or any(r['status']!='PASS' for r in self.report['reporting_quality']['workforce_scope']):
             deny('WORKFORCE_VERIFICATION_REQUIRED')
+        checks={r['check_id']:r['status'] for r in self.report['reporting_quality']['checks']}
+        exceptions=frozenset(public_export_exceptions)
+        if exceptions and (exceptions!={'DQ-C01'} or checks.get('DQ-C01')!='FAIL'):
+            deny('INVALID_PUBLIC_QUALITY_EXCEPTION')
+        self._public_export_exceptions=exceptions
         issued=(self.parent/'owner_token.txt').read_text(encoding='utf-8').strip()
         if type(owner_token) is not str or len(owner_token)<32 or not hmac.compare_digest(owner_token,issued):
             deny('HOST_OWNER_AUTHENTICATION_REQUIRED')
         self._token=owner_token
         self._callers=set()
         self._catalog=None
+
+    def accepts_public_quality_exception(self,check_id,status):
+        return check_id in self._public_export_exceptions and status=='FAIL'
 
     def authenticate(self,token):
         if type(token) is not str or not hmac.compare_digest(token,self._token):
