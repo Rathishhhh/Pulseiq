@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import duckdb
-from .company_reporting import CompanyService, LOCK
+from .company_reporting import CompanyService, LOCK, quality_checks_pass
 from .reporting_integrity import check_ledger, anchor_ledger, sha
 from .reporting_remediation import POLICY
 from .attendance_privacy import digest,validate_count_history
@@ -120,7 +120,7 @@ class CompanyPayrollService:
         self.authority._check(caller)
         if self._code!=code_hash():deny('PQ09_CODE_CHANGED')
         quality=self.authority.report['reporting_quality'];checks={r['check_id']:r['status'] for r in quality['checks']}
-        if any(checks.get(k)!='PASS' for k in ('DQ-C01','DQ-C03','DQ-C04','DQ-C06','DQ-C12','DQ-C13','DQ-C14')):
+        if not quality_checks_pass(self.authority,checks,('DQ-C01','DQ-C03','DQ-C04','DQ-C06','DQ-C12','DQ-C13','DQ-C14')):
             deny('PQ09_SCOPED_QUALITY_BLOCKED')
         catalog=self.authority.query(caller,catalog_only=True)
         try:

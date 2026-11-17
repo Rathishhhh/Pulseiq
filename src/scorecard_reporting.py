@@ -10,7 +10,7 @@ import hashlib
 import duckdb
 
 from .etl import ROOT
-from .company_reporting import CompanyService, LOCK
+from .company_reporting import CompanyService, LOCK, quality_checks_pass
 from .attendance_reporting import CompanyAttendanceService
 from .budget_reporting import CompanyBudgetService
 from .budget_warehouse import check as check_targets
@@ -99,7 +99,7 @@ class CompanyScorecardService:
         checks = {r['check_id']: r['status'] for r in quality['checks']}
         required = ('DQ-C01','DQ-C02','DQ-C03','DQ-C04','DQ-C05','DQ-C06',
                     'DQ-C08','DQ-C09','DQ-C10','DQ-C12','DQ-C13','DQ-C14')
-        if any(checks.get(k) != 'PASS' for k in required):
+        if not quality_checks_pass(self.authority,checks,required):
             deny('PQ15_SCOPED_QUALITY_BLOCKED')
         with LOCK, duckdb.connect(str(self.authority.parent / 'privacy_ledger.duckdb'), read_only=True) as ledger:
             ledger.execute("SET TimeZone='UTC'")

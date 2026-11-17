@@ -4,6 +4,8 @@
 
 **Project scope documented here: PQ-01 through PQ-16 (documentation reorganized November 11, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, the eight-KPI executive company-health scorecard, and the PQ-16 monthly report release candidate. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
 
+**PQ-17 public deployment preparation:** the isolated aggregate-only entry point, fail-closed data exporter, scheduled refresh candidate workflow, hosting comparison, and remaining publication gates are documented in [the PQ-17 readiness guide](docs/pq17_production_readiness.md). The public snapshot contains page-level aggregates for the full dashboard, with employee-level, salary-level, invoice/bill-level, quarantine, and person-level risk data excluded. The current report has DQ-C01 **PASS** after the documented source-supported payroll-run component corroboration; Finance confirmation is still recommended. DQ-C11 remains **NOT_EVALUATED** because the attrition-risk feed failed validation, so the company-wide gate remains **BLOCK** while the scoped public export gate is **ALLOW**. The app discloses both quality statuses and the June payroll reconciliation note.
+
 ## Phase navigation
 
 | Phase | Tasks | Focus | Documentation |
