@@ -2,7 +2,7 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-15 (documentation reorganized November 11, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, and the eight-KPI executive company-health scorecard. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
+**Project scope documented here: PQ-01 through PQ-16 (documentation reorganized November 11, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, the eight-KPI executive company-health scorecard, and the PQ-16 monthly report release candidate. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
 
 ## Phase navigation
 
@@ -11,7 +11,7 @@
 | Phase 1 | PQ-01–PQ-05 | Data Foundations & Workforce Analytics | [Technical review guide](phase-1/README.md) |
 | Phase 2 | PQ-06–PQ-10 | People, Productivity & Cost Analytics | [Technical review guide](phase-2/README.md) |
 | Phase 3 | PQ-11–PQ-15 | Finance, Intelligence & Executive Analytics | [Technical review guide](phase-3/README.md) |
-| Phase 4 | PQ-16–PQ-20 | Go-Live and Final Submission | Upcoming; not implemented |
+| Phase 4 | PQ-16–PQ-20 | Go-Live and Final Submission | PQ-16 release candidate; PQ-17–PQ-20 not implemented |
 
 Each phase guide maps its five official tasks to source, SQL, tests, decisions, limitations and evidence for the Aura Workforce Technical Review Team. Phase directories contain documentation and supporting evidence. Shared operational code remains at the repository root and the complete platform runs as **one integrated Streamlit application**. [The restructuring report](docs/repository-restructuring/REPORT.md) records safe moves, deliberately retained paths, preservation checks and actual validation for this change.
 
@@ -609,12 +609,12 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 ## Limitations, status and next steps
 
 - **Not production-certified:** organizational SSO approval, hosted external access, scheduled automatic refresh, centralized roles and production identity integration are not implemented. The repository and local-owner launcher are for authorized private review.
-- **Quality boundaries remain distinct:** historical source-quality `BLOCK` results are preserved. The former **INR 18,450 June finance discrepancy** was resolved in the source-evidenced corrected reporting generation and is no longer an open PQ-09/PQ-10 monetary reconciliation difference. The unrelated current AI-feed freshness/evaluation quality `BLOCK` remains; the labelled historical September 30 risk snapshot is not a substitute for a current validated prediction feed.
+- **Quality boundaries remain distinct:** the current latest reporting generation `0aee55ac9cac47c1b3ad0e06fd34f970` is `BLOCK` with 12 PASS / 1 FAIL / 0 ERROR / 1 NOT_EVALUATED. Its DQ-C01 result reports a June 2026 payroll-to-ledger difference of INR 18,450.00 across 452 rows. Older generation `508b105518df49aa837a0bf9d593ee1c` remains a distinct verified snapshot with 13 PASS / 0 FAIL / 0 ERROR / 1 NOT_EVALUATED. Reports identify which generation they use and show the current latest status separately; one generation's counts must not be applied to another.
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
 - **Git publication is manual:** dated task reports retain historical branch/staging notes. This documentation task began on `chore/phase-wise-repository-structure`; it performs no commits, pushes, merges or branch operations. Consult the restructuring report for the final inspected state.
-- **Present development status:** PQ-01?PQ-15 implementations are present. The later PQ-15 runtime correction is documented and verified in its own archived receipts; original company-target/policy/usability requirements remain PARTIAL. Current restructuring checks are reported separately. Obtain matching forecast actuals and the missing Finance headline references before asserting those unavailable outcomes.
-- **Phase 4 plan:** PQ-16?PQ-20 is designated **Go-Live and Final Submission** in the restructuring brief. It is not implemented; detailed task requirements have not yet been supplied. It will be added to this same repository when available. There is no Phase 4 directory, deployment or new functionality in this change.
+- **Present development status:** PQ-01 through PQ-16 implementations are present as a release candidate. The later PQ-15 runtime correction is documented and verified in its own archived receipts; original company-target/policy/usability requirements remain PARTIAL. Current restructuring checks are reported separately. Obtain matching forecast actuals and the missing Finance headline references before asserting those unavailable outcomes.
+- **Phase 4 plan:** PQ-16 is documented as a release candidate in [its acceptance record](docs/pq16_report_builder_acceptance.md). PQ-17 through PQ-20 remain unimplemented. No hosted deployment or production certification is claimed.
 
 ### PQ-14 — AI Signals
 
@@ -673,3 +673,59 @@ The interactive cards list missed/overspending departments with actual-versus-ta
 ```
 
 If port 8535 is already in use, first identify the existing process and stop only the old project instance, or select another free port, such as `--port 8536`. Never expose the local-owner launcher on a public interface. Review the rendered page and the A4 output before Git publication.
+
+## PQ-16 Monthly Report Builder (release candidate)
+
+PQ-16 Core acceptance was verified on 16 November 2026, including supported-month generation, the Windows monthly task, and a clean-copy setup. This remains an owner preview; the current reporting gate is BLOCK and no production certification is claimed. See the [final acceptance record](docs/pq16_report_builder_acceptance.md).
+
+Build a monthly management workbook from the project root:
+
+```powershell
+.venv\Scripts\python.exe -m src.monthly_report --month 2026-09
+```
+
+The command writes `data/logs/pq16_candidate/PulseIQ_Monthly_Report_2026-09.xlsx`. Use `--output <path>` to select another destination. Existing workbooks are protected from accidental replacement; pass `--overwrite` only when replacement is intended. An existing checkout may use the repository-relative September fixture at `data/logs/pq16_candidate/service_outputs_2026-09.pkl` after checking its month, generation integrity, and 24-hour freshness. A fresh clone without that local fixture queries the governed services. The fixture cannot be relabelled for another month.
+
+For other months, the command authenticates to the selected reporting generation, validates the five service-output schemas and requested period, checks month availability in all five governed services, and reports a service-by-service coverage error if any service lacks the month. Missing metric values are labelled **Unavailable**; they are not replaced with zero. Supply `--generation <32-character-id>` to select a generation explicitly; otherwise the current `data/remediation/latest.json` generation is used. A generation older than 24 hours is rejected by the existing CompanyService freshness rule. Generate or refresh a private reporting generation with the documented remediation command when due; inspect its data-quality gate before distributing a workbook. A `BLOCK` gate remains visible in the workbook and is not a certification. The Data Quality and Metadata sheets show the generation used alongside the verified current latest generation, so historical fixture results cannot be mistaken for latest results.
+
+The Executive Summary uses wrapped, print-fitted KPI cards and source-derived takeaways. Report section sheets print landscape one page wide, and charts have space reserved between report blocks to prevent overlap. The **Data Quality** worksheet includes the governed status counts, check-level results, exceptions, limitations and the exact **Owner preview; not production certified** disclaimer. DQ-C11 remains `NOT_EVALUATED` when accepted current AI inputs are absent or stale. The builder stages each workbook in the destination directory, reopens it to validate its sheet structure, and publishes without replacing an existing destination. A concurrent destination collision fails safely; temporary files are cleaned up after failed generation. `--overwrite` explicitly allows replacing a workbook.
+
+The verified `508b105518df49aa837a0bf9d593ee1c` generation has common payroll, budget, P&L and receivables coverage from April 2025 through September 2026. It reports BLOCK with 13 PASS / 0 FAIL / 0 ERROR / 1 NOT_EVALUATED. The current latest generation `0aee55ac9cac47c1b3ad0e06fd34f970` reports BLOCK with 12 PASS / 1 FAIL / 0 ERROR / 1 NOT_EVALUATED; DQ-C01 records the June 2026 INR 18,450.00 difference. These snapshots are distinct. August and September 2026 reports were verified against the explicitly selected 508 generation and disclose the current latest status separately. October 2026 is unavailable in all five catalogs for the supported generations, so report creation fails with a coverage message and does not leave an October workbook. See the [PQ-16 acceptance record](docs/pq16_report_builder_acceptance.md) for exact commands and generated-workbook checks.
+
+Receivables ageing and collection priority describe the service snapshot cut-off, currently September 30, 2026; they are not historical ageing for earlier selected months. Payroll period cut-off and the snapshot cut-off are shown separately. The P&L report explains that its README headline reference tie-out is blocked due to absent comparable reference figures, which does not indicate a numerical mismatch.
+
+### Windows setup and dashboard packaging
+
+For a fresh Windows clone, run this repository-provided setup helper from PowerShell. The process-scoped execution-policy option avoids changing the machine policy:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup_pulseiq.ps1
+```
+
+It creates `.venv` if needed, installs the pinned runtime dependencies, builds private reporting data, prepares the additive PQ-10 warehouse, and leaves credentials in the ignored `data/remediation/` directory. If the Python launcher is unavailable, pass `-PythonPath <python.exe>` to identify an installed Python 3.12+ executable. Start the existing integrated dashboard with:
+
+```powershell
+.venv\Scripts\python.exe -m src.local_dashboard
+```
+
+The setup helper supports `-SkipReportingData` when private data already exists and `-StartDashboard` to launch the existing dashboard after setup. A newly built generation can legitimately be BLOCK; setup does not weaken its source-quality rules. Run it only from a trusted local clone. Do not copy `data/remediation/owner_token.txt`, private DuckDB files, or local disclosure history into a release archive. The repository, requirements files, preserved source data, existing Streamlit app, and setup helper are the package; no second dashboard is created.
+
+### Windows monthly scheduling
+
+The included runner refreshes the private reporting generation (the governed services reject verification older than 24 hours), rebuilds the additive PQ-10 warehouse for that generation, and then attempts the previous calendar month's workbook using live services. It forces `--no-fixture` because a saved fixture must not outlive its own generation freshness window. Output and errors go under `data/logs/monthly_reports/`:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_previous_month_report.ps1
+```
+
+To register a Task Scheduler task for 8:00 a.m. local time on the first day of each month, then inspect, run, disable, or remove it:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\manage_monthly_report_task.ps1 -Mode Register
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\manage_monthly_report_task.ps1 -Mode Inspect
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\manage_monthly_report_task.ps1 -Mode Run
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\manage_monthly_report_task.ps1 -Mode Disable
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\manage_monthly_report_task.ps1 -Mode Unregister
+```
+
+Change the schedule with `-At '07:30'`, or the task name with `-TaskName 'My-PulseIQ-Report'`. Registration creates a day-1 monthly CalendarTrigger for all twelve months at the configured local time. The task uses the registering Windows account with an interactive token and least privilege; that account must be logged on when the task runs. Registering/unregistering modifies only the named Task Scheduler task. The task refreshes data using the project virtual environment and repository root; no token is placed in task arguments or logs. If the requested prior month is unavailable, the CLI logs a clear failure and returns a nonzero exit code instead of producing a relabelled workbook.
