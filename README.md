@@ -281,7 +281,9 @@ python -m src.local_dashboard
 
 ### Known limitations
 
-- The repository remains private and is not intended for public deployment.
+- The repository remains private. Only the aggregate public dashboard in
+  `public_app/` is deployed to Streamlit Community Cloud, reading the published
+  snapshot in `public_data/`; the private owner app stays local-only.
 
 - External authentication, SSO, and hosted reviewer access are not implemented.
 
