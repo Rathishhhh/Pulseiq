@@ -38,6 +38,14 @@ def main() -> None:
     show_data_freshness(snapshot)
     show_dq_c01_note()
 
+    st.subheader("Payroll and ledger reconciliation (DQ-C01)")
+    st.write(
+        "June 2026 payroll and ledger source records differed by INR 18,450. "
+        "The reporting correction reconciled the paired entries under the "
+        "documented PAYROLL_RUN_COMPONENT_CORROBORATION rule. Finance "
+        "confirmation is still recommended."
+    )
+
     workforce = snapshot["workforce"]
     st.subheader("Reporting period")
     st.write(f"Data cutoff: **{snapshot['data_cutoff']}**")

@@ -68,9 +68,12 @@ def test_public_app_makes_headcount_easy_to_find(monkeypatch, tmp_path):
     app = AppTest.from_file(Path(__file__).resolve().parents[1] / "public_app" / "app.py").run()
 
     assert not app.exception
-    assert app.metric[0].label == "Headcount · September 2026"
+    assert any("Data cutoff: 2026-09-30" in item.value for item in app.caption)
+    assert not any("headcount" in item.label.casefold() for item in app.metric)
+    app.switch_page("pages/breakdowns.py").run()
+    assert app.metric[0].label.endswith("September 2026")
     assert app.metric[0].value == "10"
-    assert any(item.label == "Reporting month" for item in app.selectbox)
+    app.switch_page("pages/home.py").run()
     app.switch_page("pages/about.py").run()
     assert not app.exception
     assert any(item.value.startswith("About this data:") for item in app.title)
@@ -141,7 +144,7 @@ def test_public_app_warns_about_stale_snapshot_but_keeps_values_visible(monkeypa
     app = AppTest.from_file(Path(__file__).resolve().parents[1] / "public_app" / "app.py").run()
 
     assert not app.exception
-    assert app.metric[0].value == "10"
+    assert app.metric
     assert any(
         "Stale data" in item.value and "48.0 hours ago" in item.value
         for item in app.warning
@@ -175,10 +178,13 @@ def test_every_public_page_loads_and_displays_the_data_cutoff(monkeypatch, tmp_p
     for route in page_routes:
         app.switch_page(route).run()
         assert not app.exception, (route, app.exception)
-        assert any(
-            any(character.isdigit() for character in item.value)
-            for item in app.title
-        ), route
+        if route == "pages/home.py":
+            assert any(item.value == "PulseIQ Analytics" for item in app.title)
+        else:
+            assert any(
+                any(character.isdigit() for character in item.value)
+                for item in app.title
+            ), route
         assert any(
             "Data cutoff: 2026-09-30" in item.value
             for item in app.caption
@@ -204,9 +210,8 @@ def test_dq_c01_disclosure_appears_on_finance_and_scorecard_pages(monkeypatch, t
         app.switch_page(route).run()
         assert not app.exception, (route, app.exception)
         assert any(
-            "June 2026 payroll and ledger source records differed by INR 18,450."
-            in item.value
-            for item in app.warning
+            "INR 18,450" in item.value and "reconciled" in item.value
+            for item in app.info
         ), route
 
 

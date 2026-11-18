@@ -20,6 +20,7 @@ from public_app.shared import (
     PALETTE,
     breakdown_finding,
     load_snapshot,
+    render_plotly_chart,
     show_data_freshness,
 )
 
@@ -40,6 +41,17 @@ def main() -> None:
     show_data_freshness(snapshot)
 
     workforce = snapshot["workforce"]
+    latest_month = date.fromisoformat(workforce["latest_month"])
+    latest_count = next(
+        row["headcount"]
+        for row in workforce["months"]
+        if row["month"] == workforce["latest_month"]
+    )
+    st.metric(
+        f"Headcount · {latest_month:%B %Y}",
+        "Unavailable" if latest_count is None else f"{latest_count:,}",
+        help="Active employees at the end of the latest published workforce month.",
+    )
     dimension_label = st.selectbox("Breakdown", list(DIMENSIONS))
     dimension = DIMENSIONS[dimension_label]
     rows = workforce["distributions"][dimension]
@@ -89,7 +101,7 @@ def main() -> None:
         height=max(300, min(520, len(visible) * 38 + 100)),
     )
     chart.update_xaxes(rangemode="tozero", tickformat=",d")
-    st.plotly_chart(chart, width="stretch", config={"displaylogo": False})
+    render_plotly_chart(chart, width="stretch")
 
 
 main()
