@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "data_cutoff": "2026-09-30",
-  "refreshed_at_utc": "2026-11-17T15:27:04.361058+00:00",
-  "reporting_verified_at_utc": "2026-11-17T11:13:13.709094+00:00",
+  "refreshed_at_utc": "2026-11-18T11:18:43.655404+00:00",
+  "reporting_verified_at_utc": "2026-11-18T10:53:49.483899+00:00",
   "overall_quality_gate": "BLOCK",
   "public_export_gate": "ALLOW",
   "accepted_quality_exceptions": [
@@ -15,7 +15,7 @@
   "certification": "NOT_CERTIFIED",
   "minimum_group_size": 5,
   "latest_month": "2026-09-01",
-  "parquet_sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
+  "parquet_sha256": "0f810607f6bb09dead84be497f22b38f3f94fcfafb80af6d14e2814ecb5efed8",
   "ai_quality_gate": "BLOCK",
   "forecast_error_status": "AWAITING_ACTUAL",
   "attrition_risk_status": "NOT_PUBLISHED_FEED_FAILED_VALIDATION",
@@ -23,7 +23,7 @@
     "workforce": {
       "file": "public_workforce.parquet",
       "row_count": 102,
-      "sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
+      "sha256": "0f810607f6bb09dead84be497f22b38f3f94fcfafb80af6d14e2814ecb5efed8",
       "schema_version": 1
     },
     "breakdowns": {
@@ -46,8 +46,8 @@
     },
     "attrition": {
       "file": "public_attrition.parquet",
-      "row_count": 23,
-      "sha256": "dfcdbec1a7f4790cee1f028e4aba298e97eb439ac24df06f59c9ba0628951e0c",
+      "row_count": 25,
+      "sha256": "8cd2772a549a25c4e135196533e2634f424c8de568a80ba309837b0e4690f73f",
       "schema_version": 1
     },
     "productivity": {
@@ -82,8 +82,8 @@
     },
     "cross_department": {
       "file": "public_cross_department.parquet",
-      "row_count": 1457,
-      "sha256": "7f1a9bbe04750e96553c140e9522872711cc68c7b3a9da38e294844a5f9d420a",
+      "row_count": 1444,
+      "sha256": "37d5f6a4aeed5bf1556eaa39f18e9714af03bcd4ecfa537e0a12a55bfc89219c",
       "schema_version": 1
     },
     "ai_signals": {
@@ -94,8 +94,8 @@
     },
     "scorecard": {
       "file": "public_scorecard.parquet",
-      "row_count": 1063,
-      "sha256": "3a5e532843243e5e0705d90bdb2be010471a0b900d36b627126d3c478c60c7ec",
+      "row_count": 1053,
+      "sha256": "a3641fd08b7c2843a8ab3ffaae2731d5a855d0cf7284594cfeb2971ac492bee7",
       "schema_version": 1
     }
   }
