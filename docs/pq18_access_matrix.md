@@ -40,7 +40,7 @@ The public snapshot remains subject to its existing refresh freshness and qualit
 - M07, M08, M09, and M15 are not in the explorer allowlist; the existing notes identify these as employee-keyed measures.
 - `OVERTIME_HOURS` is not in the allowlist because the published rows lack group-size evidence and a company row.
 - Team-level people metrics are not shown. Team-level published rows are productivity measures; for those metrics, the explorer shows published teams rather than a department total.
-- Each metric exposes only the dimensions in its policy entry. Cross-tab dimensions and derived “Other” rows are not tested: NOT VERIFIED.
+- Each metric exposes only the dimensions in its policy entry. Cross-tab dimensions and derived “Other” rows are not part of the explorer.
 
 ## Think for yourself: a manager with a team of 3
 
