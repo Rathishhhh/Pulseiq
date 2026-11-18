@@ -160,6 +160,7 @@ def test_every_public_page_loads_and_displays_the_data_cutoff(monkeypatch, tmp_p
     app = AppTest.from_file(app_file).run()
     page_routes = (
         "pages/home.py",
+        "pages/explorer.py",
         "pages/breakdowns.py",
         "pages/definitions.py",
         "pages/attendance.py",
@@ -180,6 +181,8 @@ def test_every_public_page_loads_and_displays_the_data_cutoff(monkeypatch, tmp_p
         assert not app.exception, (route, app.exception)
         if route == "pages/home.py":
             assert any(item.value == "PulseIQ Analytics" for item in app.title)
+        elif route == "pages/explorer.py":
+            assert any(item.value == "KPI explorer" for item in app.title)
         else:
             assert any(
                 any(character.isdigit() for character in item.value)

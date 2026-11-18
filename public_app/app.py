@@ -55,6 +55,9 @@ def main() -> None:
             st.Page(APP_DIR / "pages" / "about.py", title="About this data"),
         ],
     }
+    explorer_page = APP_DIR / "pages" / "explorer.py"
+    if explorer_page.is_file():
+        pages["Home"].append(st.Page(explorer_page, title="KPI explorer"))
     st.navigation(pages).run()
 
 

@@ -11,6 +11,7 @@
 Refresh runs daily at 08:59 IST (03:29 UTC) and opens a review pull request.
 See the [Task 17 live deployment record](docs/pq17_live_deployment.md) and
 [PQ-17 readiness guide](docs/pq17_production_readiness.md).
+- The Task 18 [KPI explorer access matrix](docs/pq18_access_matrix.md) and [break-it notes](docs/pq18_break_it_notes.md) document its published metric and privacy rules.
 
 **PQ-17 public deployment preparation:** the isolated aggregate-only entry point, fail-closed data exporter, scheduled refresh candidate workflow, hosting comparison, and remaining publication gates are documented in [the PQ-17 readiness guide](docs/pq17_production_readiness.md). The public snapshot contains page-level aggregates for the full dashboard, with employee-level, salary-level, invoice/bill-level, quarantine, and person-level risk data excluded. The current report has DQ-C01 **PASS** after the documented source-supported payroll-run component corroboration; Finance confirmation is still recommended. DQ-C11 remains **NOT_EVALUATED** because the attrition-risk feed failed validation, so the company-wide gate remains **BLOCK** while the scoped public export gate is **ALLOW**. The app discloses both quality statuses and the June payroll reconciliation note.
 
