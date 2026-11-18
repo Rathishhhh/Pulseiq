@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
 import sys
 from pathlib import Path
 
@@ -16,7 +15,12 @@ if str(_REPO_ROOT) not in sys.path:
 import streamlit as st
 from streamlit.errors import StreamlitPageNotFoundError
 
-from public_app.shared import format_value, load_snapshot, public_rows
+from public_app.shared import (
+    format_value,
+    load_snapshot,
+    public_rows,
+    show_data_freshness,
+)
 
 
 CARDS = (
@@ -91,13 +95,8 @@ def main() -> None:
     st.title("PulseIQ Analytics")
     st.write("Explore published, aggregated workforce and business reporting in one place.")
 
-    refreshed_at = datetime.fromisoformat(snapshot["refreshed_at_utc"]).astimezone(timezone.utc)
-    status = st.columns(3)
-    status[0].caption(f"**Data cut-off**\n\n{snapshot['data_cutoff']}")
-    status[1].caption(
-        f"**Last successful refresh (UTC)**\n\n{refreshed_at:%Y-%m-%d %H:%M}"
-    )
-    status[2].caption("**Data scope**\n\naggregated data only")
+    show_data_freshness(snapshot)
+    st.caption("Data scope: aggregated data only")
 
     st.header("What do you want to know?")
     grid = st.columns(2)
@@ -145,7 +144,6 @@ def main() -> None:
     _page_link("pages/definitions.py", "Data and definitions")
 
     st.caption(
-        f"Data cut-off: {snapshot['data_cutoff']} · "
         "Refresh: daily at 03:29 UTC, subject to source checks · "
         "About: "
     )
