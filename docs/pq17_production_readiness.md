@@ -11,7 +11,7 @@ push to `main` or publish without review. No cloud app has been deployed.
 The new `public_data/` export was regenerated from a temporary copy of the
 active sealed generation and privacy ledger. All 13 Parquet row counts and
 SHA-256 checksums match the validated candidate. It contains 11,980 page rows
-plus the metadata file and totals 115,592 bytes at cutoff `2026-09-30`. The
+plus the metadata file and totals 115,694 bytes at cutoff `2026-09-30`. The
 50,000,000-byte limit is our safeguard, not a Streamlit/provider limit.
 
 | Page table | Rows | Bytes |
@@ -29,8 +29,8 @@ plus the metadata file and totals 115,592 bytes at cutoff `2026-09-30`. The
 | Receivables | 36 | 3,068 |
 | Scorecard | 1,063 | 9,233 |
 | Workforce | 102 | 2,077 |
-| Metadata (`public_workforce.json`) | — | 3,641 |
-| **Total** | **11,980** | **115,592** |
+| Metadata (`public_workforce.json`) | — | 3,743 |
+| **Total** | **11,980** | **115,694** |
 
 ### Publication boundary
 
@@ -158,6 +158,8 @@ the answer.” Record completion and time; do not coach.
 - [GitHub Actions `GITHUB_TOKEN` permissions](https://docs.github.com/en/actions/tutorials/authenticate-with-github_token)
 
 ## Owner actions and release status
+
+LIVE URL: pending
 
 - [ ] Review the generated `public_data/` tables, counts, checksums, and
   50 MB safeguard before merging a refresh PR.
