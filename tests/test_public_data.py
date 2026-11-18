@@ -923,7 +923,11 @@ def test_sanitized_package_runs_from_package_root_without_repo_pythonpath(tmp_pa
 
         app = AppTest.from_file(str(script_directory / "app.py")).run()
         assert not app.exception, app.exception
+        assert not any("headcount" in metric.label.casefold() for metric in app.metric)
+        app.switch_page("pages/breakdowns.py").run()
+        assert not app.exception
         assert app.metric[0].value == "10"
+        app.switch_page("pages/home.py").run()
         private_modules = (
             "duckdb",
             "pandas",

@@ -140,7 +140,7 @@ the answer.” Record completion and time; do not coach.
 
 | Question | Correct destination / expected evidence | Result (owner fills in) |
 | --- | --- | --- |
-| What is the latest headcount? | Home; first KPI with reporting month | |
+| What is the latest headcount? | Home card “How many people work here?” then Workforce breakdowns | |
 | What happened to June payroll? | Payroll; INR 18,450 reconciliation disclosure | |
 | Which client has the largest overdue total? | Receivables; largest client aggregate | |
 | Which chart is AI-generated? | AI signals; visible human-review label | |

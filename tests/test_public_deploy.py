@@ -5,9 +5,12 @@ import json
 from pathlib import Path, PureWindowsPath
 import re
 
+import plotly.graph_objects as go
 import pyarrow.parquet as pq
 import pytest
 from streamlit.testing.v1 import AppTest
+
+from public_app import shared
 
 from src.public_data import (
     PUBLIC_PAGE_IDS,
@@ -248,6 +251,184 @@ def test_public_app_source_has_no_private_imports_or_local_addresses() -> None:
                 assert top_level != "duckdb", path.name
                 assert leaf not in PRIVATE_SERVICE_MODULES, path.name
                 assert not module.startswith("src.") or module == "src.public_data", path.name
+
+
+def test_home_page_links_point_to_existing_pages() -> None:
+    home = PUBLIC_APP / "pages" / "home.py"
+    tree = ast.parse(home.read_text(encoding="utf-8"), filename=str(home))
+    direct_targets = [
+        node.args[0].value
+        for node in ast.walk(tree)
+        if isinstance(node, ast.Call)
+        and isinstance(node.func, ast.Name)
+        and node.func.id == "_page_link"
+        and node.args
+        and isinstance(node.args[0], ast.Constant)
+        and isinstance(node.args[0].value, str)
+    ]
+    assert set(direct_targets) == {"pages/definitions.py", "pages/about.py"}
+    cards_node = next(
+        node.value
+        for node in ast.parse(home.read_text(encoding="utf-8")).body
+        if isinstance(node, ast.Assign)
+        and any(isinstance(target, ast.Name) and target.id == "CARDS" for target in node.targets)
+    )
+    assert isinstance(cards_node, ast.Tuple) and len(cards_node.elts) <= 8
+    card_targets = [
+        page.value
+        for card in cards_node.elts
+        for link in card.elts[2].elts
+        for page in link.elts[1:2]
+    ]
+    assert "pages/breakdowns.py" in card_targets
+    targets = [*direct_targets, *card_targets]
+    assert all((PUBLIC_APP / target).is_file() for target in targets)
+
+
+def test_navigation_groups_and_page_titles_match_existing_set() -> None:
+    expected = {
+        "Home": ("Home",),
+        "People": ("Workforce breakdowns", "Attendance and leave", "Attrition"),
+        "Teams": ("Team productivity", "Cross-department"),
+        "Finance": (
+            "Payroll",
+            "Budget vs actual",
+            "Profit and loss",
+            "Receivables and cash flow",
+        ),
+        "AI signals": ("AI signals",),
+        "Scorecard": ("Executive scorecard",),
+        "About": ("Data and definitions", "About this data"),
+    }
+    tree = ast.parse((PUBLIC_APP / "app.py").read_text(encoding="utf-8"))
+    pages_node = next(
+        statement.value
+        for node in tree.body
+        if isinstance(node, ast.FunctionDef) and node.name == "main"
+        for statement in node.body
+        if isinstance(statement, ast.Assign)
+        and any(isinstance(target, ast.Name) and target.id == "pages" for target in statement.targets)
+    )
+    actual = {}
+    for group in pages_node.keys:
+        actual[group.value] = tuple(
+            next(
+                keyword.value.value
+                for keyword in page.keywords
+                if keyword.arg == "title"
+            )
+            for page in pages_node.values[list(pages_node.keys).index(group)].elts
+        )
+    assert actual == expected
+
+
+def test_home_cutoff_and_workforce_headcount_are_visible(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.chdir(ROOT)
+    app = AppTest.from_file(str(PUBLIC_APP / "app.py")).run()
+    assert not app.exception
+    assert any("2026-09-30" in item.value for item in app.caption)
+    assert not any("headcount" in metric.label.casefold() for metric in app.metric)
+    assert {metric.label for metric in app.metric} == {
+        "Payroll gross",
+        "Company profit",
+        "Cash received",
+    }
+    assert any(
+        item.value == "aggregated data only"
+        or "aggregated data only" in item.value
+        for item in app.caption
+    )
+
+    app.switch_page("pages/breakdowns.py").run()
+    assert not app.exception
+    assert app.metric and app.metric[0].label == "Headcount · September 2026"
+    assert any("2026-09-30" in item.value for item in app.caption)
+
+
+def test_all_public_charts_use_shared_zoom_settings(monkeypatch: pytest.MonkeyPatch) -> None:
+    for path in _public_python_files():
+        tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+        for node in ast.walk(tree):
+            if not (
+                isinstance(node, ast.Call)
+                and isinstance(node.func, ast.Attribute)
+                and node.func.attr == "plotly_chart"
+            ):
+                continue
+            assert path == PUBLIC_APP / "shared.py"
+            assert any(
+                isinstance(parent, ast.FunctionDef)
+                and parent.name == "render_plotly_chart"
+                for parent in ast.walk(tree)
+                if node in ast.walk(parent)
+            )
+
+    captured = {}
+    monkeypatch.setattr(
+        shared.st,
+        "plotly_chart",
+        lambda figure, **kwargs: captured.update(figure=figure, kwargs=kwargs),
+    )
+    figure = go.Figure(go.Scatter(x=[1, 2], y=[3, 4]))
+    shared.render_plotly_chart(figure, width="stretch")
+    assert figure.layout.dragmode is False
+    assert figure.layout.xaxis.fixedrange is True
+    assert figure.layout.yaxis.fixedrange is True
+    assert figure.layout.hovermode == "closest"
+    config = captured["kwargs"]["config"]
+    assert config == {
+        "scrollZoom": False,
+        "doubleClick": False,
+        "displayModeBar": False,
+        "showTips": False,
+        "displaylogo": False,
+    }
+    assert config.get("staticPlot") is not True
+    assert figure.layout.legend.itemclick is not False
+
+
+def test_dq_c01_note_uses_exact_reconciled_wording_on_six_pages(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.chdir(ROOT)
+    expected = (
+        "Data note: June 2026 payroll and ledger records differed by INR 18,450. "
+        "The difference was reconciled using a documented rule. Finance "
+        "confirmation is still recommended. Details are on the About this data page."
+    )
+    app = AppTest.from_file(str(PUBLIC_APP / "app.py")).run()
+    for route in (
+        "pages/payroll.py",
+        "pages/budget.py",
+        "pages/profit_loss.py",
+        "pages/cross_department.py",
+        "pages/scorecard.py",
+        "pages/about.py",
+    ):
+        app.switch_page(route).run()
+        assert not app.exception, route
+        assert any(item.value == expected for item in app.info), route
+    assert any(
+        "Payroll and ledger reconciliation (DQ-C01)" in item.value
+        for item in app.subheader
+    )
+    assert any(
+        "PAYROLL_RUN_COMPONENT_CORROBORATION" in item.value
+        for item in app.markdown
+    )
+
+    for route in (
+        "pages/home.py",
+        "pages/breakdowns.py",
+        "pages/definitions.py",
+        "pages/attendance.py",
+        "pages/attrition.py",
+        "pages/productivity.py",
+        "pages/receivables.py",
+        "pages/ai_signals.py",
+    ):
+        app.switch_page(route).run()
+        assert not any(item.value == expected for item in app.info), route
 
 
 def test_public_requirements_are_exact_pins_without_private_dependencies() -> None:

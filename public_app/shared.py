@@ -29,10 +29,9 @@ PALETTE = {
     "amber": "#E6A23C",
 }
 DQ_C01_NOTE = (
-    "June 2026 payroll and ledger source records differed by INR 18,450. The "
-    "reporting correction reconciled the paired entries under the documented "
-    "PAYROLL_RUN_COMPONENT_CORROBORATION rule; Finance confirmation is still "
-    "recommended."
+    "Data note: June 2026 payroll and ledger records differed by INR 18,450. "
+    "The difference was reconciled using a documented rule. Finance "
+    "confirmation is still recommended. Details are on the About this data page."
 )
 _DEPARTMENT_FILTER_PAGES = {
     "attendance",
@@ -90,7 +89,29 @@ def public_rows(snapshot: Mapping[str, Any], page: str) -> list[dict[str, Any]]:
 
 
 def show_dq_c01_note() -> None:
-    st.warning(DQ_C01_NOTE, icon="⚠️")
+    st.info(DQ_C01_NOTE)
+
+
+def render_plotly_chart(figure: go.Figure, **kwargs: Any) -> None:
+    """Render an interactive chart without touch zoom or drag selection."""
+    figure.update_layout(
+        dragmode=False,
+        xaxis_fixedrange=True,
+        yaxis_fixedrange=True,
+    )
+    if figure.layout.hovermode is None:
+        figure.update_layout(hovermode="closest")
+    st.plotly_chart(
+        figure,
+        config={
+            "scrollZoom": False,
+            "doubleClick": False,
+            "displayModeBar": False,
+            "showTips": False,
+            "displaylogo": False,
+        },
+        **kwargs,
+    )
 
 
 def format_value(value: Any, unit: str) -> str:
@@ -290,10 +311,9 @@ def render_public_page(
                 legend={"orientation": "h", "font": {"size": 9}},
             )
             figure.update_xaxes(tickformat="%b %Y", nticks=6)
-            st.plotly_chart(
+            render_plotly_chart(
                 figure,
                 width="stretch",
-                config={"displaylogo": False},
                 key=f"{page}-{section}",
             )
         _render_aggregate_table(items)
@@ -410,7 +430,7 @@ def _render_forecast_bands(rows: list[Mapping[str, Any]]) -> None:
             legend={"orientation": "h"},
         )
         figure.update_xaxes(tickformat="%b %Y", nticks=6)
-        st.plotly_chart(figure, width="stretch", config={"displaylogo": False})
+        render_plotly_chart(figure, width="stretch")
         if band_months:
             st.caption("Shaded area is the source-provided 80% range; it is not asserted to be calibrated.")
 
