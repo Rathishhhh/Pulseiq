@@ -32,8 +32,8 @@ The automated checks do not replace a live visual review. Complete these after t
 
 | Retest | Result | Evidence |
 | --- | --- | --- |
-| Open live KPI explorer and confirm its displayed cutoff | OWNER TO FILL | OWNER TO FILL |
-| Open the smallest published department and confirm hidden-group message | OWNER TO FILL | OWNER TO FILL |
-| Switch between Executive, Manager, HR, and Admin demo roles | OWNER TO FILL | OWNER TO FILL |
-| Capture Executive and Manager/HR views | OWNER TO FILL | OWNER TO FILL |
-| Check selector, chart, table, and back navigation on a phone-sized viewport | OWNER TO FILL | OWNER TO FILL |
+| Open live KPI explorer and confirm its displayed cutoff | The supplied live results do not state the displayed cutoff. | No cutoff evidence was included. |
+| Open the smallest published department and confirm hidden-group message | R7 showed the fixed small group message and no number. The Admin Exits company total showed “not published”. | R7 in [first person live notes](evidence/pq18/pq18_break_it_notes_first_person.md). |
+| Switch between Executive, Manager, HR, and Admin demo roles | R3 records the visible metric lists. R5 records the Admin to Manager reset. R9 records the Back button behavior after role changes. | R3, R5, and R9 in [first person live notes](evidence/pq18/pq18_break_it_notes_first_person.md). |
+| Capture Executive and Manager/HR views | The results describe an Executive view and a Manager view. HR was checked in R3 and R9. The image files were not included with the supplied attachment. | [Executive image entry](evidence/pq18/role_executive_live.png) and [Manager image entry](evidence/pq18/role_manager_live.png); files were not supplied. |
+| Check selector, chart, table, and back navigation on a phone sized viewport | The results describe the browser Back button in R9. They do not include a phone sized viewport review. | R9 in [first person live notes](evidence/pq18/pq18_break_it_notes_first_person.md). No phone sized viewport evidence was supplied. |
