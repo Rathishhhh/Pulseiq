@@ -46,6 +46,13 @@
           "name": "Operating margin",
           "definition": "Net profit as a share of revenue.",
           "endpoint": "/metrics/operating-margin"
+        },
+        {
+          "metric_id": "M29",
+          "slug": "budget-variance",
+          "name": "Company budget variance",
+          "definition": "January-September 2026 employer cost minus payroll budget for the whole company. Negative values mean underspend; positive values mean overspend.",
+          "endpoint": "/metrics/budget-variance"
         }
       ]
     },

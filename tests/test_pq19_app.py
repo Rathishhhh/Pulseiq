@@ -12,11 +12,11 @@ def test_public_home_shows_shared_freshness_statement():
     assert "Refreshes:" in text
 
 
-def test_public_lineage_page_renders_five_metric_diagrams_and_api_link():
+def test_public_lineage_page_renders_six_metric_diagrams_and_api_link():
     root = Path(__file__).resolve().parents[1]
     app = AppTest.from_file(str(root / "public_app" / "pages" / "lineage_api.py"), default_timeout=30).run()
     assert not app.exception
-    assert len(app.expander) == 7
+    assert len(app.expander) == 8
     assert "M18" in " ".join(item.label for item in app.expander)
     assert {item.label for item in app.expander[-2:]} == {
         "API guide",

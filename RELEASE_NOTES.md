@@ -19,8 +19,9 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 **Metrics API**
 
-- FastAPI service exposing five published company aggregates: M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate, and M18 Operating margin. Live service: <https://pulseiq-9byx.onrender.com>. Interactive documentation: <https://pulseiq-9byx.onrender.com/docs>.
-- Published lineage traces (column-level, Mermaid diagrams, rename-impact endpoint) for all five exposed metrics.
+- FastAPI service exposing six published company aggregates: M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate, M18 Operating margin, and M29 Company budget variance. Live service: <https://pulseiq-9byx.onrender.com>. Interactive documentation: <https://pulseiq-9byx.onrender.com/docs>.
+- Published lineage traces (column-level, Mermaid diagrams, rename-impact endpoint) for all six exposed metrics.
+- Final Challenge M29 company budget variance for January-September 2026, published as actual minus budget with actual, budget and variance percentage in the API response. The endpoint returns a company total only.
 
 **Board pack**
 

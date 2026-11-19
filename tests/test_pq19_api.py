@@ -5,6 +5,7 @@ from fastapi.testclient import TestClient
 
 import csv
 import json
+from decimal import Decimal
 from pathlib import Path
 
 from api.main import METRICS, app, metric_value, _snapshot
@@ -18,7 +19,7 @@ client = TestClient(app)
 def test_service_metrics_and_metadata_endpoints():
     assert client.get("/health").status_code == 200
     listed = client.get("/metrics")
-    assert listed.status_code == 200 and len(listed.json()) == 5
+    assert listed.status_code == 200 and len(listed.json()) == 6
     for spec in METRICS.values():
         response = client.get(f"/metrics/{spec['slug']}")
         assert response.status_code == 200
@@ -71,11 +72,12 @@ def test_api_values_match_published_metric_values_for_periods():
                 continue
             assert response.status_code == 200
             expected, _ = metric_value(metric_id, snapshot, date.fromisoformat(month + "-01"))
-            assert response.json()["value"] == str(expected)
+            expected_value = f"{expected.quantize(Decimal('0.01')):.2f}" if metric_id == "M29" else str(expected)
+            assert response.json()["value"] == expected_value
             comparisons += 1
             comparisons_by_metric[metric_id] += 1
     assert comparisons >= 15
-    assert all(count == 3 for count in comparisons_by_metric.values())
+    assert all(comparisons_by_metric[mid] == (1 if mid == "M29" else 3) for mid in comparisons_by_metric)
 
 
 def test_no_person_fields_and_lineage_for_all_metrics():
@@ -92,9 +94,28 @@ def test_machine_lineage_matches_raw_columns_catalog_and_metric_sql():
     catalog = {row["metric_id"]: row for row in load_metric_dictionary(root / "03_Data" / "csv", root / "03_Data" / "PulseIQ_Dataset.xlsx")}
     catalog_ids = set(catalog)
     assert set(mapping) == set(METRICS)
-    assert set(mapping) <= catalog_ids
+    assert set(mapping) - {"M29"} <= catalog_ids
     warehouse_sources = (root / "src" / "warehouse.py").read_text(encoding="utf-8") + (root / "src" / "warehouse_schema.py").read_text(encoding="utf-8")
     for metric_id, item in mapping.items():
+        if metric_id == "M29":
+            assert (root / item["metric_view"]).is_file()
+            variance_source = (root / item["metric_view"]).read_text(encoding="utf-8")
+            assert 'row.get("actual")' in variance_source and 'row.get("budget")' in variance_source
+            budget_source = (root / "src" / "budget_reporting.py").read_text(encoding="utf-8")
+            assert "CompanyPayrollService" in budget_source and "metrics.budget_payroll_dept_month" in budget_source
+            payroll_source = (root / "src" / "payroll_metrics.py").read_text(encoding="utf-8")
+            assert "reporting_metrics.{mid}" in payroll_source and "'M07','M08','M09'" in payroll_source
+            assert (root / "sql" / "metrics" / "M09.sql").is_file()
+            assert "reporting_metrics.m09" in {table.lower() for table in item["warehouse_tables"]}
+            assert "metrics.budget_payroll_dept_month" in item["warehouse_tables"]
+            assert "budget_payroll_dept_month" in (root / "src" / "budget_warehouse.py").read_text(encoding="utf-8")
+            for filename, columns in item["raw_columns"].items():
+                with (root / "03_Data" / "csv" / filename).open(encoding="utf-8-sig", newline="") as handle:
+                    assert set(columns) <= set(next(csv.reader(handle)))
+            diagram = client.get(f"/metrics/{item['slug']}/lineage").json()["mermaid"]
+            for expected in [*item["raw_columns"], *item["warehouse_tables"], item["metric_view"], item["dashboard_page"]]:
+                assert expected in diagram
+            continue
         definition = catalog[metric_id]
         assert METRICS[metric_id]["name"] in {definition["metric_name"], "Payroll cost (employer cost)"}
         assert METRICS[metric_id]["definition"] == definition["business_definition"]
@@ -145,6 +166,9 @@ def test_returned_company_rows_follow_existing_minimum_group_policy():
             and row["month"] == period
         ]
         assert matches
+        if metric_id == "M29":
+            assert all(row["label"] == "Company" and row["group_size"] is None for row in matches)
+            continue
         group_size = matches[0]["group_size"]
         required = matches[0]["required_minimum"] or snapshot["workforce"]["minimum_group_size"]
         assert group_size in (None, 0) or group_size >= required

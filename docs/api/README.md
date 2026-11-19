@@ -1,6 +1,6 @@
 # Metrics API
 
-This FastAPI service exposes five published company aggregates from the same snapshot as my Streamlit dashboard. The API does not read a local-only DuckDB file and does not return employee-level or salary-level rows.
+This FastAPI service exposes six published company aggregates from the same snapshot as the Streamlit dashboard. The API does not read a local-only DuckDB file and does not return employee-level or salary-level rows.
 
 ## Base URLs
 
@@ -20,7 +20,7 @@ Set `PULSEIQ_PUBLIC_DATA_PATH` if I want to read another approved snapshot. The 
 
 ## Metrics API
 
-The API exposes M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate and M18 Operating margin. M04 Attrition rate is withheld because its only nonzero company values have group size 5, below the 10-person Task 18 minimum. The API does not return budget variance because the published snapshot has no company-level variance row. The API uses M18 as the available finance substitute rather than adding department rows.
+The API exposes M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate, M18 Operating margin and M29 Company budget variance. M29 is the January-September 2026 company total from the authorized M09 payroll and validated budget service. It returns actual, budget and variance percentage with the variance. M04 Attrition rate remains withheld because its only nonzero company values have group size 5, below the 10-person Task 18 minimum.
 
 In the checked-in snapshot, the latest eligible M03 company exits period is November 2025. Later company months are not published at the required group minimum. The API returns that last published value with its period and the September 2026 data cutoff; I do not imply that exits are current through the cutoff.
 
@@ -31,10 +31,11 @@ Verification covered these requests against the checked-in snapshot. The saved r
 | Request | Purpose |
 | --- | --- |
 | `GET /health` | I check that the service responds. The saved response is [`health.json`](examples/health.json). |
-| `GET /metrics` | The API lists the five metrics, their IDs, definitions and endpoint links. The saved response is [`metrics.json`](examples/metrics.json). |
+| `GET /metrics` | The API lists the six metrics, their IDs, definitions and endpoint links. The saved response is [`metrics.json`](examples/metrics.json). |
 | `GET /metrics/{slug}` or `GET /metrics/{id}` | The API reads the latest company value. The saved Headcount response is [`headcount.json`](examples/headcount.json). |
 | `GET /metrics/{slug}?month=2026-09` | The API reads an available month. The format is `YYYY-MM`. |
 | `GET /metrics/{slug}/lineage` | The API reads the raw columns, warehouse path, edges and Mermaid diagram. |
+| `GET /metrics/budget-variance` | The API reads the M29 January-September company variance with actual, budget, and variance percentage. |
 | `GET /freshness` | The API reads the snapshot cutoff, last refresh and refresh schedule. The saved response is [`freshness.json`](examples/freshness.json). |
 | `GET /lineage/impact?column=employer_cost` | The API lists the exposed metrics affected by a raw column rename. |
 | `GET /docs` and `GET /openapi.json` | I browse or reuse the API schema. |
@@ -43,6 +44,7 @@ For example, I request a latest value with curl:
 
 ```powershell
 curl http://127.0.0.1:8000/metrics/headcount
+curl http://127.0.0.1:8000/metrics/budget-variance
 ```
 
 The same request can also call it with Python:
@@ -57,7 +59,7 @@ print(response.json())
 
 The saved headcount response is in [`examples/headcount.json`](examples/headcount.json). Its `metric_id` and `name` identify the measure; `value`, `unit`, `period` and `as_of` describe the observation; `definition`, `grain`, `formula`, `source` and `owner` explain its meaning and origin; `last_refresh`, `data_cutoff` and `freshness_statement` describe the snapshot; `privacy_note` states the release boundary; and `lineage` links to its trace.
 
-The response was captured this exact Headcount response from the local service:
+The response below shows a Headcount response from the local service:
 
 ```json
 {
@@ -124,6 +126,8 @@ The API uses the same freshness statement on the dashboard and API. The cutoff a
 ## How I read lineage
 
 Each metric diagram follows raw CSV columns, ETL checks and quarantine, warehouse tables, governed metric SQL, and the published Streamlit page. The API uses `/lineage/impact` to list dependencies for a named raw column. The implementation keeps the machine-readable map in [`lineage/lineage.json`](../../lineage/lineage.json) and the diagrams in [`docs/lineage/`](../lineage/).
+
+M29 combines payroll and budget inputs through `CompanyBudgetService`. Its company-only lineage is in [`m29.md`](../lineage/m29.md). A company total sums all authorized groups together; the API does not publish department, team or individual rows.
 
 I check the saved examples with:
 

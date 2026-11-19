@@ -1,6 +1,6 @@
 # Metrics API guide
 
-This FastAPI service publishes five company-level measures from the same approved snapshot as my Streamlit dashboard. The API publishes aggregate values only.
+This FastAPI service publishes six company-level measures from the same approved snapshot as the Streamlit dashboard. The API publishes aggregate values only.
 
 ## Live service
 
@@ -15,8 +15,9 @@ The API publishes these measures:
 | M09 | Employer payroll cost | The API publishes the approved company aggregate. |
 | M13 | Attendance rate | The API publishes the approved company aggregate. |
 | M18 | Operating margin | The API publishes the available approved finance measure. |
+| M29 | Company budget variance | The API publishes the January-September 2026 company total, with actual, budget and variance percentage. |
 
-I withhold attrition rate because the available company group does not meet the required minimum. The API does not publish company budget variance because the approved snapshot has no company-level variance row.
+Attrition rate remains withheld because the available company group does not meet the required minimum. M29 combines authorized M09 employer cost and validated budget totals; it does not publish department, team or individual values.
 
 ## Endpoints
 
@@ -25,6 +26,7 @@ I withhold attrition rate because the available company group does not meet the 
 | `GET /health` | I check that the service responds. |
 | `GET /metrics` | The API lists the published measures and their endpoints. |
 | `GET /metrics/{slug}` or `GET /metrics/{id}` | The API returns an available company value. |
+| `GET /metrics/budget-variance` | The API returns the company variance as `value`, with `actual`, `budget` and `variance_pct`. Negative variance means underspend; positive variance means overspend. |
 | `GET /metrics/{slug}?month=2026-09` | The API returns an available month in `YYYY-MM` format. |
 | `GET /metrics/{slug}/lineage` | The API returns the source columns, processing path and lineage diagram. |
 | `GET /freshness` | The API returns the snapshot cutoff, refresh time and schedule. |
@@ -38,6 +40,7 @@ List the measures and request Headcount from the live service:
 ```sh
 curl https://pulseiq-9byx.onrender.com/metrics
 curl https://pulseiq-9byx.onrender.com/metrics/headcount
+curl https://pulseiq-9byx.onrender.com/metrics/budget-variance
 curl "https://pulseiq-9byx.onrender.com/metrics/headcount?month=2026-09"
 ```
 
