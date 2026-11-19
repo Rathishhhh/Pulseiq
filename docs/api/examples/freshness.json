@@ -1,0 +1,6 @@
+{
+  "data_cutoff": "2026-09-30",
+  "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+  "refresh_schedule": "daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request",
+  "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request."
+}

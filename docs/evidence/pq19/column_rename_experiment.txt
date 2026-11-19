@@ -1,0 +1,12 @@
+I checked the rename impact endpoint against recorded raw column dependencies. I simulated names through `GET /lineage/impact`; I did not rename source files or mutate the warehouse.
+
+| Column I checked | Impact returned |
+| --- | --- |
+| `employee_id` | M01 Headcount and M03 Exits |
+| `exit_date` | M01 Headcount and M03 Exits |
+| `employer_cost` | M09 Employer payroll cost |
+| `scheduled_days` | M13 Attendance rate |
+| `account_code` | M18 Operating margin |
+| `fact_payroll.csv:employer_cost` | M09 Employer payroll cost |
+
+I would first expect a raw column rename to fail ETL field validation or the applicable source contract. The affected warehouse join or metric calculation would then lack a required input, and the listed dashboard output would be stale or unavailable. I did not bypass a failed pipeline check.

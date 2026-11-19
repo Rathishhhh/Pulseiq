@@ -1,0 +1,112 @@
+# Metrics API
+
+I built this FastAPI service to expose five published company aggregates from the same snapshot as my Streamlit dashboard. The API does not read a local-only DuckDB file and does not return employee-level or salary-level rows.
+
+## Base URLs
+
+- Local: `http://127.0.0.1:8000`
+- Live: I will add the Render URL after I deploy the service.
+
+## Run locally
+
+I use the repository Python environment and the tracked public snapshot:
+
+```powershell
+python -m pip install -r api/requirements.txt
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+```
+
+I can set `PULSEIQ_PUBLIC_DATA_PATH` if I want to read another approved snapshot. I keep `.env` out of Git. FastAPI interactive documentation is at `http://127.0.0.1:8000/docs`; the schema is at `/openapi.json`.
+
+## Metrics I expose
+
+I expose M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate and M18 Operating margin. M04 Attrition rate is withheld because its only nonzero company values have group size 5, below the 10-person Task 18 minimum. I do not return budget variance because the published snapshot has no company-level variance row. I use M18 as the available finance substitute rather than adding department rows.
+
+In the checked-in snapshot, the latest eligible M03 company exits period is November 2025. Later company months are not published at the required group minimum. I return that last published value with its period and the September 2026 data cutoff; I do not imply that exits are current through the cutoff.
+
+## Endpoints
+
+I verified these requests against the checked-in snapshot. The saved responses in [`examples/`](examples/) are the response bodies I captured from the local API.
+
+| Request | Purpose |
+| --- | --- |
+| `GET /health` | I check that the service responds. The saved response is [`health.json`](examples/health.json). |
+| `GET /metrics` | I list the five metrics, their IDs, definitions and endpoint links. The saved response is [`metrics.json`](examples/metrics.json). |
+| `GET /metrics/{slug}` or `GET /metrics/{id}` | I read the latest company value. The saved Headcount response is [`headcount.json`](examples/headcount.json). |
+| `GET /metrics/{slug}?month=2026-09` | I read an available month. The format is `YYYY-MM`. |
+| `GET /metrics/{slug}/lineage` | I read the raw columns, warehouse path, edges and Mermaid diagram. |
+| `GET /freshness` | I read the snapshot cutoff, last refresh and refresh schedule. The saved response is [`freshness.json`](examples/freshness.json). |
+| `GET /lineage/impact?column=employer_cost` | I list the exposed metrics affected by a raw column rename. |
+| `GET /docs` and `GET /openapi.json` | I browse or reuse the API schema. |
+
+For example, I request a latest value with curl:
+
+```powershell
+curl http://127.0.0.1:8000/metrics/headcount
+```
+
+I can also call it with Python:
+
+```python
+import requests
+
+response = requests.get("http://127.0.0.1:8000/metrics/headcount", timeout=10)
+response.raise_for_status()
+print(response.json())
+```
+
+The saved headcount response is in [`examples/headcount.json`](examples/headcount.json). Its `metric_id` and `name` identify the measure; `value`, `unit`, `period` and `as_of` describe the observation; `definition`, `grain`, `formula`, `source` and `owner` explain its meaning and origin; `last_refresh`, `data_cutoff` and `freshness_statement` describe the snapshot; `privacy_note` states the release boundary; and `lineage` links to its trace.
+
+I captured this exact Headcount response from the local service:
+
+```json
+{
+  "metric_id": "M01",
+  "name": "Headcount",
+  "value": "441",
+  "unit": "employees",
+  "period": "2026-09",
+  "as_of": "2026-09-30",
+  "definition": "Active employees on the last day of the month (permanent and contract).",
+  "grain": "Company aggregate at month end; catalog grain: Department x month",
+  "formula": "COUNT(DISTINCT employee_id) with hire_date <= month_end AND (exit_date IS NULL OR exit_date > month_end)",
+  "source": "03_Data/csv/fact_headcount_monthly.csv + dim_employee.csv -> dw.fact_headcount_monthly + dw.dim_employee -> M01 governed metric -> published workforce dashboard",
+  "owner": "HR Analytics",
+  "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+  "data_cutoff": "2026-09-30",
+  "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+  "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+  "lineage": "/metrics/headcount/lineage"
+}
+```
+
+## Errors
+
+I return 404 for an unknown metric or an unpublished month. I return 422 when `month` is not `YYYY-MM`. I return 503 when the approved snapshot cannot be loaded. An unavailable value is an error; I do not replace it with zero.
+
+```powershell
+curl -i http://127.0.0.1:8000/metrics/not-a-metric
+curl -i "http://127.0.0.1:8000/metrics/headcount?month=2026-13"
+```
+
+## Privacy and freshness
+
+I read only `public_data/public_workforce.json` and its page-level Parquet files by default. That loader verifies the snapshot metadata, checksums, publication gate and existing small-group rules. I return company aggregates only. M09 is an approved company aggregate; I never expose employee IDs, pay rows, or individual salary detail. I do not expose M27 or M28.
+
+I use the same freshness statement on the dashboard and API. The cutoff and refresh timestamp come from snapshot metadata. The schedule is daily at 03:29 UTC / 08:59 IST, after source checks and an owner-reviewed pull request. A scheduled job does not make new values live until the owner reviews and merges its refresh PR.
+
+## How I read lineage
+
+Each metric diagram follows raw CSV columns, ETL checks and quarantine, warehouse tables, governed metric SQL, and the published Streamlit page. I use `/lineage/impact` to list dependencies for a named raw column. I keep the machine-readable map in [`lineage/lineage.json`](../../lineage/lineage.json) and the diagrams in [`docs/lineage/`](../lineage/).
+
+I check the saved examples with:
+
+```powershell
+python scripts/check_api_examples.py
+```
+
+I can check a deployed service after I have its URL:
+
+```powershell
+python scripts/check_api_examples.py --base-url https://YOUR-SERVICE.onrender.com
+```

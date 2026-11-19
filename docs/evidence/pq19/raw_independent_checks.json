@@ -1,0 +1,20 @@
+{
+  "checks": 2,
+  "mismatches": 0,
+  "records": [
+    {
+      "metric": "headcount",
+      "period": "2026-09",
+      "raw_recomputed": "441",
+      "api_value": "441",
+      "matches": true
+    },
+    {
+      "metric": "employer-payroll-cost",
+      "period": "2026-09",
+      "raw_recomputed": "55519621.87",
+      "api_value": "55519621.870000000000000000",
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "examples": [
+    {
+      "path": "/health",
+      "status": 200,
+      "response": {
+        "status": "ok",
+        "service": "PulseIQ Metrics API"
+      }
+    },
+    {
+      "path": "/metrics",
+      "status": 200,
+      "response": [
+        {
+          "metric_id": "M01",
+          "slug": "headcount",
+          "name": "Headcount",
+          "definition": "Active employees on the last day of the month (permanent and contract).",
+          "endpoint": "/metrics/headcount"
+        },
+        {
+          "metric_id": "M03",
+          "slug": "exits",
+          "name": "Exits",
+          "definition": "Employees whose exit_date falls in the month (resigned, terminated or contract ended).",
+          "endpoint": "/metrics/exits"
+        },
+        {
+          "metric_id": "M09",
+          "slug": "employer-payroll-cost",
+          "name": "Payroll cost (employer cost)",
+          "definition": "Full cost of employees to the company: gross pay plus employer PF and ESI.",
+          "endpoint": "/metrics/employer-payroll-cost"
+        },
+        {
+          "metric_id": "M13",
+          "slug": "attendance-rate",
+          "name": "Attendance rate",
+          "definition": "Days present (half day counts 0.5) divided by scheduled working days.",
+          "endpoint": "/metrics/attendance-rate"
+        },
+        {
+          "metric_id": "M18",
+          "slug": "operating-margin",
+          "name": "Operating margin",
+          "definition": "Net profit as a share of revenue.",
+          "endpoint": "/metrics/operating-margin"
+        }
+      ]
+    },
+    {
+      "path": "/freshness",
+      "status": 200,
+      "response": {
+        "data_cutoff": "2026-09-30",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "refresh_schedule": "daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request."
+      }
+    },
+    {
+      "path": "/metrics/headcount",
+      "status": 200,
+      "response": {
+        "metric_id": "M01",
+        "name": "Headcount",
+        "value": "441",
+        "unit": "employees",
+        "period": "2026-09",
+        "as_of": "2026-09-30",
+        "definition": "Active employees on the last day of the month (permanent and contract).",
+        "grain": "Company aggregate at month end; catalog grain: Department x month",
+        "formula": "COUNT(DISTINCT employee_id) with hire_date <= month_end AND (exit_date IS NULL OR exit_date > month_end)",
+        "source": "03_Data/csv/fact_headcount_monthly.csv + dim_employee.csv -> dw.fact_headcount_monthly + dw.dim_employee -> M01 governed metric -> published workforce dashboard",
+        "owner": "HR Analytics",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "data_cutoff": "2026-09-30",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+        "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+        "lineage": "/metrics/headcount/lineage"
+      }
+    },
+    {
+      "path": "/metrics/headcount/lineage",
+      "status": 200,
+      "response": {
+        "slug": "headcount",
+        "raw_columns": {
+          "fact_headcount_monthly.csv": [
+            "month_start_date",
+            "department_id"
+          ],
+          "dim_employee.csv": [
+            "employee_id",
+            "department_id",
+            "hire_date",
+            "exit_date",
+            "valid_from",
+            "valid_to"
+          ]
+        },
+        "etl": "src/etl.py: contract checks, validation, quarantine and load",
+        "warehouse_tables": [
+          "dw.fact_headcount_monthly",
+          "dw.dim_employee"
+        ],
+        "metric_view": "sql/metrics/M01.sql",
+        "dashboard_page": "public_app/pages/home.py and public_app/pages/breakdowns.py",
+        "metric_id": "M01",
+        "raw_file": [
+          "fact_headcount_monthly.csv",
+          "dim_employee.csv"
+        ],
+        "dashboard": "workforce",
+        "nodes": [
+          "Raw CSV",
+          "ETL contract, validation and quarantine",
+          "DuckDB warehouse",
+          "Governed metric",
+          "Published Streamlit dashboard"
+        ],
+        "edges": [
+          [
+            "Raw CSV",
+            "ETL contract, validation and quarantine"
+          ],
+          [
+            "ETL contract, validation and quarantine",
+            "DuckDB warehouse"
+          ],
+          [
+            "DuckDB warehouse",
+            "Governed metric"
+          ],
+          [
+            "Governed metric",
+            "Published Streamlit dashboard"
+          ]
+        ],
+        "mermaid": "flowchart LR\n  A[Raw: fact_headcount_monthly.csv, dim_employee.csv]\n  B[ETL: src/etl.py: contract checks, validation, quarantine and load]\n  C[Warehouse: dw.fact_headcount_monthly, dw.dim_employee]\n  D[Metric: sql/metrics/M01.sql]\n  E[Dashboard: public_app/pages/home.py and public_app/pages/breakdowns.py]\n  A --> B\n  B --> C\n  C --> D\n  D --> E"
+      }
+    },
+    {
+      "path": "/metrics/exits",
+      "status": 200,
+      "response": {
+        "metric_id": "M03",
+        "name": "Exits",
+        "value": "5.000000000000000000",
+        "unit": "employees",
+        "period": "2025-11",
+        "as_of": "2025-11-30",
+        "definition": "Employees whose exit_date falls in the month (resigned, terminated or contract ended).",
+        "grain": "Company aggregate by month; catalog grain: Department x month",
+        "formula": "COUNT(employee_id) where exit_date in month",
+        "source": "03_Data/csv/dim_employee.csv + fact_headcount_monthly.csv -> ETL validation and SCD history load -> dw.dim_employee + dw.fact_headcount_monthly -> M03 governed metric -> published attrition dashboard",
+        "owner": "HR Analytics",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "data_cutoff": "2026-09-30",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+        "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+        "lineage": "/metrics/exits/lineage"
+      }
+    },
+    {
+      "path": "/metrics/exits/lineage",
+      "status": 200,
+      "response": {
+        "slug": "exits",
+        "raw_columns": {
+          "fact_headcount_monthly.csv": [
+            "month_start_date",
+            "department_id"
+          ],
+          "dim_employee.csv": [
+            "employee_id",
+            "department_id",
+            "exit_date",
+            "valid_from",
+            "valid_to"
+          ]
+        },
+        "etl": "src/etl.py: contract checks, validation, quarantine and load",
+        "warehouse_tables": [
+          "dw.fact_headcount_monthly",
+          "dw.dim_employee"
+        ],
+        "metric_view": "sql/metrics/M03.sql",
+        "dashboard_page": "public_app/pages/attrition.py",
+        "metric_id": "M03",
+        "raw_file": [
+          "fact_headcount_monthly.csv",
+          "dim_employee.csv"
+        ],
+        "dashboard": "attrition",
+        "nodes": [
+          "Raw CSV",
+          "ETL contract, validation and quarantine",
+          "DuckDB warehouse",
+          "Governed metric",
+          "Published Streamlit dashboard"
+        ],
+        "edges": [
+          [
+            "Raw CSV",
+            "ETL contract, validation and quarantine"
+          ],
+          [
+            "ETL contract, validation and quarantine",
+            "DuckDB warehouse"
+          ],
+          [
+            "DuckDB warehouse",
+            "Governed metric"
+          ],
+          [
+            "Governed metric",
+            "Published Streamlit dashboard"
+          ]
+        ],
+        "mermaid": "flowchart LR\n  A[Raw: fact_headcount_monthly.csv, dim_employee.csv]\n  B[ETL: src/etl.py: contract checks, validation, quarantine and load]\n  C[Warehouse: dw.fact_headcount_monthly, dw.dim_employee]\n  D[Metric: sql/metrics/M03.sql]\n  E[Dashboard: public_app/pages/attrition.py]\n  A --> B\n  B --> C\n  C --> D\n  D --> E"
+      }
+    },
+    {
+      "path": "/metrics/employer-payroll-cost",
+      "status": 200,
+      "response": {
+        "metric_id": "M09",
+        "name": "Payroll cost (employer cost)",
+        "value": "55519621.870000000000000000",
+        "unit": "INR",
+        "period": "2026-09",
+        "as_of": "2026-09-30",
+        "definition": "Full cost of employees to the company: gross pay plus employer PF and ESI.",
+        "grain": "Company aggregate by month; catalog grain: Employee x month",
+        "formula": "SUM(employer_cost)",
+        "source": "03_Data/csv/fact_payroll.csv -> ETL validation and attribution checks -> dw.payroll_all_recorded / M09 -> authorized public payroll aggregate -> published payroll dashboard",
+        "owner": "Finance",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "data_cutoff": "2026-09-30",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+        "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+        "lineage": "/metrics/employer-payroll-cost/lineage"
+      }
+    },
+    {
+      "path": "/metrics/employer-payroll-cost/lineage",
+      "status": 200,
+      "response": {
+        "slug": "employer-payroll-cost",
+        "raw_columns": {
+          "fact_payroll.csv": [
+            "period_end_date",
+            "gross_pay",
+            "pf_employer",
+            "esi_employer",
+            "employer_cost"
+          ]
+        },
+        "etl": "src/etl.py: contract checks, validation, quarantine and load",
+        "warehouse_tables": [
+          "dw.payroll_all_recorded"
+        ],
+        "metric_view": "sql/metrics/M09.sql",
+        "dashboard_page": "public_app/pages/payroll.py",
+        "metric_id": "M09",
+        "raw_file": [
+          "fact_payroll.csv"
+        ],
+        "dashboard": "payroll",
+        "nodes": [
+          "Raw CSV",
+          "ETL contract, validation and quarantine",
+          "DuckDB warehouse",
+          "Governed metric",
+          "Published Streamlit dashboard"
+        ],
+        "edges": [
+          [
+            "Raw CSV",
+            "ETL contract, validation and quarantine"
+          ],
+          [
+            "ETL contract, validation and quarantine",
+            "DuckDB warehouse"
+          ],
+          [
+            "DuckDB warehouse",
+            "Governed metric"
+          ],
+          [
+            "Governed metric",
+            "Published Streamlit dashboard"
+          ]
+        ],
+        "mermaid": "flowchart LR\n  A[Raw: fact_payroll.csv]\n  B[ETL: src/etl.py: contract checks, validation, quarantine and load]\n  C[Warehouse: dw.payroll_all_recorded]\n  D[Metric: sql/metrics/M09.sql]\n  E[Dashboard: public_app/pages/payroll.py]\n  A --> B\n  B --> C\n  C --> D\n  D --> E"
+      }
+    },
+    {
+      "path": "/metrics/attendance-rate",
+      "status": 200,
+      "response": {
+        "metric_id": "M13",
+        "name": "Attendance rate",
+        "value": "0.951871364284930304",
+        "unit": "ratio",
+        "period": "2026-09",
+        "as_of": "2026-09-30",
+        "definition": "Days present (half day counts 0.5) divided by scheduled working days.",
+        "grain": "Company aggregate by month; catalog grain: Department x month",
+        "formula": "(SUM(present_days) + 0.5 x SUM(half_days_unpaid)) / SUM(scheduled_days)",
+        "source": "03_Data/csv/fact_attendance_monthly.csv -> ETL validation and reference checks -> dw.fact_attendance_monthly -> M13 governed metric -> published attendance dashboard",
+        "owner": "HR Analytics",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "data_cutoff": "2026-09-30",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+        "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+        "lineage": "/metrics/attendance-rate/lineage"
+      }
+    },
+    {
+      "path": "/metrics/attendance-rate/lineage",
+      "status": 200,
+      "response": {
+        "slug": "attendance-rate",
+        "raw_columns": {
+          "fact_attendance_monthly.csv": [
+            "period_end_date",
+            "present_days",
+            "half_days_unpaid",
+            "scheduled_days"
+          ]
+        },
+        "etl": "src/etl.py: contract checks, validation, quarantine and load",
+        "warehouse_tables": [
+          "dw.fact_attendance_monthly"
+        ],
+        "metric_view": "sql/metrics/M13.sql",
+        "dashboard_page": "public_app/pages/attendance.py",
+        "metric_id": "M13",
+        "raw_file": [
+          "fact_attendance_monthly.csv"
+        ],
+        "dashboard": "attendance",
+        "nodes": [
+          "Raw CSV",
+          "ETL contract, validation and quarantine",
+          "DuckDB warehouse",
+          "Governed metric",
+          "Published Streamlit dashboard"
+        ],
+        "edges": [
+          [
+            "Raw CSV",
+            "ETL contract, validation and quarantine"
+          ],
+          [
+            "ETL contract, validation and quarantine",
+            "DuckDB warehouse"
+          ],
+          [
+            "DuckDB warehouse",
+            "Governed metric"
+          ],
+          [
+            "Governed metric",
+            "Published Streamlit dashboard"
+          ]
+        ],
+        "mermaid": "flowchart LR\n  A[Raw: fact_attendance_monthly.csv]\n  B[ETL: src/etl.py: contract checks, validation, quarantine and load]\n  C[Warehouse: dw.fact_attendance_monthly]\n  D[Metric: sql/metrics/M13.sql]\n  E[Dashboard: public_app/pages/attendance.py]\n  A --> B\n  B --> C\n  C --> D\n  D --> E"
+      }
+    },
+    {
+      "path": "/metrics/operating-margin",
+      "status": 200,
+      "response": {
+        "metric_id": "M18",
+        "name": "Operating margin",
+        "value": "18.669883129308991606",
+        "unit": "%",
+        "period": "2026-09",
+        "as_of": "2026-09-30",
+        "definition": "Net profit as a share of revenue.",
+        "grain": "Company aggregate by month; catalog grain: Month",
+        "formula": "Net profit / Revenue x 100",
+        "source": "03_Data/csv/fact_ledger.csv + dim_account.csv -> ETL account validation -> dw.fact_ledger + dw.dim_account -> M18 metric using M16 and M17 -> approved public profit-and-loss aggregate",
+        "owner": "Finance",
+        "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+        "data_cutoff": "2026-09-30",
+        "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+        "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+        "lineage": "/metrics/operating-margin/lineage"
+      }
+    },
+    {
+      "path": "/metrics/operating-margin/lineage",
+      "status": 200,
+      "response": {
+        "slug": "operating-margin",
+        "raw_columns": {
+          "fact_ledger.csv": [
+            "account_code",
+            "posting_period",
+            "signed_amount_debit_positive"
+          ],
+          "dim_account.csv": [
+            "account_code",
+            "is_group"
+          ]
+        },
+        "etl": "src/etl.py: contract checks, validation, quarantine and load",
+        "warehouse_tables": [
+          "dw.fact_ledger",
+          "dw.dim_account",
+          "metrics.m16",
+          "metrics.m17"
+        ],
+        "metric_view": "sql/metrics/M18.sql",
+        "dashboard_page": "public_app/pages/profit_loss.py",
+        "metric_id": "M18",
+        "raw_file": [
+          "fact_ledger.csv",
+          "dim_account.csv"
+        ],
+        "dashboard": "profit_loss",
+        "nodes": [
+          "Raw CSV",
+          "ETL contract, validation and quarantine",
+          "DuckDB warehouse",
+          "Governed metric",
+          "Published Streamlit dashboard"
+        ],
+        "edges": [
+          [
+            "Raw CSV",
+            "ETL contract, validation and quarantine"
+          ],
+          [
+            "ETL contract, validation and quarantine",
+            "DuckDB warehouse"
+          ],
+          [
+            "DuckDB warehouse",
+            "Governed metric"
+          ],
+          [
+            "Governed metric",
+            "Published Streamlit dashboard"
+          ]
+        ],
+        "mermaid": "flowchart LR\n  A[Raw: fact_ledger.csv, dim_account.csv]\n  B[ETL: src/etl.py: contract checks, validation, quarantine and load]\n  C[Warehouse: dw.fact_ledger, dw.dim_account, metrics.m16, metrics.m17]\n  D[Metric: sql/metrics/M18.sql]\n  E[Dashboard: public_app/pages/profit_loss.py]\n  A --> B\n  B --> C\n  C --> D\n  D --> E"
+      }
+    },
+    {
+      "path": "/lineage/impact?column=employer_cost",
+      "status": 200,
+      "response": {
+        "column": "employer_cost",
+        "affected_metrics": [
+          {
+            "metric_id": "M09",
+            "name": "Payroll cost (employer cost)",
+            "dashboard": "payroll",
+            "pipeline_step": "ETL contract and validation, then dependent warehouse load"
+          }
+        ],
+        "impact": "I expect a renamed column to fail ETL validation first, then affect the listed warehouse metrics and dashboard page."
+      }
+    },
+    {
+      "path": "/metrics/not-a-metric",
+      "status": 404,
+      "response": {
+        "detail": "I could not find metric 'not-a-metric'. I list available metrics at /metrics."
+      }
+    },
+    {
+      "path": "/metrics/headcount?month=2026-13",
+      "status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "string_pattern_mismatch",
+            "loc": [
+              "query",
+              "month"
+            ],
+            "msg": "String should match pattern '^\\d{4}-(0[1-9]|1[0-2])$'",
+            "input": "2026-13",
+            "ctx": {
+              "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "/metrics/exits?month=2026-09",
+      "status": 404,
+      "response": {
+        "detail": "I have no published Exits value for 2026-09."
+      }
+    }
+  ]
+}

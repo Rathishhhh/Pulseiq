@@ -1,0 +1,18 @@
+{
+  "metric_id": "M01",
+  "name": "Headcount",
+  "value": "441",
+  "unit": "employees",
+  "period": "2026-09",
+  "as_of": "2026-09-30",
+  "definition": "Active employees on the last day of the month (permanent and contract).",
+  "grain": "Company aggregate at month end; catalog grain: Department x month",
+  "formula": "COUNT(DISTINCT employee_id) with hire_date <= month_end AND (exit_date IS NULL OR exit_date > month_end)",
+  "source": "03_Data/csv/fact_headcount_monthly.csv + dim_employee.csv -> dw.fact_headcount_monthly + dw.dim_employee -> M01 governed metric -> published workforce dashboard",
+  "owner": "HR Analytics",
+  "last_refresh": "2026-11-18T11:18:43.655404+00:00",
+  "data_cutoff": "2026-09-30",
+  "freshness_statement": "Data cutoff: 2026-09-30. Last refreshed: 2026-11-18 11:18 UTC. Refreshes: daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request.",
+  "privacy_note": "Company-level published aggregate only; the dashboard minimum-group and suppression rules apply.",
+  "lineage": "/metrics/headcount/lineage"
+}

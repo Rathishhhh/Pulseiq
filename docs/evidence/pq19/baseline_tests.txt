@@ -1,0 +1,19 @@
+I copied these known pre-existing test results from the Task 19 brief. I did not rerun the full suite.
+
+Prior full run: 2 failed, 1,462 passed, 104 errors.
+
+The known reporting-verification failures are `src.metric_governance.Denied: STALE_REPORTING_VERIFICATION` raised at `src/company_reporting.py` `_check` in:
+
+- `tests/test_ai_signals.py`
+- `tests/test_attrition.py`
+- `tests/test_budget.py`
+- `tests/test_payroll.py`
+- `tests/test_productivity.py`
+- `tests/test_profit_loss.py`
+- `tests/test_receivables.py`
+- `tests/test_scorecard.py`
+- `tests/test_cross_department.py`
+
+The other known failure is `tests/test_monthly_report.py::test_missing_and_invalid_fixture_errors_are_clear`, which raises `Denied: REPORTING_ARTIFACT_CHANGED`.
+
+I did not change tests, signatures, clocks, verification checks, `_check`, or `Denied` behavior. I did not skip, xfail, or weaken these cases.

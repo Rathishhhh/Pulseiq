@@ -1,0 +1,64 @@
+{
+  "task": "PQ-19 Metrics API and data lineage",
+  "focused_test_command": ".venv\\Scripts\\python.exe -m pytest tests/test_pq19_api.py tests/test_pq19_app.py -q --tb=short",
+  "focused_tests": {
+    "passed": 12,
+    "failed": 0,
+    "warnings": [
+      "Starlette TestClient deprecation warning: install httpx2 instead of httpx"
+    ]
+  },
+  "published_value_comparisons": {
+    "checks": 15,
+    "mismatches": 0,
+    "periods_per_metric": {
+      "M01": 3,
+      "M03": 3,
+      "M09": 3,
+      "M13": 3,
+      "M18": 3
+    }
+  },
+  "independent_raw_checks": {
+    "checks": 2,
+    "mismatches": 0,
+    "evidence": "raw_independent_checks.json"
+  },
+  "saved_api_examples": {
+    "checks": 17,
+    "result": "PASS",
+    "command": "python scripts/check_api_examples.py --base-url http://127.0.0.1:8000"
+  },
+  "openapi": {
+    "title": "PulseIQ Metrics API",
+    "paths": 6,
+    "dynamic_response_examples": "PASS"
+  },
+  "static_checks": {
+    "python_compileall": "PASS",
+    "git_diff_check": "PASS",
+    "render_yaml_parse": "PASS",
+    "dedicated_repository_linter": "NOT CONFIGURED"
+  },
+  "lineage": {
+    "metrics": 5,
+    "raw_column_headers_checked": 29,
+    "metric_sql_files_checked": 5,
+    "warehouse_and_dependency_views_checked": 10,
+    "result": "PASS"
+  },
+  "streamlit_lineage_page": {
+    "apptest_exceptions": 0,
+    "diagrams_rendered": 5,
+    "freshness_statement_visible": true
+  },
+  "browser_screenshots": {
+    "result": "PARTIAL",
+    "reason": "Playwright Chromium executable is not installed"
+  },
+  "mermaid_images": {
+    "result": "PARTIAL",
+    "reason": "Mermaid CLI and Graphviz binary are not installed; Mermaid source is present"
+  },
+  "full_test_suite": "NOT RUN as requested"
+}

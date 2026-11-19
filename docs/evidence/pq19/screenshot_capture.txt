@@ -1,0 +1,10 @@
+I could not save browser screenshots because Playwright's Chromium executable is not installed in this environment. I did not download a browser.
+
+After I install Chromium with `python -m playwright install chromium`, I can start the API and dashboard from the repository root:
+
+```powershell
+.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+.venv\Scripts\python.exe -m streamlit run public_app/app.py --server.headless true --server.port 8501
+```
+
+I can capture `http://127.0.0.1:8000/docs` and `http://127.0.0.1:8501`, then open **About → Lineage and Metrics API** and save screenshots under `docs/evidence/pq19/`.

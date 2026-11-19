@@ -1,0 +1,37 @@
+[
+  {
+    "metric_id": "M01",
+    "slug": "headcount",
+    "name": "Headcount",
+    "definition": "Active employees on the last day of the month (permanent and contract).",
+    "endpoint": "/metrics/headcount"
+  },
+  {
+    "metric_id": "M03",
+    "slug": "exits",
+    "name": "Exits",
+    "definition": "Employees whose exit_date falls in the month (resigned, terminated or contract ended).",
+    "endpoint": "/metrics/exits"
+  },
+  {
+    "metric_id": "M09",
+    "slug": "employer-payroll-cost",
+    "name": "Payroll cost (employer cost)",
+    "definition": "Full cost of employees to the company: gross pay plus employer PF and ESI.",
+    "endpoint": "/metrics/employer-payroll-cost"
+  },
+  {
+    "metric_id": "M13",
+    "slug": "attendance-rate",
+    "name": "Attendance rate",
+    "definition": "Days present (half day counts 0.5) divided by scheduled working days.",
+    "endpoint": "/metrics/attendance-rate"
+  },
+  {
+    "metric_id": "M18",
+    "slug": "operating-margin",
+    "name": "Operating margin",
+    "definition": "Net profit as a share of revenue.",
+    "endpoint": "/metrics/operating-margin"
+  }
+]

@@ -2,7 +2,11 @@
 
 **Workforce analytics and BI for the fictional Zenith Nova Technologies dataset.** PulseIQ ingests preserved CSV/Excel exports, validates and reconciles the data into a DuckDB warehouse, publishes 28 governed metric definitions, and supports private, authenticated Streamlit/Plotly analytics.
 
-**Project scope documented here: PQ-01 through PQ-16 (documentation reorganized November 11, 2026).** Dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, the eight-KPI executive company-health scorecard, and the PQ-16 monthly report release candidate. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
+**I document work from PQ-01 through PQ-19 here; I reorganized the phase guides on November 11, 2026.** My dashboards cover workforce, attendance and leave, attrition, team productivity, payroll cost, budget-versus-actual/KPI targets, profit/loss with expense analytics, receivables and cash movement, cross-department impact, historical AI signals, the eight-KPI executive company-health scorecard, the PQ-16 monthly report release candidate, and the PQ-19 Metrics API preparation. Historical task results below retain their checkpoint provenance. This guide does not establish production certification.
+
+## Metrics API
+
+I prepared a FastAPI service for five published company aggregates: headcount, exits, employer payroll cost, attendance rate and operating margin. It reads the approved snapshot used by my Streamlit dashboard. I withheld attrition rate and company budget variance because the available company-level data does not pass the existing privacy rules. I have prepared a second Render service; live deployment is pending. See my [API guide](docs/api/README.md), [deployment steps](docs/api/DEPLOYMENT.md), [metric selection](docs/api/metric_selection.md) and [lineage overview](docs/lineage/overview.md).
 
 ## Live dashboard
 
@@ -22,7 +26,7 @@ See the [Task 17 live deployment record](docs/pq17_live_deployment.md) and
 | Phase 1 | PQ-01–PQ-05 | Data Foundations & Workforce Analytics | [Technical review guide](phase-1/README.md) |
 | Phase 2 | PQ-06–PQ-10 | People, Productivity & Cost Analytics | [Technical review guide](phase-2/README.md) |
 | Phase 3 | PQ-11–PQ-15 | Finance, Intelligence & Executive Analytics | [Technical review guide](phase-3/README.md) |
-| Phase 4 | PQ-16–PQ-20 | Go-Live and Final Submission | PQ-16 release candidate; PQ-17–PQ-20 not implemented |
+| Phase 4 | PQ-16–PQ-20 | Go-Live and Final Submission | PQ-16 release candidate; PQ-17/PQ-18 complete; I prepared PQ-19 with Render deployment pending; PQ-20 not implemented |
 
 Each phase guide maps its five official tasks to source, SQL, tests, decisions, limitations and evidence for the Aura Workforce Technical Review Team. Phase directories contain documentation and supporting evidence. Shared operational code remains at the repository root and the complete platform runs as **one integrated Streamlit application**. [The restructuring report](docs/repository-restructuring/REPORT.md) records safe moves, deliberately retained paths, preservation checks and actual validation for this change.
 
@@ -621,13 +625,13 @@ The command returns exit code **1** for a genuine critical quality failure. ETL-
 
 ## Limitations, status and next steps
 
-- **Not production-certified:** organizational SSO approval, hosted external access, scheduled automatic refresh, centralized roles and production identity integration are not implemented. The repository and local-owner launcher are for authorized private review.
+- **Not production-certified:** I have not completed organizational SSO approval, centralized roles or production identity integration. I prepared a second-service API deployment, which remains pending the owner setup described in the Task 19 deployment guide.
 - **Quality boundaries remain distinct:** the current latest reporting generation `0aee55ac9cac47c1b3ad0e06fd34f970` is `BLOCK` with 12 PASS / 1 FAIL / 0 ERROR / 1 NOT_EVALUATED. Its DQ-C01 result reports a June 2026 payroll-to-ledger difference of INR 18,450.00 across 452 rows. Older generation `508b105518df49aa837a0bf9d593ee1c` remains a distinct verified snapshot with 13 PASS / 0 FAIL / 0 ERROR / 1 NOT_EVALUATED. Reports identify which generation they use and show the current latest status separately; one generation's counts must not be applied to another.
 - **Disclosure protection is intentional:** small or inferable workforce/payroll/attrition results are withheld even for authenticated local users. PQ-10's 41 privacy-protected observations must not be reconstructed using other released totals.
 - **PQ-10 target/source limitations:** nine task-completion source targets are absent; source D10 also lacks an appropriate team/sprint actual for the target comparison. Additional source limitations and 27 supplementary numeric pooled actuals are explained in the acceptance report. No approved budget revision history is supplied; scenario analysis is explicitly hypothetical.
 - **Git publication is manual:** dated task reports retain historical branch/staging notes. This documentation task began on `chore/phase-wise-repository-structure`; it performs no commits, pushes, merges or branch operations. Consult the restructuring report for the final inspected state.
-- **Present development status:** PQ-01 through PQ-16 implementations are present as a release candidate. The later PQ-15 runtime correction is documented and verified in its own archived receipts; original company-target/policy/usability requirements remain PARTIAL. Current restructuring checks are reported separately. Obtain matching forecast actuals and the missing Finance headline references before asserting those unavailable outcomes.
-- **Phase 4 plan:** PQ-16 is documented as a release candidate in [its acceptance record](docs/pq16_report_builder_acceptance.md). PQ-17 through PQ-20 remain unimplemented. No hosted deployment or production certification is claimed.
+- **Present development status:** PQ-01 through PQ-18 are complete. I prepared the PQ-19 API, lineage and deployment files; the Render service is not deployed. The later PQ-15 runtime correction is documented and verified in its own archived receipts; original company-target/policy/usability requirements remain PARTIAL. Current restructuring checks are reported separately. Obtain matching forecast actuals and the missing Finance headline references before asserting those unavailable outcomes.
+- **Phase 4 status:** PQ-16 remains a release candidate; PQ-17/PQ-18 are complete; I prepared PQ-19 and left deployment pending; PQ-20 is not implemented. I do not claim production certification.
 
 ### PQ-14 — AI Signals
 
