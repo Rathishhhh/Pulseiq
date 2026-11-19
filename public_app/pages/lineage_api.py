@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -13,6 +14,10 @@ if str(_REPO_ROOT) not in sys.path:
 import streamlit as st
 from public_app.shared import load_snapshot, show_data_freshness
 
+
+METRICS_API_BASE_URL = os.environ.get(
+    "PULSEIQ_METRICS_API_URL", "https://pulseiq-9byx.onrender.com"
+)
 
 METRICS = [
     ("M01", "Headcount", "fact_headcount_monthly + dim_employee", "workforce"),
@@ -32,5 +37,14 @@ for metric_id, name, table, page in METRICS:
         st.graphviz_chart(f'digraph {{ rankdir="LR"; node [shape=box]; raw [label="Raw feed"]; etl [label="ETL contract, validation, quarantine"]; warehouse [label="{table}"]; view [label="Governed {metric_id}"]; dashboard [label="Streamlit {page} page"]; raw -> etl -> warehouse -> view -> dashboard; }}', width="stretch")
         st.caption(f"I documented column-level lineage, Mermaid source, and rename impact in docs/lineage/{metric_id.lower()}.md and docs/api/column_rename_impact.md.")
 st.subheader("API")
-st.write("I prepared the FastAPI service for a second Render web service from this repository. Live deployment is pending owner setup.")
-st.markdown("[I open local API docs](http://127.0.0.1:8000/docs) · [I read my API guide](../../docs/api/README.md) · [I follow deployment steps](../../docs/api/DEPLOYMENT.md)")
+st.write(
+    "I deployed the FastAPI service to Render. "
+    "The live API is at the URL below. "
+    "It runs on the free plan, which sleeps after idle time; the first request can take about a minute to wake it."
+)
+st.markdown(
+    f"[Live API]({METRICS_API_BASE_URL}) · "
+    f"[Interactive docs]({METRICS_API_BASE_URL}/docs) · "
+    "[API guide](../../docs/api/README.md) · "
+    "[Deployment steps](../../docs/api/DEPLOYMENT.md)"
+)

@@ -18,5 +18,5 @@ def test_public_lineage_page_renders_five_metric_diagrams_and_api_link():
     assert not app.exception
     assert len(app.expander) == 5
     assert "M18" in " ".join(item.label for item in app.expander)
-    assert any("127.0.0.1:8000/docs" in item.value for item in app.markdown)
+    assert any("pulseiq-9byx.onrender.com/docs" in item.value for item in app.markdown)
     assert any("Data cutoff:" in item.value and "Refreshes:" in item.value for item in app.caption)
