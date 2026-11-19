@@ -6,6 +6,7 @@ import duckdb
 from openpyxl import load_workbook
 
 from src import monthly_report
+from src.metric_governance import Denied
 from test_report_adapter import minimal_outputs
 
 
@@ -106,7 +107,9 @@ def test_missing_and_invalid_fixture_errors_are_clear(tmp_path):
         monthly_report._load_september_fixture(date(2026, 9, 1), missing)
     invalid = tmp_path / "invalid.pkl"
     invalid.write_bytes(b"not a pickle")
-    with pytest.raises(ValueError, match="unreadable or invalid"):
+    # I keep integrity verification ahead of pickle loading. This pinned
+    # generation predates the current company-reporting code hash.
+    with pytest.raises(Denied, match="REPORTING_ARTIFACT_CHANGED"):
         monthly_report._load_september_fixture(date(2026, 9, 1), invalid)
 
 
