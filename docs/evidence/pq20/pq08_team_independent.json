@@ -1,0 +1,4595 @@
+{
+  "source_rows": 28868,
+  "accepted": 28848,
+  "quarantined": 20,
+  "teams": 16,
+  "sprints": 38,
+  "native_cells": 608,
+  "comparisons": 8240,
+  "selections": {
+    "default": {
+      "selection": {},
+      "manual": {
+        "velocity": 1169,
+        "done": 327,
+        "cycle_days": 1569,
+        "cycle": 4.798165137614679,
+        "on_time_done": 302,
+        "on_time": 92.35474006116208,
+        "eligible": 362,
+        "blocked": 11,
+        "reopened": 11,
+        "overdue": 35,
+        "cancelled": 10,
+        "assigned": 372
+      },
+      "totals": {
+        "velocity": 1169,
+        "cycle": 4.798165137614679,
+        "on_time": 92.35474006116208,
+        "cycle_days": 1569,
+        "on_time_done": 302,
+        "done": 327,
+        "eligible": 362,
+        "assigned": 372,
+        "cancelled": 10,
+        "blocked": 11,
+        "reopened": 11,
+        "overdue": 35,
+        "work_mix": {
+          "Chore": 59,
+          "Feature": 164,
+          "Bug": 115,
+          "Spike": 34
+        },
+        "statuses": {
+          "velocity": "AVAILABLE",
+          "cycle": "AVAILABLE",
+          "on_time": "AVAILABLE",
+          "blocked": "AVAILABLE",
+          "reopened": "AVAILABLE",
+          "overdue": "AVAILABLE",
+          "done": "AVAILABLE",
+          "eligible": "AVAILABLE",
+          "cancelled": "AVAILABLE",
+          "assigned": "AVAILABLE",
+          "on_time_done": "AVAILABLE",
+          "cycle_days": "AVAILABLE"
+        }
+      },
+      "findings": [
+        "Platform Core delivered 302 of 327 completed tasks on time (92.35%), versus 92.40% across all teams in these sprints (-0.04 percentage points). This compares delivery reliability, not output volume.",
+        "Of 362 non-cancelled tasks, 11 are recorded as blocked, 11 have at least one reopen, and 35 were unfinished and overdue at 30 September 2026. These overlapping signals suggest where to investigate friction; they do not establish its cause.",
+        "Within Platform Core, completed points changed from 209 in Sprint 33 to 202 in Sprint 38; cycle time changed from 4.53 to 5.00 calendar days. The endpoint comparison should be read with work mix, not as proof of improving or declining health."
+      ],
+      "product": {
+        "teams": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint"
+          }
+        ],
+        "sprints": [
+          {
+            "sprint_id": "SP-01",
+            "sprint_name": "Sprint 1",
+            "start_date": "2025-04-07",
+            "end_date": "2025-04-18",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-02",
+            "sprint_name": "Sprint 2",
+            "start_date": "2025-04-21",
+            "end_date": "2025-05-02",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-03",
+            "sprint_name": "Sprint 3",
+            "start_date": "2025-05-05",
+            "end_date": "2025-05-16",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-04",
+            "sprint_name": "Sprint 4",
+            "start_date": "2025-05-19",
+            "end_date": "2025-05-30",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-05",
+            "sprint_name": "Sprint 5",
+            "start_date": "2025-06-02",
+            "end_date": "2025-06-13",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-06",
+            "sprint_name": "Sprint 6",
+            "start_date": "2025-06-16",
+            "end_date": "2025-06-27",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-07",
+            "sprint_name": "Sprint 7",
+            "start_date": "2025-06-30",
+            "end_date": "2025-07-11",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-08",
+            "sprint_name": "Sprint 8",
+            "start_date": "2025-07-14",
+            "end_date": "2025-07-25",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-09",
+            "sprint_name": "Sprint 9",
+            "start_date": "2025-07-28",
+            "end_date": "2025-08-08",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-10",
+            "sprint_name": "Sprint 10",
+            "start_date": "2025-08-11",
+            "end_date": "2025-08-22",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-11",
+            "sprint_name": "Sprint 11",
+            "start_date": "2025-08-25",
+            "end_date": "2025-09-05",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-12",
+            "sprint_name": "Sprint 12",
+            "start_date": "2025-09-08",
+            "end_date": "2025-09-19",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-13",
+            "sprint_name": "Sprint 13",
+            "start_date": "2025-09-22",
+            "end_date": "2025-10-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-14",
+            "sprint_name": "Sprint 14",
+            "start_date": "2025-10-06",
+            "end_date": "2025-10-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-15",
+            "sprint_name": "Sprint 15",
+            "start_date": "2025-10-20",
+            "end_date": "2025-10-31",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-16",
+            "sprint_name": "Sprint 16",
+            "start_date": "2025-11-03",
+            "end_date": "2025-11-14",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-17",
+            "sprint_name": "Sprint 17",
+            "start_date": "2025-11-17",
+            "end_date": "2025-11-28",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-18",
+            "sprint_name": "Sprint 18",
+            "start_date": "2025-12-01",
+            "end_date": "2025-12-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-19",
+            "sprint_name": "Sprint 19",
+            "start_date": "2025-12-15",
+            "end_date": "2025-12-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-20",
+            "sprint_name": "Sprint 20",
+            "start_date": "2025-12-29",
+            "end_date": "2026-01-09",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-21",
+            "sprint_name": "Sprint 21",
+            "start_date": "2026-01-12",
+            "end_date": "2026-01-23",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-22",
+            "sprint_name": "Sprint 22",
+            "start_date": "2026-01-26",
+            "end_date": "2026-02-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-23",
+            "sprint_name": "Sprint 23",
+            "start_date": "2026-02-09",
+            "end_date": "2026-02-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-24",
+            "sprint_name": "Sprint 24",
+            "start_date": "2026-02-23",
+            "end_date": "2026-03-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-25",
+            "sprint_name": "Sprint 25",
+            "start_date": "2026-03-09",
+            "end_date": "2026-03-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-26",
+            "sprint_name": "Sprint 26",
+            "start_date": "2026-03-23",
+            "end_date": "2026-04-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-27",
+            "sprint_name": "Sprint 27",
+            "start_date": "2026-04-06",
+            "end_date": "2026-04-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-28",
+            "sprint_name": "Sprint 28",
+            "start_date": "2026-04-20",
+            "end_date": "2026-05-01",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-29",
+            "sprint_name": "Sprint 29",
+            "start_date": "2026-05-04",
+            "end_date": "2026-05-15",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-30",
+            "sprint_name": "Sprint 30",
+            "start_date": "2026-05-18",
+            "end_date": "2026-05-29",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-31",
+            "sprint_name": "Sprint 31",
+            "start_date": "2026-06-01",
+            "end_date": "2026-06-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-32",
+            "sprint_name": "Sprint 32",
+            "start_date": "2026-06-15",
+            "end_date": "2026-06-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-33",
+            "sprint_name": "Sprint 33",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-10",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-34",
+            "sprint_name": "Sprint 34",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-24",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-35",
+            "sprint_name": "Sprint 35",
+            "start_date": "2026-07-27",
+            "end_date": "2026-08-07",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-36",
+            "sprint_name": "Sprint 36",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-21",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-37",
+            "sprint_name": "Sprint 37",
+            "start_date": "2026-08-24",
+            "end_date": "2026-09-04",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10
+          }
+        ],
+        "selected_team": "T01",
+        "selected_sprints": [
+          "SP-33",
+          "SP-34",
+          "SP-35",
+          "SP-36",
+          "SP-37",
+          "SP-38"
+        ],
+        "global_gate": "BLOCK",
+        "status": "PRODUCTIVITY_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+        "totals": {
+          "velocity": 1169,
+          "cycle": 4.798165137614679,
+          "on_time": 92.35474006116208,
+          "cycle_days": 1569,
+          "on_time_done": 302,
+          "done": 327,
+          "eligible": 362,
+          "assigned": 372,
+          "cancelled": 10,
+          "blocked": 11,
+          "reopened": 11,
+          "overdue": 35,
+          "work_mix": {
+            "Chore": 59,
+            "Feature": 164,
+            "Bug": 115,
+            "Spike": 34
+          },
+          "statuses": {
+            "velocity": "AVAILABLE",
+            "cycle": "AVAILABLE",
+            "on_time": "AVAILABLE",
+            "blocked": "AVAILABLE",
+            "reopened": "AVAILABLE",
+            "overdue": "AVAILABLE",
+            "done": "AVAILABLE",
+            "eligible": "AVAILABLE",
+            "cancelled": "AVAILABLE",
+            "assigned": "AVAILABLE",
+            "on_time_done": "AVAILABLE",
+            "cycle_days": "AVAILABLE"
+          }
+        },
+        "trend": [
+          {
+            "sprint_id": "SP-33",
+            "sprint_name": "Sprint 33",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-10",
+            "working_days": 10,
+            "velocity": 209,
+            "cycle": 4.533333333333333,
+            "on_time": 95.0,
+            "cycle_days": 272,
+            "on_time_done": 57,
+            "done": 60,
+            "eligible": 69,
+            "assigned": 72,
+            "cancelled": 3,
+            "blocked": 4,
+            "reopened": 0,
+            "overdue": 9,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 37,
+              "Bug": 22,
+              "Spike": 5
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-34",
+            "sprint_name": "Sprint 34",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-24",
+            "working_days": 10,
+            "velocity": 163,
+            "cycle": 5.224489795918367,
+            "on_time": 89.79591836734694,
+            "cycle_days": 256,
+            "on_time_done": 44,
+            "done": 49,
+            "eligible": 53,
+            "assigned": 53,
+            "cancelled": 0,
+            "blocked": 2,
+            "reopened": 3,
+            "overdue": 4,
+            "work_mix": {
+              "Chore": 10,
+              "Spike": 5,
+              "Feature": 27,
+              "Bug": 11
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-35",
+            "sprint_name": "Sprint 35",
+            "start_date": "2026-07-27",
+            "end_date": "2026-08-07",
+            "working_days": 10,
+            "velocity": 203,
+            "cycle": 4.666666666666667,
+            "on_time": 93.33333333333333,
+            "cycle_days": 280,
+            "on_time_done": 56,
+            "done": 60,
+            "eligible": 65,
+            "assigned": 65,
+            "cancelled": 0,
+            "blocked": 1,
+            "reopened": 4,
+            "overdue": 5,
+            "work_mix": {
+              "Bug": 19,
+              "Feature": 28,
+              "Chore": 14,
+              "Spike": 4
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-36",
+            "sprint_name": "Sprint 36",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-21",
+            "working_days": 10,
+            "velocity": 163,
+            "cycle": 4.857142857142857,
+            "on_time": 90.47619047619048,
+            "cycle_days": 204,
+            "on_time_done": 38,
+            "done": 42,
+            "eligible": 49,
+            "assigned": 53,
+            "cancelled": 4,
+            "blocked": 1,
+            "reopened": 0,
+            "overdue": 7,
+            "work_mix": {
+              "Feature": 25,
+              "Chore": 4,
+              "Bug": 21,
+              "Spike": 3
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-37",
+            "sprint_name": "Sprint 37",
+            "start_date": "2026-08-24",
+            "end_date": "2026-09-04",
+            "working_days": 10,
+            "velocity": 229,
+            "cycle": 4.610169491525424,
+            "on_time": 93.22033898305085,
+            "cycle_days": 272,
+            "on_time_done": 55,
+            "done": 59,
+            "eligible": 63,
+            "assigned": 65,
+            "cancelled": 2,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 4,
+            "work_mix": {
+              "Chore": 12,
+              "Feature": 20,
+              "Bug": 24,
+              "Spike": 9
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10,
+            "velocity": 202,
+            "cycle": 5.0,
+            "on_time": 91.2280701754386,
+            "cycle_days": 285,
+            "on_time_done": 52,
+            "done": 57,
+            "eligible": 63,
+            "assigned": 64,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 27,
+              "Bug": 18,
+              "Spike": 8,
+              "Chore": 11
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.798165137614679,
+            "on_time": 92.35474006116208,
+            "cycle_days": 1569,
+            "on_time_done": 302,
+            "done": 327,
+            "eligible": 362,
+            "assigned": 372,
+            "cancelled": 10,
+            "blocked": 11,
+            "reopened": 11,
+            "overdue": 35,
+            "work_mix": {
+              "Chore": 59,
+              "Feature": 164,
+              "Bug": 115,
+              "Spike": 34
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.877483443708609,
+            "on_time": 94.03973509933775,
+            "cycle_days": 1473,
+            "on_time_done": 284,
+            "done": 302,
+            "eligible": 368,
+            "assigned": 379,
+            "cancelled": 11,
+            "blocked": 14,
+            "reopened": 15,
+            "overdue": 66,
+            "work_mix": {
+              "Bug": 124,
+              "Chore": 53,
+              "Feature": 179,
+              "Spike": 23
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.717041800643087,
+            "on_time": 93.56913183279742,
+            "cycle_days": 1467,
+            "on_time_done": 291,
+            "done": 311,
+            "eligible": 356,
+            "assigned": 367,
+            "cancelled": 11,
+            "blocked": 11,
+            "reopened": 14,
+            "overdue": 45,
+            "work_mix": {
+              "Feature": 150,
+              "Bug": 123,
+              "Chore": 60,
+              "Spike": 34
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.039634146341464,
+            "on_time": 92.3780487804878,
+            "cycle_days": 1653,
+            "on_time_done": 303,
+            "done": 328,
+            "eligible": 349,
+            "assigned": 362,
+            "cancelled": 13,
+            "blocked": 5,
+            "reopened": 12,
+            "overdue": 21,
+            "work_mix": {
+              "Feature": 168,
+              "Bug": 100,
+              "Chore": 57,
+              "Spike": 37
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.92814371257485,
+            "on_time": 91.91616766467065,
+            "cycle_days": 1646,
+            "on_time_done": 307,
+            "done": 334,
+            "eligible": 386,
+            "assigned": 406,
+            "cancelled": 20,
+            "blocked": 12,
+            "reopened": 13,
+            "overdue": 52,
+            "work_mix": {
+              "Bug": 111,
+              "Feature": 194,
+              "Chore": 56,
+              "Spike": 45
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.688741721854305,
+            "on_time": 94.70198675496688,
+            "cycle_days": 708,
+            "on_time_done": 143,
+            "done": 151,
+            "eligible": 163,
+            "assigned": 167,
+            "cancelled": 4,
+            "blocked": 4,
+            "reopened": 8,
+            "overdue": 12,
+            "work_mix": {
+              "Bug": 49,
+              "Feature": 68,
+              "Chore": 32,
+              "Spike": 18
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.090909090909091,
+            "on_time": 91.81818181818181,
+            "cycle_days": 560,
+            "on_time_done": 101,
+            "done": 110,
+            "eligible": 125,
+            "assigned": 131,
+            "cancelled": 6,
+            "blocked": 5,
+            "reopened": 4,
+            "overdue": 15,
+            "work_mix": {
+              "Chore": 18,
+              "Feature": 63,
+              "Bug": 37,
+              "Spike": 13
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.417910447761194,
+            "on_time": 94.02985074626865,
+            "cycle_days": 592,
+            "on_time_done": 126,
+            "done": 134,
+            "eligible": 154,
+            "assigned": 160,
+            "cancelled": 6,
+            "blocked": 5,
+            "reopened": 5,
+            "overdue": 20,
+            "work_mix": {
+              "Feature": 75,
+              "Bug": 41,
+              "Spike": 15,
+              "Chore": 29
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.034653465346534,
+            "on_time": 91.58415841584159,
+            "cycle_days": 1017,
+            "on_time_done": 185,
+            "done": 202,
+            "eligible": 226,
+            "assigned": 233,
+            "cancelled": 7,
+            "blocked": 4,
+            "reopened": 11,
+            "overdue": 24,
+            "work_mix": {
+              "Feature": 103,
+              "Chore": 37,
+              "Bug": 74,
+              "Spike": 19
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.895953757225434,
+            "on_time": 93.0635838150289,
+            "cycle_days": 847,
+            "on_time_done": 161,
+            "done": 173,
+            "eligible": 183,
+            "assigned": 191,
+            "cancelled": 8,
+            "blocked": 3,
+            "reopened": 9,
+            "overdue": 10,
+            "work_mix": {
+              "Chore": 33,
+              "Feature": 81,
+              "Bug": 63,
+              "Spike": 14
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.78125,
+            "on_time": 92.1875,
+            "cycle_days": 612,
+            "on_time_done": 118,
+            "done": 128,
+            "eligible": 156,
+            "assigned": 163,
+            "cancelled": 7,
+            "blocked": 5,
+            "reopened": 6,
+            "overdue": 28,
+            "work_mix": {
+              "Feature": 84,
+              "Chore": 25,
+              "Spike": 8,
+              "Bug": 46
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.159392789373814,
+            "on_time": 91.65085388994308,
+            "cycle_days": 2719,
+            "on_time_done": 483,
+            "done": 527,
+            "eligible": 660,
+            "assigned": 679,
+            "cancelled": 19,
+            "blocked": 32,
+            "reopened": 20,
+            "overdue": 133,
+            "work_mix": {
+              "Feature": 292,
+              "Spike": 79,
+              "Bug": 199,
+              "Chore": 109
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.046511627906977,
+            "on_time": 93.02325581395348,
+            "cycle_days": 868,
+            "on_time_done": 160,
+            "done": 172,
+            "eligible": 199,
+            "assigned": 208,
+            "cancelled": 9,
+            "blocked": 2,
+            "reopened": 14,
+            "overdue": 27,
+            "work_mix": {
+              "Chore": 28,
+              "Feature": 75,
+              "Bug": 76,
+              "Spike": 29
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.785714285714286,
+            "on_time": 90.9090909090909,
+            "cycle_days": 737,
+            "on_time_done": 140,
+            "done": 154,
+            "eligible": 176,
+            "assigned": 182,
+            "cancelled": 6,
+            "blocked": 8,
+            "reopened": 8,
+            "overdue": 22,
+            "work_mix": {
+              "Feature": 78,
+              "Chore": 29,
+              "Spike": 20,
+              "Bug": 55
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.705607476635514,
+            "on_time": 92.05607476635514,
+            "cycle_days": 1007,
+            "on_time_done": 197,
+            "done": 214,
+            "eligible": 268,
+            "assigned": 276,
+            "cancelled": 8,
+            "blocked": 9,
+            "reopened": 11,
+            "overdue": 54,
+            "work_mix": {
+              "Bug": 86,
+              "Feature": 129,
+              "Chore": 37,
+              "Spike": 24
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.977578475336323,
+            "on_time": 91.25560538116592,
+            "cycle_days": 2220,
+            "on_time_done": 407,
+            "done": 446,
+            "eligible": 548,
+            "assigned": 563,
+            "cancelled": 15,
+            "blocked": 17,
+            "reopened": 27,
+            "overdue": 102,
+            "work_mix": {
+              "Bug": 174,
+              "Spike": 49,
+              "Chore": 80,
+              "Feature": 260
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ]
+      }
+    },
+    "platform_sprint38": {
+      "selection": {
+        "team": "T01",
+        "sprints": [
+          "SP-38"
+        ]
+      },
+      "manual": {
+        "velocity": 202,
+        "done": 57,
+        "cycle_days": 285,
+        "cycle": 5.0,
+        "on_time_done": 52,
+        "on_time": 91.2280701754386,
+        "eligible": 63,
+        "blocked": 2,
+        "reopened": 2,
+        "overdue": 6,
+        "cancelled": 1,
+        "assigned": 64
+      },
+      "totals": {
+        "velocity": 202,
+        "cycle": 5.0,
+        "on_time": 91.2280701754386,
+        "cycle_days": 285,
+        "on_time_done": 52,
+        "done": 57,
+        "eligible": 63,
+        "assigned": 64,
+        "cancelled": 1,
+        "blocked": 2,
+        "reopened": 2,
+        "overdue": 6,
+        "work_mix": {
+          "Feature": 27,
+          "Bug": 18,
+          "Spike": 8,
+          "Chore": 11
+        },
+        "statuses": {
+          "velocity": "AVAILABLE",
+          "cycle": "AVAILABLE",
+          "on_time": "AVAILABLE",
+          "blocked": "AVAILABLE",
+          "reopened": "AVAILABLE",
+          "overdue": "AVAILABLE",
+          "done": "AVAILABLE",
+          "eligible": "AVAILABLE",
+          "cancelled": "AVAILABLE",
+          "assigned": "AVAILABLE",
+          "on_time_done": "AVAILABLE",
+          "cycle_days": "AVAILABLE"
+        }
+      },
+      "findings": [
+        "Platform Core delivered 52 of 57 completed tasks on time (91.23%), versus 93.16% across all teams in these sprints (-1.94 percentage points). This compares delivery reliability, not output volume.",
+        "Of 63 non-cancelled tasks, 2 are recorded as blocked, 2 have at least one reopen, and 6 were unfinished and overdue at 30 September 2026. These overlapping signals suggest where to investigate friction; they do not establish its cause.",
+        "Platform Core completed 57 of 63 non-cancelled tasks (90.5%), delivering 202 locally estimated points. Completion and points describe this workload; they do not establish team health."
+      ],
+      "product": {
+        "teams": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint"
+          }
+        ],
+        "sprints": [
+          {
+            "sprint_id": "SP-01",
+            "sprint_name": "Sprint 1",
+            "start_date": "2025-04-07",
+            "end_date": "2025-04-18",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-02",
+            "sprint_name": "Sprint 2",
+            "start_date": "2025-04-21",
+            "end_date": "2025-05-02",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-03",
+            "sprint_name": "Sprint 3",
+            "start_date": "2025-05-05",
+            "end_date": "2025-05-16",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-04",
+            "sprint_name": "Sprint 4",
+            "start_date": "2025-05-19",
+            "end_date": "2025-05-30",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-05",
+            "sprint_name": "Sprint 5",
+            "start_date": "2025-06-02",
+            "end_date": "2025-06-13",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-06",
+            "sprint_name": "Sprint 6",
+            "start_date": "2025-06-16",
+            "end_date": "2025-06-27",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-07",
+            "sprint_name": "Sprint 7",
+            "start_date": "2025-06-30",
+            "end_date": "2025-07-11",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-08",
+            "sprint_name": "Sprint 8",
+            "start_date": "2025-07-14",
+            "end_date": "2025-07-25",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-09",
+            "sprint_name": "Sprint 9",
+            "start_date": "2025-07-28",
+            "end_date": "2025-08-08",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-10",
+            "sprint_name": "Sprint 10",
+            "start_date": "2025-08-11",
+            "end_date": "2025-08-22",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-11",
+            "sprint_name": "Sprint 11",
+            "start_date": "2025-08-25",
+            "end_date": "2025-09-05",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-12",
+            "sprint_name": "Sprint 12",
+            "start_date": "2025-09-08",
+            "end_date": "2025-09-19",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-13",
+            "sprint_name": "Sprint 13",
+            "start_date": "2025-09-22",
+            "end_date": "2025-10-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-14",
+            "sprint_name": "Sprint 14",
+            "start_date": "2025-10-06",
+            "end_date": "2025-10-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-15",
+            "sprint_name": "Sprint 15",
+            "start_date": "2025-10-20",
+            "end_date": "2025-10-31",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-16",
+            "sprint_name": "Sprint 16",
+            "start_date": "2025-11-03",
+            "end_date": "2025-11-14",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-17",
+            "sprint_name": "Sprint 17",
+            "start_date": "2025-11-17",
+            "end_date": "2025-11-28",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-18",
+            "sprint_name": "Sprint 18",
+            "start_date": "2025-12-01",
+            "end_date": "2025-12-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-19",
+            "sprint_name": "Sprint 19",
+            "start_date": "2025-12-15",
+            "end_date": "2025-12-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-20",
+            "sprint_name": "Sprint 20",
+            "start_date": "2025-12-29",
+            "end_date": "2026-01-09",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-21",
+            "sprint_name": "Sprint 21",
+            "start_date": "2026-01-12",
+            "end_date": "2026-01-23",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-22",
+            "sprint_name": "Sprint 22",
+            "start_date": "2026-01-26",
+            "end_date": "2026-02-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-23",
+            "sprint_name": "Sprint 23",
+            "start_date": "2026-02-09",
+            "end_date": "2026-02-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-24",
+            "sprint_name": "Sprint 24",
+            "start_date": "2026-02-23",
+            "end_date": "2026-03-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-25",
+            "sprint_name": "Sprint 25",
+            "start_date": "2026-03-09",
+            "end_date": "2026-03-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-26",
+            "sprint_name": "Sprint 26",
+            "start_date": "2026-03-23",
+            "end_date": "2026-04-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-27",
+            "sprint_name": "Sprint 27",
+            "start_date": "2026-04-06",
+            "end_date": "2026-04-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-28",
+            "sprint_name": "Sprint 28",
+            "start_date": "2026-04-20",
+            "end_date": "2026-05-01",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-29",
+            "sprint_name": "Sprint 29",
+            "start_date": "2026-05-04",
+            "end_date": "2026-05-15",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-30",
+            "sprint_name": "Sprint 30",
+            "start_date": "2026-05-18",
+            "end_date": "2026-05-29",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-31",
+            "sprint_name": "Sprint 31",
+            "start_date": "2026-06-01",
+            "end_date": "2026-06-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-32",
+            "sprint_name": "Sprint 32",
+            "start_date": "2026-06-15",
+            "end_date": "2026-06-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-33",
+            "sprint_name": "Sprint 33",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-10",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-34",
+            "sprint_name": "Sprint 34",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-24",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-35",
+            "sprint_name": "Sprint 35",
+            "start_date": "2026-07-27",
+            "end_date": "2026-08-07",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-36",
+            "sprint_name": "Sprint 36",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-21",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-37",
+            "sprint_name": "Sprint 37",
+            "start_date": "2026-08-24",
+            "end_date": "2026-09-04",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10
+          }
+        ],
+        "selected_team": "T01",
+        "selected_sprints": [
+          "SP-38"
+        ],
+        "global_gate": "BLOCK",
+        "status": "PRODUCTIVITY_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+        "totals": {
+          "velocity": 202,
+          "cycle": 5.0,
+          "on_time": 91.2280701754386,
+          "cycle_days": 285,
+          "on_time_done": 52,
+          "done": 57,
+          "eligible": 63,
+          "assigned": 64,
+          "cancelled": 1,
+          "blocked": 2,
+          "reopened": 2,
+          "overdue": 6,
+          "work_mix": {
+            "Feature": 27,
+            "Bug": 18,
+            "Spike": 8,
+            "Chore": 11
+          },
+          "statuses": {
+            "velocity": "AVAILABLE",
+            "cycle": "AVAILABLE",
+            "on_time": "AVAILABLE",
+            "blocked": "AVAILABLE",
+            "reopened": "AVAILABLE",
+            "overdue": "AVAILABLE",
+            "done": "AVAILABLE",
+            "eligible": "AVAILABLE",
+            "cancelled": "AVAILABLE",
+            "assigned": "AVAILABLE",
+            "on_time_done": "AVAILABLE",
+            "cycle_days": "AVAILABLE"
+          }
+        },
+        "trend": [
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10,
+            "velocity": 202,
+            "cycle": 5.0,
+            "on_time": 91.2280701754386,
+            "cycle_days": 285,
+            "on_time_done": 52,
+            "done": 57,
+            "eligible": 63,
+            "assigned": 64,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 27,
+              "Bug": 18,
+              "Spike": 8,
+              "Chore": 11
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.0,
+            "on_time": 91.2280701754386,
+            "cycle_days": 285,
+            "on_time_done": 52,
+            "done": 57,
+            "eligible": 63,
+            "assigned": 64,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 27,
+              "Bug": 18,
+              "Spike": 8,
+              "Chore": 11
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.7804878048780486,
+            "on_time": 97.5609756097561,
+            "cycle_days": 155,
+            "on_time_done": 40,
+            "done": 41,
+            "eligible": 54,
+            "assigned": 57,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 13,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 28,
+              "Bug": 17,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.659574468085107,
+            "on_time": 91.48936170212765,
+            "cycle_days": 219,
+            "on_time_done": 43,
+            "done": 47,
+            "eligible": 52,
+            "assigned": 54,
+            "cancelled": 2,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 5,
+            "work_mix": {
+              "Chore": 8,
+              "Bug": 16,
+              "Feature": 23,
+              "Spike": 7
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.508474576271187,
+            "on_time": 94.91525423728814,
+            "cycle_days": 266,
+            "on_time_done": 56,
+            "done": 59,
+            "eligible": 65,
+            "assigned": 66,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 0,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 33,
+              "Bug": 15,
+              "Chore": 13,
+              "Spike": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.471698113207547,
+            "on_time": 88.67924528301887,
+            "cycle_days": 290,
+            "on_time_done": 47,
+            "done": 53,
+            "eligible": 61,
+            "assigned": 64,
+            "cancelled": 3,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 8,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 34,
+              "Bug": 16,
+              "Spike": 6
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.625,
+            "on_time": 100.0,
+            "cycle_days": 87,
+            "on_time_done": 24,
+            "done": 24,
+            "eligible": 28,
+            "assigned": 28,
+            "cancelled": 0,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 4,
+            "work_mix": {
+              "Feature": 13,
+              "Spike": 7,
+              "Bug": 6,
+              "Chore": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.777777777777778,
+            "on_time": 94.44444444444444,
+            "cycle_days": 86,
+            "on_time_done": 17,
+            "done": 18,
+            "eligible": 21,
+            "assigned": 23,
+            "cancelled": 2,
+            "blocked": 1,
+            "reopened": 0,
+            "overdue": 3,
+            "work_mix": {
+              "Feature": 15,
+              "Spike": 5,
+              "Bug": 3
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.48,
+            "on_time": 92.0,
+            "cycle_days": 112,
+            "on_time_done": 23,
+            "done": 25,
+            "eligible": 28,
+            "assigned": 29,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 3,
+            "work_mix": {
+              "Bug": 3,
+              "Chore": 9,
+              "Feature": 15,
+              "Spike": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint",
+            "cycle": 6.0,
+            "on_time": 87.17948717948718,
+            "cycle_days": 234,
+            "on_time_done": 34,
+            "done": 39,
+            "eligible": 42,
+            "assigned": 43,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 4,
+            "overdue": 3,
+            "work_mix": {
+              "Feature": 16,
+              "Spike": 8,
+              "Bug": 14,
+              "Chore": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.5238095238095237,
+            "on_time": 100.0,
+            "cycle_days": 74,
+            "on_time_done": 21,
+            "done": 21,
+            "eligible": 23,
+            "assigned": 25,
+            "cancelled": 2,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 2,
+            "work_mix": {
+              "Bug": 13,
+              "Feature": 11,
+              "Chore": 1
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.230769230769231,
+            "on_time": 100.0,
+            "cycle_days": 110,
+            "on_time_done": 26,
+            "done": 26,
+            "eligible": 30,
+            "assigned": 30,
+            "cancelled": 0,
+            "blocked": 0,
+            "reopened": 3,
+            "overdue": 4,
+            "work_mix": {
+              "Feature": 11,
+              "Bug": 12,
+              "Chore": 5,
+              "Spike": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.35632183908046,
+            "on_time": 89.65517241379311,
+            "cycle_days": 466,
+            "on_time_done": 78,
+            "done": 87,
+            "eligible": 110,
+            "assigned": 111,
+            "cancelled": 1,
+            "blocked": 5,
+            "reopened": 4,
+            "overdue": 23,
+            "work_mix": {
+              "Feature": 39,
+              "Bug": 36,
+              "Chore": 23,
+              "Spike": 13
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.722222222222222,
+            "on_time": 88.88888888888889,
+            "cycle_days": 170,
+            "on_time_done": 32,
+            "done": 36,
+            "eligible": 41,
+            "assigned": 42,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 6,
+            "overdue": 5,
+            "work_mix": {
+              "Chore": 5,
+              "Feature": 17,
+              "Bug": 19,
+              "Spike": 1
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.652173913043478,
+            "on_time": 100.0,
+            "cycle_days": 84,
+            "on_time_done": 23,
+            "done": 23,
+            "eligible": 29,
+            "assigned": 29,
+            "cancelled": 0,
+            "blocked": 2,
+            "reopened": 0,
+            "overdue": 6,
+            "work_mix": {
+              "Bug": 6,
+              "Feature": 16,
+              "Chore": 3,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.8108108108108105,
+            "on_time": 97.29729729729729,
+            "cycle_days": 178,
+            "on_time_done": 36,
+            "done": 37,
+            "eligible": 44,
+            "assigned": 44,
+            "cancelled": 0,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 7,
+            "work_mix": {
+              "Bug": 11,
+              "Chore": 7,
+              "Feature": 22,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.5875,
+            "on_time": 93.75,
+            "cycle_days": 367,
+            "on_time_done": 75,
+            "done": 80,
+            "eligible": 96,
+            "assigned": 99,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 4,
+            "overdue": 16,
+            "work_mix": {
+              "Bug": 27,
+              "Feature": 53,
+              "Chore": 13,
+              "Spike": 6
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ]
+      }
+    },
+    "payments_sprint38": {
+      "selection": {
+        "team": "T02",
+        "sprints": [
+          "SP-38"
+        ]
+      },
+      "manual": {
+        "velocity": 157,
+        "done": 41,
+        "cycle_days": 155,
+        "cycle": 3.7804878048780486,
+        "on_time_done": 40,
+        "on_time": 97.5609756097561,
+        "eligible": 54,
+        "blocked": 3,
+        "reopened": 1,
+        "overdue": 13,
+        "cancelled": 3,
+        "assigned": 57
+      },
+      "totals": {
+        "velocity": 157,
+        "cycle": 3.7804878048780486,
+        "on_time": 97.5609756097561,
+        "cycle_days": 155,
+        "on_time_done": 40,
+        "done": 41,
+        "eligible": 54,
+        "assigned": 57,
+        "cancelled": 3,
+        "blocked": 3,
+        "reopened": 1,
+        "overdue": 13,
+        "work_mix": {
+          "Chore": 8,
+          "Feature": 28,
+          "Bug": 17,
+          "Spike": 4
+        },
+        "statuses": {
+          "velocity": "AVAILABLE",
+          "cycle": "AVAILABLE",
+          "on_time": "AVAILABLE",
+          "blocked": "AVAILABLE",
+          "reopened": "AVAILABLE",
+          "overdue": "AVAILABLE",
+          "done": "AVAILABLE",
+          "eligible": "AVAILABLE",
+          "cancelled": "AVAILABLE",
+          "assigned": "AVAILABLE",
+          "on_time_done": "AVAILABLE",
+          "cycle_days": "AVAILABLE"
+        }
+      },
+      "findings": [
+        "Payments & Billing delivered 40 of 41 completed tasks on time (97.56%), versus 93.16% across all teams in these sprints (+4.40 percentage points). This compares delivery reliability, not output volume.",
+        "Of 54 non-cancelled tasks, 3 are recorded as blocked, 1 have at least one reopen, and 13 were unfinished and overdue at 30 September 2026. These overlapping signals suggest where to investigate friction; they do not establish its cause.",
+        "Payments & Billing completed 41 of 54 non-cancelled tasks (75.9%), delivering 157 locally estimated points. Completion and points describe this workload; they do not establish team health."
+      ],
+      "product": {
+        "teams": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint"
+          }
+        ],
+        "sprints": [
+          {
+            "sprint_id": "SP-01",
+            "sprint_name": "Sprint 1",
+            "start_date": "2025-04-07",
+            "end_date": "2025-04-18",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-02",
+            "sprint_name": "Sprint 2",
+            "start_date": "2025-04-21",
+            "end_date": "2025-05-02",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-03",
+            "sprint_name": "Sprint 3",
+            "start_date": "2025-05-05",
+            "end_date": "2025-05-16",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-04",
+            "sprint_name": "Sprint 4",
+            "start_date": "2025-05-19",
+            "end_date": "2025-05-30",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-05",
+            "sprint_name": "Sprint 5",
+            "start_date": "2025-06-02",
+            "end_date": "2025-06-13",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-06",
+            "sprint_name": "Sprint 6",
+            "start_date": "2025-06-16",
+            "end_date": "2025-06-27",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-07",
+            "sprint_name": "Sprint 7",
+            "start_date": "2025-06-30",
+            "end_date": "2025-07-11",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-08",
+            "sprint_name": "Sprint 8",
+            "start_date": "2025-07-14",
+            "end_date": "2025-07-25",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-09",
+            "sprint_name": "Sprint 9",
+            "start_date": "2025-07-28",
+            "end_date": "2025-08-08",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-10",
+            "sprint_name": "Sprint 10",
+            "start_date": "2025-08-11",
+            "end_date": "2025-08-22",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-11",
+            "sprint_name": "Sprint 11",
+            "start_date": "2025-08-25",
+            "end_date": "2025-09-05",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-12",
+            "sprint_name": "Sprint 12",
+            "start_date": "2025-09-08",
+            "end_date": "2025-09-19",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-13",
+            "sprint_name": "Sprint 13",
+            "start_date": "2025-09-22",
+            "end_date": "2025-10-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-14",
+            "sprint_name": "Sprint 14",
+            "start_date": "2025-10-06",
+            "end_date": "2025-10-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-15",
+            "sprint_name": "Sprint 15",
+            "start_date": "2025-10-20",
+            "end_date": "2025-10-31",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-16",
+            "sprint_name": "Sprint 16",
+            "start_date": "2025-11-03",
+            "end_date": "2025-11-14",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-17",
+            "sprint_name": "Sprint 17",
+            "start_date": "2025-11-17",
+            "end_date": "2025-11-28",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-18",
+            "sprint_name": "Sprint 18",
+            "start_date": "2025-12-01",
+            "end_date": "2025-12-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-19",
+            "sprint_name": "Sprint 19",
+            "start_date": "2025-12-15",
+            "end_date": "2025-12-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-20",
+            "sprint_name": "Sprint 20",
+            "start_date": "2025-12-29",
+            "end_date": "2026-01-09",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-21",
+            "sprint_name": "Sprint 21",
+            "start_date": "2026-01-12",
+            "end_date": "2026-01-23",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-22",
+            "sprint_name": "Sprint 22",
+            "start_date": "2026-01-26",
+            "end_date": "2026-02-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-23",
+            "sprint_name": "Sprint 23",
+            "start_date": "2026-02-09",
+            "end_date": "2026-02-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-24",
+            "sprint_name": "Sprint 24",
+            "start_date": "2026-02-23",
+            "end_date": "2026-03-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-25",
+            "sprint_name": "Sprint 25",
+            "start_date": "2026-03-09",
+            "end_date": "2026-03-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-26",
+            "sprint_name": "Sprint 26",
+            "start_date": "2026-03-23",
+            "end_date": "2026-04-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-27",
+            "sprint_name": "Sprint 27",
+            "start_date": "2026-04-06",
+            "end_date": "2026-04-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-28",
+            "sprint_name": "Sprint 28",
+            "start_date": "2026-04-20",
+            "end_date": "2026-05-01",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-29",
+            "sprint_name": "Sprint 29",
+            "start_date": "2026-05-04",
+            "end_date": "2026-05-15",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-30",
+            "sprint_name": "Sprint 30",
+            "start_date": "2026-05-18",
+            "end_date": "2026-05-29",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-31",
+            "sprint_name": "Sprint 31",
+            "start_date": "2026-06-01",
+            "end_date": "2026-06-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-32",
+            "sprint_name": "Sprint 32",
+            "start_date": "2026-06-15",
+            "end_date": "2026-06-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-33",
+            "sprint_name": "Sprint 33",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-10",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-34",
+            "sprint_name": "Sprint 34",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-24",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-35",
+            "sprint_name": "Sprint 35",
+            "start_date": "2026-07-27",
+            "end_date": "2026-08-07",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-36",
+            "sprint_name": "Sprint 36",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-21",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-37",
+            "sprint_name": "Sprint 37",
+            "start_date": "2026-08-24",
+            "end_date": "2026-09-04",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10
+          }
+        ],
+        "selected_team": "T02",
+        "selected_sprints": [
+          "SP-38"
+        ],
+        "global_gate": "BLOCK",
+        "status": "PRODUCTIVITY_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+        "totals": {
+          "velocity": 157,
+          "cycle": 3.7804878048780486,
+          "on_time": 97.5609756097561,
+          "cycle_days": 155,
+          "on_time_done": 40,
+          "done": 41,
+          "eligible": 54,
+          "assigned": 57,
+          "cancelled": 3,
+          "blocked": 3,
+          "reopened": 1,
+          "overdue": 13,
+          "work_mix": {
+            "Chore": 8,
+            "Feature": 28,
+            "Bug": 17,
+            "Spike": 4
+          },
+          "statuses": {
+            "velocity": "AVAILABLE",
+            "cycle": "AVAILABLE",
+            "on_time": "AVAILABLE",
+            "blocked": "AVAILABLE",
+            "reopened": "AVAILABLE",
+            "overdue": "AVAILABLE",
+            "done": "AVAILABLE",
+            "eligible": "AVAILABLE",
+            "cancelled": "AVAILABLE",
+            "assigned": "AVAILABLE",
+            "on_time_done": "AVAILABLE",
+            "cycle_days": "AVAILABLE"
+          }
+        },
+        "trend": [
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10,
+            "velocity": 157,
+            "cycle": 3.7804878048780486,
+            "on_time": 97.5609756097561,
+            "cycle_days": 155,
+            "on_time_done": 40,
+            "done": 41,
+            "eligible": 54,
+            "assigned": 57,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 13,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 28,
+              "Bug": 17,
+              "Spike": 4
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.0,
+            "on_time": 91.2280701754386,
+            "cycle_days": 285,
+            "on_time_done": 52,
+            "done": 57,
+            "eligible": 63,
+            "assigned": 64,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 27,
+              "Bug": 18,
+              "Spike": 8,
+              "Chore": 11
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.7804878048780486,
+            "on_time": 97.5609756097561,
+            "cycle_days": 155,
+            "on_time_done": 40,
+            "done": 41,
+            "eligible": 54,
+            "assigned": 57,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 13,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 28,
+              "Bug": 17,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.659574468085107,
+            "on_time": 91.48936170212765,
+            "cycle_days": 219,
+            "on_time_done": 43,
+            "done": 47,
+            "eligible": 52,
+            "assigned": 54,
+            "cancelled": 2,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 5,
+            "work_mix": {
+              "Chore": 8,
+              "Bug": 16,
+              "Feature": 23,
+              "Spike": 7
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.508474576271187,
+            "on_time": 94.91525423728814,
+            "cycle_days": 266,
+            "on_time_done": 56,
+            "done": 59,
+            "eligible": 65,
+            "assigned": 66,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 0,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 33,
+              "Bug": 15,
+              "Chore": 13,
+              "Spike": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.471698113207547,
+            "on_time": 88.67924528301887,
+            "cycle_days": 290,
+            "on_time_done": 47,
+            "done": 53,
+            "eligible": 61,
+            "assigned": 64,
+            "cancelled": 3,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 8,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 34,
+              "Bug": 16,
+              "Spike": 6
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.625,
+            "on_time": 100.0,
+            "cycle_days": 87,
+            "on_time_done": 24,
+            "done": 24,
+            "eligible": 28,
+            "assigned": 28,
+            "cancelled": 0,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 4,
+            "work_mix": {
+              "Feature": 13,
+              "Spike": 7,
+              "Bug": 6,
+              "Chore": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.777777777777778,
+            "on_time": 94.44444444444444,
+            "cycle_days": 86,
+            "on_time_done": 17,
+            "done": 18,
+            "eligible": 21,
+            "assigned": 23,
+            "cancelled": 2,
+            "blocked": 1,
+            "reopened": 0,
+            "overdue": 3,
+            "work_mix": {
+              "Feature": 15,
+              "Spike": 5,
+              "Bug": 3
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.48,
+            "on_time": 92.0,
+            "cycle_days": 112,
+            "on_time_done": 23,
+            "done": 25,
+            "eligible": 28,
+            "assigned": 29,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 3,
+            "work_mix": {
+              "Bug": 3,
+              "Chore": 9,
+              "Feature": 15,
+              "Spike": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint",
+            "cycle": 6.0,
+            "on_time": 87.17948717948718,
+            "cycle_days": 234,
+            "on_time_done": 34,
+            "done": 39,
+            "eligible": 42,
+            "assigned": 43,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 4,
+            "overdue": 3,
+            "work_mix": {
+              "Feature": 16,
+              "Spike": 8,
+              "Bug": 14,
+              "Chore": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.5238095238095237,
+            "on_time": 100.0,
+            "cycle_days": 74,
+            "on_time_done": 21,
+            "done": 21,
+            "eligible": 23,
+            "assigned": 25,
+            "cancelled": 2,
+            "blocked": 0,
+            "reopened": 0,
+            "overdue": 2,
+            "work_mix": {
+              "Bug": 13,
+              "Feature": 11,
+              "Chore": 1
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.230769230769231,
+            "on_time": 100.0,
+            "cycle_days": 110,
+            "on_time_done": 26,
+            "done": 26,
+            "eligible": 30,
+            "assigned": 30,
+            "cancelled": 0,
+            "blocked": 0,
+            "reopened": 3,
+            "overdue": 4,
+            "work_mix": {
+              "Feature": 11,
+              "Bug": 12,
+              "Chore": 5,
+              "Spike": 2
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.35632183908046,
+            "on_time": 89.65517241379311,
+            "cycle_days": 466,
+            "on_time_done": 78,
+            "done": 87,
+            "eligible": 110,
+            "assigned": 111,
+            "cancelled": 1,
+            "blocked": 5,
+            "reopened": 4,
+            "overdue": 23,
+            "work_mix": {
+              "Feature": 39,
+              "Bug": 36,
+              "Chore": 23,
+              "Spike": 13
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.722222222222222,
+            "on_time": 88.88888888888889,
+            "cycle_days": 170,
+            "on_time_done": 32,
+            "done": 36,
+            "eligible": 41,
+            "assigned": 42,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 6,
+            "overdue": 5,
+            "work_mix": {
+              "Chore": 5,
+              "Feature": 17,
+              "Bug": 19,
+              "Spike": 1
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.652173913043478,
+            "on_time": 100.0,
+            "cycle_days": 84,
+            "on_time_done": 23,
+            "done": 23,
+            "eligible": 29,
+            "assigned": 29,
+            "cancelled": 0,
+            "blocked": 2,
+            "reopened": 0,
+            "overdue": 6,
+            "work_mix": {
+              "Bug": 6,
+              "Feature": 16,
+              "Chore": 3,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.8108108108108105,
+            "on_time": 97.29729729729729,
+            "cycle_days": 178,
+            "on_time_done": 36,
+            "done": 37,
+            "eligible": 44,
+            "assigned": 44,
+            "cancelled": 0,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 7,
+            "work_mix": {
+              "Bug": 11,
+              "Chore": 7,
+              "Feature": 22,
+              "Spike": 4
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.5875,
+            "on_time": 93.75,
+            "cycle_days": 367,
+            "on_time_done": 75,
+            "done": 80,
+            "eligible": 96,
+            "assigned": 99,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 4,
+            "overdue": 16,
+            "work_mix": {
+              "Bug": 27,
+              "Feature": 53,
+              "Chore": 13,
+              "Spike": 6
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ]
+      }
+    },
+    "disjoint_sprints": {
+      "selection": {
+        "team": "T02",
+        "sprints": [
+          "SP-38",
+          "SP-01"
+        ]
+      },
+      "manual": {
+        "velocity": 367,
+        "done": 104,
+        "cycle_days": 457,
+        "cycle": 4.394230769230769,
+        "on_time_done": 99,
+        "on_time": 95.1923076923077,
+        "eligible": 122,
+        "blocked": 5,
+        "reopened": 5,
+        "overdue": 18,
+        "cancelled": 5,
+        "assigned": 127
+      },
+      "totals": {
+        "velocity": 367,
+        "cycle": 4.394230769230769,
+        "on_time": 95.1923076923077,
+        "cycle_days": 457,
+        "on_time_done": 99,
+        "done": 104,
+        "eligible": 122,
+        "assigned": 127,
+        "cancelled": 5,
+        "blocked": 5,
+        "reopened": 5,
+        "overdue": 18,
+        "work_mix": {
+          "Bug": 38,
+          "Feature": 53,
+          "Spike": 13,
+          "Chore": 23
+        },
+        "statuses": {
+          "velocity": "AVAILABLE",
+          "cycle": "AVAILABLE",
+          "on_time": "AVAILABLE",
+          "blocked": "AVAILABLE",
+          "reopened": "AVAILABLE",
+          "overdue": "AVAILABLE",
+          "done": "AVAILABLE",
+          "eligible": "AVAILABLE",
+          "cancelled": "AVAILABLE",
+          "assigned": "AVAILABLE",
+          "on_time_done": "AVAILABLE",
+          "cycle_days": "AVAILABLE"
+        }
+      },
+      "findings": [
+        "Payments & Billing delivered 99 of 104 completed tasks on time (95.19%), versus 93.35% across all teams in these sprints (+1.84 percentage points). This compares delivery reliability, not output volume.",
+        "Of 122 non-cancelled tasks, 5 are recorded as blocked, 5 have at least one reopen, and 18 were unfinished and overdue at 30 September 2026. These overlapping signals suggest where to investigate friction; they do not establish its cause.",
+        "Within Payments & Billing, completed points changed from 210 in Sprint 1 to 157 in Sprint 38; cycle time changed from 4.79 to 3.78 calendar days. The endpoint comparison should be read with work mix, not as proof of improving or declining health."
+      ],
+      "product": {
+        "teams": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint"
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint"
+          }
+        ],
+        "sprints": [
+          {
+            "sprint_id": "SP-01",
+            "sprint_name": "Sprint 1",
+            "start_date": "2025-04-07",
+            "end_date": "2025-04-18",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-02",
+            "sprint_name": "Sprint 2",
+            "start_date": "2025-04-21",
+            "end_date": "2025-05-02",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-03",
+            "sprint_name": "Sprint 3",
+            "start_date": "2025-05-05",
+            "end_date": "2025-05-16",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-04",
+            "sprint_name": "Sprint 4",
+            "start_date": "2025-05-19",
+            "end_date": "2025-05-30",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-05",
+            "sprint_name": "Sprint 5",
+            "start_date": "2025-06-02",
+            "end_date": "2025-06-13",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-06",
+            "sprint_name": "Sprint 6",
+            "start_date": "2025-06-16",
+            "end_date": "2025-06-27",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-07",
+            "sprint_name": "Sprint 7",
+            "start_date": "2025-06-30",
+            "end_date": "2025-07-11",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-08",
+            "sprint_name": "Sprint 8",
+            "start_date": "2025-07-14",
+            "end_date": "2025-07-25",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-09",
+            "sprint_name": "Sprint 9",
+            "start_date": "2025-07-28",
+            "end_date": "2025-08-08",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-10",
+            "sprint_name": "Sprint 10",
+            "start_date": "2025-08-11",
+            "end_date": "2025-08-22",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-11",
+            "sprint_name": "Sprint 11",
+            "start_date": "2025-08-25",
+            "end_date": "2025-09-05",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-12",
+            "sprint_name": "Sprint 12",
+            "start_date": "2025-09-08",
+            "end_date": "2025-09-19",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-13",
+            "sprint_name": "Sprint 13",
+            "start_date": "2025-09-22",
+            "end_date": "2025-10-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-14",
+            "sprint_name": "Sprint 14",
+            "start_date": "2025-10-06",
+            "end_date": "2025-10-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-15",
+            "sprint_name": "Sprint 15",
+            "start_date": "2025-10-20",
+            "end_date": "2025-10-31",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-16",
+            "sprint_name": "Sprint 16",
+            "start_date": "2025-11-03",
+            "end_date": "2025-11-14",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-17",
+            "sprint_name": "Sprint 17",
+            "start_date": "2025-11-17",
+            "end_date": "2025-11-28",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-18",
+            "sprint_name": "Sprint 18",
+            "start_date": "2025-12-01",
+            "end_date": "2025-12-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-19",
+            "sprint_name": "Sprint 19",
+            "start_date": "2025-12-15",
+            "end_date": "2025-12-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-20",
+            "sprint_name": "Sprint 20",
+            "start_date": "2025-12-29",
+            "end_date": "2026-01-09",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-21",
+            "sprint_name": "Sprint 21",
+            "start_date": "2026-01-12",
+            "end_date": "2026-01-23",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-22",
+            "sprint_name": "Sprint 22",
+            "start_date": "2026-01-26",
+            "end_date": "2026-02-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-23",
+            "sprint_name": "Sprint 23",
+            "start_date": "2026-02-09",
+            "end_date": "2026-02-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-24",
+            "sprint_name": "Sprint 24",
+            "start_date": "2026-02-23",
+            "end_date": "2026-03-06",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-25",
+            "sprint_name": "Sprint 25",
+            "start_date": "2026-03-09",
+            "end_date": "2026-03-20",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-26",
+            "sprint_name": "Sprint 26",
+            "start_date": "2026-03-23",
+            "end_date": "2026-04-03",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-27",
+            "sprint_name": "Sprint 27",
+            "start_date": "2026-04-06",
+            "end_date": "2026-04-17",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-28",
+            "sprint_name": "Sprint 28",
+            "start_date": "2026-04-20",
+            "end_date": "2026-05-01",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-29",
+            "sprint_name": "Sprint 29",
+            "start_date": "2026-05-04",
+            "end_date": "2026-05-15",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-30",
+            "sprint_name": "Sprint 30",
+            "start_date": "2026-05-18",
+            "end_date": "2026-05-29",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-31",
+            "sprint_name": "Sprint 31",
+            "start_date": "2026-06-01",
+            "end_date": "2026-06-12",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-32",
+            "sprint_name": "Sprint 32",
+            "start_date": "2026-06-15",
+            "end_date": "2026-06-26",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-33",
+            "sprint_name": "Sprint 33",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-10",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-34",
+            "sprint_name": "Sprint 34",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-24",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-35",
+            "sprint_name": "Sprint 35",
+            "start_date": "2026-07-27",
+            "end_date": "2026-08-07",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-36",
+            "sprint_name": "Sprint 36",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-21",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-37",
+            "sprint_name": "Sprint 37",
+            "start_date": "2026-08-24",
+            "end_date": "2026-09-04",
+            "working_days": 10
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10
+          }
+        ],
+        "selected_team": "T02",
+        "selected_sprints": [
+          "SP-01",
+          "SP-38"
+        ],
+        "global_gate": "BLOCK",
+        "status": "PRODUCTIVITY_INTERNAL_REVIEW_NOT_PRODUCTION_CERTIFIED",
+        "totals": {
+          "velocity": 367,
+          "cycle": 4.394230769230769,
+          "on_time": 95.1923076923077,
+          "cycle_days": 457,
+          "on_time_done": 99,
+          "done": 104,
+          "eligible": 122,
+          "assigned": 127,
+          "cancelled": 5,
+          "blocked": 5,
+          "reopened": 5,
+          "overdue": 18,
+          "work_mix": {
+            "Bug": 38,
+            "Feature": 53,
+            "Spike": 13,
+            "Chore": 23
+          },
+          "statuses": {
+            "velocity": "AVAILABLE",
+            "cycle": "AVAILABLE",
+            "on_time": "AVAILABLE",
+            "blocked": "AVAILABLE",
+            "reopened": "AVAILABLE",
+            "overdue": "AVAILABLE",
+            "done": "AVAILABLE",
+            "eligible": "AVAILABLE",
+            "cancelled": "AVAILABLE",
+            "assigned": "AVAILABLE",
+            "on_time_done": "AVAILABLE",
+            "cycle_days": "AVAILABLE"
+          }
+        },
+        "trend": [
+          {
+            "sprint_id": "SP-01",
+            "sprint_name": "Sprint 1",
+            "start_date": "2025-04-07",
+            "end_date": "2025-04-18",
+            "working_days": 10,
+            "velocity": 210,
+            "cycle": 4.7936507936507935,
+            "on_time": 93.65079365079364,
+            "cycle_days": 302,
+            "on_time_done": 59,
+            "done": 63,
+            "eligible": 68,
+            "assigned": 70,
+            "cancelled": 2,
+            "blocked": 2,
+            "reopened": 4,
+            "overdue": 5,
+            "work_mix": {
+              "Bug": 21,
+              "Feature": 25,
+              "Spike": 9,
+              "Chore": 15
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "sprint_id": "SP-38",
+            "sprint_name": "Sprint 38",
+            "start_date": "2026-09-07",
+            "end_date": "2026-09-18",
+            "working_days": 10,
+            "velocity": 157,
+            "cycle": 3.7804878048780486,
+            "on_time": 97.5609756097561,
+            "cycle_days": 155,
+            "on_time_done": 40,
+            "done": 41,
+            "eligible": 54,
+            "assigned": 57,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 1,
+            "overdue": 13,
+            "work_mix": {
+              "Chore": 8,
+              "Feature": 28,
+              "Bug": 17,
+              "Spike": 4
+            },
+            "statuses": {
+              "velocity": "AVAILABLE",
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "team_id": "T01",
+            "team_name": "Platform Core",
+            "active_members": 35,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.831775700934579,
+            "on_time": 93.45794392523365,
+            "cycle_days": 517,
+            "on_time_done": 100,
+            "done": 107,
+            "eligible": 118,
+            "assigned": 122,
+            "cancelled": 4,
+            "blocked": 4,
+            "reopened": 6,
+            "overdue": 11,
+            "work_mix": {
+              "Bug": 40,
+              "Feature": 52,
+              "Spike": 14,
+              "Chore": 16
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T02",
+            "team_name": "Payments & Billing",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.394230769230769,
+            "on_time": 95.1923076923077,
+            "cycle_days": 457,
+            "on_time_done": 99,
+            "done": 104,
+            "eligible": 122,
+            "assigned": 127,
+            "cancelled": 5,
+            "blocked": 5,
+            "reopened": 5,
+            "overdue": 18,
+            "work_mix": {
+              "Bug": 38,
+              "Feature": 53,
+              "Spike": 13,
+              "Chore": 23
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T03",
+            "team_name": "Mobile Apps",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.6568627450980395,
+            "on_time": 93.13725490196079,
+            "cycle_days": 475,
+            "on_time_done": 95,
+            "done": 102,
+            "eligible": 114,
+            "assigned": 118,
+            "cancelled": 4,
+            "blocked": 1,
+            "reopened": 4,
+            "overdue": 12,
+            "work_mix": {
+              "Bug": 38,
+              "Spike": 15,
+              "Feature": 51,
+              "Chore": 14
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T04",
+            "team_name": "QA Automation",
+            "active_members": 33,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.359223300970874,
+            "on_time": 96.11650485436893,
+            "cycle_days": 449,
+            "on_time_done": 99,
+            "done": 103,
+            "eligible": 111,
+            "assigned": 114,
+            "cancelled": 3,
+            "blocked": 3,
+            "reopened": 2,
+            "overdue": 8,
+            "work_mix": {
+              "Feature": 64,
+              "Bug": 27,
+              "Chore": 18,
+              "Spike": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T05",
+            "team_name": "DevOps & Reliability",
+            "active_members": 34,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.247311827956989,
+            "on_time": 91.39784946236558,
+            "cycle_days": 488,
+            "on_time_done": 85,
+            "done": 93,
+            "eligible": 109,
+            "assigned": 113,
+            "cancelled": 4,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 16,
+            "work_mix": {
+              "Bug": 35,
+              "Feature": 54,
+              "Chore": 13,
+              "Spike": 11
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T06",
+            "team_name": "Product Squad",
+            "active_members": 15,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.604166666666667,
+            "on_time": 95.83333333333333,
+            "cycle_days": 221,
+            "on_time_done": 46,
+            "done": 48,
+            "eligible": 54,
+            "assigned": 55,
+            "cancelled": 1,
+            "blocked": 2,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 24,
+              "Bug": 16,
+              "Chore": 8,
+              "Spike": 7
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T07",
+            "team_name": "Design Systems",
+            "active_members": 10,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.945945945945946,
+            "on_time": 94.5945945945946,
+            "cycle_days": 183,
+            "on_time_done": 35,
+            "done": 37,
+            "eligible": 42,
+            "assigned": 45,
+            "cancelled": 3,
+            "blocked": 2,
+            "reopened": 0,
+            "overdue": 5,
+            "work_mix": {
+              "Feature": 27,
+              "Bug": 12,
+              "Chore": 1,
+              "Spike": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T08",
+            "team_name": "Data Platform",
+            "active_members": 14,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.5,
+            "on_time": 94.44444444444444,
+            "cycle_days": 243,
+            "on_time_done": 51,
+            "done": 54,
+            "eligible": 59,
+            "assigned": 60,
+            "cancelled": 1,
+            "blocked": 0,
+            "reopened": 2,
+            "overdue": 5,
+            "work_mix": {
+              "Bug": 17,
+              "Feature": 25,
+              "Chore": 13,
+              "Spike": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T09",
+            "team_name": "ML Services",
+            "active_members": 20,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.171428571428572,
+            "on_time": 91.42857142857143,
+            "cycle_days": 362,
+            "on_time_done": 64,
+            "done": 70,
+            "eligible": 78,
+            "assigned": 81,
+            "cancelled": 3,
+            "blocked": 1,
+            "reopened": 5,
+            "overdue": 8,
+            "work_mix": {
+              "Bug": 23,
+              "Spike": 12,
+              "Feature": 34,
+              "Chore": 12
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T10",
+            "team_name": "Analytics & BI",
+            "active_members": 17,
+            "planning_cadence": "2-week sprint",
+            "cycle": 3.7674418604651163,
+            "on_time": 97.67441860465117,
+            "cycle_days": 162,
+            "on_time_done": 42,
+            "done": 43,
+            "eligible": 49,
+            "assigned": 54,
+            "cancelled": 5,
+            "blocked": 1,
+            "reopened": 2,
+            "overdue": 6,
+            "work_mix": {
+              "Feature": 25,
+              "Chore": 6,
+              "Spike": 2,
+              "Bug": 21
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T11",
+            "team_name": "Growth Marketing",
+            "active_members": 12,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.27906976744186,
+            "on_time": 97.67441860465117,
+            "cycle_days": 184,
+            "on_time_done": 42,
+            "done": 43,
+            "eligible": 52,
+            "assigned": 52,
+            "cancelled": 0,
+            "blocked": 0,
+            "reopened": 3,
+            "overdue": 9,
+            "work_mix": {
+              "Feature": 22,
+              "Bug": 21,
+              "Spike": 4,
+              "Chore": 5
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T12",
+            "team_name": "Support Tooling",
+            "active_members": 58,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.2026143790849675,
+            "on_time": 90.84967320261438,
+            "cycle_days": 796,
+            "on_time_done": 139,
+            "done": 153,
+            "eligible": 197,
+            "assigned": 202,
+            "cancelled": 5,
+            "blocked": 11,
+            "reopened": 6,
+            "overdue": 44,
+            "work_mix": {
+              "Feature": 79,
+              "Bug": 59,
+              "Spike": 26,
+              "Chore": 38
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T13",
+            "team_name": "HR Systems",
+            "active_members": 19,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.9655172413793105,
+            "on_time": 87.93103448275862,
+            "cycle_days": 288,
+            "on_time_done": 51,
+            "done": 58,
+            "eligible": 70,
+            "assigned": 72,
+            "cancelled": 2,
+            "blocked": 2,
+            "reopened": 6,
+            "overdue": 12,
+            "work_mix": {
+              "Feature": 32,
+              "Bug": 30,
+              "Spike": 4,
+              "Chore": 6
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T14",
+            "team_name": "Finance Automation",
+            "active_members": 16,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.040816326530612,
+            "on_time": 95.91836734693878,
+            "cycle_days": 198,
+            "on_time_done": 47,
+            "done": 49,
+            "eligible": 59,
+            "assigned": 59,
+            "cancelled": 0,
+            "blocked": 3,
+            "reopened": 0,
+            "overdue": 10,
+            "work_mix": {
+              "Feature": 28,
+              "Chore": 9,
+              "Spike": 6,
+              "Bug": 16
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T15",
+            "team_name": "Internal IT",
+            "active_members": 28,
+            "planning_cadence": "2-week sprint",
+            "cycle": 4.709302325581396,
+            "on_time": 94.18604651162791,
+            "cycle_days": 405,
+            "on_time_done": 81,
+            "done": 86,
+            "eligible": 105,
+            "assigned": 106,
+            "cancelled": 1,
+            "blocked": 7,
+            "reopened": 2,
+            "overdue": 19,
+            "work_mix": {
+              "Feature": 52,
+              "Bug": 27,
+              "Spike": 10,
+              "Chore": 17
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          },
+          {
+            "team_id": "T16",
+            "team_name": "Sales Enablement",
+            "active_members": 45,
+            "planning_cadence": "2-week sprint",
+            "cycle": 5.108527131782946,
+            "on_time": 91.47286821705427,
+            "cycle_days": 659,
+            "on_time_done": 118,
+            "done": 129,
+            "eligible": 159,
+            "assigned": 162,
+            "cancelled": 3,
+            "blocked": 7,
+            "reopened": 5,
+            "overdue": 30,
+            "work_mix": {
+              "Feature": 86,
+              "Spike": 14,
+              "Bug": 43,
+              "Chore": 19
+            },
+            "statuses": {
+              "cycle": "AVAILABLE",
+              "on_time": "AVAILABLE",
+              "blocked": "AVAILABLE",
+              "reopened": "AVAILABLE",
+              "overdue": "AVAILABLE",
+              "done": "AVAILABLE",
+              "eligible": "AVAILABLE",
+              "cancelled": "AVAILABLE",
+              "assigned": "AVAILABLE",
+              "on_time_done": "AVAILABLE",
+              "cycle_days": "AVAILABLE"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

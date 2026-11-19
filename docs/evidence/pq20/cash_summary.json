@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "comparisons": 9509,
+  "mismatches": 0,
+  "generation": "5ef9d747e2894703ba4df20b21723a67",
+  "selections": {
+    "all": {
+      "cutoff": "2026-09-30",
+      "totals": {
+        "open": "139394278",
+        "overdue": "27110866",
+        "settled_count": 676,
+        "days_sum": 35204,
+        "average_days": "52.07692307692307692307692308",
+        "overdue_share": "19.44905227745431559249512380",
+        "cash_in": "1419349558.00",
+        "cash_out": "1150512648.55",
+        "interest": "1725452.00",
+        "bank_movement": "270562361.45",
+        "net": "268836909.45"
+      },
+      "ageing": [
+        {
+          "bucket": "Not yet due / Current",
+          "amount": "112283412",
+          "invoices": 49,
+          "share_pct": "80.55094772254568440750487620"
+        },
+        {
+          "bucket": "0\u201330 days",
+          "amount": "22133626",
+          "invoices": 10,
+          "share_pct": "15.87843225530390852915784678"
+        },
+        {
+          "bucket": "31\u201360 days",
+          "amount": "0",
+          "invoices": 0,
+          "share_pct": "0"
+        },
+        {
+          "bucket": "61\u201390 days",
+          "amount": "1940982",
+          "invoices": 1,
+          "share_pct": "1.392440226276719909550376236"
+        },
+        {
+          "bucket": ">90 days",
+          "amount": "3036258",
+          "invoices": 2,
+          "share_pct": "2.178179795873687153786900779"
+        }
+      ],
+      "reconciliation_difference": "0"
+    }
+  }
+}

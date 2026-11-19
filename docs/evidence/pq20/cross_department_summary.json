@@ -1,0 +1,88 @@
+{
+  "default": {
+    "totals": {
+      "employer_cost": "55519621.87",
+      "gross_pay": "54788660.03",
+      "overtime_cost": "192996.43",
+      "overtime_hours": null,
+      "leave_days": null,
+      "hires": null,
+      "exits": null,
+      "headcount_start_months": "427",
+      "headcount_end_months": "441",
+      "paid_employees_months": "444",
+      "leave_days_per_head": null,
+      "overtime_cost_per_paid_employee": "434.6766441441441441441441441",
+      "attrition_pct": null
+    },
+    "findings": [
+      "Among 10 released comparisons, Engineering has the highest selected employer cost: INR 21,001,404.24, 37.83% of the displayed cost population.",
+      "Among 10 released comparisons, Operations & IT has the highest overtime cost intensity: INR 2,127.13 per paid employee-month.",
+      "Engineering recorded 80.0 approved request-start leave days, or 0.479 days per ending-headcount month. 9 selected comparisons are protected or unavailable.",
+      "All 8 fully authorized attrition comparisons are 0.00% exits per opening employee-month. 2 other comparisons are protected or missing; no difference among the released rates is observed."
+    ],
+    "monthly_rows": 10,
+    "protected_cells": 19,
+    "reconciliation": {
+      "payroll_difference": "0",
+      "pq09_status": "MATCH"
+    }
+  },
+  "range": {
+    "totals": {
+      "employer_cost": "454911413.80",
+      "gross_pay": "448695299.91",
+      "overtime_cost": "1501107.68",
+      "overtime_hours": null,
+      "leave_days": null,
+      "hires": null,
+      "exits": null,
+      "headcount_start_months": null,
+      "headcount_end_months": null,
+      "paid_employees_months": "3781",
+      "leave_days_per_head": null,
+      "overtime_cost_per_paid_employee": "397.0134038614123247818037556",
+      "attrition_pct": null
+    },
+    "findings": [
+      "Among 10 released comparisons, Engineering has the highest selected employer cost: INR 182,454,254.11, 40.11% of the displayed cost population.",
+      "Among 10 released comparisons, Operations & IT has the highest overtime cost intensity: INR 1,695.86 per paid employee-month.",
+      "Engineering recorded 1,211.0 approved request-start leave days. Its per-head intensity is protected or unavailable because a complete authorized ending-headcount denominator is not available; no substitute denominator is used.",
+      "All 2 fully authorized attrition comparisons are 0.00% exits per opening employee-month. 8 other comparisons are protected or missing; no difference among the released rates is observed."
+    ],
+    "monthly_rows": 90,
+    "protected_cells": 203,
+    "reconciliation": {
+      "payroll_difference": "0",
+      "pq09_status": "MATCH"
+    }
+  },
+  "department": {
+    "totals": {
+      "employer_cost": "21001404.24",
+      "gross_pay": "20720901.38",
+      "overtime_cost": "0.00",
+      "overtime_hours": null,
+      "leave_days": "80",
+      "hires": null,
+      "exits": null,
+      "headcount_start_months": "160",
+      "headcount_end_months": "167",
+      "paid_employees_months": "169",
+      "leave_days_per_head": "0.4790419161676646706586826347",
+      "overtime_cost_per_paid_employee": "0.00",
+      "attrition_pct": null
+    },
+    "findings": [
+      "Engineering recorded selected employer cost of INR 21,001,404.24.",
+      "Engineering recorded overtime cost of INR 0.00, or INR 0.00 per paid employee-month. Recorded zero overtime cost is genuine zero activity, not a protected value or evidence of exceptional performance.",
+      "Engineering recorded 80.0 approved request-start leave days, or 0.479 days per ending-headcount month."
+    ],
+    "monthly_rows": 1,
+    "protected_cells": 3,
+    "reconciliation": {
+      "payroll_difference": "0",
+      "pq09_status": "DEPARTMENT_REFERENCE_UNAVAILABLE"
+    }
+  }
+}

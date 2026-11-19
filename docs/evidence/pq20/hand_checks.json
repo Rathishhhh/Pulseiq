@@ -1,0 +1,15 @@
+{
+  "cutoff": "2026-09-30",
+  "workforce": {
+    "active_people": 441,
+    "hires_jan_sep": 80,
+    "exits_jan_sep": 37
+  },
+  "budget": {
+    "source_budget_jan_sep": "456396000"
+  },
+  "payroll": {
+    "source_employer_cost_jan_sep": "454911413.80"
+  },
+  "notes": "These aggregate checks use source employee, payroll and budget records. No person-level rows are included."
+}
