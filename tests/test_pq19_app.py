@@ -25,6 +25,6 @@ def test_public_lineage_page_renders_five_metric_diagrams_and_api_link():
     rendered = " ".join(item.value for item in app.markdown)
     assert "https://pulseiq-9byx.onrender.com/metrics" in rendered
     assert "https://pulseiq-9byx.onrender.com/docs" in rendered
-    assert "I publish these measures" in rendered
-    assert "I select the branch approved for this service" in rendered
+    assert "The API publishes these measures" in rendered
+    assert "Select the branch approved for this service" in rendered
     assert any("Data cutoff:" in item.value and "Refreshes:" in item.value for item in app.caption)

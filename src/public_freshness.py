@@ -1,7 +1,10 @@
-"""I keep the public dashboard and API freshness wording together."""
+"""Shared freshness wording for the public dashboard and API."""
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Mapping, Any
+
+
+STALE_DATA_THRESHOLD = timedelta(hours=48)
 
 
 REFRESH_SCHEDULE = "daily at 03:29 UTC / 08:59 IST after source checks and owner-reviewed pull request"

@@ -1,5 +1,5 @@
 import ast
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 import json
 from pathlib import Path, PureWindowsPath
@@ -490,3 +490,33 @@ def test_public_app_and_pages_run_without_streamlit_exceptions(
     app_test = AppTest.from_file(str(app_path)).run()
     if app_test.exception:
         pytest.fail(f"{app_path.name}: Streamlit reported an exception")
+
+
+@pytest.mark.parametrize(("age_hours", "stale"), [(30, False), (50, True)])
+def test_freshness_banner_uses_48_hour_threshold(
+    monkeypatch: pytest.MonkeyPatch, age_hours: int, stale: bool
+) -> None:
+    class FreshnessUI:
+        def __init__(self) -> None:
+            self.warnings: list[str] = []
+            self.captions: list[str] = []
+
+        def warning(self, message: str) -> None:
+            self.warnings.append(message)
+
+        def caption(self, message: str) -> None:
+            self.captions.append(message)
+
+    ui = FreshnessUI()
+    monkeypatch.setattr(shared, "st", ui)
+    snapshot = {
+        "data_cutoff": "2026-09-30",
+        "refreshed_at_utc": (
+            datetime.now(timezone.utc) - timedelta(hours=age_hours)
+        ).isoformat(),
+    }
+
+    shared.show_data_freshness(snapshot)
+
+    assert any("Data cutoff:" in message and "Last refreshed:" in message for message in ui.captions)
+    assert any("Stale data:" in message for message in ui.warnings) is stale
