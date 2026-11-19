@@ -5,7 +5,7 @@ I built this FastAPI service to expose five published company aggregates from th
 ## Base URLs
 
 - Local: `http://127.0.0.1:8000`
-- Live: I will add the Render URL after I deploy the service.
+- Live: https://pulseiq-9byx.onrender.com
 
 ## Run locally
 
@@ -80,6 +80,32 @@ I captured this exact Headcount response from the local service:
 }
 ```
 
+## Live API
+
+I deployed the service to Render at **https://pulseiq-9byx.onrender.com**. The service runs on Render's free plan, which sleeps after 15 minutes of inactivity. The first request after sleep can take about a minute to wake the service; subsequent requests respond normally.
+
+I checked all 17 saved examples against the live service and they all passed. The result is in `docs/evidence/pq19/live_check_output.txt`.
+
+I can call the live service with curl:
+
+```powershell
+curl https://pulseiq-9byx.onrender.com/health
+curl https://pulseiq-9byx.onrender.com/metrics/headcount
+curl "https://pulseiq-9byx.onrender.com/metrics/headcount?month=2026-09"
+```
+
+I can also call it with Python:
+
+```python
+import requests
+
+response = requests.get("https://pulseiq-9byx.onrender.com/metrics/headcount", timeout=90)
+response.raise_for_status()
+print(response.json())
+```
+
+I use `timeout=90` because the free service may need up to a minute to wake from sleep. The interactive API documentation is at [https://pulseiq-9byx.onrender.com/docs](https://pulseiq-9byx.onrender.com/docs).
+
 ## Errors
 
 I return 404 for an unknown metric or an unpublished month. I return 422 when `month` is not `YYYY-MM`. I return 503 when the approved snapshot cannot be loaded. An unavailable value is an error; I do not replace it with zero.
@@ -105,8 +131,8 @@ I check the saved examples with:
 python scripts/check_api_examples.py
 ```
 
-I can check a deployed service after I have its URL:
+I verified the live service with:
 
 ```powershell
-python scripts/check_api_examples.py --base-url https://YOUR-SERVICE.onrender.com
+python scripts/check_api_examples.py --base-url https://pulseiq-9byx.onrender.com
 ```

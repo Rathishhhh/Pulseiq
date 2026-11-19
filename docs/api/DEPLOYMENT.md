@@ -23,10 +23,10 @@ I reused the hosting facts recorded for Task 17; plan details can change, so I w
 7. I set the health check path to `/health`.
 8. I set `PULSEIQ_PUBLIC_DATA_PATH` to `public_data/public_workforce.json`. I do not need a secret or private database file.
 9. I create the service and wait for the deploy to finish. I copy its `onrender.com` URL into the API guide, dashboard link and evidence after checking it.
-10. I open `/health`, `/docs`, `/metrics`, `/freshness`, and a metric URL. Then I run `python scripts/check_api_examples.py --base-url https://YOUR-SERVICE.onrender.com`.
+10. I open `/health`, `/docs`, `/metrics`, `/freshness`, and a metric URL. Then I run `python scripts/check_api_examples.py --base-url https://pulseiq-9byx.onrender.com`.
 
 The repository's [`render.yaml`](../../render.yaml) records the service name, build and start commands, health path and data path. The data files are tracked in the repository, so the API does not depend on files from my computer. The service reads the same published snapshot as the dashboard. The daily refresh workflow opens a review PR at 03:29 UTC / 08:59 IST; new data reaches the API after I review and merge that PR and the service deploys the changed repository.
 
 I checked the current provider details in the [Render free-service guide](https://render.com/docs/free), the [Render service FAQ](https://render.com/docs/faq), the [Render Python version guide](https://render.com/docs/python-version), the [Streamlit app management guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app), and the [Streamlit Community Cloud overview](https://docs.streamlit.io/deploy/streamlit-community-cloud). Render can change free-plan limits, so I will confirm the service settings when I create it.
 
-I have not deployed the service or verified a live URL yet. Render deployment and live example checks remain pending my account and repository setup.
+I deployed the service and verified it at **https://pulseiq-9byx.onrender.com**. All 17 saved example checks passed against the live service. The check output is in docs/evidence/pq19/live_check_output.txt.
