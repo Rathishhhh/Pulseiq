@@ -1,6 +1,6 @@
 # PQ-19 acceptance record I prepared
 
-I completed the local Task 19 implementation against the approved public snapshot. I have not deployed the Render service, merged this branch, or claimed production certification. I left the existing DQ-C11 BLOCK and all pre-existing reporting checks unchanged.
+I completed the Task 19 implementation against the approved public snapshot and deployed the Render service. I have not merged this branch or claimed production certification. I left the existing DQ-C11 BLOCK and all pre-existing reporting checks unchanged.
 
 ## Task 19 checklist
 
@@ -12,7 +12,7 @@ I completed the local Task 19 implementation against the approved public snapsho
 | Freshness statement in API and app | PASS | `src/public_freshness.py` supplies the shared wording; the API and Streamlit AppTest both render it. |
 | API guide and examples | PASS | [`API guide`](../../api/README.md), [`saved response bodies`](../../api/examples/responses.json), and 17 local example checks. |
 | Render service preparation | PASS | [`render.yaml`](../../../render.yaml) and [`deployment steps`](../../api/DEPLOYMENT.md). |
-| Live Render deployment | PARTIAL | I prepared the service settings, but the owner must connect the private GitHub repository and deploy. I do not have a live API URL. |
+| Live Render deployment | PASS | I deployed the service at **https://pulseiq-9byx.onrender.com**. All 17 saved example checks passed against the live service (exit code 0). Output is in [live_check_output.txt](live_check_output.txt). |
 | Streamlit lineage/API page | PASS | `public_app/pages/lineage_api.py`; AppTest rendered all five diagrams and the local API docs link. |
 | Rename impact | PASS | [`column_rename_impact.md`](../../api/column_rename_impact.md), `lineage/lineage.json`, and [`column_rename_experiment.txt`](column_rename_experiment.txt). |
 | Local API verification | PASS | 12 focused tests passed; 17 saved examples passed against Uvicorn; OpenAPI returned six paths. |
@@ -33,6 +33,6 @@ I ran only the new Task 19 tests and the directly affected Streamlit page tests:
 
 Result: **12 passed, 0 failed**. Starlette emitted a TestClient deprecation warning about `httpx`; it did not fail the tests. I did not run the full suite.
 
-## What I still need to do
+## Remaining items
 
-I need to follow [`DEPLOYMENT.md`](../../api/DEPLOYMENT.md), deploy the Render service, add its checked URL, run the saved example checker against it, and capture the live API and Streamlit page in a browser. I have not tagged Phase 4 or merged this branch.
+The FastAPI `/docs` screenshot, the Streamlit lineage page browser screenshot, and the Mermaid diagram PNG/SVG images remain PARTIAL because Playwright's Chromium executable is absent in this environment and Mermaid CLI is not installed. I recorded the capture steps in [`screenshot_capture.txt`](screenshot_capture.txt). The STALE_REPORTING_VERIFICATION issue remains a known pre-existing limitation. I have not merged this branch or tagged Phase 4.
