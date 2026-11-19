@@ -1,6 +1,6 @@
-# Raw column rename impact I checked
+# Raw column rename impact
 
-I traced each API metric from the tracked CSV headings through the ETL, DuckDB metric SQL, published aggregate and Streamlit page. A renamed source column first invalidates the ETL/schema load or changes a required dependency. The later warehouse metric and its dashboard output then cannot be treated as current.
+The lineage traces each API metric from the tracked CSV headings through the ETL, DuckDB metric SQL, published aggregate and Streamlit page. A renamed source column first invalidates the ETL/schema load or changes a required dependency. The later warehouse metric and its dashboard output then cannot be treated as current.
 
 | Raw feed column | First affected step | Warehouse table | API metric | Dashboard page |
 | --- | --- | --- | --- | --- |
@@ -18,4 +18,4 @@ I traced each API metric from the tracked CSV headings through the ETL, DuckDB m
 | `fact_ledger.csv:account_code`, `posting_period`, or `signed_amount_debit_positive` | ETL field validation and revenue/net-profit calculation | `dw.fact_ledger` -> `metrics.m16` / `metrics.m17` | M18 | Profit and loss |
 | `dim_account.csv:account_code` or `is_group` | ETL validation and account classification | `dw.dim_account` -> `metrics.m16` / `metrics.m17` | M18 | Profit and loss |
 
-I did not include the requested budget-variance candidate in this impact map because it is not an exposed API metric. The published budget page has no company-level variance row; reconstructing one by adding department rows would cross the publication boundary. If I later expose a valid company metric, I will add its raw budget and actual dependencies here.
+This impact map omits the requested budget-variance candidate because it is not an exposed API metric. The published budget page has no company-level variance row; reconstructing one by adding department rows would cross the publication boundary. If I later expose a valid company metric, I will add its raw budget and actual dependencies here.

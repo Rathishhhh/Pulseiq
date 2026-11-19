@@ -1,4 +1,4 @@
-"""I show the published metric paths and API setup."""
+"""Published metric paths and API setup."""
 
 from __future__ import annotations
 
@@ -32,16 +32,16 @@ METRICS = [
 
 snapshot = load_snapshot()
 st.title("Lineage and Metrics API")
-st.write("I chose five company-level measures that are present in the approved public snapshot. The snapshot applies the dashboard's minimum-group and suppression rules.")
+st.write("The approved public snapshot contains five company-level measures and applies the dashboard's minimum-group and suppression rules.")
 if snapshot:
     show_data_freshness(snapshot)
 for metric_id, name, table, page in METRICS:
     with st.expander(f"{metric_id} · {name}", expanded=False):
         st.graphviz_chart(f'digraph {{ rankdir="LR"; node [shape=box]; raw [label="Raw feed"]; etl [label="ETL contract, validation, quarantine"]; warehouse [label="{table}"]; view [label="Governed {metric_id}"]; dashboard [label="Streamlit {page} page"]; raw -> etl -> warehouse -> view -> dashboard; }}', width="stretch")
-        st.caption(f"I documented column-level lineage, Mermaid source, and rename impact in docs/lineage/{metric_id.lower()}.md and docs/api/column_rename_impact.md.")
+        st.caption(f"Documentation for column-level lineage, Mermaid source, and rename impact is in docs/lineage/{metric_id.lower()}.md and docs/api/column_rename_impact.md.")
 st.subheader("API")
 st.write(
-    "I deployed the FastAPI service to Render. "
+    "The FastAPI service is deployed to Render. "
     "The live API is at the URL below. "
     "It runs on the free plan, which sleeps after idle time; the first request can take about a minute to wake it."
 )
@@ -49,16 +49,16 @@ st.markdown(f"[Live API]({METRICS_URL}) | [Interactive docs]({DOCS_URL})")
 
 
 def _show_guide(title: str, filename: str) -> None:
-    """I show a public guide inside an expander, with a clear missing-file note."""
+    """Show a public guide inside an expander, with a clear note if the file is missing."""
     path = _PUBLIC_APP_DIR / "content" / filename
     with st.expander(title, expanded=False):
         try:
             content = path.read_text(encoding="utf-8")
         except FileNotFoundError:
-            st.info(f"I could not find the {title} file in this public app package.")
+            st.info(f"The {title} file is missing from this public app package.")
             return
         except (OSError, UnicodeError):
-            st.info(f"I could not read the {title} file in this public app package.")
+            st.info(f"The {title} file cannot be read in this public app package.")
             return
         st.markdown(content)
 

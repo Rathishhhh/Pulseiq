@@ -1,6 +1,6 @@
-# Lineage overview I traced
+# Lineage overview
 
-I traced each served metric through the same five stages: tracked raw feed, ETL validation and quarantine, DuckDB warehouse, governed metric SQL, and the published Streamlit page. The full key-column map is in [`lineage.json`](../../lineage/lineage.json). The API serves the reviewed company aggregates from `public_data/`; it does not query private warehouse files on Render.
+The lineage traces each served metric through the same five stages: tracked raw feed, ETL validation and quarantine, DuckDB warehouse, governed metric SQL, and the published Streamlit page. The full key-column map is in [`lineage.json`](../../lineage/lineage.json). The API serves the reviewed company aggregates from `public_data/`; it does not query private warehouse files on Render.
 
 ```mermaid
 flowchart LR
@@ -12,4 +12,4 @@ flowchart LR
   Pub --> API[FastAPI metrics endpoints]
 ```
 
-I could not render PNG or SVG diagrams because Mermaid CLI is not installed in this environment. GitHub renders the Mermaid blocks in these Markdown files. The Streamlit page uses Graphviz charts from the same metric list.
+PNG and SVG diagrams could not be rendered because Mermaid CLI is not installed in this environment. GitHub renders the Mermaid blocks in these Markdown files. The Streamlit page uses Graphviz charts from the same metric list.

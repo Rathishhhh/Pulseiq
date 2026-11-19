@@ -1,6 +1,6 @@
 # Metrics API
 
-I built this FastAPI service to expose five published company aggregates from the same snapshot as my Streamlit dashboard. The API does not read a local-only DuckDB file and does not return employee-level or salary-level rows.
+This FastAPI service exposes five published company aggregates from the same snapshot as my Streamlit dashboard. The API does not read a local-only DuckDB file and does not return employee-level or salary-level rows.
 
 ## Base URLs
 
@@ -9,34 +9,34 @@ I built this FastAPI service to expose five published company aggregates from th
 
 ## Run locally
 
-I use the repository Python environment and the tracked public snapshot:
+The API uses the repository Python environment and the tracked public snapshot:
 
 ```powershell
 python -m pip install -r api/requirements.txt
 python -m uvicorn api.main:app --host 127.0.0.1 --port 8000
 ```
 
-I can set `PULSEIQ_PUBLIC_DATA_PATH` if I want to read another approved snapshot. I keep `.env` out of Git. FastAPI interactive documentation is at `http://127.0.0.1:8000/docs`; the schema is at `/openapi.json`.
+Set `PULSEIQ_PUBLIC_DATA_PATH` if I want to read another approved snapshot. The implementation keeps `.env` out of Git. FastAPI interactive documentation is at `http://127.0.0.1:8000/docs`; the schema is at `/openapi.json`.
 
-## Metrics I expose
+## Metrics API
 
-I expose M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate and M18 Operating margin. M04 Attrition rate is withheld because its only nonzero company values have group size 5, below the 10-person Task 18 minimum. I do not return budget variance because the published snapshot has no company-level variance row. I use M18 as the available finance substitute rather than adding department rows.
+The API exposes M01 Headcount, M03 Exits, M09 Employer payroll cost, M13 Attendance rate and M18 Operating margin. M04 Attrition rate is withheld because its only nonzero company values have group size 5, below the 10-person Task 18 minimum. The API does not return budget variance because the published snapshot has no company-level variance row. The API uses M18 as the available finance substitute rather than adding department rows.
 
-In the checked-in snapshot, the latest eligible M03 company exits period is November 2025. Later company months are not published at the required group minimum. I return that last published value with its period and the September 2026 data cutoff; I do not imply that exits are current through the cutoff.
+In the checked-in snapshot, the latest eligible M03 company exits period is November 2025. Later company months are not published at the required group minimum. The API returns that last published value with its period and the September 2026 data cutoff; I do not imply that exits are current through the cutoff.
 
 ## Endpoints
 
-I verified these requests against the checked-in snapshot. The saved responses in [`examples/`](examples/) are the response bodies I captured from the local API.
+Verification covered these requests against the checked-in snapshot. The saved responses in [`examples/`](examples/) are the response bodies I captured from the local API.
 
 | Request | Purpose |
 | --- | --- |
 | `GET /health` | I check that the service responds. The saved response is [`health.json`](examples/health.json). |
-| `GET /metrics` | I list the five metrics, their IDs, definitions and endpoint links. The saved response is [`metrics.json`](examples/metrics.json). |
-| `GET /metrics/{slug}` or `GET /metrics/{id}` | I read the latest company value. The saved Headcount response is [`headcount.json`](examples/headcount.json). |
-| `GET /metrics/{slug}?month=2026-09` | I read an available month. The format is `YYYY-MM`. |
-| `GET /metrics/{slug}/lineage` | I read the raw columns, warehouse path, edges and Mermaid diagram. |
-| `GET /freshness` | I read the snapshot cutoff, last refresh and refresh schedule. The saved response is [`freshness.json`](examples/freshness.json). |
-| `GET /lineage/impact?column=employer_cost` | I list the exposed metrics affected by a raw column rename. |
+| `GET /metrics` | The API lists the five metrics, their IDs, definitions and endpoint links. The saved response is [`metrics.json`](examples/metrics.json). |
+| `GET /metrics/{slug}` or `GET /metrics/{id}` | The API reads the latest company value. The saved Headcount response is [`headcount.json`](examples/headcount.json). |
+| `GET /metrics/{slug}?month=2026-09` | The API reads an available month. The format is `YYYY-MM`. |
+| `GET /metrics/{slug}/lineage` | The API reads the raw columns, warehouse path, edges and Mermaid diagram. |
+| `GET /freshness` | The API reads the snapshot cutoff, last refresh and refresh schedule. The saved response is [`freshness.json`](examples/freshness.json). |
+| `GET /lineage/impact?column=employer_cost` | The API lists the exposed metrics affected by a raw column rename. |
 | `GET /docs` and `GET /openapi.json` | I browse or reuse the API schema. |
 
 For example, I request a latest value with curl:
@@ -45,7 +45,7 @@ For example, I request a latest value with curl:
 curl http://127.0.0.1:8000/metrics/headcount
 ```
 
-I can also call it with Python:
+The same request can also call it with Python:
 
 ```python
 import requests
@@ -57,7 +57,7 @@ print(response.json())
 
 The saved headcount response is in [`examples/headcount.json`](examples/headcount.json). Its `metric_id` and `name` identify the measure; `value`, `unit`, `period` and `as_of` describe the observation; `definition`, `grain`, `formula`, `source` and `owner` explain its meaning and origin; `last_refresh`, `data_cutoff` and `freshness_statement` describe the snapshot; `privacy_note` states the release boundary; and `lineage` links to its trace.
 
-I captured this exact Headcount response from the local service:
+The response was captured this exact Headcount response from the local service:
 
 ```json
 {
@@ -82,11 +82,11 @@ I captured this exact Headcount response from the local service:
 
 ## Live API
 
-I deployed the service to Render at **https://pulseiq-9byx.onrender.com**. The service runs on Render's free plan, which sleeps after 15 minutes of inactivity. The first request after sleep can take about a minute to wake the service; subsequent requests respond normally.
+The service is deployed at Render at **https://pulseiq-9byx.onrender.com**. The service runs on Render's free plan, which sleeps after 15 minutes of inactivity. The first request after sleep can take about a minute to wake the service; subsequent requests respond normally.
 
-I checked all 17 saved examples against the live service and they all passed. The result is in `docs/evidence/pq19/live_check_output.txt`.
+Checks covered all 17 saved examples against the live service and they all passed. The result is in `docs/evidence/pq19/live_check_output.txt`.
 
-I can call the live service with curl:
+The service can be called the live service with curl:
 
 ```powershell
 curl https://pulseiq-9byx.onrender.com/health
@@ -94,7 +94,7 @@ curl https://pulseiq-9byx.onrender.com/metrics/headcount
 curl "https://pulseiq-9byx.onrender.com/metrics/headcount?month=2026-09"
 ```
 
-I can also call it with Python:
+The same request can also call it with Python:
 
 ```python
 import requests
@@ -104,11 +104,11 @@ response.raise_for_status()
 print(response.json())
 ```
 
-I use `timeout=90` because the free service may need up to a minute to wake from sleep. The interactive API documentation is at [https://pulseiq-9byx.onrender.com/docs](https://pulseiq-9byx.onrender.com/docs).
+The API uses `timeout=90` because the free service may need up to a minute to wake from sleep. The interactive API documentation is at [https://pulseiq-9byx.onrender.com/docs](https://pulseiq-9byx.onrender.com/docs).
 
 ## Errors
 
-I return 404 for an unknown metric or an unpublished month. I return 422 when `month` is not `YYYY-MM`. I return 503 when the approved snapshot cannot be loaded. An unavailable value is an error; I do not replace it with zero.
+The API returns 404 for an unknown metric or an unpublished month. The API returns 422 when `month` is not `YYYY-MM`. The API returns 503 when the approved snapshot cannot be loaded. An unavailable value is an error; I do not replace it with zero.
 
 ```powershell
 curl -i http://127.0.0.1:8000/metrics/not-a-metric
@@ -117,13 +117,13 @@ curl -i "http://127.0.0.1:8000/metrics/headcount?month=2026-13"
 
 ## Privacy and freshness
 
-I read only `public_data/public_workforce.json` and its page-level Parquet files by default. That loader verifies the snapshot metadata, checksums, publication gate and existing small-group rules. I return company aggregates only. M09 is an approved company aggregate; I never expose employee IDs, pay rows, or individual salary detail. I do not expose M27 or M28.
+The API reads only `public_data/public_workforce.json` and its page-level Parquet files by default. That loader verifies the snapshot metadata, checksums, publication gate and existing small-group rules. The API returns company aggregates only. M09 is an approved company aggregate; I never expose employee IDs, pay rows, or individual salary detail. The API does not expose M27 or M28.
 
-I use the same freshness statement on the dashboard and API. The cutoff and refresh timestamp come from snapshot metadata. The schedule is daily at 03:29 UTC / 08:59 IST, after source checks and an owner-reviewed pull request. A scheduled job does not make new values live until the owner reviews and merges its refresh PR.
+The API uses the same freshness statement on the dashboard and API. The cutoff and refresh timestamp come from snapshot metadata. The schedule is daily at 03:29 UTC / 08:59 IST, after source checks and an owner-reviewed pull request. A scheduled job does not make new values live until the owner reviews and merges its refresh PR.
 
 ## How I read lineage
 
-Each metric diagram follows raw CSV columns, ETL checks and quarantine, warehouse tables, governed metric SQL, and the published Streamlit page. I use `/lineage/impact` to list dependencies for a named raw column. I keep the machine-readable map in [`lineage/lineage.json`](../../lineage/lineage.json) and the diagrams in [`docs/lineage/`](../lineage/).
+Each metric diagram follows raw CSV columns, ETL checks and quarantine, warehouse tables, governed metric SQL, and the published Streamlit page. The API uses `/lineage/impact` to list dependencies for a named raw column. The implementation keeps the machine-readable map in [`lineage/lineage.json`](../../lineage/lineage.json) and the diagrams in [`docs/lineage/`](../lineage/).
 
 I check the saved examples with:
 
@@ -131,7 +131,7 @@ I check the saved examples with:
 python scripts/check_api_examples.py
 ```
 
-I verified the live service with:
+Verification covered the live service with:
 
 ```powershell
 python scripts/check_api_examples.py --base-url https://pulseiq-9byx.onrender.com

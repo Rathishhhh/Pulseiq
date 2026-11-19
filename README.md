@@ -6,7 +6,7 @@
 
 ## Metrics API
 
-I built and deployed a FastAPI service for five published company aggregates: headcount, exits, employer payroll cost, attendance rate and operating margin. It reads the approved snapshot used by my Streamlit dashboard. I withheld attrition rate and company budget variance because the available company-level data does not pass the existing privacy rules. The live service is at **https://pulseiq-9byx.onrender.com** ([/docs](https://pulseiq-9byx.onrender.com/docs)). It runs on Render's free plan and may take about a minute to wake after idle time. See my [API guide](docs/api/README.md), [deployment steps](docs/api/DEPLOYMENT.md), [metric selection](docs/api/metric_selection.md) and [lineage overview](docs/lineage/overview.md).
+A FastAPI service provides five published company aggregates: headcount, exits, employer payroll cost, attendance rate and operating margin. The service reads the approved snapshot used by the Streamlit dashboard. Attrition rate and company budget variance are withheld because the available company-level data does not pass the existing privacy rules. The live service is at **https://pulseiq-9byx.onrender.com** ([/docs](https://pulseiq-9byx.onrender.com/docs)). It runs on Render's free plan and may take about a minute to wake after idle time. See the [API guide](docs/api/README.md), [deployment steps](docs/api/DEPLOYMENT.md), [metric selection](docs/api/metric_selection.md) and [lineage overview](docs/lineage/overview.md).
 
 ## Live dashboard
 
