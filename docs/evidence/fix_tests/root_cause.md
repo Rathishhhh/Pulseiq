@@ -37,3 +37,17 @@ DQ-C11 remains NOT_EVALUATED and the reporting gate remains BLOCK. I left its fe
 ## How I will prevent this
 
 After changes to code covered by `reporting_integrity.code_hashes`, I will run the owner reporting refresh before authenticated reporting tests. I will then rebuild the PQ-10 warehouse so its signed receipt points to the new reporting generation. I will use a saved September fixture only when its signed generation is current and verified; otherwise I will use the supported live-service report path with `--no-fixture`.
+
+## Task 19 public package test failures
+
+I found three causes in the focused public dashboard tests. The navigation test still expected the About group from before Task 19 added the `Lineage and Metrics API` page. The import check allowed `src.public_data` but did not allow the new public-only `src.public_freshness` helper used by the About page. The sanitized package builder uses explicit file allowlists and had neither `public_app/pages/lineage_api.py` nor `src/public_freshness.py`, so Streamlit could not build all registered pages from the package root.
+
+I added those two files to both the package input and output allowlists. The lineage page reads the approved public snapshot through `public_app.shared`; it does not read private source data or local lineage files. I kept the package allowlist exact. I updated the navigation expectation with only the new title and allowed only `src.public_freshness` alongside `src.public_data`. I kept the no-local-address check and the other private-import restrictions unchanged. I also extended the sanitized-package test to open the new page and retained the exact package file inventory check.
+
+I verified only the four requested test files:
+
+```text
+.venv\Scripts\python.exe -m pytest tests/test_public_deploy.py tests/test_public_data.py tests/test_pq19_app.py tests/test_pq19_api.py -q --tb=short
+```
+
+The result was 75 passed with 1 dependency deprecation warning. Both Task 19 test files passed. I did not run the full suite.

@@ -250,7 +250,10 @@ def test_public_app_source_has_no_private_imports_or_local_addresses() -> None:
                 leaf = module.rsplit(".", 1)[-1]
                 assert top_level != "duckdb", path.name
                 assert leaf not in PRIVATE_SERVICE_MODULES, path.name
-                assert not module.startswith("src.") or module == "src.public_data", path.name
+                assert not module.startswith("src.") or module in {
+                    "src.public_data",
+                    "src.public_freshness",
+                }, path.name
 
 
 def test_home_page_links_point_to_existing_pages() -> None:
@@ -298,7 +301,11 @@ def test_navigation_groups_and_page_titles_match_existing_set() -> None:
         ),
         "AI signals": ("AI signals",),
         "Scorecard": ("Executive scorecard",),
-        "About": ("Data and definitions", "About this data"),
+        "About": (
+            "Data and definitions",
+            "About this data",
+            "Lineage and Metrics API",
+        ),
     }
     tree = ast.parse((PUBLIC_APP / "app.py").read_text(encoding="utf-8"))
     pages_node = next(

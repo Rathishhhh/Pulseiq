@@ -960,6 +960,7 @@ def test_sanitized_package_runs_from_package_root_without_repo_pythonpath(tmp_pa
             "pages/ai_signals.py",
             "pages/scorecard.py",
             "pages/about.py",
+            "pages/lineage_api.py",
         )
         for route in page_routes:
             app.switch_page(route).run()
@@ -973,7 +974,7 @@ def test_sanitized_package_runs_from_package_root_without_repo_pythonpath(tmp_pa
                 )
             ]
             assert not loaded_forbidden, (route, loaded_forbidden)
-        print("All 14 pages loaded with no private reporting modules.")
+        print("All 15 pages loaded with no private reporting modules.")
         """
     )
     environment = os.environ.copy()
@@ -989,7 +990,7 @@ def test_sanitized_package_runs_from_package_root_without_repo_pythonpath(tmp_pa
     )
 
     assert result.returncode == 0, f"{result.stdout}\n{result.stderr}"
-    assert "All 14 pages loaded" in result.stdout
+    assert "All 15 pages loaded" in result.stdout
 
 
 def test_deployment_package_refuses_existing_destination(tmp_path):
