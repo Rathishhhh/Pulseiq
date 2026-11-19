@@ -21,7 +21,7 @@ _PAGE_SOURCE_FILES = tuple(
     for page in (
         "home", "breakdowns", "definitions", "attendance", "attrition",
         "productivity", "payroll", "budget", "profit_loss", "receivables",
-        "cross_department", "ai_signals", "scorecard", "about",
+        "cross_department", "ai_signals", "scorecard", "about", "lineage_api",
     )
 )
 _PAGE_DATA_FILES = tuple(
@@ -41,6 +41,7 @@ PACKAGE_FILES = (
     Path("public_app/requirements.txt"),
     Path("src/__init__.py"),
     Path("src/public_data.py"),
+    Path("src/public_freshness.py"),
     Path("public_data/public_workforce.json"),
     *_PAGE_DATA_FILES,
 )
@@ -54,6 +55,7 @@ PACKAGE_OUTPUT_FILES = {
     Path("public_app/requirements.txt"),
     Path("src/__init__.py"),
     Path("src/public_data.py"),
+    Path("src/public_freshness.py"),
     Path("public_data/public_workforce.json"),
     *_PAGE_DATA_FILES,
 }
