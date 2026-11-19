@@ -51,3 +51,19 @@ I verified only the four requested test files:
 ```
 
 The result was 75 passed with 1 dependency deprecation warning. Both Task 19 test files passed. I did not run the full suite.
+
+## Task 19 API links and in-page guides
+
+I found that the Live API link used the service root, which has no route, and the API guide and deployment links pointed to private repository documents that were not in the public package. I also found that the page did not show either guide inside the app.
+
+I kept the existing configurable API base setting and built the Live API and interactive documentation URLs from it. The Live API now opens `/metrics`, and the `/docs` link stays available. I copied the two guides into `public_app/content/`, rewrote them in my first-person voice and removed repository-only and local-machine references. The page reads each file relative to the public app folder, displays it in its own expander and shows a clear message if a guide is missing or unreadable.
+
+I added only those two guide files to the sanitized package allowlist. I kept its exact file inventory, added checks for the guide files, and checked the new guides for local addresses and secret markers. I extended the page test to check both guides render and the links end in `/metrics` and `/docs`. I did not change either original guide, `api/`, `render.yaml`, `lineage/lineage.json`, `public_data/`, or any reporting verification.
+
+I ran only the requested test files:
+
+```text
+.venv\Scripts\python.exe -m pytest tests/test_public_deploy.py tests/test_public_data.py tests/test_pq19_app.py tests/test_pq19_api.py -q --tb=short
+```
+
+The result was 76 passed with 1 dependency deprecation warning. I did not run the full suite.

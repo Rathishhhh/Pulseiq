@@ -886,6 +886,8 @@ def test_deployment_package_contains_only_allowlisted_public_files(tmp_path):
     }
     assert actual_files == PACKAGE_OUTPUT_FILES
     assert not (output / "03_Data").exists()
+    assert (output / "public_app" / "content" / "api_guide.md").is_file()
+    assert (output / "public_app" / "content" / "deployment_steps.md").is_file()
     assert load_public_workforce(output / "public_data" / "public_workforce.json")["workforce"]["latest_headcount"] == 10
 
 

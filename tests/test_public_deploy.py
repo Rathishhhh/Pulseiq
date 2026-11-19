@@ -22,6 +22,10 @@ from src.public_data import (
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DATA = ROOT / "public_data"
 PUBLIC_APP = ROOT / "public_app"
+PUBLIC_GUIDE_FILES = (
+    PUBLIC_APP / "content" / "api_guide.md",
+    PUBLIC_APP / "content" / "deployment_steps.md",
+)
 APP_FILES = (
     ROOT / "public_app" / "app.py",
     *sorted((ROOT / "public_app" / "pages").glob("*.py")),
@@ -254,6 +258,15 @@ def test_public_app_source_has_no_private_imports_or_local_addresses() -> None:
                     "src.public_data",
                     "src.public_freshness",
                 }, path.name
+
+
+def test_public_api_guides_have_no_local_addresses_or_secret_markers() -> None:
+    assert all(path.is_file() for path in PUBLIC_GUIDE_FILES)
+    markers = ("ghp_", "github_pat_", "akia", "password =", "secret =")
+    for path in PUBLIC_GUIDE_FILES:
+        contents = path.read_text(encoding="utf-8")
+        assert not LOCAL_ADDRESS_PATTERN.search(contents), path.name
+        assert not any(marker in contents.casefold() for marker in markers), path.name
 
 
 def test_home_page_links_point_to_existing_pages() -> None:
