@@ -1,0 +1,9 @@
+{
+  "metrics": {
+    "M01": {"slug": "headcount", "raw_columns": {"fact_headcount_monthly.csv": ["month_start_date", "department_id"], "dim_employee.csv": ["employee_id", "department_id", "hire_date", "exit_date", "valid_from", "valid_to"]}, "etl": "src/etl.py", "warehouse_tables": ["dw.fact_headcount_monthly", "dw.dim_employee"], "metric_view": "sql/metrics/M01.sql", "dashboard_page": "public_app/pages/home.py and public_app/pages/breakdowns.py"},
+    "M03": {"slug": "exits", "raw_columns": {"fact_headcount_monthly.csv": ["month_start_date", "department_id"], "dim_employee.csv": ["employee_id", "department_id", "exit_date", "valid_from", "valid_to"]}, "etl": "src/etl.py", "warehouse_tables": ["dw.fact_headcount_monthly", "dw.dim_employee"], "metric_view": "sql/metrics/M03.sql", "dashboard_page": "public_app/pages/attrition.py"},
+    "M09": {"slug": "employer-payroll-cost", "raw_columns": {"fact_payroll.csv": ["period_end_date", "gross_pay", "pf_employer", "esi_employer", "employer_cost"]}, "etl": "src/etl.py", "warehouse_tables": ["dw.payroll_all_recorded"], "metric_view": "sql/metrics/M09.sql", "dashboard_page": "public_app/pages/payroll.py"},
+    "M13": {"slug": "attendance-rate", "raw_columns": {"fact_attendance_monthly.csv": ["period_end_date", "present_days", "half_days_unpaid", "scheduled_days"]}, "etl": "src/etl.py", "warehouse_tables": ["dw.fact_attendance_monthly"], "metric_view": "sql/metrics/M13.sql", "dashboard_page": "public_app/pages/attendance.py"},
+    "M18": {"slug": "operating-margin", "raw_columns": {"fact_ledger.csv": ["account_code", "posting_period", "signed_amount_debit_positive"], "dim_account.csv": ["account_code", "is_group"]}, "etl": "src/etl.py", "warehouse_tables": ["dw.fact_ledger", "dw.dim_account", "metrics.m16", "metrics.m17"], "metric_view": "sql/metrics/M18.sql", "dashboard_page": "public_app/pages/profit_loss.py"}
+  }
+}

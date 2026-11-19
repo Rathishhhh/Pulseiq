@@ -20,6 +20,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from src.public_data import PublicDataBlocked, load_public_dashboard
+from src.public_freshness import freshness_statement
 
 
 ROOT = _REPO_ROOT
@@ -67,10 +68,7 @@ def show_data_freshness(snapshot: Mapping[str, Any]) -> None:
     refreshed_at = datetime.fromisoformat(snapshot["refreshed_at_utc"]).astimezone(timezone.utc)
     now = datetime.now(timezone.utc)
     age = now - refreshed_at
-    st.caption(
-        f"Data cutoff: {snapshot['data_cutoff']} · "
-        f"Last successful refresh (UTC): {refreshed_at:%Y-%m-%d %H:%M}"
-    )
+    st.caption(freshness_statement(snapshot))
     if age > timedelta(hours=24):
         st.warning(
             f"Stale data: last refreshed {age.total_seconds() / 3600:.1f} hours ago. "

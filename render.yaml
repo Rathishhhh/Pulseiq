@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pulseiq-metrics-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+      - key: PULSEIQ_PUBLIC_DATA_PATH
+        value: public_data/public_workforce.json

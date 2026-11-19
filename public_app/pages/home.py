@@ -21,6 +21,7 @@ from public_app.shared import (
     public_rows,
     show_data_freshness,
 )
+from src.public_freshness import REFRESH_SCHEDULE
 
 
 CARDS = (
@@ -144,7 +145,7 @@ def main() -> None:
     _page_link("pages/definitions.py", "Data and definitions")
 
     st.caption(
-        "Refresh: daily at 03:29 UTC, subject to source checks · "
+        f"Refresh: {REFRESH_SCHEDULE} · "
         "About: "
     )
     _page_link("pages/about.py", "About this data")

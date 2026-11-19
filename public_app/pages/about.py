@@ -16,9 +16,9 @@ import streamlit as st
 
 from public_app.shared import load_snapshot, show_data_freshness, show_dq_c01_note
 from src.public_data import PUBLIC_EXPORT_ACCEPTED_EXCEPTIONS
+from src.public_freshness import REFRESH_SCHEDULE
 
 
-REFRESH_SCHEDULE = "Daily refresh at 03:29 UTC (08:59 IST), subject to source checks."
 NOT_PUBLISHED = (
     "Employee-level records or employee identifiers",
     "Individual salaries or payroll records",

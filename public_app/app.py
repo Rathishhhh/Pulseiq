@@ -53,6 +53,7 @@ def main() -> None:
         "About": [
             st.Page(APP_DIR / "pages" / "definitions.py", title="Data and definitions"),
             st.Page(APP_DIR / "pages" / "about.py", title="About this data"),
+            st.Page(APP_DIR / "pages" / "lineage_api.py", title="Lineage and Metrics API"),
         ],
     }
     explorer_page = APP_DIR / "pages" / "explorer.py"
