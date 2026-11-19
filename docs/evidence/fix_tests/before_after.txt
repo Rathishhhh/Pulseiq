@@ -1,0 +1,35 @@
+I recorded the supplied full-run baseline as 1,568 tests: 1,462 passed, 2 failed and 104 errors. I did not rerun the full suite.
+
+I reran all named affected files plus the two Task 19 test files. Before rebuilding the generation-dependent PQ-10 warehouse and correcting the stale-fixture assertion, that focused run reported 405 passed, 32 errors and 1 failure. The remaining errors were confined to scorecard setup; the remaining failure was the stale September generation check.
+
+After rebuilding the PQ-10 warehouse and updating the assertion, I reran the remaining affected files and the Task 19 tests. The result was 96 passed with 1 dependency deprecation warning.
+
+| Previously failing file | My focused result | Notes |
+| --- | --- | --- |
+| `tests/test_ai_signals.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_attrition.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_budget.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_payroll.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_productivity.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_profit_loss.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_receivables.py` | PASS | Passed in my first affected-file run after the reporting refresh. |
+| `tests/test_scorecard.py` | PASS | Passed after I rebuilt the PQ-10 warehouse for the new generation. |
+| `tests/test_cross_department.py` | PASS | The authorized-output test passed in my first affected-file run after the reporting refresh. |
+| `tests/test_monthly_report.py` | PASS | Passed after I changed the malformed-pickle case to assert the intended integrity denial. |
+| `tests/test_pq19_api.py` | PASS | Passed in both focused runs; Task 19 API behavior remains verified. |
+| `tests/test_pq19_app.py` | PASS | Passed in both focused runs; Task 19 app behavior remains verified. |
+
+I used these commands:
+
+```text
+.venv\Scripts\python.exe -m src.reporting_remediation --pq06-corrections
+.venv\Scripts\python.exe -m src.budget_warehouse
+.venv\Scripts\python.exe -m pytest tests/test_ai_signals.py tests/test_attrition.py tests/test_budget.py tests/test_payroll.py tests/test_productivity.py tests/test_profit_loss.py tests/test_receivables.py tests/test_scorecard.py tests/test_cross_department.py tests/test_monthly_report.py tests/test_pq19_api.py tests/test_pq19_app.py -q --tb=short
+.venv\Scripts\python.exe -m pytest tests/test_scorecard.py tests/test_monthly_report.py tests/test_pq19_api.py tests/test_pq19_app.py -q --tb=short
+```
+
+I have not verified the full-suite result. I will run it myself with:
+
+```text
+python -m pytest
+```
