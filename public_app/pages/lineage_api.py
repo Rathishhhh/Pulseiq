@@ -18,6 +18,9 @@ from public_app.shared import load_snapshot, show_data_freshness
 METRICS_API_BASE_URL = os.environ.get(
     "PULSEIQ_METRICS_API_URL", "https://pulseiq-9byx.onrender.com"
 )
+_METRICS_API_ROOT = METRICS_API_BASE_URL.rstrip("/")
+METRICS_URL = f"{_METRICS_API_ROOT}/metrics"
+DOCS_URL = f"{_METRICS_API_ROOT}/docs"
 
 METRICS = [
     ("M01", "Headcount", "fact_headcount_monthly + dim_employee", "workforce"),
@@ -42,9 +45,23 @@ st.write(
     "The live API is at the URL below. "
     "It runs on the free plan, which sleeps after idle time; the first request can take about a minute to wake it."
 )
-st.markdown(
-    f"[Live API]({METRICS_API_BASE_URL}) · "
-    f"[Interactive docs]({METRICS_API_BASE_URL}/docs) · "
-    "[API guide](../../docs/api/README.md) · "
-    "[Deployment steps](../../docs/api/DEPLOYMENT.md)"
-)
+st.markdown(f"[Live API]({METRICS_URL}) | [Interactive docs]({DOCS_URL})")
+
+
+def _show_guide(title: str, filename: str) -> None:
+    """I show a public guide inside an expander, with a clear missing-file note."""
+    path = _PUBLIC_APP_DIR / "content" / filename
+    with st.expander(title, expanded=False):
+        try:
+            content = path.read_text(encoding="utf-8")
+        except FileNotFoundError:
+            st.info(f"I could not find the {title} file in this public app package.")
+            return
+        except (OSError, UnicodeError):
+            st.info(f"I could not read the {title} file in this public app package.")
+            return
+        st.markdown(content)
+
+
+_show_guide("API guide", "api_guide.md")
+_show_guide("Deployment steps", "deployment_steps.md")
