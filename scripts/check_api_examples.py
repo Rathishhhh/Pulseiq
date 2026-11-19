@@ -37,8 +37,8 @@ def check(base_url: str) -> int:
                 if not METRIC_FIELDS.issubset(actual):
                     raise RuntimeError(f"I found missing metric fields for {example['path']}.")
         elif isinstance(expected, list) and isinstance(actual, list):
-            if len(actual) != 5:
-                raise RuntimeError("I expected the API to list five metrics.")
+            if len(actual) != 6:
+                raise RuntimeError("I expected the API to list six metrics.")
         elif type(expected) is not type(actual):
             raise RuntimeError(f"I found a response type mismatch for {example['path']}.")
     return len(saved)

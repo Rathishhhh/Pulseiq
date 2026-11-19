@@ -28,11 +28,12 @@ METRICS = [
     ("M09", "Employer payroll cost", "fact_payroll / authorized public aggregate", "payroll"),
     ("M13", "Attendance rate", "fact_attendance_monthly", "attendance"),
     ("M18", "Operating margin", "fact_ledger", "profit_loss"),
+    ("M29", "Company budget variance", "fact_payroll + budget_payroll_dept_month", "budget"),
 ]
 
 snapshot = load_snapshot()
 st.title("Lineage and Metrics API")
-st.write("The approved public snapshot contains five company-level measures and applies the dashboard's minimum-group and suppression rules.")
+st.write("The approved public snapshot contains six company-level measures and applies the dashboard's minimum-group and suppression rules.")
 if snapshot:
     show_data_freshness(snapshot)
 for metric_id, name, table, page in METRICS:

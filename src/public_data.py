@@ -1044,6 +1044,18 @@ def project_public_page_rows(
                     group_size=minimum_group_size, required_minimum=minimum_group_size,
                     suppression_group=f"budget:{item['month'].isoformat()}",
                 ))
+    company_variance = budget.get("company_budget_variance")
+    if company_variance is not None:
+        for field, section, unit in (
+            ("actual", "company_budget_actual", "INR"),
+            ("budget", "company_budget_budget", "INR"),
+            ("variance", "company_budget_variance", "INR"),
+            ("variance_pct", "company_budget_variance_pct", "%"),
+        ):
+            tables["budget"].append(_public_row(
+                section, "Company", month=company_variance["end_month"],
+                value=company_variance[field], unit=unit,
+            ))
     for item in budget.get("scorecard", []):
         for field, unit in (("actual", "%"), ("target", "%")):
             if item.get(field) is not None:
@@ -1642,6 +1654,10 @@ def _collect_public_products(parent: Path, generation: str, report: Mapping[str,
         departments=[key for key, _ in budget_catalog["departments"]],
         kpis=list(KPIS),
     )
+    if budget.get("reconciliation", {}).get("status") != "EXACT":
+        raise PublicDataBlocked("Company payroll and budget totals did not reconcile")
+    from .company_budget_variance import company_budget_variance
+    budget["company_budget_variance"] = company_budget_variance(budget["trend"])
 
     pnl_service = CompanyProfitLossService(authority)
     pnl_catalog = pnl_service.query(caller, catalog_only=True)

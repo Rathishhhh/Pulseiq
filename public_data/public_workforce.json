@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "data_cutoff": "2026-09-30",
-  "refreshed_at_utc": "2026-11-18T12:34:04.551901+00:00",
-  "reporting_verified_at_utc": "2026-11-18T12:03:45.000369+00:00",
+  "refreshed_at_utc": "2026-11-19T14:54:34.093345+00:00",
+  "reporting_verified_at_utc": "2026-11-19T14:38:50.785216+00:00",
   "overall_quality_gate": "BLOCK",
   "public_export_gate": "ALLOW",
   "accepted_quality_exceptions": [
@@ -15,7 +15,7 @@
   "certification": "NOT_CERTIFIED",
   "minimum_group_size": 5,
   "latest_month": "2026-09-01",
-  "parquet_sha256": "0f810607f6bb09dead84be497f22b38f3f94fcfafb80af6d14e2814ecb5efed8",
+  "parquet_sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
   "ai_quality_gate": "BLOCK",
   "forecast_error_status": "AWAITING_ACTUAL",
   "attrition_risk_status": "NOT_PUBLISHED_FEED_FAILED_VALIDATION",
@@ -23,7 +23,7 @@
     "workforce": {
       "file": "public_workforce.parquet",
       "row_count": 102,
-      "sha256": "0f810607f6bb09dead84be497f22b38f3f94fcfafb80af6d14e2814ecb5efed8",
+      "sha256": "17e29fef1e4785b4bb2bc1f6a4ee6ede4c493b867c7008552e31e20d7dc5127a",
       "schema_version": 1
     },
     "breakdowns": {
@@ -46,8 +46,8 @@
     },
     "attrition": {
       "file": "public_attrition.parquet",
-      "row_count": 25,
-      "sha256": "8cd2772a549a25c4e135196533e2634f424c8de568a80ba309837b0e4690f73f",
+      "row_count": 23,
+      "sha256": "dfcdbec1a7f4790cee1f028e4aba298e97eb439ac24df06f59c9ba0628951e0c",
       "schema_version": 1
     },
     "productivity": {
@@ -64,8 +64,8 @@
     },
     "budget": {
       "file": "public_budget.parquet",
-      "row_count": 2038,
-      "sha256": "e278cfe02c7fd28a3c277ca0f65b8b1072be9d4a256983d6390b5cde0bcece77",
+      "row_count": 2042,
+      "sha256": "8b48aac79554c38969bb6b6a21b2cc1f07faea3f8b93fc24c4298263ade012b9",
       "schema_version": 1
     },
     "profit_loss": {
@@ -82,8 +82,8 @@
     },
     "cross_department": {
       "file": "public_cross_department.parquet",
-      "row_count": 1444,
-      "sha256": "37d5f6a4aeed5bf1556eaa39f18e9714af03bcd4ecfa537e0a12a55bfc89219c",
+      "row_count": 1457,
+      "sha256": "7f1a9bbe04750e96553c140e9522872711cc68c7b3a9da38e294844a5f9d420a",
       "schema_version": 1
     },
     "ai_signals": {
@@ -94,8 +94,8 @@
     },
     "scorecard": {
       "file": "public_scorecard.parquet",
-      "row_count": 1053,
-      "sha256": "a3641fd08b7c2843a8ab3ffaae2731d5a855d0cf7284594cfeb2971ac492bee7",
+      "row_count": 1063,
+      "sha256": "3a5e532843243e5e0705d90bdb2be010471a0b900d36b627126d3c478c60c7ec",
       "schema_version": 1
     }
   }
